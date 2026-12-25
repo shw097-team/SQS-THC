@@ -1,0 +1,34 @@
+{
+  "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "status": "RESOLVED",
+  "authorization_basis": "USER_EXPLICIT_AUTHORIZED_RESEARCH_TASK_2026_12_25",
+  "authorized_sources": [
+    {
+      "id": "R6_SWOF_ARCHIVE",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【6】舊版封存\\SWOF_SQS-THC_PIPD-LS-PKG",
+      "read_only": true,
+      "role": "primary_angle_and_legacy_archive"
+    },
+    {
+      "id": "R1_SQS_THC",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【1】SQS-THC",
+      "read_only": true,
+      "role": "current_engineering_body_and_technical_stack"
+    },
+    {
+      "id": "R2_DESIGN_INTENT",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【2】設計原意",
+      "read_only": true,
+      "role": "original_intent_ssot_and_design_discussion"
+    }
+  ],
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-2026-12-25"
+  ],
+  "public_web": "SKIPPED_NOT_REQUIRED_BY_TASK",
+  "constraints": [
+    "no unrelated disks or user accounts",
+    "no secret content in artifacts",
+    "no live-trading, broker-write, production, release or host-attestation claim"
+  ]
+}

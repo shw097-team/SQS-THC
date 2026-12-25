@@ -1,0 +1,35 @@
+{
+  "goal_id": "goal-sqs-thc-aes-ckrs-loop",
+  "mission_id": "SQS-THC-AES-LOOP-20261225",
+  "objective": "以新版 AES 1.0.0 / AES-CKRS(CKRS 0.7.0) 的 JIT orchestration + HARNESS + LOOP + 動態 DAG，以【6】SWOF_SQS-THC_PIPD-LS-PKG 為主角度，整合【1】SQS-THC 與【2】設計原意，對 SQS-THC 的用戶原始意圖、設計/升級原意、需求/痛點、技術選型、目標與要求進行深度研究、交叉比對與鑑定評估；將 SWOF/FHS 功能需求改以 AES 全棧/全內鏈套件承接；完成整合報告、證據、過程 receipts、PLAN/TASKS、manifest，並上傳並讀回 GitHub repo。",
+  "constraints": [
+    "僅讀取三個明確授權的歷史資料庫來源；外部 web 非必要時不啟用",
+    "SWOF 與 FHS 視為尚未實作、無證可行的基座/技術，不得宣稱其 PASS 或已落地",
+    "SWOF/FHS 功能需求一律改用 AES full-stack / full-inner-chain 套件承接",
+    "Main 是唯一 canonical writer；子代理只在各自 worktree 與 disjoint scope 寫作",
+    "不得捏造引用、行號、實驗、驗證、獨立性、host attestation、production 或 live 授權",
+    "憑證只從本機授權檔讀取，不落入任何交付物、log 或 git 歷史"
+  ],
+  "verification": [
+    "AES doctor + CKRS 0.7.0 live binding 檢查通過",
+    "CKRS brief/jit-init/jit-advance 完整，O0→O8 及必要 O1b/O3b/O6 狀態一致",
+    "487 份授權來源均有 SHA-256 inventory、行數與來源分類",
+    "三名並行來源 lanes 與一名獨立 verifier lane 均有可讀回產物及精確 locator",
+    "canonical report 通過 CKRS report-audit（strict coverage）",
+    "evidence ledger、coverage matrix、source manifest、reverse audit、intent quotes 完成",
+    "CKRS ledger-summary、manifest-build、manifest-verify 通過",
+    "AES PlanRevision、activation、grant、CKRS binding、closure、loop audit receipts 完成",
+    "GitHub push 後以 remote ref/commit 與檔案讀回驗證"
+  ],
+  "stop_conditions": [
+    "授權來源不可讀或超出授權範圍",
+    "必要 host capability 或 worktree isolation 缺失且無合法 fallback",
+    "來源衝突無法以原始權威裁決且會改變核心結論（記錄為 HOLD/TT，不捏造）",
+    "GitHub push 或 readback 失敗（交付標記 BLOCKED_PUSH，不冒稱已上傳）",
+    "使用者取消任務"
+  ],
+  "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv",
+  "scope_ref": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "source": "PORTABLE_GOAL",
+  "native_goal_ref": "goals__create_goal:01a2ad4c-fc0f-7c12-a5b5-ef4586750678"
+}

@@ -1,0 +1,13 @@
+task_id	lane	depends_on	write_scope	expected	acceptance_ref
+T01	main	-	research/aes-ckrs-loop-sqs-thc-2026-12-25/evidence	建立 487 份授權來源的 SHA-256、行數、標題、關鍵詞與重複群 inventory	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T01
+T02	main	-	research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs	建立 CKRS ResearchBrief/OutcomeContract 與 O0-O8 JIT 動態 DAG	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T02
+T03	l6-sw-of-archive	T01	research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l6-sw-of-archive	以【6】舊版封存 SWOF_SQS-THC_PIPD-LS-PKG 為主角度完成 SWOF/FHS/原始需求深度研究 lane	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T03
+T04	l1-sqs-thc	T01	research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l1-sqs-thc	完成【1】SQS-THC 現行工程/金融/技術選型/要求深度研究 lane	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T04
+T05	l2-design-intent	T01	research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l2-design-intent	完成【2】設計原意、用戶原意、痛點、升級目標深度研究 lane	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T05
+T06	main	T03,T04,T05	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis	交叉比對三來源，建立意圖/需求/痛點/目標/技術選型/衝突與鑑定矩陣	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T06
+T07	main	T06	research/aes-ckrs-loop-sqs-thc-2026-12-25/replacement	把 SWOF/FHS 功能需求逐項映射到 AES 1.0.0 全棧/全內鏈套件並標示取代與尚未實證之處	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T07
+T08	main	T02,T07	research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs/research-report.md	撰寫單一 canonical 深度研究整合報告（含證據、反證、限制、路線圖）	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T08
+T09	l3-verifier	T07,T08	research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l3-verifier	獨立 verifier lane 審查引用、推論、SWOF/FHS 取代、反證與 claim ceiling	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T09
+T10	main	T08,T09	research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs,research/aes-ckrs-loop-sqs-thc-2026-12-25/README.md	完成 evidence-ledger、coverage-matrix、source-manifest、reverse-audit、intent-quotes 與 README	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T10
+T11	main	T10	research/aes-ckrs-loop-sqs-thc-2026-12-25/control,research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs	完成 CKRS audit/manifest、AES CKRS binding、Plan activation/grant 與 LOOP receipts	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T11
+T12	main	T11	research/aes-ckrs-loop-sqs-thc-2026-12-25	提交、org 驗證、push GitHub，並以 remote ref 與檔案讀回驗證	research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T12

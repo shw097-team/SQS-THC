@@ -1,0 +1,52 @@
+{
+  "lanes": [
+    {
+      "lane_id": "l6-sw-of-archive",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l6-sw-of-archive"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt\\wt-l6",
+      "base_commit": "00208e36b8023e25a3e005737c7b62ecf07a3388",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l1-sqs-thc",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l1-sqs-thc"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt\\wt-l1",
+      "base_commit": "00208e36b8023e25a3e005737c7b62ecf07a3388",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l2-design-intent",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l2-design-intent"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt\\wt-l2",
+      "base_commit": "00208e36b8023e25a3e005737c7b62ecf07a3388",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l3-verifier",
+      "role": "verifier_readonly",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l3-verifier"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt\\wt-l3",
+      "base_commit": "00208e36b8023e25a3e005737c7b62ecf07a3388",
+      "single_lane_reason": null
+    }
+  ]
+}
