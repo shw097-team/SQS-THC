@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+  "allowed_base": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace",
+  "roots": [
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_UPGRADE_RESEARCH",
+      "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-25:upgrade:R3",
+      "path": "source/歷史資料庫/【3】升級規劃",
+      "kind": "markdown_upgrade_plan_corpus"
+    },
+    {
+      "root_id": "R0_PRIOR_RESEARCH",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "prior-task-2026-12-25:principal-angle",
+      "path": "repo/SQS-THC/research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs",
+      "kind": "prior_ckrs_research_baseline"
+    }
+  ]
+}

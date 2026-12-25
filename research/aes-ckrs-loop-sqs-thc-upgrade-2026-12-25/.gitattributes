@@ -1,0 +1,3 @@
+# Preserve exact artifact bytes for SHA-256 reproducibility across OS/checkouts.
+* -text
+*.db binary
