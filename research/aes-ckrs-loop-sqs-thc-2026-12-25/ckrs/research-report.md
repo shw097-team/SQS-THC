@@ -263,6 +263,40 @@ read-only XQ 邊界；首批不改 `src/kernel/fsdt` 等金融 truth；只把 FH
 4. **本研究（2026-12-25）**：以 AES 1.0.0 全棧把 R6 的工程需求與 R1/R2 的金融邊界
    分離映射；不改金融 domain；不宣已切換；所有 local receipts 只到 L3。
 
+### 4.5 R2 設計原意的更深一層（lane-l2 整合）
+
+- `FACT`：R2 把 SQS-THC 定義為 SQS 的**首發第一方參考發行版**
+  （`role: INITIAL_FIRST_PARTY_REFERENCE_DISTRIBUTION`），首發預設搭載 TW-ICT FSDT、
+  Hermes Manager、Codex Worker，但三者不是永久 hard-coded 依賴
+  （`R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-5_內部簡稱：SQS-THC.md:L203-L237`）。
+- `FACT`：2026-08-01 SQS-THC 藍圖 r2 固定四個 top-level Owner — Financial Kernel、
+  AgentOS、Hermes Manager、Codex Worker；Human/Checker 是獨立權威，
+  XQ/AQT/Taleb 是 bounded providers；不變量含單一 ActiveContractPointer、
+  每任務單一 AgentOS state、Prompt/memory/UI 非 truth、Maker 不自批、
+  無 validated receipt 不得 transition（`R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md:L178-L205`）。
+- `FACT`：輕治理整合的公式是「保留必要治理，刪除治理副本；保留能力，刪除重複控制面；
+  直接使用成熟工具，只自行建造不可外包的權威邊界」，並提出全系統只保留 5 個
+  唯一治理工件（Owner/Authority Map、Canonical Object/State Registry、Gate/Status
+  Registry、Named Tool Decision Registry、Receipt/Evidence Ledger），其他矩陣只是
+  derived views（`R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L47-L86,L282-L345`）。
+- `FACT`：P0-CIP 的原意憲章明確拒絕把 SQS-THC 解讀成通用 AgentOS、全自動交易平台、
+  金融工程版 Cursor、工具拼裝包、文件百科或 LLM 自評即可 PASS 的系統；P0 只交
+  Paper-ready contracts/fixtures，Paper 狀態仍 `NOT_RUN`，P1 才 runtime/Paper，
+  Shadow 後續，Live 另立高風險專案（`R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L57-L67`；
+  `R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md:L315-L358,L1285-L1291`）。
+- `FACT`：P0-CIP 痛點 P-01..P-14 覆蓋身份/owner/意圖/時間/權利/多代理/工具重建/
+  研究自證/風險補分/決策執行斷裂/成熟度捷徑/Evidence illusion/不可逆演進/AI 不可學化；
+  108 roles 未綁真實人員/backup、67 工具多數 pin/license/security/pilot/exit 未關閉、
+  Windows/AgentOS runtime 未實跑、NRTV/Paper/Shadow 未實跑、broker/Live 未閉合
+  （`R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L537-L570`；
+  `R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md:L1954-L1976`）。
+- `FACT`：RBWI r2 要求 phase PASS 不傳遞為下一 phase PASS；contract materialized/
+  daily package compiled/runtime ready/operator run executed 必須分四態；HARNESS
+  finite loop 要具 step/retry/timeout/cost budget、stop token、path locks、
+  checkpoint hash、handoff packet、route-out receipt、resume checkpoint
+  （`R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/rbwi/RBWI_PHASES_WAVES.md:L6-L50`；
+  `R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/harness/HARNESS_LOOP_MULTI_AGENT.md:L6-L22`）。
+
 ---
 
 ## 5. 用戶需求與不可降級要求（requirements）
@@ -625,6 +659,8 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | FHS only 54 hits vs 需大篇幅取代 | R6 大部分沒有 FHS | SST_PLP 是新主線 | FHS 是後期才明確化的概念；本研究不捏造早期原文，明確按 SST_PLP 行號映射 |
 | Five Clocks 多版本並存 | SQS DOC-02 用 event/exchange/ingest/decision/effective；DOC-03 用 event_at/published_at/available_at/observed_at/decision_at；ECP DOC-09 又列 event_at/effective_at/known_at/received_at/asof_at | 最新 ECP DOC-03 指定 FSDT DOC-06 為 canonical clock owner，使用 `event_time / observed_at / technical_ready_at / authorized_available_at / decision_time`（order_time 只作執行邊界） | **HOLD/TT**：AES adapter 不得自猜欄位；必須 explicit alias/version mapping、UNKNOWN 保留、fail-closed；需 FSDT owner 正式裁決 (`R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L443-L488`；`R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L396-L436`) |
 | SWOF 在 R1 的真實角色 vs R6 巨大 Fabric | R1 SWOF 只以 `SWOF_ECP_SKILLS_PLUGIN/GRP-00..09` 控制/路由/skill policy/session 介面出現，不成第二金融/ICT truth | R6 SWOF 設計包含 SWNDF/MS-CEP/DCCF/FAR/MARCA/TQAEP | **INFERENCE**：R1 支持「SWOF 是控制插件角色」，故 AES 取代此控制插件最直接；R6 其餘 Shared Fabric 需求只作 design obligations，未落地 |
+| ECP-5 projection vs ECP-6 operational authority | ECP 討論-5 自限 ECP 是 projection，不是第二套 canonical truth；ECP 討論-6 依賴 SWOF lineage 想把 ECP 升為唯一 operational execution authority（`COUNT(ACTIVE_OPERATIONAL_CONTROL)==1`） | R1 正式 ECP DOC-01（2026-08-27）仍 `independent_reaudit_status: NOT_EXECUTED`、`claim_ceiling: STATIC_FORMAL_BODY` | **HOLD**：ECP/RBWI/AES 的 operational authority 界面須由 Owner 裁決；本報告不把討論-6 當 accepted cutover，也不把 SWOF 當已可行依賴 |
+| 「五窄腰」名稱與清單 | R2 全文沒有 literal「五窄腰」；只有較晚 R6 design candidate 出現 | R6 DOC-00 列 `RegimeContext→SetupQualification→TradeHypothesis→RiskVeto/HumanApproval→OrderIntent`；DOC-16 列 `FinancialSpec/MethodVariant/RiskAuthorization/ExecutionEffect/Evidence-BoR` | **GAP-HOLD**：保留「五個關鍵金融邊界各有唯一 writer」的原則，但不宣 R2 已定 exact list；需 Owner 關閉 (`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L5231`；`...DOC-16.md:L12217`) |
 
 ---
 
@@ -743,6 +779,10 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | C18 | FACT | 三來源沒有 CKRS/AES-CKRS/PA-ASES 採納紀錄 | `evidence/corpus-map.md` keyword totals | `CKRS 0`、`AES-CKRS 0`、`PA-ASES 0`；`AES 30`（零散） |
 | C19 | FACT | R1 多份文件 Five Clocks 欄位互相衝突，最新 ECP 指定 FSDT DOC-06 canonical | `R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L443-L488`；`R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L396-L436` | `event_time / observed_at / technical_ready_at / authorized_available_at / decision_time`；尚需 owner 裁決 |
 | C20 | FACT | R1 SWOF 僅為控制/路由/skills plugin 角色，非金融真相 | `R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-04_2026-08-27_r2.md:L105-L119,L1701-L1712` | `SWOF_ECP_SKILLS_PLUGIN／GRP-00..09`；不成第二 Trading/Financial/ICT truth |
+| C21 | FACT | R2 把 SQS-THC 定位首發第一方 reference distribution，四層 owner 分離 | `R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-5_內部簡稱：SQS-THC.md:L203-L237` | `role: INITIAL_FIRST_PARTY_REFERENCE_DISTRIBUTION` |
+| C22 | FACT | 輕治理只保留必要權威邊界與 5 個唯一治理工件，其他矩陣是 derived views | `R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L47-L86,L282-L345` | 「保留必要治理，刪除治理副本；保留能力，刪除重複控制面」 |
+| C23 | FACT | ECP-5 自限 projection，ECP-6 提議依 SWOF lineage 升 operational authority，R1 正式 ECP 仍未獨立 re-audit | `R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-5_SQS-THC_TW-ICT_FSDT-Stack_ECP.md:L122-L164`；`R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-6_TW-ICT RBWI 重構升級為ECP.md:L565-L644`；`R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L1-L43` | 「ECP 是 projection」「COUNT(ACTIVE_OPERATIONAL_CONTROL) == 1」「independent_reaudit_status: NOT_EXECUTED」 |
+| C24 | FACT | R2 無 literal 五窄腰；R6 DOC-00 與 DOC-16 列法不同 | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L5231`；`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-16.md:L12217` | R6 DOC-00 五步流程 vs DOC-16 五個 owner-level 物件 → HOLD |
 
 > 限制：C01–C16 為 corpus-internal 文件事實（L1/L2）；C17–C18 為本次工具/掃描事實（L3）。
 > 沒有任何 Cxx 宣稱 L4/L5。
