@@ -1,0 +1,540 @@
+{
+  "lane": "l1-sqs-thc",
+  "subject": "SQS-THC current stack from authorized R1 sources, with bounded R2/R6 cross-checks",
+  "generated_on": "2026-12-25",
+  "locator_aliases": {
+    "R1_SQS_THC": "C:/Projects/Agent_Workspace/SQS-THC_Workspace/source/歷史資料庫/【1】SQS-THC",
+    "R2_DESIGN": "C:/Projects/Agent_Workspace/SQS-THC_Workspace/source/歷史資料庫/【2】設計原意",
+    "R6_OLD": "C:/Projects/Agent_Workspace/SQS-THC_Workspace/source/歷史資料庫/【6】舊版封存"
+  },
+  "claims": [
+    {
+      "claim_id": "L1-C01",
+      "claim": "SQS 是上位產品家族與一致性權威，SQS-THC 是本輪唯一建置、驗收與交付主體；各金融、操作、控制、宿主、代理、終端與生存角色不得互換。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L187-L193",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L235-L249"
+      ],
+      "short_quote": "SQS 是上位產品家族與 conformance authority；SQS-THC 是本次唯一建置、驗收與交付主體。TW-ICT FSDT 持有金融語義；RBWI 持有人類操作契約；Spartoi AgentOS 持有 canonical task/control state；Hermes 是可替換 manager host；Codex 是 bounded worker；AQT 是 assurance donor；XQ/XScript 是 read/watch/manual adapter",
+      "confidence": "high",
+      "gap_counterevidence": "此為 2026-08-04 文件法位；最新 ECP 進一步把 operational control 明定為 ECP，RBWI 只作遷移 donor。"
+    },
+    {
+      "claim_id": "L1-C02",
+      "claim": "SQS-THC 的正式產品公式由 SQS conformance envelope、FSDT、RBWI、Spartoi AgentOS、Hermes、Codex、AQT assurance interface、XQ/XS adapter 與 Talebian Survival Guard policy pack 組成；它是 SQS-THC-first、SQS-constrained 的交付分母。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L58-L71",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L248-L252"
+      ],
+      "short_quote": "SQS-THC\n= SQS Conformance Envelope\n+ TW-ICT FSDT Financial Contract Kernel\n+ TW-ICT RBWI Operational Contract\n+ Spartoi AgentOS Control Truth\n+ Hermes Manager／Host\n+ Codex Bounded Worker\n+ AQT Assurance Interface\n+ XQ／XS Read-Radar-Watch-Manual Adapter\n+ Talebian Survival Guard Policy Pack",
+      "confidence": "high",
+      "gap_counterevidence": "產品公式是設計憲章，不是各元件已實裝或已通過 runtime 的證據；最新 ECP 對 operational control 另有 TradingExecutionControlPack 定義。"
+    },
+    {
+      "claim_id": "L1-C03",
+      "claim": "SQS-THC 固定安全起點為 RADAR_ONLY、broker_write=false、autonomous_order_submission=false、HITL=MANDATORY、external_actions=OFF、live_status=BLOCKED。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L73-L82",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L744-L752"
+      ],
+      "short_quote": "operating_mode: RADAR_ONLY\nbroker_write_enabled: false\nautonomous_order_submission: false\nhuman_in_the_loop: MANDATORY\nexternal_actions: OFF\nlive_status: BLOCKED",
+      "confidence": "high",
+      "gap_counterevidence": "來源只證明設計邊界與靜態負例，未提供 target runtime 的 execution receipt；Live 授權仍不存在。"
+    },
+    {
+      "claim_id": "L1-C04",
+      "claim": "最新 2026-08-27 ECP 將交付主體定義為 TradingExecutionControlPack，服務每週／每日台股當沖技術操盤鏈，ICT-first、SMC 僅輔助、TWSE/TPEx 在地化；它不是 generic Agent OS、量化平台或 autonomous trading robot。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-00_2026-08-26_r2.md:L14-L24",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-00_2026-08-26_r2.md:L620-L624"
+      ],
+      "short_quote": "ECP 因此不是 generic Agent OS，也不是量化平台或 autonomous trading robot；它是一個 TradingExecutionControlPack，用 machine-native contract 把不同 owner 的能力組織成一次且唯一的 operational control。",
+      "confidence": "high",
+      "gap_counterevidence": "同一 DOC-00 明示 implementation_status=NOT_CLAIMED_UNLESS_EVIDENCED、runtime/paper/shadow NOT_EXECUTED_UNLESS_EVIDENCED，不能把定位當實作完成。"
+    },
+    {
+      "claim_id": "L1-C05",
+      "claim": "ECP ProductMode 將 RESEARCH、PAPER、SHADOW 的 material broker effect 都限定為 0；LIVE_ASSISTED 顯示 BLOCKED_CURRENTLY，只能由另行獨立的未來 release program 處置，Prompt、provider、PAPER 成功或人工說 yes 均不得隱式升級。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L407-L440"
+      ],
+      "short_quote": "| LIVE_ASSISTED | BLOCKED_CURRENTLY | >0 only in future separate program | legal+risk+security+provider+broker+human release program + GRP-09 active release | no implicit transition from SHADOW | human yes/provider support/UI cannot bypass hard veto |",
+      "confidence": "high",
+      "gap_counterevidence": "ProductMode 是 effect ceiling 契約；不是 broker adapter、live authority 或 production readiness 的實作證據。"
+    },
+    {
+      "claim_id": "L1-C06",
+      "claim": "ECP 的 machine contract 明定候選、Setup、TradeHypothesis、RiskAuthorization、HumanApproval、OrderIntent、SubmitAttempt、BrokerOrder、BrokerAck、Fill、Position 等身分不可壓平，且 Prompt、Skill 存在、RAG 命中、Provider payload 均不等於 Authority 或金融真相。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-02_2026-08-27_r2.md:L44-L66",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L580-L597"
+      ],
+      "short_quote": "SetupQualification != TradeHypothesis\nTradeHypothesis != RiskAuthorization\nRiskAuthorization != HumanApproval\nHumanApproval != OrderIntent\nOrderIntent != SubmitAttempt\nSubmitAttempt != BrokerOrder\nBrokerOrder != BrokerAck\nBrokerAck != Fill\nFill != Position",
+      "confidence": "high",
+      "gap_counterevidence": "這是 schema/wire contract 的規劃與作者側靜態驗收，runtime_status=NOT_EXECUTED；未提供外部 broker 事實。"
+    },
+    {
+      "claim_id": "L1-C07",
+      "claim": "R2 設計原意的核心裁決是：TW-ICT FSDT-Stack 為不可被 Agent/工具/平台接管的金融 Kernel，Spartoi-AgentOS 為權威控制面，Hermes 為認知編排入口，Codex 為受 WorkerContract 約束的主要執行面，外部副作用經 HumanGate，Live 預設 BLOCKED。",
+      "type": "FACT",
+      "locators": [
+        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-1_HC-Spartoi-AgentOS 環繞 TW-ICT FSDT-Stack Kernel 之重構、升級與延伸工程鑑定報告.md:L28-L41",
+        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-1_HC-Spartoi-AgentOS 環繞 TW-ICT FSDT-Stack Kernel 之重構、升級與延伸工程鑑定報告.md:L50-L65"
+      ],
+      "short_quote": "TW-ICT FSDT-Stack 是不可被 Agent、工具或平台接管的金融規格 Kernel；Spartoi-AgentOS 是執行這些規格的權威控制面；Hermes 是唯一認知編排與使用者入口；Codex 是主要但受約束的施工 Worker；Spartoi v2.0 提供 Capability、ICD、Harness、HITL、SRE、人因與證據閉環的設計原意。",
+      "confidence": "high",
+      "gap_counterevidence": "R2 是討論與設計鑑定，不是 runtime 證據；後續最新 ECP 已把 operational control plane 名義收斂到 ECP。"
+    },
+    {
+      "claim_id": "L1-C08",
+      "claim": "R2 將產品分類為 domain-specific agent engineering extension stack，插件只是distribution form而非完整產品層級；多代理模式為 dynamic manager-worker with independent gates，Live 需 paper、shadow 與外部驗證。",
+      "type": "FACT",
+      "locators": [
+        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md:L24-L42",
+        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md:L56-L60"
+      ],
+      "short_quote": "TW-ICT FSDT-Stack＋Spartoi 是一套可攜式、金融 SPEC 治理、證據驅動、Human-Gated 的台股當沖智能體工程擴充棧；它可作為 Hermes 的金融能力包與控制面，也可把 Codex 綁定為主要受限 Worker。",
+      "confidence": "high",
+      "gap_counterevidence": "原意不是『只需插件』；永續狀態、交易事實、人工批准、Risk Veto、Broker receipt 與 checkpoint/resume 明列不適合由技能包單獨承擔。"
+    },
+    {
+      "claim_id": "L1-C09",
+      "claim": "R2 明確反對把 Spartoi 拆成純 Prompt/Skill Pack，主張宿主無關金融契約核心＋可攜智能體資產包＋薄型權威 Runtime＋外部工具 Adapter；Pack 化是可攜與安裝形式，不是完整系統本體。",
+      "type": "FACT",
+      "locators": [
+        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md:L13-L18",
+        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md:L58-L79"
+      ],
+      "short_quote": "換句話說，**Pack 化是可攜與安裝形式，不是完整系統本體**。",
+      "confidence": "high",
+      "gap_counterevidence": "此為設計原意，未證明薄型 Runtime 已以任一實作完成；後續 ECP 更進一步指定 operational execution control。"
+    },
+    {
+      "claim_id": "L1-C10",
+      "claim": "Knowledge SSOT 是 approved prose、versioned contract 與 canonical source；chunk、embedding、lexical/vector index、graph、summary、memory、cache 與模型輸出都是可重建、可撤回 projection，且採 lexical-first，SQLite FTS5 作為本地 exact-bearing baseline。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L74-L80",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L256-L260",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L295-L299"
+      ],
+      "short_quote": "本冊的 Knowledge SSOT 是 approved prose、versioned contract 與 canonical source；ChunkAnchor、FTS/vector index、graph、summary、memory、cache、checkpoint、UI、telemetry與模型輸出均為可撤回 projection。",
+      "confidence": "high",
+      "gap_counterevidence": "這不表示 FTS5 已 runtime qualified；DOC-00 的工具表仍將其列為 QUARANTINED/NOT_RUN，真正 admission 需精確 pin、rights 與版本 receipt。"
+    },
+    {
+      "claim_id": "L1-C11",
+      "claim": "Spartoi AgentOS 的唯一 control truth 是 authoritative EventJournal 加 deterministic StatusReducer；command 是請求、event 是已接受事實，Checkpoint 只加速 replay 不是狀態真相，unknown effect 禁 blind retry，成功需 receipt-before-success 與 reconcile。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L556-L586",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L601-L605"
+      ],
+      "short_quote": "唯一 invariant 是：Spartoi AgentOS 的 authoritative event journal 加 deterministic StatusReducer 共同決定 canonical state。Host memory、worker local state、workflow engine checkpoint、telemetry 或 UI badge 若與 reducer 不一致，必須視為 stale projection，而不是由多數決選 final state。",
+      "confidence": "high",
+      "gap_counterevidence": "文件自述 local modular-monolith profile 以 SQLite WAL 單 writer 實作，但 r2 未提供獨立 runtime/NRTV 驗收；不可假設 Live 可用。"
+    },
+    {
+      "claim_id": "L1-C12",
+      "claim": "Hermes 與 Codex 是可替換首發 profiles，不是憲法真相；Manager 只規劃、分解與提出 WorkOrder，Worker 只在 AgentOS admitted WorkOrder、隔離 Git worktree、WriteSet、ToolAllowlist、lease/fence 與 deadline 內施工，WorkerResult 只是候選證據，須獨立 checker 與 consumer ACK。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md:L314-L343",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md:L362-L382"
+      ],
+      "short_quote": "Hermes Manager receives a checked projection and may plan/decompose/issue candidate WorkOrders. Codex Worker accepts only an AgentOS-admitted WorkOrder and executes in an isolated WorkspaceProfile. `WriteSet`, `ToolAllowlist`, `CommandContract`, lease fence and deadline are capability boundaries.",
+      "confidence": "high",
+      "gap_counterevidence": "DOC-05 自述 local reference-core fixtures 8/8 pass，但明示不是 Hermes/Codex runtime qualification；TT-R2-003 Windows/runtime qualification 仍未完成。"
+    },
+    {
+      "claim_id": "L1-C13",
+      "claim": "多代理以 single-agent 為 baseline，只有量測到分解、平行或獨立性好處大於協調風險才可 admit bounded DAG；DAG 需 bounded nodes、lease/fencing、durable queue、retry budget、dead-letter、monotonic checkpoint、deterministic join 與不可平均化的 hard veto。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md:L385-L411",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md:L440-L454"
+      ],
+      "short_quote": "Single-agent is the baseline. Multi-agent is admitted only when measured decomposition/parallelism/independence benefits exceed coordination risk.",
+      "confidence": "high",
+      "gap_counterevidence": "這是拓撲 admission 契約，不是已得 benchmark 或多代理 runtime 證據；永久 swarm、共享 repo/memory 與多數決硬 veto 是明列反例。"
+    },
+    {
+      "claim_id": "L1-C14",
+      "claim": "首發資料平台採 Windows-first、single-workstation、local-first；Parquet 用作 immutable/versioned columnar artifact，DuckDB 只作 local analytical/parity engine 且不持有 active pointer，SQLite 作 metadata/receipt/catalog generated view，Git 只保存 source/config/schema/diff evidence。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md:L621-L643",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md:L705-L713"
+      ],
+      "short_quote": "CH09使用SC-D03-08～13、Spartoi/AQT/Hermes data donors及Talebian via-negativa、localized failure、redundancy/common-cause、skin-in-the-game與exit。首發採Windows-first、single-workstation、local-first；服務化是有benchmark/restore/operational owner後的選項，不是預設成熟度。",
+      "confidence": "high",
+      "gap_counterevidence": "這些是 reference profiles/candidate；來源沒有提供已部署的 DuckDB、或已接入的 TWSE daily production feed，相關 rights、pin、Windows 與 runtime conformance 仍待證。"
+    },
+    {
+      "claim_id": "L1-C15",
+      "claim": "工具治理固定四軸（Visibility、Selection、Admission、Execution）分離；r2 沒有執行 runtime qualification，故沒有任何第三方工具可標 QUALIFIED_RUNTIME 或 ACTIVE，且所有具名項目都不得以名稱、來源高頻或 manifest 取得金融執行權。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L589-L605",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L1416-L1438"
+      ],
+      "short_quote": "本 r2 未執行 runtime qualification，因此沒有任何第三方工具可標 `QUALIFIED_RUNTIME` 或 `ACTIVE`。第一方 FSDT、AgentOS與格式／projection只可標 `STATIC_CONTRACT_PRESENT`；PowerShell、Windows profile、Git、Python等仍需實際機器與版本 receipt 才能進 runtime axis。",
+      "confidence": "high",
+      "gap_counterevidence": "DOC-00 工具表只有 JSON Schema 顯示 ADMITTED 但 execution 仍 NOT_RUN；其他如 DuckDB、Python、XQ 多為 QUARANTINED/NOT_RUN。"
+    },
+    {
+      "claim_id": "L1-C16",
+      "claim": "每個工具預設 DEFAULT_DENY，只有具 capability、path、network、process、secret class、side effect scope 的 time-bounded PermissionGrant 才可執行；秘密以 SecretRef 表示、輸出不回顯原值，並掃描 injection/egress。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-06_2026-08-04_r2.md:L391-L427"
+      ],
+      "short_quote": "Every tool starts with DEFAULT_DENY and receives a time-bounded PermissionGrant scoped to capability, path, network, process, secret class, and side effect.",
+      "confidence": "high",
+      "gap_counterevidence": "DOC-06 本身將 runtime admission、Windows、安全/法務與獨立審查列為未執行；不能以政策存在宣稱控制已實裝。"
+    },
+    {
+      "claim_id": "L1-C17",
+      "claim": "XQ/XS/XScript/Radar 是 read/watch/manual adapter，不負責 broker submission、fill、position、cash 或 PnL truth；compile 不等於 activation、activation 不等於 parity、parity 不等於 fill，任何 host、field、rights、clock 或 visual mismatch 均需 block/degrade/manual route。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-10_2026-08-04_r2.md:L696-L753",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-09_2026-08-27_r2.md:L48-L67"
+      ],
+      "short_quote": "XQ 是 read/watch adapter，不是 execution truth。Host/data 先 qualification；compile≠activation；activation≠parity；parity≠fill。遇到 unknown host、rights、field、clock、file gap 或 visual mismatch，BLOCK/DEGRADED/MANUAL，不猜測。",
+      "confidence": "high",
+      "gap_counterevidence": "DOC-10 TT-D10-HOST-PIN 與 ECP DOC-09 的 runtime_provider_stage=NOT_EXECUTED 顯示實際 XQ/Windows/模組/視覺 parity 尚未驗收。"
+    },
+    {
+      "claim_id": "L1-C18",
+      "claim": "Execution truth 只來自 external broker/clearing facts；OrderIntent、SubmitAttemptReceipt、BrokerAck、ExecutionEvent、Fill、Projection 與 ReconciliationDecision 分層，timeout=UNKNOWN，事件 append-only，correction 是新事件，未對帳不得 blind retry。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-10_2026-08-04_r2.md:L755-L811",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-10_2026-08-27_r2.md:L406-L423"
+      ],
+      "short_quote": "先分意圖、嘗試、ack、event、fill、projection、reconciliation。沒有外部 fact 不宣稱成交；timeout=UNKNOWN；ledger 不 UPDATE；correction 新事件；mismatch 先 freeze/reconcile/incident，再 restore。",
+      "confidence": "high",
+      "gap_counterevidence": "DOC-10 僅處理 historical/imported/simulation facts，Future BrokerPort 仍 BLOCKED；沒有 live submit 或外部執行證據。"
+    },
+    {
+      "claim_id": "L1-C19",
+      "claim": "最新 ECP DOC-03 宣告 FSDT DOC-06 為 canonical clock owner，五個核心 logical clocks 為 event_time、observed_at、technical_ready_at、authorized_available_at、decision_time；order_time 是執行邊界，不是第六個 data clock，並要求 authorized_available_at <= decision_time。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L443-L488"
+      ],
+      "short_quote": "FSDT DOC-06 是 canonical owner。DOC-03 只 bind/normalize alias，不發明第六個 data clock。五個核心 logical clocks：",
+      "confidence": "high",
+      "gap_counterevidence": "同一 ECP corpus 的 DOC-09 L114 仍寫另一組 common_five_clocks；表示最新日期的 ECP 內部也有殘留 alias drift。"
+    },
+    {
+      "claim_id": "L1-C20",
+      "claim": "FSDT DOC-06 r2 對 Five Clocks 的 canonical 物理模型是 event_time、observed_at、technical_ready_at、authorized_available_at、decision_time，另列 order_time 執行邊界；technical_ready_at 與 consumer/purpose-specific authorized_available_at 明確分離，且後者由 rights、quality、lineage、capability 共同合成。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L396-L436"
+      ],
+      "short_quote": "全冊仍稱「Five Clocks」是因 source-side observation 與 availability 被視為一個概念族；物理模型為避免 r1 矛盾，明確分離 `technical_ready_at` 與 consumer-specific `authorized_available_at`。",
+      "confidence": "high",
+      "gap_counterevidence": "這是 FSDT DOC-06 r2 自述；並非外部獨立鑑定，但其日期較早、且被最新 ECP DOC-03 指定為 canonical owner，可作本 lane 內部仲裁錨點。"
+    },
+    {
+      "claim_id": "L1-C21",
+      "claim": "DOC-09 以 CandidatePacket → CH24 Independent Validation → CH25 Independent Portfolio Risk → CH26 Survival Guards → DOC-10 consume 的三層阻斷鏈治理資本；maker 不得自簽 checker，risk owner 不得由 portfolio optimizer 兼任，ruin/security/rights/reconciliation veto 為不可覆寫最終阻斷。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-09_2026-08-04_r2.md:L173-L215",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-09_2026-08-04_r2.md:L4117-L4177"
+      ],
+      "short_quote": "任何 schema/permission/SoD、PIT/OOS/bias/cost/capacity、risk/limit/liquidity/stress、unknown/ruin/security/rights/reconciliation blocker 都使链路 fail closed。工具成功、CI green、HumanGate 与高 Sharpe 无法跨越 precedence。",
+      "confidence": "high",
+      "gap_counterevidence": "TT-D09-INDEP-001 指真實組織獨立性尚未證明；所有 acceptance instances 仍是作者側設計，非 runtime 執行。"
+    },
+    {
+      "claim_id": "L1-C22",
+      "claim": "ECP 把 Independent Risk Gate 與 Human Effect Gate 分開：R00 只在 current RiskAuthorization、ProductMode、EffectCeiling、Permission/Session 與 target 全部一致時核准 bounded effect；R00 不可覆寫 Risk/Ruin/Legal/Rights/Security veto、不可 mint PermissionGrant，也不可核准自主 broker write。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-07_2026-08-27_r2.md:L45-L89",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-07_2026-08-27_r2.md:L1215-L1271",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-07_2026-08-27_r2.md:L1314-L1317"
+      ],
+      "short_quote": "**HumanGate 不能補洞**：若 Risk=HOLD/VETO、Permission denied、Session stale、security quarantined、unknown prior effect，HumanGate 不得把狀態升級為可執行。",
+      "confidence": "high",
+      "gap_counterevidence": "最新 ECP 仍明列 current effect ceiling 不允許 autonomous broker write；實際 approval UI/service、expiry/revocation 與獨立識別尚未提供 runtime receipt。"
+    },
+    {
+      "claim_id": "L1-C23",
+      "claim": "成熟度是副作用預算而非功能清單；RADAR 只讀與候選、PAPER 固定資料重播且不連 broker write、SHADOW no-submit 並需 negative-submit probe、LIVE 另需 LiveAuthority 與可執行 rollback；HumanApproval 不得覆寫 veto。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-11_2026-08-04_r2.md:L135-L159"
+      ],
+      "short_quote": "RADAR、PAPER、SHADOW、LIVE 的差異不在於「功能做了多少」，而在於允許哪些副作用、需要哪些 evidence、誰可以否決，以及出錯後是否能停止與回復。RADAR 只允許讀取、分析與候選工件；PAPER 在固定資料與規則上重播，不得連接 broker write；SHADOW 可消費接近真實的事件流，但必須 no-submit，並以 negative probe 證明提交被阻斷；LIVE 除了前述證據，還需要外部 `LiveAuthority`、持續 risk/security/operations gates 與可實際執行的 rollback。",
+      "confidence": "high",
+      "gap_counterevidence": "DOC-11 明示不能宣稱 Windows target probe、hosted CI、Paper、Shadow、Live、安全認證、法律審查、組織獨立 re-audit 或 NRTV 已通過。"
+    },
+    {
+      "claim_id": "L1-C24",
+      "claim": "DOC-12 將狀態分維並禁止 hash、ZIP、CI、schema parsing、作者自評或 human approval 提升為 semantic/runtime/replacement 證據；本輪 artifact/body/package 可閉合，但 runtime、paper、shadow NOT_RUN、live BLOCKED、security/legal NOT_RUN、NRTV SEEDS_READY_NOT_RUN、replacement FAIL_REPLACEMENT。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-12_2026-08-04_r2.md:L63-L78",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-12_2026-08-04_r2.md:L11430-L11457"
+      ],
+      "short_quote": "狀態必須分開：`artifact/package` 可以 PASS；`body` 可以作者側閉合；`runtime/paper/shadow` 可以 NOT_RUN；`live` 可以 BLOCKED；`NRTV` 可以 SEEDS_READY_NOT_RUN；而 `replacement` 必須是 `FAIL_REPLACEMENT`。任何把 hash、ZIP、CI、schema parsing、作者自評或 human approval 當成 semantic／runtime／replacement 證據的推論，均是 claim inflation。",
+      "confidence": "high",
+      "gap_counterevidence": "沒有獨立 re-audit、Windows probe、Paper/Shadow、security/legal、NRTV 或 runtime receipts。"
+    },
+    {
+      "claim_id": "L1-C25",
+      "claim": "R1 DOC-00 的自身狀態已界定為作者側靜態工件：runtime_status NOT_RUN、paper/shadow NOT_RUN、live_status BLOCKED、security/legal NOT_RUN、independence AUTHORSIDE PATCH、NRTV NOT_RUN；artifact status 只代表生成與 UTF-8 回讀。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L39-L65",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L376-L388"
+      ],
+      "short_quote": "runtime_status: \"NOT_RUN\"\npaper_status: \"NOT_RUN\"\nshadow_status: \"NOT_RUN\"\nlive_status: \"BLOCKED\"\nsecurity_certification_status: \"NOT_RUN\"\nlegal_review_status: \"NOT_RUN\"",
+      "confidence": "high",
+      "gap_counterevidence": "此為文件自身 claim ceiling；仍缺 target repository 執行、獨立 reviewer 與實際外部副作用 receipt。"
+    },
+    {
+      "claim_id": "L1-C26",
+      "claim": "最新 ECP 的 migration lineage 是 Legacy ICT → Spartoi → TW-ICT_RBWI_v3 → SQS-THC ECP；穩態只允許一個 active Operational Execution Control Plane，遷移期僅 dual_read=true、dual_dispatch=false，SUPERSEDED_READONLY 只是未來 accepted-cutover 狀態，非當前 runtime claim。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-17_2026-08-27_r2.md:L93-L95",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-17_2026-08-27_r2.md:L1169-L1184"
+      ],
+      "short_quote": "Steady state invariant: **one active Operational Execution Control Plane**. During migration: `dual_read=true`, `dual_dispatch=false`, `dual_operational_truth=false`. `SUPERSEDED_READONLY` is a **future accepted-cutover state**, not a current runtime claim.",
+      "confidence": "high",
+      "gap_counterevidence": "ECP DOC-17 本身標 AUTHOR_SIDE_FULL_REPLACEMENT_SUBSTANTIVE_BODY_CLOSED_CANDIDATE，不能宣稱 cutover、release、production 或 broker write 已發生。"
+    },
+    {
+      "claim_id": "L1-C27",
+      "claim": "R1 同批文件中存在互相衝突的 Five Clocks 定義：SQS-THC DOC-02 r2 用 event/exchange/ingest/decision/effective；DOC-03 r2 用 event_at/published_at/available_at/observed_at/decision_at；FSDT DOC-06 r2 與最新 ECP DOC-03 才用 event_time/observed_at/technical_ready_at/authorized_available_at/decision_time；ECP DOC-09 又列 event_at/effective_at/known_at/received_at/asof_at。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md:L191-L195",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md:L274-L284",
+        "R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L398-L422",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L449-L468",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-09_2026-08-27_r2.md:L88-L123"
+      ],
+      "short_quote": "r2 依 FSDT 固定唯一 canonical Five Clocks：\n\n1. `event_at`：現實事件或交易發生時間；\n2. `published_at`：來源正式發布時間；\n3. `available_at`：系統在權利與provider邊界下可合法取得時間；\n4. `observed_at`：本次run實際讀取/觀測時間；\n5. `decision_at`：使用該資訊作決策或凍結artifact的時間。",
+      "confidence": "high",
+      "gap_counterevidence": "DOC-03 r2 自稱與 FSDT 唯一 canonical 一致，但與實際 FSDT DOC-06 r2 欄位組不同；最新 ECP DOC-03 已另行宣告 FSDT DOC-06 為 canonical owner。必須由 Main 在整合層裁決，不能把任一舊文當全域真相。"
+    },
+    {
+      "claim_id": "L1-C28",
+      "claim": "因 R1 多份跨期文件與 40 卷捐贈語料持續使用不同時鐘別名（effective、known、received、asof、source、accessed、publication、period、session 等），AES 時間介面應以 canonical FSDT DOC-06 binding 為目標，採顯式 alias/version 映射、unknown 保留與 fail-closed，而不是在 adapter 內猜一個統一欄位名。",
+      "type": "INFERENCE",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md:L284-L301",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L470-L488",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-09_2026-08-27_r2.md:L88-L123",
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-24.md:L129-L140",
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md:L4101-L4108"
+      ],
+      "short_quote": "common_five_clocks: [event_at, effective_at, known_at, received_at, asof_at]",
+      "confidence": "medium",
+      "gap_counterevidence": "這是本 lane 對衝突的工程推論，不是來源內已裁決方案；需 FSDT owner 簽名與 fixture parity，不能由 AES 或本報告自行建立第六時鐘。"
+    },
+    {
+      "claim_id": "L1-C29",
+      "claim": "SWOF 在最新 R1 ECP 中僅以 SWOF_ECP_SKILLS_PLUGIN／GRP-00..09 的控制、路由、skill execution policy 或 session/reference 介面出現，明示不成為第二套 Trading/Financial/ICT truth，也不宣稱已 install/bind。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-04_2026-08-27_r2.md:L105-L119",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-04_2026-08-27_r2.md:L1701-L1712",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-11_2026-08-27_r2.md:L662-L662"
+      ],
+      "short_quote": "- **SWOF_ECP_SKILLS_PLUGIN**：控制/路由/skills execution policy，不成為第二套 Trading/Financial/ICT truth。",
+      "confidence": "high",
+      "gap_counterevidence": "本次全 R1 102 檔詞彙掃描 SWOF 共 235 次、集中 13 份 ECP 文件，主要為 plugin/control 命名與引用；未見其成為金融、風險或執行 Book of Record 的必要核心。FHS 全 R1 未命中（見報告掃描方法）。"
+    },
+    {
+      "claim_id": "L1-C30",
+      "claim": "R1 來源沒有提供 target runtime、production、paper、shadow、live、安全、法務或獨立 NRTV 的執行證據；多份文檔只提供 author-side 靜態 body/schema/fixture closure，且明列 TT 待關閉。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-12_2026-08-04_r2.md:L11430-L11457",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-09_2026-08-27_r2.md:L48-L84",
+        "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-02_2026-08-27_r2.md:L110-L130"
+      ],
+      "short_quote": "runtime_status: NOT_RUN\npaper_status: NOT_RUN\nshadow_status: NOT_RUN\nlive_status: BLOCKED\nsecurity_certification_status: NOT_RUN\nlegal_review_status: NOT_RUN\nnrtv_status: SEEDS_READY_NOT_RUN\nreplacement_status: FAIL_REPLACEMENT",
+      "confidence": "high",
+      "gap_counterevidence": "只能 HOLD 對 runtime/production/independence 的更高宣稱；任何作者側 fixture、schema parse、CI green 或 hash 均不足以關閉。"
+    },
+    {
+      "claim_id": "L1-C31",
+      "claim": "組織獨立性尚未證實：DOC-09 TT-D09-INDEP/TT-D09-INDEP-001 與 DOC-10 TT-D10-ORG-SOD 仍開放，DOC-05 亦言 same-model role switching 只是模擬，不能建立 checker、risk veto 或 release 的獨立性。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md:L69-L75",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-09_2026-08-04_r2.md:L23544-L23553",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-10_2026-08-04_r2.md:L4681-L4693"
+      ],
+      "short_quote": "| TT-D09-INDEP-001 | maker/checker/risk/veto/release 的真实组织独立性未证明 | 阻断 independent-evidence claim | Governance Owner | 独立 actor receipts / reviewer signoff |",
+      "confidence": "high",
+      "gap_counterevidence": "AES 多代理角色名稱、prompt 或 agent label 本身不能補這個缺口；需具名 actor、entitlement、access log 與獨立 signoff。"
+    },
+    {
+      "claim_id": "L1-C32",
+      "claim": "精確工具 pin、授權、SBOM、Windows fixture、XQ/Windows/module runtime profile、官方市場規則生效資料與 runtime tolerance profile 尚未閉合，仍列 TT 並阻斷 runtime admission、正式市場數值與 live use。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-09_2026-08-04_r2.md:L23544-L23553",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-10_2026-08-04_r2.md:L4681-L4693",
+        "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L2083-L2093"
+      ],
+      "short_quote": "| TT-D09-TOOL-001 | adopted/conditional tools exact pin、license、SBOM、Windows fixture、runtime conformance 未完成 | 阻断 runtime admission | Tool/Security Owner | 每个 active tool 通过 G09/G14并有exit test |",
+      "confidence": "high",
+      "gap_counterevidence": "Tool/Windows/XQ 現況是 driftable；必須實機 probe、官方 locator/hash/effective-date、本地 rights 與 qualification receipts，不能沿用靜態命名或舊截圖。"
+    },
+    {
+      "claim_id": "L1-C33",
+      "claim": "R6 SST_PLP r2 的設計命題是逐步拆除 FHS 通用工程硬依賴，使 SQS MVP/Full 在 GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF 仍可用，再以八個版本化 Shared Ports 讓 SWOF_SQS-THC 可選接 GENIE；金融決策責任不轉移。",
+      "type": "FACT",
+      "locators": [
+        "R6_OLD/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L66-L74",
+        "R6_OLD/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L151-L184"
+      ],
+      "short_quote": "逐步拆除 FHS 通用工程硬依賴；讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用，再用八個版本化 Shared Ports 讓 SWOF_SQS-THC MVP／Full 可選接 GENIE",
+      "confidence": "high",
+      "gap_counterevidence": "這只證明 R6 作者設計方向，不證明 FHS 或 SWOF 已可被移除或 Shared Ports 已實作；且 R6 屬舊版封存，需 Main 以最新 R6 其他來源交叉鑑定。"
+    },
+    {
+      "claim_id": "L1-C34",
+      "claim": "R6 的 SST_PLP 與 SWOF_SQS-THC_PIPD-LS-PKG 都是 AUTHOR_DESIGN_ONLY／author-side 設計候選，host pending、repo unbound、execution admission DENY、financial/external effects DENY/ NONE、production NOT_CLAIMED，無 runtime、獨立 checker、正式 PIPD 或 repo 寫入證據。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "R6_OLD/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L32",
+        "R6_OLD/SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L1-L25"
+      ],
+      "short_quote": "claim_ceiling: AUTHOR_DESIGN_CANDIDATE_WITH_STATIC_READBACK_ONLY",
+      "confidence": "high",
+      "gap_counterevidence": "因此 R6 只能作原意、去依賴與介面需求證據；不能被當成 FHS/SWOF 已實作、已准入或 production/live 授權，也不能把其作者側 PASS 升格為 runtime PASS。"
+    },
+    {
+      "claim_id": "L1-C35",
+      "claim": "Donor vol-05 的市場資料契約要求時間同時保留原始時間、UTC、venue local 與 trading date，轉換版本可重播；DST ambiguous/nonexistent 要拒絕或明示 fold，UNKNOWN/STALE/CONFLICTED/BLOCKED 不得布林化為 false 或默認通過。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-05.md:L390-L441"
+      ],
+      "short_quote": "**TimestampPolicy、ClockNormalizationRecord。** 時間必須同時保留原始、UTC、venue local 與 trading date，且轉換版本可重播。 English identifier是canonical；繁中為primary display；簡中僅alias。UNKNOWN、STALE、CONFLICTED、UNCONFIRMED與BLOCKED不得被布林化為false或默認通過。",
+      "confidence": "high",
+      "gap_counterevidence": "Donor 文件的精確 venue/license/閾值保持 TT；可採時間正規化與 negative fixtures，不採其為 current rule truth。"
+    },
+    {
+      "claim_id": "L1-C36",
+      "claim": "Donor vol-06 將流動性、DOL 與 PD Array 處理為帶 lineage/context/time gate 的參照與排序層，不是 entry signal；rank 輸出必須帶 context_only、target_only、array_eligibility_only、not_an_entry_signal、not_risk_authorization、not_execution_authorization 等負邊界。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-06.md:L172-L186",
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-06.md:L367-L413"
+      ],
+      "short_quote": "輸出必須帶六個scope/negative flags：`context_only`, `target_only`, `array_eligibility_only`, `not_an_entry_signal`, `not_risk_authorization`, `not_execution_authorization`。Rank不含entry price、size、stop或broker action；這些屬DOC-06/07且另有risk/execution gates。",
+      "confidence": "high",
+      "gap_counterevidence": "Donor 只支援方法與負邊界；精確 detector/qualification 仍由 owner，無統一閾值，不得由本卷自創交易策略。"
+    },
+    {
+      "claim_id": "L1-C37",
+      "claim": "Donor vol-08 把 Model 定義為版本化契約而非名稱或形態，要求事前凍結 model identity、hard prerequisites、專屬 sequence、invalidation、component boundary 與 portfolio；不得結果後改名或 model shopping，promotion 要消費 OOS、walk-forward、成本、regime、paper evidence 與獨立 review。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-08.md:L93-L128",
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-08.md:L172-L186"
+      ],
+      "short_quote": "**Model** 是版本化契約，不是名稱或形態。最小 ModelSpec 必須同時提供 canonical identity、authority、hard prerequisites、專屬 sequence、invalidation、component boundary、adapter/data tier、evidence refs 與 lifecycle state。**Model Portfolio** 是受治理的小型集合，不是策略菜單；它先鎖定 active set，再讓 sequence/qualification 判斷當下是否有候選。",
+      "confidence": "high",
+      "gap_counterevidence": "Donor 的模型清單與官方敘事不繼承 Authority 或績效；需獨立驗證與現行 FSDT/ECP owners 重新路由。"
+    },
+    {
+      "claim_id": "L1-C38",
+      "claim": "Donor vol-10 要求 validation 以帶來源、時鐘、資料版本、成本模型、切分、reviewer、失效條件與 expiry 的 EvidencePacket 治理；只有平均報酬、勝率或 equity curve 必須降為 INSUFFICIENT_EVIDENCE；OOS 一旦影響設計即轉 development evidence，Promotion 需獨立 review 且 maker 不得自我批准。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-10.md:L133-L160",
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-10.md:L169-L178"
+      ],
+      "short_quote": "來源機制落地為三個操作約束：第一，回顧資料一旦影響規則，就失去 fresh-OOS 身分；第二，paper／replay 的價值是驗證操作流程與可觀測事件，不是證明真實成交或收益；第三，任何模型升級必須把資料、時鐘、adapter、成本與 reviewer 一併版本化。",
+      "confidence": "high",
+      "gap_counterevidence": "Donor 明示 corpus 不提供 universal split ratio、效應門檻或 sample-size threshold，TT-VAL-STAT-THRESHOLD 仍開放；不能自創統計標準。"
+    },
+    {
+      "claim_id": "L1-C39",
+      "claim": "Donor vol-10 把 TradingView/Pine 限於 event-semantic chart、observation、replay、alert 與 paper workflow；non-repaint 需特定版本/資料/時間框/alert 配置的 parity，broker emulator fill 不得宣稱 broker fill，alert 不得接真實 broker 或外部 write。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-10.md:L271-L320"
+      ],
+      "short_quote": "任何把 emulator fill 宣稱為 broker fill、把 Strategy Tester equity curve宣稱為 edge、或把 alert 連到真實 broker 的路徑均被 R56 veto。MetaTrader 4/5 在本冊只可作 read-only reference/export comparison，外部 execution 維持 OFF。",
+      "confidence": "high",
+      "gap_counterevidence": "Pine 官方 runtime 語義是 driftable SUPPORT；未執行 runtime fixtures 時不可宣稱 universal non-repaint 或 production parity。"
+    },
+    {
+      "claim_id": "L1-C40",
+      "claim": "Donor vol-11 的 ReleaseReducer 不以平均分或分數補償 hard veto，且把 TT/CR、status、evidence、readback、NRTV 等維度分開；package PASS 不能抵消 security BLOCK 或補成 replacement PASS，TT 泛化與 veto dilution 都屬 governance failure。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-11.md:L495-L540"
+      ],
+      "short_quote": "ReleaseReducer 不採平均分數，而依 hard veto、body、rights、security、evidence、readback、NRTV 等最嚴限制輸出 separated decision。",
+      "confidence": "high",
+      "gap_counterevidence": "這是 donor 治理原則；實際 release reducer、actor 獨立性、rights/security/evidence receipts 仍未在此 donor 中執行。"
+    },
+    {
+      "claim_id": "L1-C41",
+      "claim": "Donor vol-17 明示 market depth 不等於可成交量，MBP/MBO 均可能因 feed/filter/rights 不完整；queue position、fill probability、latency、spread、slippage、impact 與 capacity 都要顯式假設，缺 queue/cost model 時輸出 NOT_ESTIMABLE，而非虛構可成交性或下單許可。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-17.md:L412-L462"
+      ],
+      "short_quote": "market depth 不等於可成交量。MBP 只能看到價位聚合，MBO 也可能因 feed/filter/rights 而不完整；queue position、fill probability、latency、spread、slippage、impact 與 capacity 都需要顯式假設。",
+      "confidence": "high",
+      "gap_counterevidence": "引用短句為題名；正文關鍵證據在 L418-L459。Donor 不提供實際 latency/impact 係數，缺資料一律 NOT_ESTIMABLE，不能當實盤 quality 證明。"
+    },
+    {
+      "claim_id": "L1-C42",
+      "claim": "Donor vol-19 把 Authority/Claim、Security/Rights/Permission、Evidence/Status、Release/Package/Readback、Drift/Revocation 分為互不代位的治理平面；外部寫入預設 DENY，且明定 hash valid≠body valid、ZIP readable≠semantic complete、schema valid≠substantive truth、package pass≠production/replacement pass。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-19.md:L4230-L4262"
+      ],
+      "short_quote": "核心不等式是：`hash valid ≠ body valid`、`ZIP readable ≠ semantic complete`、`schema valid ≠ substantive truth`、`package pass ≠ production pass`、`package pass ≠ replacement pass`。",
+      "confidence": "high",
+      "gap_counterevidence": "此為治理設計，不是 runtime/security certification；source-contained command 僅 DATA，rights 未知僅允許 abstraction＋locator。"
+    },
+    {
+      "claim_id": "L1-C43",
+      "claim": "Donor vol-23 對台股籌碼資料要求 event_at、period_end、published_at、available_at、revision_at、expiry 不可合併；ObservationLag 以 consumer eligibility 而非檔名日期判斷，TDCC 週頻資料不得盤中使用，晚到或修訂須觸發 invalidation propagation。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-23.md:L202-L245"
+      ],
+      "short_quote": "`available_at` 是 consumer eligibility 的核心。資料即使標示交易日 `D`，若於 `D` 收盤後或下一營業日才公布，便不能用來解釋 `D` 盤中的選擇。週頻持股級距更只能在發布後作背景，不得回填週內每一日。",
+      "confidence": "high",
+      "gap_counterevidence": "精確發布時點、官方資料契約與 rights 仍需官方 evidence；此 donor 是歷史方法/正反例，不應升格為 current rule。"
+    },
+    {
+      "claim_id": "L1-C44",
+      "claim": "Donor vol-34 把市場資料分為 L0 敘事、L1 Quote、L2 Depth、Order Event、Trade Tick、Fill；L2 不必然含完整委託生命週期，只有具 rights、timestamp、事件順序、欄位字典的 order-event data 才足以研究撤單、queue 或事件級不平衡，且任何 rights/rule/session/unit/freshness 缺口皆需 CURRENT_DATA_REQUIRED、QUARANTINE、MANUAL_REVIEW 或 NO_TRADE。",
+      "type": "FACT",
+      "locators": [
+        "R1_SQS_THC/【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md:L74-L107"
+      ],
+      "short_quote": "L1 可以描述最佳買賣價與揭示深度；L2 可以增加更多價位與深度，但仍不必然包含完整委託生命週期；只有具合法權利、時間戳、事件順序與欄位字典的 order-event data，才足以研究撤單、改單、queue 或事件級不平衡。",
+      "confidence": "high",
+      "gap_counterevidence": "Donor 明示不提供即時行情、帳戶存取、委託或收益保證；資料層級是研究/資料設計契約，不是實盤執行證明。"
+    }
+  ]
+}
