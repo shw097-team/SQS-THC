@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "ChallengeQueryReceipt",
+  "query": "五對五是微服務拓撲",
+  "query_sha256": "a3bc7b12f3d1ae065934f5c3f5b4fe7b06a3a98a7962404cf85beb61d9a6d3f5",
+  "executed_at": "2026-12-25T18:00:01.014280+00:00",
+  "query_exit": 0,
+  "execution_basis": "LOCAL_SOURCE_SCAN",
+  "claim_id": "C-P2-02-five-narrow-waists-listed",
+  "claim_digest": null,
+  "tested_candidates": 3,
+  "searched_source_hashes": [
+    "2be1d9b0321d00d3b7c83caca03ad658888cc7be21243f9f73a1cc48592555c6",
+    "4d431a56e03acc9733fdf85a9bbbfd6adadbd8313c86e2ede532d9efb3f7e1dc",
+    "f68fefcfd2fec824afe5309243ff005b277e217965ec3a4db204987acb20fe11"
+  ],
+  "matched_source_ids": [],
+  "matched_locators": [],
+  "counterexamples": []
+}

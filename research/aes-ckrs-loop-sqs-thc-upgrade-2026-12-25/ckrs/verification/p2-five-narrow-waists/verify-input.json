@@ -1,0 +1,62 @@
+{
+  "scope_id": "scope:sqs-thc-upgrade-r3-authorized-2026-12-25",
+  "sources": [
+    {
+      "id": "S-R3-R4-L126",
+      "source_id": "S-R3-R4-L126",
+      "locator": "file:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:126",
+      "digest": "d4f6fadf075e0cb5766cc2eef6e66661fb2188f898726198f7d07988a68cb2a5",
+      "excerpt": "**域內五 Kernel（邏輯分離）**：Finance Contract (`fsdt`)、Temporal/PIT FiveClocks、Knowledge/Provenance、Harness/WorkOrder/Receiver、Capability/Qualification。**語義五窄腰**：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。五對五不是微服務拓撲，不改原 Source-of-Truth。金融方法庫 `SWN-AQTDT × MS-CEP`+FSDT+ECP 既有責任保留，TW-ICT 40 卷是來源 Corpora，不創新的 `TW-ICT-LS` Writer（原微重構 §4.4／DOC25 CH53）。",
+      "authority": "author_design_blueprint",
+      "freshness": "dated_2026-11-15"
+    },
+    {
+      "id": "S-R3-SCHEME-L156",
+      "source_id": "S-R3-SCHEME-L156",
+      "locator": "file:【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md:156",
+      "digest": "82507f096e1bed53fc9bbf47f90d802d17f71364c7aa99617b077b9f8e785e54",
+      "excerpt": "五個 Kernel 保留：`Financial Contract (fsdt)`、`Temporal (FiveClocks/PIT)`、`Knowledge/Provenance`、`Harness (WorkOrder/Receiver)`、`Capability/Qualification`；它們是邏輯責任，**不是五套新微服務**。五個語義窄腰分別管理 Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。  ",
+      "authority": "author_design_solution",
+      "freshness": "dated_2026-11-15"
+    },
+    {
+      "id": "S-R3-4STAGE-L63",
+      "source_id": "S-R3-4STAGE-L63",
+      "locator": "file:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:63",
+      "digest": "632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473",
+      "excerpt": "**五 Kernel**：`Financial Contract(fsdt)`、`Temporal(FiveClocks/PIT)`、`Knowledge/Provenance`、`Harness(WorkOrder/receiver)`、`Capability(qualification)`；**五窄腰**：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。Kernel ≠ 窄腰一對一，並非五個微服務。",
+      "authority": "author_design_blueprint",
+      "freshness": "dated_2026-11-05"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C-P2-02-five-narrow-waists-listed",
+      "text": "R3 三份主要文件明列五個語義窄腰：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation；r4 並明言五對五不是微服務拓撲、不改原 Source-of-Truth。",
+      "material": true,
+      "support_refs": [
+        "S-R3-R4-L126",
+        "S-R3-SCHEME-L156",
+        "S-R3-4STAGE-L63"
+      ],
+      "semantic_alignment": {
+        "status": "PASS",
+        "aligned": true,
+        "source_id": "S-R3-R4-L126",
+        "quote": "語義五窄腰"
+      },
+      "challenge": {
+        "query": "五對五是微服務拓撲",
+        "required": true,
+        "receipt_path": "challenge-query-a3bc7b12f3d1ae06.json",
+        "candidate_source_ids": [
+          "S-R3-R4-L126",
+          "S-R3-SCHEME-L156",
+          "S-R3-4STAGE-L63"
+        ]
+      }
+    }
+  ],
+  "coverage": [],
+  "findings": []
+}

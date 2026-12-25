@@ -1,0 +1,34 @@
+{
+  "claim_id": "C-P2-01-r3-author-design-only",
+  "prior_conclusion": "R3 升級規劃文件只是 AUTHOR_DESIGN_ONLY 作者端設計，未取得 release 或 runtime 資格。",
+  "challenge_query": "release: GRANTED",
+  "sources": [
+    {
+      "id": "S-R3-R4-L11",
+      "source_id": "S-R3-R4-L11",
+      "locator": "file:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:11",
+      "digest": "d4f6fadf075e0cb5766cc2eef6e66661fb2188f898726198f7d07988a68cb2a5",
+      "excerpt": "claim_ceiling: AUTHOR_DESIGN_ONLY",
+      "authority": "author_design_blueprint",
+      "freshness": "dated_2026-11-15"
+    },
+    {
+      "id": "S-R3-SCHEME-L8",
+      "source_id": "S-R3-SCHEME-L8",
+      "locator": "file:【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md:8",
+      "digest": "82507f096e1bed53fc9bbf47f90d802d17f71364c7aa99617b077b9f8e785e54",
+      "excerpt": "claim_ceiling: AUTHOR_DESIGN_ONLY",
+      "authority": "author_design_solution",
+      "freshness": "dated_2026-11-15"
+    },
+    {
+      "id": "S-R3-4STAGE-L6",
+      "source_id": "S-R3-4STAGE-L6",
+      "locator": "file:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:6",
+      "digest": "632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473",
+      "excerpt": "> **法位** `AUTHOR_DESIGN_ONLY / SOURCE-BOUND PATCH CANDIDATE`；**發布裁決** `FAIL-CLOSED / HOST_PENDING / OWNER_PENDING / INDEPENDENT_CHECKER_PENDING`",
+      "authority": "author_design_blueprint",
+      "freshness": "dated_2026-11-05"
+    }
+  ]
+}

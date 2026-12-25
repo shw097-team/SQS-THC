@@ -260,10 +260,16 @@
       "purpose": "deep read and cross-document synthesis",
       "trigger": "always",
       "budget_role": "core_reading",
-      "status": "READY",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../lanes/l1-upgrade-intent/lane-report.md",
+        "../lanes/l2-tech-selection/lane-report.md",
+        "../lanes/l3-upgrade-blueprint/lane-report.md",
+        "../patch/phase1-to-phase2-delta.md",
+        "../replacement/sw-of-fhs-to-aes-upgrade-matrix.md"
+      ],
+      "note": "3 source/tech lanes + patch + replacement completed"
     },
     "O4": {
       "id": "O4",
@@ -273,10 +279,12 @@
       "purpose": "coverage gap check",
       "trigger": "always",
       "budget_role": "orchestration",
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "report-audit.json"
+      ],
+      "note": "strict report-audit ok=true, 12 dimensions, coverage 1.0 on R3 audit view; no gap requiring O1b/O3b"
     },
     "O5": {
       "id": "O5",
@@ -286,10 +294,14 @@
       "purpose": "material-claim provenance and evidence axes",
       "trigger": "when_material_claims",
       "budget_role": "evidence",
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "verification/verification-summary.json",
+        "verification/p2-release-ceiling/evidence-result.json",
+        "verification/p2-five-narrow-waists/evidence-result.json"
+      ],
+      "note": "2 material claims VERIFIED claim-level; overall research_status BLOCKED due to empty coverage channels"
     },
     "O6": {
       "id": "O6",
@@ -301,10 +313,10 @@
       "trigger": "contrary_or_high_risk_or_decision_flip",
       "budget_role": "triggered_verification",
       "optional": true,
-      "status": "PENDING",
+      "status": "READY",
       "attempts": 0,
       "evidence_refs": [],
-      "note": ""
+      "note": "triggered by claim ceiling and SWOF/FHS replacement decision risk; waiting fresh verifier and challenge receipts"
     },
     "O7": {
       "id": "O7",
@@ -335,7 +347,7 @@
       "note": ""
     }
   },
-  "triggered": false,
+  "triggered": true,
   "gaps": [],
   "gap_rounds": 0,
   "artifacts": [
@@ -381,19 +393,66 @@
       "evidence_refs": [],
       "gaps": [],
       "triggered": false
+    },
+    {
+      "at": "2026-12-25T18:06:30.460339+00:00",
+      "node": "O3",
+      "status": "DONE",
+      "note": "3 source/tech lanes + patch + replacement completed",
+      "evidence_refs": [
+        "../lanes/l1-upgrade-intent/lane-report.md",
+        "../lanes/l2-tech-selection/lane-report.md",
+        "../lanes/l3-upgrade-blueprint/lane-report.md",
+        "../patch/phase1-to-phase2-delta.md",
+        "../replacement/sw-of-fhs-to-aes-upgrade-matrix.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-25T18:06:30.870435+00:00",
+      "node": "O4",
+      "status": "DONE",
+      "note": "strict report-audit ok=true, 12 dimensions, coverage 1.0 on R3 audit view; no gap requiring O1b/O3b",
+      "evidence_refs": [
+        "report-audit.json"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-25T18:06:31.265021+00:00",
+      "node": "O5",
+      "status": "DONE",
+      "note": "2 material claims VERIFIED claim-level; overall research_status BLOCKED due to empty coverage channels",
+      "evidence_refs": [
+        "verification/verification-summary.json",
+        "verification/p2-release-ceiling/evidence-result.json",
+        "verification/p2-five-narrow-waists/evidence-result.json"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-25T18:06:31.644567+00:00",
+      "node": "O6",
+      "status": "READY",
+      "note": "triggered by claim ceiling and SWOF/FHS replacement decision risk; waiting fresh verifier and challenge receipts",
+      "evidence_refs": [],
+      "gaps": [],
+      "triggered": true
     }
   ],
-  "updated_at": "2026-12-25T14:33:39.795534+00:00",
+  "updated_at": "2026-12-25T18:06:31.644567+00:00",
   "budget_snapshot": null,
   "budget_blocked": false,
   "next_actions": [
-    "O3"
+    "O6"
   ],
   "required_missing": [
-    "O3",
-    "O4",
-    "O5",
+    "O6",
     "O7",
     "O8"
-  ]
+  ],
+  "pending_gap_closure": false
 }

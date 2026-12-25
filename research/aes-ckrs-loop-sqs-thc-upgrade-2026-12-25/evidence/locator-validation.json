@@ -4,6 +4,12 @@
   "kind": "PHASE2_LOCATOR_VALIDATION",
   "checked_files": [
     "ckrs\\research-report.md",
+    "ckrs\\evidence-ledger.md",
+    "ckrs\\reverse-audit.md",
+    "ckrs\\intent-quotes.md",
+    "ckrs\\coverage-matrix.csv",
+    "analysis\\harness-loop.md",
+    "README.md",
     "lanes\\l1-upgrade-intent\\lane-report.md",
     "lanes\\l2-tech-selection\\lane-report.md",
     "lanes\\l3-upgrade-blueprint\\lane-report.md",
@@ -12,12 +18,12 @@
     "replacement\\sw-of-fhs-to-aes-upgrade-matrix.md",
     "tools\\external-tool-evidence.md"
   ],
-  "locator_occurrences": 318,
+  "locator_occurrences": 327,
   "editorial_ellipsis_skipped": 24,
-  "valid_locator_occurrences": 294,
+  "valid_locator_occurrences": 303,
   "distinct_cited_source_files": 15,
   "by_root": {
-    "R3_UPGRADE_PLAN": 294
+    "R3_UPGRADE_PLAN": 303
   },
   "invalid_count": 0,
   "limitations": "Membership and line bounds only; not semantic entailment."

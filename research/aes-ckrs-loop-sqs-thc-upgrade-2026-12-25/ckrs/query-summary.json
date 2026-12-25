@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "kind": "QuerySummary",
+  "computed_from_ledgers": true,
+  "generated_at": "2026-12-25T18:03:47.973331+00:00",
+  "state_dir_ref": ".",
+  "ledger_count": 12,
+  "total_hits": 36903,
+  "by_operation_status": {
+    "SUCCESS": 12
+  },
+  "by_retrieval_mode": {
+    "exact_lexical_ripgrep": 12
+  },
+  "queries": [
+    {
+      "ledger_ref": "searches/fhs/query-ledger.json",
+      "query": "FHS",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:05.843136+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 739,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/plp/query-ledger.json",
+      "query": "PLP",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:05.862664+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 783,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/hermes/query-ledger.json",
+      "query": "Hermes",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:06.358673+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1475,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/ph00/query-ledger.json",
+      "query": "PH00",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:06.706136+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 95,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/openspec/query-ledger.json",
+      "query": "OpenSpec",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:07.294241+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 305,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/wnm/query-ledger.json",
+      "query": "WnM",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:07.444144+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 47,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/microrefactor/query-ledger.json",
+      "query": "微重構",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:08.463185+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 532,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/pipd/query-ledger.json",
+      "query": "PIPD",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:12.116358+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 6454,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/upgrade/query-ledger.json",
+      "query": "升級",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:16.015069+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 5855,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/swof/query-ledger.json",
+      "query": "SWOF",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:18.149900+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 20020,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/440/query-ledger.json",
+      "query": "440",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:19.195972+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 343,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/513/query-ledger.json",
+      "query": "513",
+      "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "created_at": "2026-12-25T14:31:20.341792+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 255,
+      "findings_truncated": true,
+      "findings_ref": null
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

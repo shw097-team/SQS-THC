@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "case": "p2-release-ceiling",
+      "claim_id": "C-P2-01-r3-author-design-only",
+      "challenge_receipt": "challenge-query-fbf72339bf05ee7e.json",
+      "verify_receipt": {
+        "ok": true,
+        "kind": "EvidenceVerifyReceipt",
+        "result_ref": "evidence-result.json",
+        "result_sha256": "500010ec8ecd20ff5acb7a64aac2d27a16ca8d27b8e899ebce953b525ce68c12",
+        "research_status": "BLOCKED",
+        "claim_count": 1,
+        "claim_status_counts": {
+          "VERIFIED": 1
+        },
+        "source_records": 3,
+        "independent_origins": 3
+      },
+      "claim_status": "VERIFIED",
+      "claim_reason": "TWO_INDEPENDENT_SUPPORTS",
+      "source_denominator": 3,
+      "research_status": "BLOCKED"
+    },
+    {
+      "case": "p2-five-narrow-waists",
+      "claim_id": "C-P2-02-five-narrow-waists-listed",
+      "challenge_receipt": "challenge-query-a3bc7b12f3d1ae06.json",
+      "verify_receipt": {
+        "ok": true,
+        "kind": "EvidenceVerifyReceipt",
+        "result_ref": "evidence-result.json",
+        "result_sha256": "b5b605de70b8bb485d031607d2247ea3f55a701f247914203ba872ad9871ab3c",
+        "research_status": "BLOCKED",
+        "claim_count": 1,
+        "claim_status_counts": {
+          "VERIFIED": 1
+        },
+        "source_records": 3,
+        "independent_origins": 3
+      },
+      "claim_status": "VERIFIED",
+      "claim_reason": "TWO_INDEPENDENT_SUPPORTS",
+      "source_denominator": 3,
+      "research_status": "BLOCKED"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "EvidenceChallengeResult",
+  "created_at": "2026-12-25T18:00:01.024062+00:00",
+  "status": "COMPLETED",
+  "challenge_query": "五對五是微服務拓撲",
+  "challenge_outcome": "RESISTED",
+  "challenge_executed": true,
+  "tested_candidates": 3,
+  "claim_id": "C-P2-02-five-narrow-waists-listed",
+  "claim_digest": null,
+  "vacuous": false,
+  "challenge_execution_basis": "LOCAL_SOURCE_SCAN_EXECUTED_BY_COMMAND",
+  "prior_conclusion": "五窄腰在 R3 是語義能力缺口清單，不是五套新微服務，也不改原金融 Source-of-Truth。",
+  "revised_conclusion": "五窄腰在 R3 是語義能力缺口清單，不是五套新微服務，也不改原金融 Source-of-Truth。",
+  "counterexamples": [],
+  "revision_basis": "NO_COUNTEREXAMPLE_KEEP_PRIOR",
+  "raw_query": {
+    "query": "五對五是微服務拓撲",
+    "matched": 0,
+    "matched_source_ids": [],
+    "matched_locators": [],
+    "receipt_ref": "challenge-query-a3bc7b12f3d1ae06.json",
+    "receipt_sha256": "36707ec1c98b7cf626d667a5ecdc3e4ccf5b3b207d9f70e921b6e395f2169e6e",
+    "query_exit": 0
+  },
+  "challenge_query_receipt": {
+    "kind": "ChallengeQueryExecution",
+    "query": "五對五是微服務拓撲",
+    "query_sha256": "a3bc7b12f3d1ae065934f5c3f5b4fe7b06a3a98a7962404cf85beb61d9a6d3f5",
+    "executed_at": "2026-12-25T18:00:01.024062+00:00",
+    "execution_basis": "LOCAL_SOURCE_SCAN",
+    "matched_source_ids": [],
+    "matched_locators": [],
+    "source_text_hashes": {},
+    "receipt_ref": "challenge-query-a3bc7b12f3d1ae06.json",
+    "receipt_sha256": "36707ec1c98b7cf626d667a5ecdc3e4ccf5b3b207d9f70e921b6e395f2169e6e"
+  },
+  "experiment": {
+    "status": "NOT_RUN",
+    "claim_passed": false
+  },
+  "worker_dispute": {
+    "status": "NO_DISPUTE",
+    "resolved_by_vote": false,
+    "values": [],
+    "winner": null
+  }
+}

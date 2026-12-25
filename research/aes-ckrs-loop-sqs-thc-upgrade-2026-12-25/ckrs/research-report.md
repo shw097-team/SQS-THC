@@ -121,8 +121,12 @@
    設計討論；不以關鍵詞字數當語義判決。
 5. **Phase 1 baseline 對照**：逐段比對前輪報告的 FHS 七根、五窄腰 gap、SWOF 八 Ports、
    三來源邊界，產出 `patch/phase1-to-phase2-delta.md`。
-6. **外部工具查核**：對 R3 選型中的公開工具以 live web search 取得官網/官方 repo 證據，
-   只作版本/採納補充；搜尋日、URL 與限制寫入覆蓋證據，不能升格 Host/Runtime Qualified。
+6. **外部工具查核**：本 session 的 live `web_search` 只回傳 OpenSpec / Temporal / MLflow
+   3 個主題之公開官方文件摘要（lane l2 `WEB-U2-01..03`）；其餘 DuckDB、SQLite WAL、
+   Hypothesis、GitHub Actions、XQ/XScript、skfolio/MAPIE 為 R3 文件已記之
+   official URL（`R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH`，`WEB-R3-01..06`），
+   不是 fresh 查核；Restate、pytest、Arrow 等未查核，保留 `GAP-WEB-01`。全部只作
+   版本/採納補充，不能升格 Host/Runtime Qualified（`tools/external-tool-evidence.md`）。
 7. **AES/CKRS receipts**：CKRS ledger-summary/report-audit/manifest-verify、AES bind-ckrs-v050/
    orchestrate activate/grant/verify-grant，以及 GitHub push/readback；全部 `TEST_ENV_ONLY`。
 
