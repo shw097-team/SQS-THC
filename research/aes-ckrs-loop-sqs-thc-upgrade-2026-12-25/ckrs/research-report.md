@@ -402,18 +402,28 @@ R3 技術選型（2026-11-06）與方案（11-15）共識：優先順序為
 | T16 Telemetry/SRE | 原 Journal + limited OTel/trace | AES EffectAttempt/Delegation receipts 可作 trace；不建第二 SRE SSOT |
 | T17 Supply/Scale | SBOM/Scorecard/SLSA optional, no K8s/Redis/Kafka default | AES TRC + external tool license/probe/ProviderOFF/rollback；scale 另議 |
 
-### 7.2 外部工具 web 查核
+### 7.2 外部工具 web 查核（fresh 與 R3-secondary 嚴格分開）
 
-本輪對 R3 提及之公開工具進行 live web search（搜尋日 2026-12-25；非 runtime
-qualification）。Lane l2 的 web_search 額度只回傳 OpenSpec/Temporal/MLflow 三主題並
-如實記 `GAP-WEB-01`；Main 另一次 web_search 補充取得 OpenSpec、Temporal/Restate、
-DuckDB/Parquet、Apache Arrow、SQLite WAL/FTS5、MLflow、pytest/Hypothesis 的官方文件摘要。
-兩組來源、URL、查核日與限制記於 `lanes/l2-tech-selection/web-evidence.json` 與
-`tools/external-tool-evidence.md`。**裁決**：外部工具只可作 R3 提出且經 AES TRC/SBB
-Fit/Gap 的 adapter；不因搜尋命中或 GitHub stars 升格；Temporal/Restate 只在原生
-scheduler 有實測瓶頸時作互斥試點，不是單機預設；DuckDB/Arrow/SQLite/pytest/Hypothesis
-為保留的可退工具，MLflow/OpenSpec 為條件候選（且 MLflow/Qlib ECP HARD 不得作者降級），
-Notebook/瀏覽器/QLib 等未證不預設。
+搜尋日 2026-12-25；**非** runtime qualification、非 license clearance。本 session 實際
+`web_search` 只有 lane l2 執行一次，平台額度只回傳 **3 個主題**：
+
+| 類別 | 工具/主題 | 證據等級 | 來源 |
+|---|---|---|---|
+| fresh `web_search` 命中（3） | OpenSpec、Temporal、MLflow | `WEB_SEARCH_PUBLIC_SUPPORT` | 平台搜尋摘要＋官方 URL 清單，記於 `lanes/l2-tech-selection/web-evidence.json` 的 `WEB-U2-01..03` |
+| R3-secondary 官方 URL（非 fresh 抓取） | DuckDB、SQLite WAL/FTS5、Hypothesis、GitHub Actions lockfiles、XQ/XScript、skfolio/MAPIE | `R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH` | 授權 R3 文件已記錄之 official URL，本地 2026-12-25 讀取，記於 `WEB-R3-01..06` |
+| 未查核 / 額度耗盡缺口 | Restate、pytest、Apache Arrow 等本輪未取得 fresh 結果 | 保留 `GAP-WEB-01` | 不宣稱查到 |
+
+**更正聲明**：先前草稿曾稱「Main 另一次 web_search 補充取得 DuckDB/Restate/Arrow/
+SQLite/pytest/Hypothesis」等；該陳述不成立，已刪除。DuckDB/Arrow/SQLite/pytest/
+Hypothesis 等僅為 R3 文件所列官方 URL 的 secondary 參照，不是本次 fresh web_search
+命中。完整 URL、查核日與限制見 `lanes/l2-tech-selection/web-evidence.json` 與
+`tools/external-tool-evidence.md`。
+
+**裁決**：外部工具只可作 R3 提出且經 AES TRC/SBB Fit/Gap 的 adapter；不因搜尋命中或
+GitHub stars 升格；Temporal/Restate 只在原生 scheduler 有實測瓶頸時作互斥試點，不是
+單機預設；DuckDB/Arrow/SQLite/pytest/Hypothesis 為保留的可退工具，MLflow/OpenSpec 為
+條件候選（且 MLflow/Qlib ECP HARD 不得由作者單方降級）；Notebook/瀏覽器/QLib 等未證
+不預設。
 
 ---
 
@@ -669,3 +679,76 @@ SWOF ABI/On-Off 增益；`SST-CR-18` PH04 Full vs Live 分離
 - GitHub readback：`control/receipts/github-readback.json`
 
 <!-- R3_SOURCE_INDEX_APPENDIX -->
+
+本附錄由 `evidence/corpus-inventory.json` 自動生成，列出 R3 全部 65 個授權來源檔。
+檔名出現只證明已納入 inventory/導航，不證明逐行語義已深讀。
+
+| R3 相對路徑 | Lines | KB | SHA-256 prefix |
+|---|---:|---:|---|
+| `【1】SQS-THC→SWOF_升級/【10】Taleb&外部整合/SWOF×SQS×Taleb×外部輪子_抽取整合升級藍圖_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCH.md` | 3339 | 169.3 | `9c10d92ff94c6f11` |
+| `【1】SQS-THC→SWOF_升級/【10】Taleb&外部整合/Taleb&外部整合_總討論.md` | 3574 | 109.8 | `0f334bd1546ac58c` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/AQT×SWOF×SQS×外部輪子_抽取整合升級藍圖.md` | 2427 | 187.4 | `e32a4dff4cc65b2d` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md` | 1629 | 187.6 | `2826897405546aad` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md` | 1979 | 229.2 | `38c08e4268b815bd` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-THC_Domain_Projection_of_SWOF_7_Primary_Kinds.md` | 1726 | 661.0 | `1feea7cbe689ffa0` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-TW-GOTD_藍圖.md` | 3142 | 814.1 | `a2c17ee7034d7ee1` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWN-AQTDT × MS-CEP × SWOF_藍圖.md` | 10209 | 1328.1 | `8b0a42a08e6cf7e1` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWN-AQTDT_藍圖.md` | 2253 | 360.6 | `0015c72839002115` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF-F_SQS-THC_升級藍圖.md` | 2589 | 212.0 | `b5087abaa1b986fc` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF_SQS-THC_Graduated_Autonomy_MARCA_Three-Lane_Composition_藍圖.md` | 1849 | 179.1 | `8077e72e229a80a7` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF_SQS-THC_升級整合工程藍圖.md` | 9701 | 1469.0 | `aab3802d3efd478e` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF_SQS_FDA_XQXS_外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md` | 1420 | 126.6 | `238fb8ce9bf18331` |
+| `【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF×SQS×Taleb×外部輪子_抽取整合升級藍圖_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCH.md` | 3339 | 169.3 | `9c10d92ff94c6f11` |
+| `【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/SWOF_SQS-THC_升級整合工程藍圖.md` | 9701 | 1469.0 | `aab3802d3efd478e` |
+| `【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md` | 1741 | 115.1 | `e8b1bcf5f6544f91` |
+| `【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md` | 1112 | 109.0 | `c61130f19f18cd2c` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/MS-CEP/MS-CEP_總討論.md` | 5892 | 317.8 | `c5418975f7fe65bb` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/MS-CEP/MS-CEP_藍圖.md` | 1629 | 187.6 | `2826897405546aad` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/MS-CEP_藍圖.md` | 1629 | 187.6 | `2826897405546aad` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT × MS-CEP × SWOF_藍圖_2026-10-10_r2_FULL_REPAIR_FAIL-CLOSED.md` | 10209 | 1328.1 | `8b0a42a08e6cf7e1` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT × MS-CEP_升級總討論.md` | 2763 | 161.4 | `0e2e3100556aa6b7` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT/SWN-AQTDT_總討論-1.md` | 6842 | 410.6 | `bd9d569af107c5a3` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT/SWN-AQTDT_總討論-2.md` | 1672 | 88.9 | `8459b16a47241e46` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT/SWN-AQTDT_藍圖.md` | 2253 | 360.6 | `0015c72839002115` |
+| `【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT_藍圖.md` | 2253 | 360.6 | `0015c72839002115` |
+| `【1】SQS-THC→SWOF_升級/【3】SQS-TW-GOTD/SQS-TW-GOTD_總討論.md` | 3058 | 182.0 | `e7bd60d8ce400e47` |
+| `【1】SQS-THC→SWOF_升級/【3】SQS-TW-GOTD/SQS-TW-GOTD_藍圖.md` | 3142 | 814.1 | `a2c17ee7034d7ee1` |
+| `【1】SQS-THC→SWOF_升級/【4】Graduated Autonomy × MARCA-Governed Three-Lane Composition/SWOF_SQS-THC_Graduated_Autonomy_MARCA_Three-Lane_Composition_藍圖.md` | 1849 | 179.1 | `8077e72e229a80a7` |
+| `【1】SQS-THC→SWOF_升級/【4】Graduated Autonomy × MARCA-Governed Three-Lane Composition/Three-Lane Composition_總討論.md` | 2051 | 118.5 | `240b9f11a7f3fb7b` |
+| `【1】SQS-THC→SWOF_升級/【5】SQS-SCOPED ENGINEERING CONVERGENCE/SQS-SCOPED ENGINEERING CONVERGENCE_總討論.md` | 1997 | 122.4 | `fb2e196e2716b3d9` |
+| `【1】SQS-THC→SWOF_升級/【5】SQS-SCOPED ENGINEERING CONVERGENCE/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md` | 1979 | 229.2 | `38c08e4268b815bd` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/SWOF-F_SQS-THC_升級總討論.md` | 26541 | 636.0 | `80b07ef2b5381282` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/SWOF-F_SQS-THC_升級藍圖_2026-09-18_r2.md` | 2589 | 212.0 | `b5087abaa1b986fc` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-10_SQS × SWNDF AI量化 Data Brain／Knowledge／Memory Fabric.md` | 2235 | 49.9 | `17b6b4546f04efc2` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-11_SWNDF 作為 AI Trading Agent Federated State Fabric.md` | 2092 | 45.3 | `ca2a57fe7d9d3f83` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-12_ECP 驅動的 NEED、Capability 與 Provider 必要性.md` | 1684 | 33.4 | `0eff790ee950bbb2` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-13_SQS-THC ECP W0–W8 × SWOF-F  SWOF GENIE 深度整合與受控演化規劃.md` | 1882 | 39.9 | `24c536daf185ea72` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-14_SQS-THC ECP TradingDay D0–D8 × SWOF-F  SWOF GENIE 深度整合、閉環與 Controlled RSI 工程規劃.md` | 2150 | 46.6 | `c4dd9a907915b193` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-15_SQS-THC ECP DOC-00～DOC-18 × SWOF-F  SWOF GENIE 全域深度整合與閉環演化工程規劃.md` | 2770 | 53.2 | `da950ef535ccafcd` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-1_SQS-THC × SWOF-F 深度整合與 FAR 應用.md` | 768 | 29.3 | `5c6bedbcf6eebddf` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-2_SQS-THC ECP 偏見、劇本、MTF、回測、績效與 Controlled RSI.md` | 2002 | 48.9 | `3c8615be370f920a` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-3_SQS-THC Trading Intelligence Domain OS 升級後實質能力、用戶體感與工程表現.md` | 953 | 27.1 | `3c5265c146c810ff` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-4_SQS-THC Trading Intelligence Domain OS × SWOF-F 七大基礎能力深度整合補充.md` | 1647 | 37.6 | `196f4707e9154a4b` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-5_SQS 專屬 UI  GENIE Manager SQS WorkSurface.md` | 1896 | 42.6 | `6befdbd5e1390361` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-6_SWOF-F  SWOF GENIE 內部基礎設施、Profile、OS、Stack、Factory、Domain 全量總表.md` | 1632 | 54.4 | `8c1554fd460bc91a` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-7_SQS-THC TW-ICT_FSDT-Stack 台股當沖 ECP 每週→每日完整工作流程與 SWOF 整合.md` | 1495 | 49.4 | `e2711523c3622a66` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-8_SQS-THC ECP Schema、SPEC 編譯棧與週／日 ICT 交易方法重新鑑定.md` | 1703 | 42.8 | `beb818fd737b5db2` |
+| `【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/討論&原意/討論-9_SQS 跨市場分析、Five-Book 知識整合、Method Registry 與 TQAEP.md` | 2124 | 50.3 | `ca4d5e1bbccfc676` |
+| `【1】SQS-THC→SWOF_升級/【7】SQS-THC_7_Primary_Kinds/SQS-THC_7_Primary_Kinds_總討論.md` | 1768 | 58.9 | `1e71f0f4bafbf28a` |
+| `【1】SQS-THC→SWOF_升級/【7】SQS-THC_7_Primary_Kinds/SQS-THC_Domain_Projection_of_SWOF_7_Primary_Kinds.md` | 1726 | 661.0 | `1feea7cbe689ffa0` |
+| `【1】SQS-THC→SWOF_升級/【8】XQXS &外部整合/SWOF_SQS_FDA_XQXS_外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md` | 1420 | 126.6 | `238fb8ce9bf18331` |
+| `【1】SQS-THC→SWOF_升級/【8】XQXS &外部整合/XQXS&外部整合_總討論.md` | 3646 | 104.4 | `0a9f988cd9dd6d02` |
+| `【1】SQS-THC→SWOF_升級/【9】AQT&外部整合/AQT&外部整合_總討論.md` | 2497 | 91.1 | `2c9a767f12e2f96c` |
+| `【1】SQS-THC→SWOF_升級/【9】AQT&外部整合/AQT×SWOF×SQS×外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md` | 2427 | 187.4 | `e32a4dff4cc65b2d` |
+| `【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md` | 2128 | 884.1 | `632ff4ec2cf6395b` |
+| `【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md` | 2356 | 620.3 | `f264565f04460079` |
+| `【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md` | 6858 | 2563.8 | `d4f6fadf075e0cb5` |
+| `【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md` | 3086 | 1790.7 | `a084eb9e658f08e9` |
+| `【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md` | 1108 | 100.6 | `82507f096e1bed53` |
+| `【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md` | 1342 | 162.8 | `4f1c3c10b9a70f1f` |
+| `【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_MVP_討論.md` | 5558 | 358.9 | `ceaca79c6070b0c9` |
+| `【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_技術選型／外部輪子_討論.md` | 2679 | 181.2 | `66e6d30228c0765a` |
+| `【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF-SQS-THC_微重構升級_討論.md` | 3466 | 198.1 | `c492599c288b30e1` |
+| `【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md` | 3292 | 182.7 | `36e478a61bd84f61` |
+
+<!-- /R3_SOURCE_INDEX_APPENDIX -->

@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "PHASE2_LOCATOR_VALIDATION",
+  "checked_files": [
+    "ckrs\\research-report.md",
+    "lanes\\l1-upgrade-intent\\lane-report.md",
+    "lanes\\l2-tech-selection\\lane-report.md",
+    "lanes\\l3-upgrade-blueprint\\lane-report.md",
+    "patch\\phase1-to-phase2-delta.md",
+    "patch\\decision-register.md",
+    "replacement\\sw-of-fhs-to-aes-upgrade-matrix.md",
+    "tools\\external-tool-evidence.md"
+  ],
+  "locator_occurrences": 318,
+  "editorial_ellipsis_skipped": 24,
+  "valid_locator_occurrences": 294,
+  "distinct_cited_source_files": 15,
+  "by_root": {
+    "R3_UPGRADE_PLAN": 294
+  },
+  "invalid_count": 0,
+  "limitations": "Membership and line bounds only; not semantic entailment."
+}

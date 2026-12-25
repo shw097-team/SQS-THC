@@ -1,30 +1,55 @@
-# External Tool Web Evidence (supplementary)
+# External Tool Web Evidence (supplementary, corrected)
 
-Search date: 2026-12-25. Public U1-style web search only; no runtime, license,
-Windows-compatibility, security or Host qualification is claimed. A search hit is
-not an admission receipt; every tool still needs AES TRC/SBB Fit/Gap, pin,
-license, ProviderOFF and consumer proof before use.
+Search date: 2026-12-25. Public web search only; no runtime, license, Windows
+compatibility, SBOM, CVE, security or Host qualification is claimed. A search hit is
+not an admission receipt; every tool still needs AES TRC/SBB Fit/Gap, pin, license,
+ProviderOFF and consumer proof before use.
 
-## Retrieved public sources
+**Correction notice**: an earlier draft of this file and of report section 7.2
+implied that a second main-agent web search retrieved DuckDB, Restate, Apache Arrow,
+SQLite, pytest and Hypothesis. That is not true and has been removed. This session
+ran the platform `web_search` only through lane l2; the platform returned content
+for **three topics** (OpenSpec, Temporal, MLflow) and then stopped the turn's search
+allowance. All other items below are official URLs already recorded in authorized
+R3 documents and read locally on 2026-12-25 (`R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH`);
+they are **not** fresh web_search hits. The gap remains recorded as `GAP-WEB-01`.
 
-| Tool / topic | Public official or primary docs retrieved | What the retrieved page can support | What it cannot support |
+## A. Fresh web_search results (3 topics only)
+
+Source of truth: `../lanes/l2-tech-selection/web-evidence.json` items `WEB-U2-01..03`.
+
+| ID | Tool / topic | Official URLs returned | What it can support | What it cannot support |
+|---|---|---|---|---|
+| WEB-U2-01 | OpenSpec | https://github.com/Fission-AI/OpenSpec/releases/tag/v2.0.0 ; https://openspec.dev/changelog/ ; https://github.com/Fission-AI/OpenSpec/blob/main/docs/supported-tools.md ; https://github.com/Fission-AI/OpenSpec/blob/main/CHANGELOG.md | Search summary: AI-native spec-driven tooling; v2.0.0 chronology, `.agents/skills`, supported tools | Not a PIPD/SBL canonical writer; not installed/qualified in this host; no round-trip proof |
+| WEB-U2-02 | Temporal | https://docs.temporal.io/ ; https://docs.temporal.io/workflow-execution ; https://docs.temporal.io/workflows | Durable workflow execution concept and official docs | Not a default or second scheduler/queue/lease writer; mutually exclusive pilot only if measured need |
+| WEB-U2-03 | MLflow | https://www.mlflow.org/docs/latest/genai/ ; https://mlflow.org/docs/latest/ ; https://github.com/mlflow/mlflow | Experiment tracking / model registry documentation | Not a replacement for TrialRegistry/FAR/AMSE truth; R3 ECP HARD vs TOOL54 EVAL_ONLY conflict stays OPEN |
+
+## B. R3-secondary official URLs (NOT fresh web_search; locally read R3 references)
+
+| ID | Tool / topic | Official URLs recorded in R3 | Status |
 |---|---|---|---|
-| OpenSpec | https://openspec.dev/changelog/ ; https://github.com/Fission-AI/OpenSpec/releases ; https://github.com/Fission-AI/OpenSpec | Changelog/release chronology; v2.0.0 entry and CLI commands (e.g. `openspec update`) | Not a PIPD canonical writer; not installed/qualified in this host |
-| Temporal | https://docs.temporal.io/develop/ ; https://docs.temporal.io/encyclopedia/temporal-sdks | Durable execution/workflow concept, official SDK docs | Not a default replacement scheduler; must be mutually exclusive pilot only |
-| Restate | https://docs.restate.dev/ ; https://docs.restate.dev/concepts/services | Durable execution/services concept | Same as above; not a second queue/lease writer by default |
-| DuckDB Parquet | https://duckdb.org/docs/stable/data/parquet/overview ; https://duckdb.org/docs/stable/data/parquet/tips | DuckDB official Parquet reading/writing docs | Not a new canonical storage truth; no default file-format upgrade |
-| Apache Arrow / Parquet | https://arrow.apache.org/docs/format/Columnar.html ; https://arrow.apache.org/docs/ | Arrow columnar format and Parquet documentation | Not a data-rights or PIT qualification |
-| SQLite WAL | https://sqlite.org/wal.html ; https://sqlite.org/write-ahead-log.html | Local WAL behavior and single-writer/VFS caveats | Not a distributed database or finance truth |
-| SQLite FTS5 | https://sqlite.org/fts5.html | Official FTS5 full-text search documentation | Not semantic retrieval/embedding proof; not RAG quality proof |
-| pytest | https://docs.pytest.org/en/stable/ | Test runner documentation | Tests are not independent R16/Checker receipts |
-| Hypothesis | https://hypothesis.readthedocs.io/en/latest/ | Property-based testing documentation | Generated examples are not domain Owner approval or full oracle |
+| WEB-R3-01 | DuckDB | https://github.com/duckdb/duckdb/releases ; https://duckdb.org/2026/10/21/announcing-duckdb-200 ; https://duckdb.org/faq | `R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH` |
+| WEB-R3-02 | SQLite WAL / FTS5 | https://www.sqlite.org/wal.html | `R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH` (FTS5 page not freshly fetched) |
+| WEB-R3-03 | Hypothesis | https://hypothesis.readthedocs.io/en/latest/tutorial/introduction.html | `R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH` |
+| WEB-R3-04 | GitHub Actions lockfiles / secure-use pinning | https://github.blog/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/ ; https://docs.github.com/en/actions/reference/security/secure-use | `R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH` |
+| WEB-R3-05 | XQ / XScript + XQ Log Viewer | https://xq.com.tw/announce/ ; https://xq.com.tw/lesson/advanced/log-viewer/ | `R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH`; vendor pages, not qualified in host |
+| WEB-R3-06 | skfolio / MAPIE (research-only wheels) | https://pypi.org/project/skfolio/1.4.12/ ; https://github.com/skfolio/skfolio ; https://pypi.org/project/MAPIE/ ; https://mapie.readthedocs.io/en/stable/content/exchangeability-testing/ | `R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH`; research only, not adopted |
+
+## C. Not freshly checked in this run (gap kept open)
+
+- Restate, pytest, Apache Arrow, SQLite FTS5 page, Quarto/Typst, and the remaining
+  R3-named tools were **not** returned by this session's fresh web search.
+- `GAP-WEB-01`: fresh web coverage of R3's 440 technical identities is incomplete;
+  no claim of exhaustive web verification is made.
+- The 440 technical identities were not individually web-researched in this run.
 
 ## Phase-2 use decision
 
 1. **Keep as existing/optional tools** (subject to AES TRC + original need):
    Python/pytest/Hypothesis, SQLite WAL/FTS5, DuckDB/Parquet/Arrow.
 2. **Conditional/author-view only**: OpenSpec (author/spec view; never PIPD canonical),
-   MLflow/Qlib (only if original requiredness/Need and Fit/Gap say so).
+   MLflow/Qlib (only if original requiredness/Need and Fit/Gap say so; the ECP HARD
+   obligation cannot be silently downgraded by an author).
 3. **Not default on single Windows host**: Temporal, Restate, Kafka, Redis,
    Kubernetes, second AgentOS/Queue/scheduler. Only a measured bottleneck and an
    original-owner Need can justify an isolated pilot, with rollback.
@@ -36,7 +61,6 @@ license, ProviderOFF and consumer proof before use.
 ## Limitations
 
 - Web results are time-sensitive; versions/pages may change after search date.
-- Only a subset of R3-named tools was spot-checked; the 440 technical identities
-  were not all individually web-researched in this run.
+- Only three topics were freshly searched; the rest are R3-secondary or unverified.
 - No claim of license clearance, SBOM, CVE status, Windows installation or runtime
-  invocation is made from a search result.
+  invocation is made from a search result or from an R3-recorded URL.
