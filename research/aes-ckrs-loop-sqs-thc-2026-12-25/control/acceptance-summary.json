@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "RESEARCH_ACCEPTANCE_SUMMARY",
-  "created_at": "2026-12-25T14:16:52.066368+00:00",
+  "created_at": "2026-12-25T14:18:06.287486+00:00",
   "mission_id": "SQS-THC-AES-LOOP-20261225",
   "claim_ceiling": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
   "host_authenticity_verified": false,
@@ -17,11 +17,11 @@
     "T09": true,
     "T10": true,
     "T11": true,
-    "T12": false
+    "T12": true
   },
-  "passed": 11,
+  "passed": 12,
   "total": 12,
-  "ok": false,
+  "ok": true,
   "receipt_hashes": {
     "aes_doctor": "3c3db9cc5bcc364f65b63e3a9b9e39582fbb72b0fcc0aef394815c5ac4e4f6df",
     "ckrs_report_audit": "51d79db75d92af91fa391cacb1f21a22ff85c8c9d1dc1d2c4ccf9955dfd252e1",
@@ -29,7 +29,7 @@
     "ckrs_binding": "059dbd924525cfbb3739c80c06406f0e59b9275da49379f2efc6619b9198a00f",
     "aes_activation": "88455ef8a3c9c40b0d4c98e21d5841439d836a4911fa86ecbafbace38fb5dfc5",
     "aes_grant_verify": "7a7eb4f4857e9db4132b91c9b85df4aa5cf0c5a9f6fdab8e9522fa92a82fe911",
-    "github_readback": "d5afa008abb1fd48a6ab6666fdd51b7b7cc786eaf426529b975f80e85bc56f53"
+    "github_readback": "212d1452a40b9abd79a4cbb8e19b296dc4d37daef6fc3337b14d493af669262e"
   },
   "limitations": [
     "Checks are local structural/file checks only.",
