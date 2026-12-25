@@ -1,0 +1,170 @@
+{
+  "ok": true,
+  "kind": "GITHUB_PUSH_READBACK",
+  "repo": "shw097-team/SQS-THC",
+  "branch": "published-20261015",
+  "remote_commit": "44fb98dbb56dc7096d3422bfaaa2277d59bd4db1",
+  "local_head_at_readback": "44fb98dbb56dc7096d3422bfaaa2277d59bd4db1",
+  "head_matches": true,
+  "commit_message": "research(lane-u4): verifier rereview after receipts",
+  "commit_date": "2026-12-25T18:23:11Z",
+  "read_at": "2026-12-25T18:24:17.685956+00:00",
+  "checked_paths": [
+    {
+      "id": "report",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/research-report.md",
+      "local_sha256": "612a7cba37adc2c9d13620574bc6191ccd82ae3e2638508c6b63a1f30a43409e",
+      "remote_sha256": "612a7cba37adc2c9d13620574bc6191ccd82ae3e2638508c6b63a1f30a43409e",
+      "match": true,
+      "bytes": 75278,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_delivery_manifest",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/delivery-manifest.json",
+      "local_sha256": "1527f98f3d87f00cae517b0214409407145b4cfd4675df0fc888ba371265b081",
+      "remote_sha256": "1527f98f3d87f00cae517b0214409407145b4cfd4675df0fc888ba371265b081",
+      "match": true,
+      "bytes": 9291,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "report_audit",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/report-audit.json",
+      "local_sha256": "ac6f28f0665c9fa3519fbe26b2713d3d6e09ad12e2306d29efd424b4d7f98ea4",
+      "remote_sha256": "ac6f28f0665c9fa3519fbe26b2713d3d6e09ad12e2306d29efd424b4d7f98ea4",
+      "match": true,
+      "bytes": 5693,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "evidence_ledger",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/evidence-ledger.md",
+      "local_sha256": "93adb4382d65770d7439ad3808efc827959239080187eb7a0b999a558d637cba",
+      "remote_sha256": "93adb4382d65770d7439ad3808efc827959239080187eb7a0b999a558d637cba",
+      "match": true,
+      "bytes": 5403,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "coverage_matrix",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/coverage-matrix.csv",
+      "local_sha256": "5f3eb2858745d1f237df5bff8db3acde1e9314b13e84798fcde8ceeaf94c3de7",
+      "remote_sha256": "5f3eb2858745d1f237df5bff8db3acde1e9314b13e84798fcde8ceeaf94c3de7",
+      "match": true,
+      "bytes": 2705,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "source_manifest",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/source-manifest.json",
+      "local_sha256": "61a9d20396288ba86f8b0a2b1e0af90b617f7513781f5efcbe33dda8262358de",
+      "remote_sha256": "61a9d20396288ba86f8b0a2b1e0af90b617f7513781f5efcbe33dda8262358de",
+      "match": true,
+      "bytes": 412762,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "reverse_audit",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/reverse-audit.md",
+      "local_sha256": "bf4fda400674de2f954e50db9ac83a97f3391cd692402045b7c8b14bf642d61e",
+      "remote_sha256": "bf4fda400674de2f954e50db9ac83a97f3391cd692402045b7c8b14bf642d61e",
+      "match": true,
+      "bytes": 6145,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "intent_quotes",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/intent-quotes.md",
+      "local_sha256": "714f3cdcd70120fbff010a5db99b9967fa9b1564b8ff7ffdfe5a5a356455e323",
+      "remote_sha256": "714f3cdcd70120fbff010a5db99b9967fa9b1564b8ff7ffdfe5a5a356455e323",
+      "match": true,
+      "bytes": 5160,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "verification_summary",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs/verification/verification-summary.json",
+      "local_sha256": "cb3bf7ce230d2191b275a3191767d9c9b8db4f83bbe335208beaedee9412f000",
+      "remote_sha256": "cb3bf7ce230d2191b275a3191767d9c9b8db4f83bbe335208beaedee9412f000",
+      "match": true,
+      "bytes": 1584,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "replacement_matrix",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/replacement/sw-of-fhs-to-aes-upgrade-matrix.md",
+      "local_sha256": "195cb668a25ee263e9fa691cc4b64c96e3214e15f1cd1b896a2b39bc9965b8c9",
+      "remote_sha256": "195cb668a25ee263e9fa691cc4b64c96e3214e15f1cd1b896a2b39bc9965b8c9",
+      "match": true,
+      "bytes": 12367,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "verifier_report",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l4-verifier/verifier-report.md",
+      "local_sha256": "a63091a503c6a22ada53cc5a6b62ffc9910da2cff76023347bfc100a81bd1c09",
+      "remote_sha256": "a63091a503c6a22ada53cc5a6b62ffc9910da2cff76023347bfc100a81bd1c09",
+      "match": true,
+      "bytes": 40328,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "verifier_rereview",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l4-verifier/rereview.md",
+      "local_sha256": "06e67637e9512a07a9b5d751d15ca88129ac7298c2b9c5b857bd8833077e2c1e",
+      "remote_sha256": "06e67637e9512a07a9b5d751d15ca88129ac7298c2b9c5b857bd8833077e2c1e",
+      "match": true,
+      "bytes": 18089,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "harness_loop",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/analysis/harness-loop.md",
+      "local_sha256": "1498bc1c60de2560aa8060e9dc9132afef712a304a58717e0f58bc601bdf5834",
+      "remote_sha256": "1498bc1c60de2560aa8060e9dc9132afef712a304a58717e0f58bc601bdf5834",
+      "match": true,
+      "bytes": 6336,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "acceptance_cases",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/analysis/acceptance-cases.tsv",
+      "local_sha256": "f08cd17931c52b4978fbcc5b7a65f4e729445bdc12582bfbb8bc6c134491434f",
+      "remote_sha256": "f08cd17931c52b4978fbcc5b7a65f4e729445bdc12582bfbb8bc6c134491434f",
+      "match": true,
+      "bytes": 2809,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "aes_loop_audit",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/control/receipts/aes-loop-audit.json",
+      "local_sha256": "0e634e37fcf90383606173030793accaba42e2d5014ebdb1261dcefc8eab7fe5",
+      "remote_sha256": "0e634e37fcf90383606173030793accaba42e2d5014ebdb1261dcefc8eab7fe5",
+      "match": true,
+      "bytes": 1148,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_v050_binding",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/control/receipts/ckrs-v050-binding.json",
+      "local_sha256": "9e78b65c7a2314d1f38280626086a3b931c494cf7933203b9487f046dd537959",
+      "remote_sha256": "9e78b65c7a2314d1f38280626086a3b931c494cf7933203b9487f046dd537959",
+      "match": true,
+      "bytes": 2127,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "activation",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/control/activation.json",
+      "local_sha256": "9f86608d2be3f91505a8a400e1cc4a34a2ebf270fcd34b5d07915a0caa910081",
+      "remote_sha256": "9f86608d2be3f91505a8a400e1cc4a34a2ebf270fcd34b5d07915a0caa910081",
+      "match": true,
+      "bytes": 3664,
+      "local_status": "PRESENT"
+    }
+  ],
+  "all_listed_files_match": true,
+  "claim_ceiling": "REMOTE_READBACK_ONLY_NOT_RELEASE_OR_HOST_ATTESTATION",
+  "limitation": "Remote readback proves GitHub branch/content presence and SHA-256 equality for the listed paths at the read commit; it is not production/host/R16/R18 attestation."
+}
