@@ -52,7 +52,7 @@
    （`RC01–RC18`）、18 條 RFEO 需求、92 DOC/81 H1 的不可降級分母與眾多負例；
    這是本研究採納的「需求來源／驗收設計」。但 R6 自己列出 TT-002/006/007/008/009/015/016
    等 OPEN/BLOCKED，缺真 Owner、Repo、權利與獨立 checker 時禁止宣 production
-   （`...主體主軸...:L634-L657`）。
+   （`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L634-L657`）。
 
 6. **AES 全棧取代後的最合理目標架構是「單一金融 Writer + AES 薄控制面 + CKRS 證據平面」。**
    AES MASTER-BLUEPRINT r14 明定：一個 Native Codex 引擎、雙核心
@@ -122,19 +122,25 @@ CJK 字元數、encoding、H1/H2 headings、關鍵詞分佈與重複 SHA-256 群
 | `HITL` | 5,520 | R1 FSDT DOC-01、R6 DOC-21 | HITL 為不可降級安全不變量 |
 | `fail-closed` | 3,821 | R1 ECP DOC-09、R2 執行手冊、R6 DOC-00 | 三來源一致的安全文化 |
 
+> 用語註：`全內鏈` 在來源 corpus 字面命中 `0`、`全棧` 命中 `25`；
+> `AES-CKRS`/`CKRS`/`PA-ASES` 均為 `0`。本報告的
+> 「AES full-stack / full-inner-chain」是依本輪授權提出的**研究映射用語**，
+> 不是歷史來源原文，也不是歷史已採納事實。
+
 ### 2.2 方法
 
 1. **AES 1.0.0 / CKRS 0.7.0 掛載與 doctor**：`aes doctor --ckrs-root` 回
    `VERIFIED_READBACK`，CKRS tree pin 與 AES profile 一致。
 2. **Goal/Plan/TASKS 與 LaneMatrix**：建立 GoalCard、PlanRevision v1（12 tasks）、
    4 條 disjoint read-only lanes（3 條來源研究 + 1 條 verifier），每條有獨立
-   git worktree 與 base commit。Lane Matrix 驗證訊息明示
+   git worktree 與 base commit；worktrees 建立後重跑 host-probe，`git_worktree.worktree_count=5`
+   （main + 4 lanes）。Lane Matrix 驗證訊息明示
    `DECLARED_PLANNED_PATHS_ONLY_NOT_FILESYSTEM_ATTESTED`，不冒 filesystem 證明。
 3. **CKRS OutcomeContract + JIT 動態 DAG**：`brief.json` 失敗閉鎖式列出
    12 個 requested dimensions；`jit-init` 建 O0–O8；O4 若有實際 gap 動態加
    O1b/O3b；O6 由反證/決策翻轉 trigger 決定是否執行。
-4. **Scoped exact-lexical retrieval**：以 3 個授權 root 的 registry 執行 14 個
-   CKRS query-ledger（SWOF/FHS/原始意圖/設計原意/痛點/Financial Contract Kernel/
+4. **Scoped exact-lexical retrieval**：以 3 個授權 root 的 registry 執行 16 個
+   CKRS query-ledger（含 4 個 multiword 零命中探索與 12 個單詞精確查詢）（SWOF/FHS/原始意圖/設計原意/痛點/Financial Contract Kernel/
    HITL/HARNESS/AES/全棧/CKRS 等），全量 receipt 在 `ckrs/searches/`。
    注意：`SWOF` 或 `design-intent` 的計數是**字面/關鍵詞證據**，不等於語義判決；
    輸入長 phrase 常為 0 hits，故實際依單一詞與精確詞分別記錄，避免製造假命中。
@@ -332,8 +338,9 @@ read-only XQ 邊界；首批不改 `src/kernel/fsdt` 等金融 truth；只把 FH
 
 `FACT`：SWOF SPEC_LEDGER 列出必須保留的來源分母：`ORIGINAL_BASE_SOURCE=207`、
 `U_SOURCE_SLICES=219`、`PRIMARY_KINDS=7`、`NATIVE=199`（1+39+94+16+18+12+19）、
-`SWOF_CROSSWALK=231`、`REQUIREMENT_CANDIDATES=60`、`NEG=36`、上游 r4
-`NEG=60/POS=10`、`TECH=54/IT=36/BASE=18/FIX=20`、`NEW_BR=18`；它們彼此**不去重相加**
+`SWOF_CROSSWALK=231`、`ORIGINAL_REQUIREMENT_CANDIDATES=60`、`ORIGINAL_TEST_NEG=36`、
+`UPSTREAM_R4_NEG=60/UPSTREAM_R4_POS=10`、
+`TOOL_R2_TECH=54/TOOL_R2_IT=36/TOOL_R2_BASE=18/TOOL_R2_FIX=20`、`NEW_BR=18`；它們彼此**不去重相加**
 為已驗收 atom（`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md:L49-L53`）。
 `INFERENCE`：後續 AES Blueprint 若要把這些母數轉成 closure contract，必須逐 ID 保留
 parent lineage；本報告只做需求家族映射，不宣称 219/199/54 已逐原子語義 closure。
@@ -410,7 +417,9 @@ modular-monolith-first + typed ports + replaceable adapters
   Verification、Evolution，exact-set、trigger-basis、INVOKED/NOT_TRIGGERED/BLOCKED/
   SKIPPED_BY_POLICY；
 - **Toolchain/Admission**：r14 8 個 mandatory tools 的 pin/probe/consumer/rollback +
-  SBB decision、same digest 雙消費；
+  SBB decision、same digest 雙消費（目標契約；本機實際 `aes loop audit` 的 TRC
+  verdict 為 `FAIL_CLOSED`：全部 8 項 `TOOL_CONSUMER_RECEIPT_MISSING:T206` 與
+  `TOOL_PROBE_REF_INVALID:missing`，見 `control/receipts/aes-loop-audit.json`）；
 - **Effect/Recovery**：穩定 effect id、IN_FLIGHT/APPLIED/UNKNOWN/NOT_APPLIED、
   UNKNOWN reconcile、一次 NOT_APPLIED retry、max 3 rounds/2 strategies；
 - **Review/Acceptance/Delivery**：RRR→ABAR→FSAR、fresh read-only reviewer、
@@ -565,7 +574,7 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 ### 10.1 取代原則
 
 1. **不把 SWOF/FHS 當既有可運行組件**：來源只到 `DESIGN_CANDIDATE`，且 SST_PLP
-   要求 `GENIE_OFF+FHS_GENERAL_OFF+SWOF_OFF` 可運作（`...SST_PLP...:L68`）。
+   要求 `GENIE_OFF+FHS_GENERAL_OFF+SWOF_OFF` 可運作（`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68`）。
 2. **只取代工程功能，不取代金融/世界權威**：
    AES 接管研究、需求、計畫、派送、工具、驗證、handoff、效果治理；
    SQS kernel、原 R09/R00/R13/R16/R18 保留。
@@ -623,9 +632,9 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
      checker 均 UNBOUND/NOT_AVAILABLE（`...SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:L3-L18`）；
    - SWOF SPEC_LEDGER 明文不是 PI_READY/PD_REPO_BOUND/LIVE/PRODUCTION，所有 TEST
      是待執行 oracle（`...SPEC_LEDGER_DELIVER_r2.md:L28-L30`）；
-   - 十問 `owner_resolution_coverage=0/50`、REPO_NOT_BOUND（`...整合校正十問.md:L104-L121`）；
+   - 十問 `owner_resolution_coverage=0/50`、REPO_NOT_BOUND（`...整合校正十問.md:L56,L66,L104-L121,L563`）；
    - 最新 SST_PLP 仍 `claim_ceiling: AUTHOR_DESIGN_ONLY`、`repo_binding: REPO_UNBOUND`、
-     `fin_order: DENY`（`...SST_PLP...:L20-L32`）。
+     `fin_order: DENY`（`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L32`）。
    **反查結論：命題被強力反證；不可稱 SWOF/FHS 已可行。**
 
 2. **反查「AES/CKRS 已被歷史語料採用」**：
@@ -637,7 +646,7 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
    - R1 DOC-00 非目標：第二 Financial Kernel 禁止、Hermes memory 非 control truth、
      XQ UI/log 非 BoR（`...DOC-00...:L140`）；
    - FSDT DOC-01 survival 先於收益（`...DOC-01...:L82-L91,L165`）；
-   - SST_PLP 明文保留五 Kernel 金融產品、`src/kernel/fsdt` 首批不改（`...SST_PLP...:L68,L594-L618`）。
+   - SST_PLP 明文保留五 Kernel 金融產品、`src/kernel/fsdt` 首批不改（`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68,L594-L618`）。
    **反查結論：只能取代工程基座/控制面需求；不可取代金融 Kernel/R09/R13。**
 
 4. **反查「AES loop audit 已 PASS」**：
@@ -668,8 +677,8 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | Five Clocks 多版本並存 | SQS DOC-02 用 event/exchange/ingest/decision/effective；DOC-03 用 event_at/published_at/available_at/observed_at/decision_at；ECP DOC-09 又列 event_at/effective_at/known_at/received_at/asof_at | 最新 ECP DOC-03 指定 FSDT DOC-06 為 canonical clock owner，使用 `event_time / observed_at / technical_ready_at / authorized_available_at / decision_time`（order_time 只作執行邊界） | **HOLD/TT**：AES adapter 不得自猜欄位；必須 explicit alias/version mapping、UNKNOWN 保留、fail-closed；需 FSDT owner 正式裁決 (`R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L443-L488`；`R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L396-L436`) |
 | SWOF 在 R1 的真實角色 vs R6 巨大 Fabric | R1 SWOF 只以 `SWOF_ECP_SKILLS_PLUGIN/GRP-00..09` 控制/路由/skill policy/session 介面出現，不成第二金融/ICT truth | R6 SWOF 設計包含 SWNDF/MS-CEP/DCCF/FAR/MARCA/TQAEP | **INFERENCE**：R1 支持「SWOF 是控制插件角色」，故 AES 取代此控制插件最直接；R6 其餘 Shared Fabric 需求只作 design obligations，未落地 |
 | ECP-5 projection vs ECP-6 operational authority | ECP 討論-5 自限 ECP 是 projection，不是第二套 canonical truth；ECP 討論-6 依賴 SWOF lineage 想把 ECP 升為唯一 operational execution authority（`COUNT(ACTIVE_OPERATIONAL_CONTROL)==1`） | R1 正式 ECP DOC-01（2026-08-27）仍 `independent_reaudit_status: NOT_EXECUTED`、`claim_ceiling: STATIC_FORMAL_BODY` | **HOLD**：ECP/RBWI/AES 的 operational authority 界面須由 Owner 裁決；本報告不把討論-6 當 accepted cutover，也不把 SWOF 當已可行依賴 |
-| 「五窄腰」名稱與清單 | R2 全文沒有 literal「五窄腰」；只有較晚 R6 design candidate 出現 | R6 DOC-00 列 `RegimeContext→SetupQualification→TradeHypothesis→RiskVeto/HumanApproval→OrderIntent`；DOC-16 列 `FinancialSpec/MethodVariant/RiskAuthorization/ExecutionEffect/Evidence-BoR` | **GAP-HOLD**：保留「五個關鍵金融邊界各有唯一 writer」的原則，但不宣 R2 已定 exact list；需 Owner 關閉 (`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L5231`；`...DOC-16.md:L12217`) |
-| FHS「五 Seam」vs「七根」 | SST_PLP 主文列 FHS 七根：startup/build/CI/profile/runtime/GENIE/DEV-admission（`...SST_PLP...:L370-L382`） | 同 r2 證據附錄 PLP-12 寫「FHS 五 Seam、GENIE Consumer」（`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1749`） | **GAP-HOLD**：主映射採最新主文七根，但不聲稱五/七為同一軸；列 ConflictLedger 待 Owner/Reader 裁決 |
+| 「五窄腰」名稱與清單 | R2 全文沒有 literal「五窄腰」；只有較晚 R6 design candidate 出現 | R6 DOC-00 列 `RegimeContext→SetupQualification→TradeHypothesis→RiskVeto/HumanApproval→OrderIntent`；DOC-16 列 `FinancialSpec/MethodVariant/RiskAuthorization/ExecutionEffect/Evidence-BoR` | **GAP-HOLD**：保留「五個關鍵金融邊界各有唯一 writer」的原則，但不宣 R2 已定 exact list；需 Owner 關閉 (`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L5231`；`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-16.md:L12217`) |
+| FHS「五 Seam」vs「七根」 | SST_PLP 主文列 FHS 七根：startup/build/CI/profile/runtime/GENIE/DEV-admission（`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L370-L382`） | 同 r2 證據附錄 PLP-12 寫「FHS 五 Seam、GENIE Consumer」（`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1749`） | **GAP-HOLD**：主映射採最新主文七根，但不聲稱五/七為同一軸；列 ConflictLedger 待 Owner/Reader 裁決 |
 
 ---
 
@@ -773,7 +782,7 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | C03 | FACT | SST_PLP 最新設計命題要求拆 FHS 通用硬依賴且三 OFF 仍可用 | `R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68` | 「逐步拆除 FHS 通用工程硬依賴；讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用」 |
 | C04 | FACT | SST_PLP FHS 七根與退出程序 | `R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L370-L382` | 「startup/build/CI/profile/runtime/GENIE/DEV-admission」「Original Consumer ACK→…→ProviderOFF 回退實測」 |
 | C05 | FACT | SWOF SPEC_LEDGER 自限不是 PI_READY/PD_REPO_BOUND/LIVE | `R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md:L28-L30` | 「不是逐個來源 atomic clause 已獲真正獨立驗收的 PI_READY，亦不是 PD_REPO_BOUND、LIVE、PRODUCTION」 |
-| C06 | FACT | 十問 Owner resolution 0/50，Repo 未綁 | `R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG｜整合校正十問.md:L104-L121` | `owner_resolution_coverage=0/50`、`REPO_NOT_BOUND` |
+| C06 | FACT | 十問 Owner resolution 0/50，Repo 未綁 | `R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG｜整合校正十問.md:L56,L66,L104-L121,L563` | `owner_resolution_coverage=0/50`、`REPO_NOT_BOUND` |
 | C07 | FACT | 18 個 TT 中多項 OPEN/BLOCKED，缺真 raw 不得 production | `R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L634-L657` | 「TT-002…OPEN」「TT-016…BLOCKED」「不能宣稱生產就緒」 |
 | C08 | FACT | 八 SWOF Ports 最低 envelope、禁成金融 token | `R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L555-L572` | `SchemaID@Version,Producer,Consumer,Scope,SourceSHA,RightsEpoch,KnownAt,Expiry,TypedResult,ProviderOFF` |
 | C09 | FACT | 交易真相 types 不可合併 | `R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L122` | `Computed≠ObservedMethod≠QualifiedSetup≠RiskAuthorized≠HumanApproved≠…ReconciledBoR` |
@@ -784,7 +793,7 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | C14 | FACT | 三組整合平行施工會重疊控制面/Gate/工具表 | `R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合收斂方案交叉工程鑑定報告.md:L22-L68` | 「同一控制面被三度描述、Gate／Phase 命名分叉、工具決策表多份化…」 |
 | C15 | FACT | P0-CIP 明列原痛點：規格壓平、工具奪權、第二 truth、Paper/CI/hash 誤升格 | `R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md:L80` | 「規格壓平、工具奪權、第二 truth、金融時間/風險語義遺失、Paper/CI/hash 被誤升格」 |
 | C16 | FACT | SST_PLP broker_live_submit 零正例、GUI ACK 非 Fill | `R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L586-L588` | 「broker_live_submit 禁建任何 Token／Connector」「GUI ACK 冒 Fill → BROKER_FACT_MISSING」 |
-| C17 | FACT | AES 1.0.0 本地已封裝/測試但只到 TEST_ENV_ONLY | `control/receipts/aes-version-doctor.json`；`control/receipts/aes-loop-audit.json` | AES `1.0.0`/`2026.12.23-r14`、doctor ok；loop audit `FAIL_CLOSED`（packaged evidence 缺） |
+| C17 | FACT | AES 1.0.0 已封裝並通過 doctor 結構檢查；本機 loop audit FAIL_CLOSED，未見本輪測試 receipt | `control/receipts/aes-version.json`；`control/receipts/aes-doctor.json`；`control/receipts/aes-loop-audit.json` | AES `1.0.0`/`2026.12.23-r14`、doctor ok；loop audit `FAIL_CLOSED`（packaged evidence 缺） |
 | C18 | FACT | 三來源沒有 CKRS/AES-CKRS/PA-ASES 採納紀錄 | `evidence/corpus-map.md` keyword totals | `CKRS 0`、`AES-CKRS 0`、`PA-ASES 0`；`AES 30`（零散） |
 | C19 | FACT | R1 多份文件 Five Clocks 欄位互相衝突，最新 ECP 指定 FSDT DOC-06 canonical | `R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L443-L488`；`R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L396-L436` | `event_time / observed_at / technical_ready_at / authorized_available_at / decision_time`；尚需 owner 裁決 |
 | C20 | FACT | R1 SWOF 僅為控制/路由/skills plugin 角色，非金融真相 | `R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-04_2026-08-27_r2.md:L105-L119,L1701-L1712` | `SWOF_ECP_SKILLS_PLUGIN／GRP-00..09`；不成第二 Trading/Financial/ICT truth |
@@ -797,9 +806,22 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | C27 | FACT | SWOF Shared Fabric 邊界只有 read-only ports，只寫本地設計/觀測 receipt，不是世界效果 | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-14.md:L110-L129` | 「唯一允許的效力是『寫入本地設計／觀測 receipt』，不是世界效果」 |
 | C28 | FACT | PI/PD late binding 對 SWOF_SQS-THC 實測為 NOT_BOUND/NOT_RUN_DESIGN_ONLY；PD-10 皆 NOT_ADMITTED_DESIGN_ONLY | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-21.md:L344-L366,L874-L896` | 「PD-10 決策只能 `NOT_ADMITTED_DESIGN_ONLY`」 |
 | C29 | FACT | 六 Receiver signed challenge 只確認 candidate bytes，不授予 R00/R16/R18；BASE18 全 ASSET_NOT_BOUND/HOLD | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-24.md:L35-L90`；`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-28.md:L39-L121,L1324-L1354` | 「ACK 只確認收到同一 candidate bytes，不授予 R00 金融批准、R16 獨立驗收或 R18 發布」 |
+| C30 | L3 | C10 evidence-verify 示範：單一 material claim 四軸為 VERIFIED | `ckrs/verification/c10/evidence-result.json`；`ckrs/evidence-ledger.md` | `VERIFIED`（僅 C10；semantic=`DECLARED_QUOTE_BOUND`、challenge=`RESISTED` 掃 2 候選、research_status=`BLOCKED` because no memory/web） |
 
-> 限制：C01–C16 為 corpus-internal 文件事實（L1/L2）；C17–C18 為本次工具/掃描事實（L3）。
+> 限制：C01–C16、C19–C29（除 C17/C18/C30）為 corpus-internal 文件事實（L1/L2）；C17–C18、C30 為本次工具/掃描事實（L3）。
 > 沒有任何 Cxx 宣稱 L4/L5。
+
+> 引用縮寫圖例：本報告少數表格內使用 `R6 主線`＝
+> `R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md`；
+> `R6 SPEC_LEDGER`＝
+> `R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md`；
+> `SST_PLP`＝
+> `R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md`；
+> `R1 DOC-00`＝
+> `R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md`；
+> `R2 交叉鑑定`＝
+> `R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合收斂方案交叉工程鑑定報告.md`。
+> 下游自動化應優先解析 §15 的完整 R# locator；表格短式僅為編輯可讀性。
 
 ---
 
@@ -817,6 +839,7 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 - GitHub readback：`control/receipts/github-readback.json`
 
 ### 16.1 附錄 A：487 檔來源索引
+
 
 
 

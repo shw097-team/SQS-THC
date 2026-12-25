@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "kind": "QuerySummary",
+  "computed_from_ledgers": true,
+  "generated_at": "2026-12-25T14:05:27.430188+00:00",
+  "state_dir_ref": ".",
+  "ledger_count": 16,
+  "total_hits": 76153,
+  "by_operation_status": {
+    "SUCCESS": 16
+  },
+  "by_retrieval_mode": {
+    "exact_lexical_ripgrep": 16
+  },
+  "queries": [
+    {
+      "ledger_ref": "searches/o1-l6-sw-of/query-ledger.json",
+      "query": "原始設計原意 用戶需求 痛點 目標 Primary Kinds Native199",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:12:35.165848+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/o1-l1-sqs/query-ledger.json",
+      "query": "Financial Contract Kernel PIT fail-closed HITL Harness DAG 技術選型",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:12:35.250205+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/o1-aes-replacement/query-ledger.json",
+      "query": "SWOF FHS GENIE_OFF FHS_GENERAL_OFF 全棧 替換",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:12:35.333114+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/o1-l2-intent/query-ledger.json",
+      "query": "設計原意 原始意圖 整合收斂 痛點 升級順序",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:12:35.375104+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/raw-intent/query-ledger.json",
+      "query": "原始意圖",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:06.990073+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 25,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/aes/query-ledger.json",
+      "query": "AES",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:07.111433+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 29,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/financial-contract-kernel/query-ledger.json",
+      "query": "Financial Contract Kernel",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:07.421185+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 484,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/full-stack/query-ledger.json",
+      "query": "全棧",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:08.677564+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 25,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/design-intent/query-ledger.json",
+      "query": "設計原意",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:09.717972+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1981,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/ckrs/query-ledger.json",
+      "query": "CKRS",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:10.200961+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 0,
+      "findings_truncated": false,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/hitl/query-ledger.json",
+      "query": "HITL",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:11.523260+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 4241,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/pain-points/query-ledger.json",
+      "query": "痛點",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:12.127970+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1293,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/harness/query-ledger.json",
+      "query": "HARNESS",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:16.705298+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 6951,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/swof/query-ledger.json",
+      "query": "SWOF",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:39.292335+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 61078,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/fhs/query-ledger.json",
+      "query": "FHS",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:40.711461+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 38,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/genie-off/query-ledger.json",
+      "query": "GENIE_OFF",
+      "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "created_at": "2026-12-25T13:13:42.052819+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 8,
+      "findings_truncated": true,
+      "findings_ref": null
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

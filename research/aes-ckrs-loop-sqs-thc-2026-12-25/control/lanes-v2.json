@@ -1,0 +1,60 @@
+{
+  "lanes": [
+    {
+      "lane_id": "l6-sw-of-archive",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l6-sw-of-archive",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/evidence",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/README.md"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt\\wt-l6",
+      "base_commit": "c1b94d6db3f70665c82daf60cf8bbc51ed282f57",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l1-sqs-thc",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l1-sqs-thc",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt\\wt-l1",
+      "base_commit": "c1b94d6db3f70665c82daf60cf8bbc51ed282f57",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l2-design-intent",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l2-design-intent",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/replacement"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt\\wt-l2",
+      "base_commit": "c1b94d6db3f70665c82daf60cf8bbc51ed282f57",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l3-verifier",
+      "role": "verifier_readonly",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l3-verifier",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/control",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/PLAN.md",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/TASKS.tsv"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt\\wt-l3",
+      "base_commit": "c1b94d6db3f70665c82daf60cf8bbc51ed282f57",
+      "single_lane_reason": null
+    }
+  ]
+}

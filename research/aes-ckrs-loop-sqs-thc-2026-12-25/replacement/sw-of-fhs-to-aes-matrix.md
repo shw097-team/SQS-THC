@@ -5,6 +5,8 @@
 > 因此本表只把其文件中可辨識的功能需求重新表達為 AES full-stack 可承接的
 > contract/control/verification 元件。它不把設計文件或結構 receipt 升格為
 > runtime、production、live-trading、host attestation 或獨立金融核准。
+> 表內「SST_PLP」縮寫指
+> `R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md`。
 
 ## 1. 邊界先行：AES 取代什麼、不取代什麼
 
@@ -40,7 +42,7 @@ Owner 核准（`Owner approvals=0/47`），claim ceiling 為 `DESIGN_RESEARCH_ON
 | 原 FHS/通用工程需求 | 起點（archive） | 用 AES 1.0.0 取代後的契約 | 保留的失敗／負例 | 驗證 receipt 與限制 |
 |---|---|---|---|---|
 | startup：不能因 FHS init 缺失而中止 | SST_PLP `RC01/L151`、七根表 `L374` | Native Codex Goal + AES GoalCard/GoalBinding；CKRS brief 可先 `SOURCE_READ/DRAFT`，不需先啟動外部基座 | FHS 斷線不得成為普通研究的硬前置；缺 host capability 要明示 `HOST_PENDING` | `host-receipt.json`（LOCAL_PROCESS_PROBE，非 host attestation）；AES `plan/import-native` |
-| build：build 不被單一外部治理票鎖死 | `L375` | Git + Python + AES TRC 工具准入（`python`、`git`、`pytest`、`node`、`mise` 等 8 項），每項有 pin/probe/consumer/rollback | 無權限或 SHA/版本不符不得宣 build qualified；不把工具存在當已消費 | `core/toolchains/r14-toolchain.json`；TRC `tools project/verify` |
+| build：build 不被單一外部治理票鎖死 | `L375` | Git + Python + AES TRC 工具准入的目標契約（`python`、`git`、`pytest`、`node`、`mise` 等 8 項），每項要求 pin/probe/consumer/rollback（本機 TRC verdict=`FAIL_CLOSED`：`TOOL_CONSUMER_RECEIPT_MISSING:T206`／`TOOL_PROBE_REF_INVALID:missing`；此列不是已驗收） | 無權限或 SHA/版本不符不得宣 build qualified；不把工具存在當已消費 | `core/toolchains/r14-toolchain.json`；TRC `tools project/verify` |
 | CI：CI Green 不得冒充獨立 checker | `L376`、`L48-L53` | AES Verification JIT duty + AcceptanceReceipt/ReviewerReceipt（fresh、read-only、no-repair）+ CKRS report-audit | `CI_PASS`/自評不得升格 `ACCEPTED` 或 R16；結構 receipt 只到 `TEST_ENV_ONLY` | `orchestrate verify-accept`、CKRS `report-audit.json`、`manifest-verify` |
 | profile：角色 profile 不等於金融權威 | `L377`、`L143-L145` | AES LaneMatrix 的 bounded `researcher` / `verifier_readonly` + host-native subagent；每個 child 有 disjoint write_scope/time bound | profile 名稱 `risk` 不得持有 R09 veto；subagent 不得變第二 canonical writer | `lanes.json`、Delegation/Lease receipts、`activation.json` |
 | runtime：不能有第二 dispatcher／queue | `L378`、`L174` | Native Codex 是唯一 scheduler；AES thin control plane 只記 ticket/grant/lease/effect；CKRS O0–O8 是動態 DAG，不是 daemon | 雙 dispatcher、同 effect 盲重送、越界 subagent 一律 fail-closed | `control/state.db`、DispatchTicket/ExecutionGrant/EffectAttempt、`jit-state.json` |
@@ -65,6 +67,7 @@ Owner 核准（`Owner approvals=0/47`），claim ceiling 為 `DESIGN_RESEARCH_ON
 | SWOF/PIPD 需求 | 歷史來源要點 | AES 1.0.0 全棧取代 | 保留／未替代 |
 |---|---|---|---|
 | IntentCard → SourceFreeze → ProfileBinding | 主線規劃採 PIPD v1.1 八技能、SourceFreeze、Profile、ClaimCeiling | Owner 問題 → AES GoalCard/GoalBinding（objective、constraints、verification、stop_conditions、scope_ref）＋ CKRS `brief.json` OutcomeContract/scope/dimensions | PIPD 原法位不是 AES 自造；此研究只作候選對應；正式 PIPD 仍需原 Owner/Reader |
+| SF-EELS 雙閉環／PIPD 62 CH／v1.1 八技能／PI-PD compiler 角色 | R6 主線要求金融語義、SourceFreeze、PI 18 區、PD-10 late binding、ECP/TQAEP 由原 Owner/Reader 接收（`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L81-L123,L200-L275`） | 可由 AES Blueprint Compiler（OIRP→SBB→AMBP 2.0→OpenSpec→ABAR）+ PlanRevision/closure/handoff 承接其**結構編譯／需求追蹤／檢查點** | 原 PIPD normative PI/PD/ECP/TQAEP 法位、Original Reader ACK、R16/R18 簽署與金融 domain 責任**不可**由 AES 自簽替代 |
 | PI → PD → ECP → TQAEP 流程 | 要求需求原子、late binding、effect-bounded ECP、獨立 TQAEP | Blueprint Compiler（OIRP→SBB→AMBP 2.0→OpenSpec→ABAR）＋ AES PlanRevision/CAS → Grant/Lease → Effect → Acceptance | 真 repo late binding、獨立金融/工程 Receiver acks 未證；Blueprint 只產生結構工作，不是金融核准 |
 | 需求原子化與驗收 | 複合要求逐原子，各有 Owner/Reader/POS/NEG/first-fail | AES RCC closure contract（REQ→capability→task→case）+ acceptance cases；CKRS 每 material claim 有 locator/evidence axes | RCC 為 `STRUCTURAL_PASS_ONLY`，不是語義正確性證明 |
 | 原子研究與證據 | SWOF 要求 207/243 來源 SHA 掃描、locator、反證、claim ceiling | AES-CKRS 0.7.0 OutcomeContract + O0–O8 動態 DAG + 14 query-ledgers + corpus inventory + evidence challenge + manifest | 本次真正讀到 487 檔 metadata；語義深讀集中核心文件，不能宣稱逐行讀完 13.6M CJK |

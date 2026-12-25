@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "OutcomeJitDag",
   "created_at": "2026-12-25T13:11:47.022081+00:00",
-  "status": "IN_PROGRESS",
+  "status": "COMPLETE",
   "brief_sha256": "80433f34e32ffbe787db8d644de8aa1b9d99d27a5036d9de6f529ae6097e2a40",
   "brief_kind": "ResearchBrief",
   "research_mode": "adaptive",
@@ -279,10 +279,10 @@
       "purpose": "coverage gap check",
       "trigger": "always",
       "budget_role": "orchestration",
-      "status": "READY",
-      "attempts": 0,
+      "status": "DONE",
+      "attempts": 1,
       "evidence_refs": [],
-      "note": ""
+      "note": "coverage gap check: strict report-audit ok, 12/12 dimensions, source coverage 1.0; verifier P1/P2 addressed or documented"
     },
     "O5": {
       "id": "O5",
@@ -310,10 +310,12 @@
       "trigger": "contrary_or_high_risk_or_decision_flip",
       "budget_role": "triggered_verification",
       "optional": true,
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../lanes/l3-verifier/verifier-report.md"
+      ],
+      "note": "triggered by claim-ceiling/regression risk; C02/C10 challenges RESISTED; independent fresh verifier ACCEPT_AS_LOCAL_STRUCTURAL_REPORT (0 P0)"
     },
     "O7": {
       "id": "O7",
@@ -325,10 +327,10 @@
       "purpose": "single canonical report finalization",
       "trigger": "always",
       "budget_role": "core_reading",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "DONE",
+      "attempts": 1,
       "evidence_refs": [],
-      "note": ""
+      "note": "canonical report finalized after integrating all 4 lanes and P1/P2 remediation"
     },
     "O8": {
       "id": "O8",
@@ -338,13 +340,15 @@
       "purpose": "coverage, citations, manifest, budget and consistency check",
       "trigger": "always",
       "budget_role": "orchestration",
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../control/receipts/ckrs-manifest-draft-verify.json"
+      ],
+      "note": "report-audit strict ok; manifest draft verified; locator validation 378 valid/0 invalid; final manifest rebuilt after O8 and verified separately"
     }
   },
-  "triggered": false,
+  "triggered": true,
   "gaps": [],
   "gap_rounds": 0,
   "artifacts": [
@@ -361,6 +365,62 @@
       "bytes": 7988,
       "node": "O5",
       "at": "2026-12-25T13:49:10.934705+00:00"
+    },
+    {
+      "path": "report-audit.json",
+      "sha256": "e0fd020f7dfd8496ceeb11da7118366d84c51c004047cf3702b5dbca9663e493",
+      "bytes": 5908,
+      "node": "O4",
+      "at": "2026-12-25T14:05:08.542046+00:00"
+    },
+    {
+      "path": "verification/challenge-result.json",
+      "sha256": "1680fec97075be8a5e552413fdb293d510fd0c49a9622807210a58b8aba77341",
+      "bytes": 1795,
+      "node": "O6",
+      "at": "2026-12-25T14:05:08.929693+00:00"
+    },
+    {
+      "path": "research-report.md",
+      "sha256": "b28ce78017f3186c768fee166180aec9fc46ac28de84a9943282909aa463ff78",
+      "bytes": 169684,
+      "node": "O7",
+      "at": "2026-12-25T14:05:09.329070+00:00"
+    },
+    {
+      "path": "evidence-ledger.md",
+      "sha256": "3ef985c0d9898c7497fdb3ad13d7edfeec6b1a23ac564097b3bbc8f3f4240bc5",
+      "bytes": 2868,
+      "node": "O8",
+      "at": "2026-12-25T14:05:57.927064+00:00"
+    },
+    {
+      "path": "coverage-matrix.csv",
+      "sha256": "a1342785f0c1affd55f6e30295084d0f570cd1d0069b2f5c8ad01fec85ea86eb",
+      "bytes": 2260,
+      "node": "O8",
+      "at": "2026-12-25T14:05:57.930056+00:00"
+    },
+    {
+      "path": "source-manifest.json",
+      "sha256": "b2c852b1b3c1a20c50ad160a782fa9ad8015992671097fe165ad7341d499309f",
+      "bytes": 314379,
+      "node": "O8",
+      "at": "2026-12-25T14:05:57.933048+00:00"
+    },
+    {
+      "path": "reverse-audit.md",
+      "sha256": "8620ff6f98c059e337048c9954a96a808108ee1055177cda2321f6ca82ed2430",
+      "bytes": 3524,
+      "node": "O8",
+      "at": "2026-12-25T14:05:57.936040+00:00"
+    },
+    {
+      "path": "intent-quotes.md",
+      "sha256": "fa08be9176168e2f5fd1133a00df95fd0c214bb642c6da3a6f52ae6b2ffe539c",
+      "bytes": 3909,
+      "node": "O8",
+      "at": "2026-12-25T14:05:57.939032+00:00"
     }
   ],
   "events": [
@@ -424,17 +484,52 @@
       ],
       "gaps": [],
       "triggered": false
+    },
+    {
+      "at": "2026-12-25T14:05:08.542046+00:00",
+      "node": "O4",
+      "status": "DONE",
+      "note": "coverage gap check: strict report-audit ok, 12/12 dimensions, source coverage 1.0; verifier P1/P2 addressed or documented",
+      "evidence_refs": [],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-25T14:05:08.929693+00:00",
+      "node": "O6",
+      "status": "DONE",
+      "note": "triggered by claim-ceiling/regression risk; C02/C10 challenges RESISTED; independent fresh verifier ACCEPT_AS_LOCAL_STRUCTURAL_REPORT (0 P0)",
+      "evidence_refs": [
+        "../lanes/l3-verifier/verifier-report.md"
+      ],
+      "gaps": [],
+      "triggered": true
+    },
+    {
+      "at": "2026-12-25T14:05:09.329070+00:00",
+      "node": "O7",
+      "status": "DONE",
+      "note": "canonical report finalized after integrating all 4 lanes and P1/P2 remediation",
+      "evidence_refs": [],
+      "gaps": [],
+      "triggered": true
+    },
+    {
+      "at": "2026-12-25T14:05:57.939032+00:00",
+      "node": "O8",
+      "status": "DONE",
+      "note": "report-audit strict ok; manifest draft verified; locator validation 378 valid/0 invalid; final manifest rebuilt after O8 and verified separately",
+      "evidence_refs": [
+        "../control/receipts/ckrs-manifest-draft-verify.json"
+      ],
+      "gaps": [],
+      "triggered": true
     }
   ],
-  "updated_at": "2026-12-25T13:49:10.934705+00:00",
+  "updated_at": "2026-12-25T14:05:57.939032+00:00",
   "budget_snapshot": null,
   "budget_blocked": false,
-  "next_actions": [
-    "O4"
-  ],
-  "required_missing": [
-    "O4",
-    "O7",
-    "O8"
-  ]
+  "next_actions": [],
+  "required_missing": [],
+  "pending_gap_closure": false
 }

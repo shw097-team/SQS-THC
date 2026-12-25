@@ -26,7 +26,7 @@ The executable CKRS DAG in `ckrs/jit-state.json` is advanced only by
 | Node | Purpose | Observed transition |
 |---|---|---|
 | O0 | corpus map / prompt obligations | READY → DONE; evidence `../evidence/corpus-map.md` |
-| O1 | parallel targeted retrieval | DONE; 18 query ledgers + 3 parallel source lanes |
+| O1 | parallel targeted retrieval | DONE; 16 query ledgers + 3 parallel source lanes |
 | O2 | coverage outline across 12 dimensions | DONE; artifact `coverage-outline.md` |
 | O3 | deep read / cross-document synthesis | DONE after 3 source lane outputs merged |
 | O4 | coverage gap check | DONE if no unresolved gap remains after verifier remediation |

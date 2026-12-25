@@ -22,3 +22,13 @@
 
 - GoalCard verification list is checked in `control/acceptance-summary.json`.
 - CKRS report-audit strict coverage; manifest-verify; AES closure/loop audit receipts; GitHub readback.
+
+## Revision note
+
+- `control/execplan.json` is PlanRevision 1 (T01–T12, original primary lane labels).
+- `control/execplan-rev2.json` is PlanRevision 2 (same 12 tasks/dependencies; lane
+  labels and write scopes aligned to the CKRS-full 4-lane matrix so AES M2
+  activation can validate without adding a fifth `main` lane). Receipt:
+  `control/receipts/plan-revise-v2.json`.
+- The full plan/acceptance truth remains in `TASKS.tsv`, this PLAN, the canonical
+  report, and `control/acceptance-summary.json`.

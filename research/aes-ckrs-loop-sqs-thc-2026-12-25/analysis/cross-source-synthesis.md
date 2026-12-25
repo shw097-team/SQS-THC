@@ -3,6 +3,9 @@
 > 本檔是 Main 的整合工作台（canonical report 的證據附件），不是第二份
 > canonical report。所有 R# locator 指向授權來源；`FACT` 有原文，
 > `INFERENCE` 是本研究的判斷，`HOLD` 是未證／待 Owner。
+>
+> 編輯縮寫圖例：`R6 主線`、`SST_PLP`、`R1 DOC-00`、`R2 交叉鑑定` 分別對應
+> canonical report §15 所列完整路徑；完整可移植 locator 見該節 claims table。
 
 ## 1. 來源家族與年代
 
@@ -24,12 +27,12 @@
 
 | 共同命題 | R6（SWOF/archive） | R1（SQS-THC current） | R2（design intent） | 研究判斷 |
 |---|---|---|---|---|
-| 唯一產品主權是 SQS-THC 的金融 domain，不是 SWOF/AQT/XQ/AgentOS | 主線 §1.2：唯一金融產品、SWOF 作 Shared Fabric，不得建第二 Product；`R6.../P0/...主體主軸...:L66-L69` | SQS DOC-00 非目標：不得建第二 Financial Kernel、Hermes memory 非 control truth、XQ UI 非 BoR；`R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L140` | 最終整合交叉鑑定：FSDT 是唯一金融 Kernel，三方案不可並列施工；`R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合收斂方案交叉工程鑑定報告.md:L50-L68` | **核心共識**；AES 只可做研究/工程控制，不得成第二金融 writer |
-| 生存先於收益、獨立風控硬否決、NoTrade/ABSTAIN 是合法終態 | SST_PLP RC08 防 R09 veto 被模型改寫；`...SST_PLP...:L158`；SWOF Archive 主線核心鏈含 R09 VETO/R00；`...主體主軸...:L96-L106` | FSDT DOC-01：資本/權利/控制/責任 ruin 先於收益，收益不能抵銷吸收狀態；`R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-01_2026-07-31_r3.md:L82-L91,L165` | P0-CIP 總藍圖 Preserved pain 明確列「金融時間/風險語義遺失」；`R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md:L80` | **不可降級不變量**；AES 不可生成/解除 R09 veto |
-| 人類授權、HITL、禁自主下單 | SWOF 核心鏈 order intent→R00 human→bounded token；`...主體主軸...:L99-L104`；SST PLP `broker_live_submit` 零正例；`...SST_PLP...:L586-L588` | SQS DOC-00 非目標不得 broker write；DOC-05/ECP 以 HITL/typed effect 約束 | R2 討論與整合累積要求 HumanGate 掌握不可逆副作用；`...交叉工程鑑定報告.md:L54` | **安全硬邊界**；本次研究只研究，`FIN_ORDER=DENY` 保留 |
-| 交易真相不可由 UI/Paper/模型冒充；資料 PIT/rights/time 必須可回讀 | 核心不可降級式：Computed≠...≠BrokerACK≠Fill≠ReconciledBoR；`...主體主軸...:L122`；RC07/RC10；`...SST_PLP...:L156-L160` | ECP DOC-03 Five Clocks/PIT；ECP DOC-10 External Execution Facts/BoR；FSDT DOC-01 survival/risk；見 R1 inventory 與 lane | P0-CIP Preserved pain：Paper/CI/hash 被誤升格；`...P0-CIP...總藍圖...:L80` | **Domain truth 不可被 AES 取代**；AES 只做 evidence/effect control |
+| 唯一產品主權是 SQS-THC 的金融 domain，不是 SWOF/AQT/XQ/AgentOS | 主線 §1.2：唯一金融產品、SWOF 作 Shared Fabric，不得建第二 Product；`R6.../P0/R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L66-L69` | SQS DOC-00 非目標：不得建第二 Financial Kernel、Hermes memory 非 control truth、XQ UI 非 BoR；`R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L140` | 最終整合交叉鑑定：FSDT 是唯一金融 Kernel，三方案不可並列施工；`R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合收斂方案交叉工程鑑定報告.md:L50-L68` | **核心共識**；AES 只可做研究/工程控制，不得成第二金融 writer |
+| 生存先於收益、獨立風控硬否決、NoTrade/ABSTAIN 是合法終態 | SST_PLP RC08 防 R09 veto 被模型改寫；`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L158`；SWOF Archive 主線核心鏈含 R09 VETO/R00；`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L96-L106` | FSDT DOC-01：資本/權利/控制/責任 ruin 先於收益，收益不能抵銷吸收狀態；`R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-01_2026-07-31_r3.md:L82-L91,L165` | P0-CIP 總藍圖 Preserved pain 明確列「金融時間/風險語義遺失」；`R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md:L80` | **不可降級不變量**；AES 不可生成/解除 R09 veto |
+| 人類授權、HITL、禁自主下單 | SWOF 核心鏈 order intent→R00 human→bounded token；`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L99-L104`；SST PLP `broker_live_submit` 零正例；`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L586-L588` | SQS DOC-00 非目標不得 broker write；DOC-05/ECP 以 HITL/typed effect 約束 | R2 討論與整合累積要求 HumanGate 掌握不可逆副作用；`R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合收斂方案交叉工程鑑定報告.md:L54` | **安全硬邊界**；本次研究只研究，`FIN_ORDER=DENY` 保留 |
+| 交易真相不可由 UI/Paper/模型冒充；資料 PIT/rights/time 必須可回讀 | 核心不可降級式：Computed≠...≠BrokerACK≠Fill≠ReconciledBoR；`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L122`；RC07/RC10；`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L156-L160` | ECP DOC-03 Five Clocks/PIT；ECP DOC-10 External Execution Facts/BoR；FSDT DOC-01 survival/risk；見 R1 inventory 與 lane | P0-CIP Preserved pain：Paper/CI/hash 被誤升格；`R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md:L80` | **Domain truth 不可被 AES 取代**；AES 只做 evidence/effect control |
 | 不要多套重複控制面／工廠；薄契約、現有輪子 adapter、可逆升級 | SST PLP RC02/RC06/RC18、非目標 L174；SWOF 主線 §1.2 非目標 | SQS DOC-05 Typed Delivery/Host/Worker/Harness；DOC-00 13-DOC/36-H1 責任面 | 三組整合交叉鑑定 L22：同一控制面三度描述、Gate/Phase 分叉、工具表多份化為主要風險；L68 建議收斂 | **架構共識**：AES thin control plane 對應此共同的 anti-overengineering 原意，但須避免與 SQS/HGK 形成雙控制面 |
-| 文件／hash／設計 PASS 不等於 runtime／實作／production | SWOF 十問 §0、§3、TT-001..016；SST_PLP L37/L62/L70 | SQS DOC-00 L71/L103；FSDT DOC-01/05/12 區分 design vs runtime | R2 交叉鑑定 L24、§00.2「名詞不等於涵蓋」；`R2.../實作前開發文檔包_必須涵蓋...:L73-L84` | **證據層級分離**；本研究只宣稱 corpus research + local structural receipts |
+| 文件／hash／設計 PASS 不等於 runtime／實作／production | SWOF 十問 §0、§3、TT-001..016；SST_PLP L37/L62/L70 | SQS DOC-00 L71/L103；FSDT DOC-01/05/12 區分 design vs runtime | R2 交叉鑑定 L24、§00.2「名詞不等於涵蓋」；`R2_DESIGN_INTENT/SSOT/實作前開發文檔/P0/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_必須涵蓋的設計規劃設計原意用戶需求預期解決痛點預期目標功能表現目的定位_r2_2026-08-08.md:L73-L84` | **證據層級分離**；本研究只宣稱 corpus research + local structural receipts |
 
 ## 3. 三來源的分工與差異（COMPLEMENT / CONFLICT）
 
@@ -77,16 +80,16 @@
 - `FACT`：同檔把成功樣貌定義為可路由、原子可驗收的金融 Semantic Contract，
   並堅持 `KEEP/CONVERGE/REQUALIFY` 而非 reset；非目標包括第二交易 SSOT、
   第二 Risk Governor、自行推算 Broker Fill、全新 AgentOS、把 199 實體做成
-  199 microservices、用 AI 擔任真實 R00/R09/R16/R18（`...主體主軸...:L68-L69`）。
+  199 microservices、用 AI 擔任真實 R00/R09/R16/R18（`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L68-L69`）。
 - `FACT`：SWOF SPEC_LEDGER 反覆聲明它是 `DESIGN_CANDIDATE / REPO_NOT_BOUND /
   BROKER_WRITE_DENY`，`TEST 預期` 全是待執行 Oracle；無真 checker receipt
   不填 PASS（`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md:L28-L30`）。
 - `FACT`：SWOF 十問的 `owner_resolution_coverage=0/50`、`decision_mapping_coverage=50/50`
   只表示編出 50 個決策原子而非 Owner 已裁決；`REPO_NOT_BOUND`、外部 currentness
-  未完整綁定（`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG｜整合校正十問.md:L104-L121`）。
+  未完整綁定（`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG｜整合校正十問.md:L56,L66,L104-L121,L563`）。
 - `FACT`：SWOF 主線 TT 清單 18 項中 TT-002/006/007/008/009/015/016 仍 OPEN/BLOCKED，
   明定缺真 Owner/Repo/市場權利/獨立 checker 時不能宣 production 或自動交易
-  （`...主體主軸...:L634-L657`）。
+  （`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L634-L657`）。
 - `INFERENCE`：R6 雖有大量高價值需求工程與反例，但其法位自控嚴格，
   根本不能充當「已可行基座」；FHS 更是最新 SST_PLP 明確要移除的通用硬依賴。
 

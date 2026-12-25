@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_ACCEPTANCE_SUMMARY",
+  "created_at": "2026-12-25T14:08:27.868626+00:00",
+  "mission_id": "SQS-THC-AES-LOOP-20261225",
+  "claim_ceiling": "TEST_ENV_ONLY_LOCAL_STRUCTURAL",
+  "host_authenticity_verified": false,
+  "checks": {
+    "T01": true,
+    "T02": true,
+    "T03": true,
+    "T04": true,
+    "T05": true,
+    "T06": true,
+    "T07": true,
+    "T08": true,
+    "T09": true,
+    "T10": true,
+    "T11": true,
+    "T12": false
+  },
+  "passed": 11,
+  "total": 12,
+  "ok": false,
+  "receipt_hashes": {
+    "aes_doctor": "527087e38d807abad961d831c78d71544d31fbe9dda9eef785343e163d2ca43e",
+    "ckrs_report_audit": "88974fe582b8e708814cb4a5dab5463a8d7ba6f0449a40f09e1efdcd5196b18f",
+    "ckrs_manifest_verify": "254663b5d3272b69b30c97cae367627d700858a95471784cd89303870326a539",
+    "ckrs_binding": "a5d3b846ca7e06078bdefb472a2402b141123cd883a7937f8ae086ad496bbf7f",
+    "aes_activation": "13823e5749c2a1a3d53193408ac8268d9c111a55577a74e74f7130972ea7e692",
+    "aes_grant_verify": "f889485b0a9713da9600955b31722f8c4a50264e7fda54449f53d5a82948e585",
+    "github_readback": null
+  },
+  "limitations": [
+    "Checks are local structural/file checks only.",
+    "AES packaged loop audit FAIL_CLOSED is preserved separately and not hidden by this summary.",
+    "Internal verifier lane is not external independent acceptance."
+  ]
+}

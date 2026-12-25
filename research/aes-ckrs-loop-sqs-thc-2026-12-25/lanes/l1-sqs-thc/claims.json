@@ -84,8 +84,8 @@
       "claim": "R2 設計原意的核心裁決是：TW-ICT FSDT-Stack 為不可被 Agent/工具/平台接管的金融 Kernel，Spartoi-AgentOS 為權威控制面，Hermes 為認知編排入口，Codex 為受 WorkerContract 約束的主要執行面，外部副作用經 HumanGate，Live 預設 BLOCKED。",
       "type": "FACT",
       "locators": [
-        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-1_HC-Spartoi-AgentOS 環繞 TW-ICT FSDT-Stack Kernel 之重構、升級與延伸工程鑑定報告.md:L28-L41",
-        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-1_HC-Spartoi-AgentOS 環繞 TW-ICT FSDT-Stack Kernel 之重構、升級與延伸工程鑑定報告.md:L50-L65"
+        "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-1_HC-Spartoi-AgentOS 環繞 TW-ICT FSDT-Stack Kernel 之重構、升級與延伸工程鑑定報告.md:L28-L41",
+        "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-1_HC-Spartoi-AgentOS 環繞 TW-ICT FSDT-Stack Kernel 之重構、升級與延伸工程鑑定報告.md:L50-L65"
       ],
       "short_quote": "TW-ICT FSDT-Stack 是不可被 Agent、工具或平台接管的金融規格 Kernel；Spartoi-AgentOS 是執行這些規格的權威控制面；Hermes 是唯一認知編排與使用者入口；Codex 是主要但受約束的施工 Worker；Spartoi v2.0 提供 Capability、ICD、Harness、HITL、SRE、人因與證據閉環的設計原意。",
       "confidence": "high",
@@ -96,8 +96,8 @@
       "claim": "R2 將產品分類為 domain-specific agent engineering extension stack，插件只是distribution form而非完整產品層級；多代理模式為 dynamic manager-worker with independent gates，Live 需 paper、shadow 與外部驗證。",
       "type": "FACT",
       "locators": [
-        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md:L24-L42",
-        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md:L56-L60"
+        "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md:L24-L42",
+        "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md:L56-L60"
       ],
       "short_quote": "TW-ICT FSDT-Stack＋Spartoi 是一套可攜式、金融 SPEC 治理、證據驅動、Human-Gated 的台股當沖智能體工程擴充棧；它可作為 Hermes 的金融能力包與控制面，也可把 Codex 綁定為主要受限 Worker。",
       "confidence": "high",
@@ -108,8 +108,8 @@
       "claim": "R2 明確反對把 Spartoi 拆成純 Prompt/Skill Pack，主張宿主無關金融契約核心＋可攜智能體資產包＋薄型權威 Runtime＋外部工具 Adapter；Pack 化是可攜與安裝形式，不是完整系統本體。",
       "type": "FACT",
       "locators": [
-        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md:L13-L18",
-        "R2_DESIGN/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md:L58-L79"
+        "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md:L13-L18",
+        "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md:L58-L79"
       ],
       "short_quote": "換句話說，**Pack 化是可攜與安裝形式，不是完整系統本體**。",
       "confidence": "high",
@@ -404,8 +404,8 @@
       "claim": "R6 SST_PLP r2 的設計命題是逐步拆除 FHS 通用工程硬依賴，使 SQS MVP/Full 在 GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF 仍可用，再以八個版本化 Shared Ports 讓 SWOF_SQS-THC 可選接 GENIE；金融決策責任不轉移。",
       "type": "FACT",
       "locators": [
-        "R6_OLD/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L66-L74",
-        "R6_OLD/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L151-L184"
+        "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L66-L74",
+        "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L151-L184"
       ],
       "short_quote": "逐步拆除 FHS 通用工程硬依賴；讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用，再用八個版本化 Shared Ports 讓 SWOF_SQS-THC MVP／Full 可選接 GENIE",
       "confidence": "high",
@@ -416,8 +416,8 @@
       "claim": "R6 的 SST_PLP 與 SWOF_SQS-THC_PIPD-LS-PKG 都是 AUTHOR_DESIGN_ONLY／author-side 設計候選，host pending、repo unbound、execution admission DENY、financial/external effects DENY/ NONE、production NOT_CLAIMED，無 runtime、獨立 checker、正式 PIPD 或 repo 寫入證據。",
       "type": "GAP-HOLD",
       "locators": [
-        "R6_OLD/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L32",
-        "R6_OLD/SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L1-L25"
+        "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L32",
+        "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L1-L25"
       ],
       "short_quote": "claim_ceiling: AUTHOR_DESIGN_CANDIDATE_WITH_STATIC_READBACK_ONLY",
       "confidence": "high",

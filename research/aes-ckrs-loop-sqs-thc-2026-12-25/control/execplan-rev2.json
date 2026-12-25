@@ -1,0 +1,181 @@
+{
+  "plan_id": "plan-sqs-thc-aes-ckrs-loop",
+  "goal_id": "goal-sqs-thc-aes-ckrs-loop",
+  "plan_version": 2,
+  "status": "ACTIVE",
+  "change_reason": "Align all task lane_ids and disjoint write scopes to the CKRS-full 4-lane matrix (no fifth main lane), preserving T01-T12 and bringing forward completed work for AES activation/grant proof",
+  "tasks": [
+    {
+      "task_id": "T01",
+      "depends_on": [],
+      "lane_id": "l6-sw-of-archive",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/evidence"
+      ],
+      "expected": "建立 487 份授權來源的 SHA-256、行數、標題、關鍵詞與重複群 inventory",
+      "input_digest": "73272b1025f289568fe785f03d373f6e96b49a6e4d7fc027a4d7c982b444fcf7",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T01",
+      "rollback_ref": "git revert <commit-for-T01>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T02",
+      "depends_on": [],
+      "lane_id": "l6-sw-of-archive",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs"
+      ],
+      "expected": "建立 CKRS ResearchBrief/OutcomeContract 與 O0-O8 JIT 動態 DAG",
+      "input_digest": "eb63590c97ea42fb0b8107a25d796c6a2a6c87d8145d7c2c28fb9a3759e58bce",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T02",
+      "rollback_ref": "git revert <commit-for-T02>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T03",
+      "depends_on": [
+        "T01"
+      ],
+      "lane_id": "l6-sw-of-archive",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l6-sw-of-archive"
+      ],
+      "expected": "以【6】舊版封存 SWOF_SQS-THC_PIPD-LS-PKG 為主角度完成 SWOF/FHS/原始需求深度研究 lane",
+      "input_digest": "1541a1fd9ef030e5a5c99e051237965a0e5fffe2efa0db82253a435b6aab7829",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T03",
+      "rollback_ref": "git revert <commit-for-T03>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T04",
+      "depends_on": [
+        "T01"
+      ],
+      "lane_id": "l1-sqs-thc",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l1-sqs-thc"
+      ],
+      "expected": "完成【1】SQS-THC 現行工程/金融/技術選型/要求深度研究 lane",
+      "input_digest": "8660f85c225feef53d64ab0c13ae564491d262a3a2223b4418f9436a4860b5da",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T04",
+      "rollback_ref": "git revert <commit-for-T04>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T05",
+      "depends_on": [
+        "T01"
+      ],
+      "lane_id": "l2-design-intent",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l2-design-intent"
+      ],
+      "expected": "完成【2】設計原意、用戶原意、痛點、升級目標深度研究 lane",
+      "input_digest": "bd2c427fd6ff82f8b6cbcc6ae5839bdc824638d602da1dfe4b91d98057c65c68",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T05",
+      "rollback_ref": "git revert <commit-for-T05>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T06",
+      "depends_on": [
+        "T03",
+        "T04",
+        "T05"
+      ],
+      "lane_id": "l1-sqs-thc",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis"
+      ],
+      "expected": "交叉比對三來源，建立意圖/需求/痛點/目標/技術選型/衝突與鑑定矩陣",
+      "input_digest": "3d01080643a88ed1b1d4beedbf63365ef60ed6e998639089ec9003216d2f32ba",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T06",
+      "rollback_ref": "git revert <commit-for-T06>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T07",
+      "depends_on": [
+        "T06"
+      ],
+      "lane_id": "l2-design-intent",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/replacement"
+      ],
+      "expected": "把 SWOF/FHS 功能需求逐項映射到 AES 1.0.0 全棧/全內鏈套件並標示取代與尚未實證之處",
+      "input_digest": "712a306d42a5e28980dcdd38b3370711020721a6a9140a248d0e57d683c64f71",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T07",
+      "rollback_ref": "git revert <commit-for-T07>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T08",
+      "depends_on": [
+        "T02",
+        "T07"
+      ],
+      "lane_id": "l6-sw-of-archive",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs/research-report.md"
+      ],
+      "expected": "撰寫單一 canonical 深度研究整合報告（含證據、反證、限制、路線圖）",
+      "input_digest": "f1c60bedda74aedea84fc3bf2f60d1d560b8338921841cfe0816425dc7d82bfd",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T08",
+      "rollback_ref": "git revert <commit-for-T08>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T09",
+      "depends_on": [
+        "T07",
+        "T08"
+      ],
+      "lane_id": "l3-verifier",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l3-verifier"
+      ],
+      "expected": "獨立 verifier lane 審查引用、推論、SWOF/FHS 取代、反證與 claim ceiling",
+      "input_digest": "231984d841928c23902d8a907681b66a40ff5d78e52c5886477bfc743a31d7a9",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T09",
+      "rollback_ref": "git revert <commit-for-T09>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T10",
+      "depends_on": [
+        "T08",
+        "T09"
+      ],
+      "lane_id": "l6-sw-of-archive",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/README.md"
+      ],
+      "expected": "完成 evidence-ledger、coverage-matrix、source-manifest、reverse-audit、intent-quotes 與 README",
+      "input_digest": "ade25f717f696651095830b21a6529257a62edd0055f72aaf5be19a762e043a0",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T10",
+      "rollback_ref": "git revert <commit-for-T10>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T11",
+      "depends_on": [
+        "T10"
+      ],
+      "lane_id": "l3-verifier",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/control"
+      ],
+      "expected": "完成 CKRS audit/manifest、AES CKRS binding、Plan activation/grant 與 LOOP receipts",
+      "input_digest": "f481ca7902b48993ecf1c58e322ef7d030678cd94028bcd0ba5ed580f9c83b2f",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T11",
+      "rollback_ref": "git revert <commit-for-T11>; regenerate from control/state.db and scripts/"
+    },
+    {
+      "task_id": "T12",
+      "depends_on": [
+        "T11"
+      ],
+      "lane_id": "l3-verifier",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/control",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/PLAN.md",
+        "research/aes-ckrs-loop-sqs-thc-2026-12-25/TASKS.tsv"
+      ],
+      "expected": "提交、org 驗證、push GitHub，並以 remote ref 與檔案讀回驗證",
+      "input_digest": "f86b39bcfca58f4c6c07fe8c8210b053761e4dbdfe3d4f70269615d7e8b671c0",
+      "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-2026-12-25/analysis/acceptance-cases.tsv#T12",
+      "rollback_ref": "git revert <commit-for-T12>; regenerate from control/state.db and scripts/"
+    }
+  ]
+}

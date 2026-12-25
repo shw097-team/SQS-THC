@@ -20,6 +20,7 @@ LOC_RE = re.compile(
 def main(paths: list[str]) -> int:
     total = 0
     invalid = []
+    editorial_abbreviations = 0
     cited_files = set()
     by_root = {}
     for arg in paths:
@@ -28,6 +29,9 @@ def main(paths: list[str]) -> int:
         for m in LOC_RE.finditer(text):
             total += 1
             key = f"{m.group('root')}/{m.group('path').strip()}"
+            if "…" in key or "..." in key:
+                editorial_abbreviations += 1
+                continue
             start = int(m.group("start"))
             end = int(m.group("end") or start)
             rec = BY_CANON.get(key)
@@ -45,7 +49,8 @@ def main(paths: list[str]) -> int:
         "kind": "LOCATOR_VALIDATION_REPORT",
         "checked_files": paths,
         "locator_occurrences": total,
-        "valid_locator_occurrences": total - len(invalid),
+        "editorial_ellipsis_abbreviations_skipped": editorial_abbreviations,
+        "valid_locator_occurrences": total - len(invalid) - editorial_abbreviations,
         "distinct_cited_source_files": len(cited_files),
         "by_root": by_root,
         "invalid": invalid[:100],

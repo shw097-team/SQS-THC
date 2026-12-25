@@ -9,5 +9,5 @@ comparison,§9-§10 three-source & SWOF/FHS-to-AES,R6/R1/R2 crosswalk; replaceme
 counterevidence,§11 challenges and §15 claims,SWOF total blueprint L3-L18; SPEC_LEDGER L28-L30; ten-question L104-L121; SST_PLP L20-L32; AES loop audit receipt,COVERED,real counterexamples/challenges; some AI-author conclusions remain HOLD
 tradeoffs,§12 six tradeoffs,above plus AES MASTER §2/§4/§6.9,COVERED,qualitative tradeoffs not quantitative benchmark
 recommendation,§13 W0-W6 & backlog,above plus AES 1.0.0/CKRS 0.7.0 capabilities,COVERED,recommendation only; no production/live approval
-evidence,§15 claims & appendices,corpus inventory 487 files; 14 query ledgers; ckrs/verification/c10/evidence-result.json,COVERED,C10 four-axis verified; other claims are L1/L2/L3 not all semantic-verified
+evidence,§15 claims & appendices,corpus inventory 487 files; 16 query ledgers; ckrs/verification/c10/evidence-result.json,COVERED,C10 four-axis verified; other claims are L1/L2/L3 not all semantic-verified
 limitations,§14 & report header,evidence/corpus-inventory.json; control/receipts/aes-loop-audit.json,COVERED,253MB corpus; no external web/host/broker; AES packaged loop audit FAIL_CLOSED

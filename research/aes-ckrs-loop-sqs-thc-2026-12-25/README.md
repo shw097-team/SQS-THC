@@ -35,6 +35,13 @@ This directory is the self-contained research and process-artifact bundle for th
   intent quotes: `ckrs/intent-quotes.md`; source manifest:
   `ckrs/source-manifest.json`
 - Delivery manifest: `ckrs/delivery-manifest.json`
+- AES control receipts: `control/receipts/` (`aes-doctor.json`,
+  `aes-loop-audit.json`, `plan-import.json`, `plan-revise-v2.json`,
+  `ckrs-v050-binding.json`, `dispatch-ticket-T01.json`,
+  `execution-grant-T01.json`, `grant-verify-T01.json`)
+- AES activation: `control/activation.json` (M2, local structural; plan revision 2)
+- Verifier verdict: `lanes/l3-verifier/verifier-report.md`
+  (`ACCEPT_AS_LOCAL_STRUCTURAL_REPORT`; 0 P0; P1 delivery-gate items closed by Main)
 
 ## Verification notes
 
@@ -49,3 +56,10 @@ This directory is the self-contained research and process-artifact bundle for th
   not claim an AES integrated-loop PASS.
 - All local AES/CKRS receipts are `TEST_ENV_ONLY`; `host_authenticity_verified=false`.
   No production, live-trading, broker-write or external independent acceptance is claimed.
+- **PlanRevision lineage**: revision 1 created T01–T12 with a `main` task lane, but
+  AES M2 + `--ckrs-full` allows only 2–4 read-only lanes and no fifth `main`
+  lane. After verifier review, Main appended revision 2 (`control/execplan-rev2.json`,
+  `control/lanes-v2.json`) reassigning each task to the four disjoint scopes so
+  activation/grant validation can run. This is a **structural scope-mapping
+  alignment**, not a claim that gate-level subagents wrote canonical files;
+  Main remained the sole canonical writer as required by the profile.

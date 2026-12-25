@@ -28,7 +28,7 @@ Verification result: `ckrs/verification/c10/evidence-result.json`.
 - 487 authorized files / 253,942,643 bytes / 1,681,592 lines / 13,603,123 CJK chars.
 - 456 unique SHA-256 objects; 29 duplicate groups kept collapsed, not counted as
   independent opinions (`evidence/corpus-inventory.json`).
-- 14 CKRS exact-lexical query ledgers under `ckrs/searches/`.
+- 16 CKRS exact-lexical query ledgers under `ckrs/searches/`.
 - Locator validation: see `evidence/locator-validation.json` (syntax/file/line
   bounds only; not semantic entailment).
 - CKRS report audit: `ckrs/report-audit.json` (strict coverage over a 487-file

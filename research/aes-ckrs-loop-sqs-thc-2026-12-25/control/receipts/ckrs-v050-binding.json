@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "AES_CKRS_V050_BINDING_RECEIPT",
+  "created_at": "2026-12-25T14:07:33Z",
+  "ok": true,
+  "contract_family": "ckrs-v0.5.0",
+  "plugin_binding": {
+    "id": "ckrs",
+    "version": "0.7.0",
+    "plugin_tree_sha256": "25df2984125a6f44b1acd0c569fd29b9d84ce276bb901ff2dc119f47c79e8a7a",
+    "identity_basis": "AES_PROFILE_AND_V050_CONTRACT_SHAPE_NOT_RUN_ATTESTATION"
+  },
+  "mission_id": "SQS-THC-AES-LOOP-20261225",
+  "parent": {
+    "goal_digest": "1c679deb39c7594582ced6a743c02edc9ba8376eb01c4e6c46dc76a5e0311949",
+    "plan_digest": "f39510beabc05bfbe0c89a62d318a1f03c80b5ecee350372f9821598c8d001f4"
+  },
+  "child_ckrs_run": {
+    "run_ref": "ckrs",
+    "brief_sha256": "80433f34e32ffbe787db8d644de8aa1b9d99d27a5036d9de6f529ae6097e2a40",
+    "jit_state_sha256": "371804f0449bc7d6b38a7f393031c6342de43fea1a06105ef086ca92ac20fa51",
+    "report_audit_sha256": "88974fe582b8e708814cb4a5dab5463a8d7ba6f0449a40f09e1efdcd5196b18f",
+    "query_summary_sha256": "f5085dbaf21c90085f19f0a6209dbaaa6c9bd44f94f080b02178596d866be49a",
+    "delivery_manifest_sha256": "8dcc07a9ac15099280bbbd9782d26c43531258c6a69a5b18a67c061fec78aacd",
+    "canonical_report": "research-report.md",
+    "canonical_report_sha256": "b28ce78017f3186c768fee166180aec9fc46ac28de84a9943282909aa463ff78",
+    "files_manifest_verified": 51,
+    "jit_status": "COMPLETE"
+  },
+  "checks": {
+    "brief_jit_bound": true,
+    "jit_complete": true,
+    "triggered_challenge_complete": true,
+    "query_summary_computed": true,
+    "report_audit_ok": true,
+    "report_hash_bound": true,
+    "manifest_verified": true,
+    "run_binding_verified": true
+  },
+  "host_authenticity_verified": false,
+  "acceptance_scope": "LOCAL_TEST_ENV_ONLY_STRUCTURAL",
+  "limitations": [
+    "File/hash consistency only; does not prove semantic truth or research quality.",
+    "Plugin identity is bound by AES profile and v0.5 contract shape, not a cryptographic run attestation.",
+    "Parent digests are caller-declared mission identifiers; AES activation rechecks them against GoalCard/ExecPlan."
+  ]
+}
