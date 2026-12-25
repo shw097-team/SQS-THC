@@ -21,6 +21,20 @@ FHS 通用工程硬依賴；讓 SQS MVP/Full 在 `GENIE_OFF + FHS_GENERAL_OFF + 
 （`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68`、
 `L330-L340`、`L607-L618`）
 
+更強的邊界原文：SWOF DOC-03 明定「金融事實之唯一 canonical writer 屬 SQS Finance
+Domain／source-resolved `src/kernel/fsdt`，HGK WorkOrder、PIPD lifecycle、
+Fabric effect 與 SWOF 投影不得在自己的命名空間再主寫金融真理」
+（`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-03.md:L304-L338`）。
+SWOF DOC-14 亦把 Shared Fabric 的許可效力限制為「寫入本地設計／觀測 receipt」，
+不是世界效果，且不得攜帶 human_approval/risk_clearance/broker_fill/order_action
+（`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-14.md:L110-L129`）。
+
+此外，R6 的 10 問/50 D-ID 只有 D-033/D-044/D-075 三條 locked，其餘 47 條未經
+Owner 核准（`Owner approvals=0/47`），claim ceiling 為 `DESIGN_RESEARCH_ONLY`
+（`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md:L26,L46`）。
+因此本表的每一列都是研究提出的新映射，必須經 Owner/HGK scoped WorkOrder 才能變成
+正式工程變更。
+
 ## 2. FHS 七根依賴 → AES 原生控制鏈
 
 | 原 FHS/通用工程需求 | 起點（archive） | 用 AES 1.0.0 取代後的契約 | 保留的失敗／負例 | 驗證 receipt 與限制 |

@@ -338,6 +338,14 @@ read-only XQ 邊界；首批不改 `src/kernel/fsdt` 等金融 truth；只把 FH
 `INFERENCE`：後續 AES Blueprint 若要把這些母數轉成 closure contract，必須逐 ID 保留
 parent lineage；本報告只做需求家族映射，不宣称 219/199/54 已逐原子語義 closure。
 
+`FACT`：七 Primary Kinds 的正式計數為 PRODUCT=1、CAPABILITY=39、ARTIFACT=94、
+COMPOSITION=16、LIFECYCLE=18、PLATFORM=12、RUNTIME_UNIT=19，合計 199；
+禁止第八 Kind，且 199 個身份不等於 199 個常駐進程/服務，必要時採
+modular-monolith-first + typed ports + replaceable adapters
+（`R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_必須涵蓋的設計規劃設計原意用戶需求痛點目標功能定位與Primary_Kinds完整分類.md:L82,L229-L243`）。
+另有 231 條 SWOF→SQS crosswalk 與 23 個 H1 applicability，都是不同分母，
+永不加總成「實際部署物件」（`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-02.md:L32-L38`）。
+
 ---
 
 ## 6. 痛點（pain_points）
@@ -661,6 +669,7 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | SWOF 在 R1 的真實角色 vs R6 巨大 Fabric | R1 SWOF 只以 `SWOF_ECP_SKILLS_PLUGIN/GRP-00..09` 控制/路由/skill policy/session 介面出現，不成第二金融/ICT truth | R6 SWOF 設計包含 SWNDF/MS-CEP/DCCF/FAR/MARCA/TQAEP | **INFERENCE**：R1 支持「SWOF 是控制插件角色」，故 AES 取代此控制插件最直接；R6 其餘 Shared Fabric 需求只作 design obligations，未落地 |
 | ECP-5 projection vs ECP-6 operational authority | ECP 討論-5 自限 ECP 是 projection，不是第二套 canonical truth；ECP 討論-6 依賴 SWOF lineage 想把 ECP 升為唯一 operational execution authority（`COUNT(ACTIVE_OPERATIONAL_CONTROL)==1`） | R1 正式 ECP DOC-01（2026-08-27）仍 `independent_reaudit_status: NOT_EXECUTED`、`claim_ceiling: STATIC_FORMAL_BODY` | **HOLD**：ECP/RBWI/AES 的 operational authority 界面須由 Owner 裁決；本報告不把討論-6 當 accepted cutover，也不把 SWOF 當已可行依賴 |
 | 「五窄腰」名稱與清單 | R2 全文沒有 literal「五窄腰」；只有較晚 R6 design candidate 出現 | R6 DOC-00 列 `RegimeContext→SetupQualification→TradeHypothesis→RiskVeto/HumanApproval→OrderIntent`；DOC-16 列 `FinancialSpec/MethodVariant/RiskAuthorization/ExecutionEffect/Evidence-BoR` | **GAP-HOLD**：保留「五個關鍵金融邊界各有唯一 writer」的原則，但不宣 R2 已定 exact list；需 Owner 關閉 (`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L5231`；`...DOC-16.md:L12217`) |
+| FHS「五 Seam」vs「七根」 | SST_PLP 主文列 FHS 七根：startup/build/CI/profile/runtime/GENIE/DEV-admission（`...SST_PLP...:L370-L382`） | 同 r2 證據附錄 PLP-12 寫「FHS 五 Seam、GENIE Consumer」（`R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1749`） | **GAP-HOLD**：主映射採最新主文七根，但不聲稱五/七為同一軸；列 ConflictLedger 待 Owner/Reader 裁決 |
 
 ---
 
@@ -783,6 +792,11 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | C22 | FACT | 輕治理只保留必要權威邊界與 5 個唯一治理工件，其他矩陣是 derived views | `R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L47-L86,L282-L345` | 「保留必要治理，刪除治理副本；保留能力，刪除重複控制面」 |
 | C23 | FACT | ECP-5 自限 projection，ECP-6 提議依 SWOF lineage 升 operational authority，R1 正式 ECP 仍未獨立 re-audit | `R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-5_SQS-THC_TW-ICT_FSDT-Stack_ECP.md:L122-L164`；`R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-6_TW-ICT RBWI 重構升級為ECP.md:L565-L644`；`R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L1-L43` | 「ECP 是 projection」「COUNT(ACTIVE_OPERATIONAL_CONTROL) == 1」「independent_reaudit_status: NOT_EXECUTED」 |
 | C24 | FACT | R2 無 literal 五窄腰；R6 DOC-00 與 DOC-16 列法不同 | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L5231`；`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-16.md:L12217` | R6 DOC-00 五步流程 vs DOC-16 五個 owner-level 物件 → HOLD |
+| C25 | FACT | 47/50 Owner 決策未簽，只有 D-033/D-044/D-075 三條 locked；Q08 SWOF 共用屬 OWNER_APPROVAL_REQUIRED | `R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md:L26,L46` | `DESIGN_RESEARCH_ONLY`、`Owner approvals=0/47` |
+| C26 | FACT | 金融事實唯一 canonical writer 是 source-resolved `src/kernel/fsdt`；HGK/PIPD/Fabric/SWOF 投影不得再主寫金融真理 | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-03.md:L304-L338` | 「金融事實之唯一 canonical writer 屬 SQS Finance Domain／source-resolved `src/kernel/fsdt`」 |
+| C27 | FACT | SWOF Shared Fabric 邊界只有 read-only ports，只寫本地設計/觀測 receipt，不是世界效果 | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-14.md:L110-L129` | 「唯一允許的效力是『寫入本地設計／觀測 receipt』，不是世界效果」 |
+| C28 | FACT | PI/PD late binding 對 SWOF_SQS-THC 實測為 NOT_BOUND/NOT_RUN_DESIGN_ONLY；PD-10 皆 NOT_ADMITTED_DESIGN_ONLY | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-21.md:L344-L366,L874-L896` | 「PD-10 決策只能 `NOT_ADMITTED_DESIGN_ONLY`」 |
+| C29 | FACT | 六 Receiver signed challenge 只確認 candidate bytes，不授予 R00/R16/R18；BASE18 全 ASSET_NOT_BOUND/HOLD | `R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-24.md:L35-L90`；`R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-28.md:L39-L121,L1324-L1354` | 「ACK 只確認收到同一 candidate bytes，不授予 R00 金融批准、R16 獨立驗收或 R18 發布」 |
 
 > 限制：C01–C16 為 corpus-internal 文件事實（L1/L2）；C17–C18 為本次工具/掃描事實（L3）。
 > 沒有任何 Cxx 宣稱 L4/L5。

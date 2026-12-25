@@ -90,6 +90,20 @@
 - `INFERENCE`：R6 雖有大量高價值需求工程與反例，但其法位自控嚴格，
   根本不能充當「已可行基座」；FHS 更是最新 SST_PLP 明確要移除的通用硬依賴。
 
+### 3.4 lane 深讀後的增量裁決（Main 整合）
+
+| 新發現 | 來源證據 | Main 裁決 |
+|---|---|---|
+| 47/50 Owner decision 未簽；Q08 SWOF 共用只是 OWNER_APPROVAL_REQUIRED 建議 | R6 十問回答 `L26,L46` | 不得把 SWOF 八 plane/Shared Fabric 說成已被 Owner 批准或已可行 |
+| 金融唯一 writer 的文字邊界：`src/kernel/fsdt`；HGK/PIPD/Fabric/SWOF 都不能在其 namespace 主寫金融真理 | R6 DOC-03 `L304-L338` | 強制列為架構不變量；AES 只讀投影/控制 |
+| SWOF DOC-14 的唯一允許效力是本地設計/觀測 receipt，不是世界效果 | R6 DOC-14 `L110-L129` | 八 Ports 全面 read-only 化；不得攜帶 human_approval/risk_clearance/broker_fill/order_action |
+| PI/PD late binding 對本案是 `NOT_BOUND / NOT_RUN_DESIGN_ONLY`，PD-10 皆 `NOT_ADMITTED_DESIGN_ONLY` | R6 DOC-21 `L344-L366,L874-L896` | 本次不宣 PD_REPO_BOUND；AES late binding 前仍是 HOLD |
+| 六 Receiver challenge 只證 candidate bytes，不授予 R00/R16/R18；BASE18 全部 ASSET_NOT_BOUND/HOLD | R6 DOC-24 `L35-L90`；DOC-28 `L39-L121,L1324-L1354` | 不以 ACK 替代金融/獨立驗收；AES handoff 與金融核准分帳 |
+| R2 無 literal「五窄腰」；R6 DOC-00 與 DOC-16 列法不同 | R2 lane 掃描；R6 DOC-00 `L5231`；DOC-16 `L12217` | exact list 是 GAP-HOLD；保留「關鍵邊界各有唯一 writer」原則即可 |
+| Five Clocks 多版本衝突；最新 ECP DOC-03 指定 FSDT DOC-06 canonical | R1 ECP DOC-03 `L443-L488`；FSDT DOC-06 `L396-L436`；R1 DOC-02/03/ECP DOC-09 不同 column sets | 列為 P0 design-gate：AES adapter 禁止猜測 alias；Owner 需 formal closure |
+| ECP-5 自限 projection；ECP-6 依賴 SWOF lineage 欲升 operational authority；R1 正式 ECP 仍 static + independent re-audit NOT_EXECUTED | R2 ECP 討論-5 `L122-L164`；討論-6 `L565-L644`；R1 ECP DOC-01 `L1-L43` | 不宣 accepted cutover；ECP/RBWI/AES operational authority 由 Owner 裁決 |
+| R1 SWOF 僅控制插件（skills/session policy），非金融/ICT truth | R1 ECP DOC-04 `L105-L119,L1701-L1712` | AES 取代 SWOF 最直接的目標是控制插件/路由，不是整體金融 domain |
+
 ## 4. 衝突與裁決矩陣
 
 | 衝突／張力 | 來源證據 | 本研究裁決 | 後續 Owner/Gate |

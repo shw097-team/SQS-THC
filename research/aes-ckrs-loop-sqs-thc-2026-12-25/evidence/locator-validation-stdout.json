@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "LOCATOR_VALIDATION_REPORT",
+  "checked_files": [
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\ckrs\\research-report.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\analysis\\cross-source-synthesis.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\replacement\\sw-of-fhs-to-aes-matrix.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\lanes\\l1-sqs-thc\\lane-report.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\lanes\\l2-design-intent\\lane-report.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\lanes\\l6-sw-of-archive\\lane-report.md"
+  ],
+  "locator_occurrences": 341,
+  "valid_locator_occurrences": 341,
+  "distinct_cited_source_files": 95,
+  "by_root": {
+    "R6_SWOF_ARCHIVE": 136,
+    "R1_SQS_THC": 109,
+    "R2_DESIGN_INTENT": 96
+  },
+  "invalid": [],
+  "limitations": "Checks membership, line bounds, and locator syntax only; not semantic entailment."
+}
