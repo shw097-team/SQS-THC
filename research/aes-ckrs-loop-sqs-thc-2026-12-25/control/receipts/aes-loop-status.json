@@ -1,0 +1,36 @@
+{
+  "ok": false,
+  "status": "FAIL_CLOSED",
+  "kind": "AES_LOOP_AUDIT_RECEIPT",
+  "checks": {
+    "dop": true,
+    "rcc": true,
+    "trc": false,
+    "jit": false,
+    "edl": false,
+    "fsoc": false
+  },
+  "errors": [
+    "EDL_ERROR:EDL_REPORT_MISSING",
+    "FSOC:TRUST_ANCHOR_EVIDENCE_MISSING",
+    "JIT_ERROR:JIT_DECISIONS_MISSING",
+    "TRC:git:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:git:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:mise:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:mise:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:node:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:node:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:openspec:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:openspec:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:pytest:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:pytest:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:python:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:python:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:rea:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:rea:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:zizmor:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:zizmor:TOOL_PROBE_REF_INVALID:missing"
+  ],
+  "purpose": "PERSONAL_PRIVATE_COMMUNITY",
+  "owner_decision_required": []
+}
