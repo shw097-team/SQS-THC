@@ -1,0 +1,1038 @@
+{
+  "schema_version": "1.0",
+  "lane": "l2-design-intent",
+  "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "source_of_truth_boundary": "Lanereport only. Author-side design intent, not independent acceptance, implementation, runtime, production, or host attestation.",
+  "corpus_stats_r2": {
+    "files": 314,
+    "unique_sha256": 283,
+    "duplicate_groups": 29,
+    "duplicate_group_member_files": 60,
+    "redundant_copies": 31,
+    "bytes": 55830316,
+    "lines": 445205,
+    "cjk_chars": 2253129
+  },
+  "claims": [
+    {
+      "claim_id": "L2-C01",
+      "type": "FACT",
+      "claim": "SQS-THC 被定義為 SQS 的首發第一方參考發行版：首發預設搭載 TW-ICT FSDT、Hermes 居中管理與 Codex 主要執行，但三者不是永久不可替換的硬編碼依賴。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-5_內部簡稱：SQS-THC.md",
+          "line_start": 203,
+          "line_end": 237,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-5_內部簡稱：SQS-THC.md:L203-L237",
+          "quote": "role: INITIAL_FIRST_PARTY_REFERENCE_DISTRIBUTION"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "SUPPORTING INTERPRETATION: 不可把 '首發預設' 升格為 architecture 永不可替換；替換仍須 Compatibility／Conformance Gate。"
+    },
+    {
+      "claim_id": "L2-C02",
+      "type": "FACT",
+      "claim": "早期整合鑑定於 source 層鎖定四層權威分離：FSDT 擁有金融正確性、AgentOS 擁有任務控制狀態、Hermes 擁有認知編排、Codex 僅為受約束 Worker；文件同時拒絕 greenfield rewrite，並把 runtime/paper/shadow 標為 NOT_RUN、live 標為 BLOCKED。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-1_HC-Spartoi-AgentOS 環繞 TW-ICT FSDT-Stack Kernel 之重構、升級與延伸工程鑑定報告.md",
+          "line_start": 26,
+          "line_end": 52,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-1_HC-Spartoi-AgentOS 環繞 TW-ICT FSDT-Stack Kernel 之重構、升級與延伸工程鑑定報告.md:L26-L52",
+          "quote": "TW-ICT FSDT-Stack 是不可被 Agent、工具或平台接管的金融規格 Kernel；Spartoi-AgentOS 是執行這些規格的權威控制面；Hermes 是唯一認知編排與使用者入口；Codex 是主要但受約束的施工 Worker；"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此為討論稿的作者裁決，不是 owner 批准或 runtime PASS；後續 P0-CIP／RBWI r2 重述並擴充相同權威分離。"
+    },
+    {
+      "claim_id": "L2-C03",
+      "type": "FACT",
+      "claim": "SQS-THC 被歸類為領域特定的金融 Agent Engineering 擴充棧，而不是單純 plugin、通用 AgentOS 或交易策略工具；多智能體採動態 manager-worker 與獨立 gate，每日 Fast Loop 與研究／變更 Slow Loop 分離。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md",
+          "line_start": 22,
+          "line_end": 60,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md:L22-L60",
+          "quote": "product_category: DOMAIN_SPECIFIC_AGENT_ENGINEERING_EXTENSION_STACK"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md",
+          "line_start": 429,
+          "line_end": 465,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md:L429-L465",
+          "quote": "Fast Loop：每日台股當沖"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "來源亦警告多代理是責任分離，不是固定啟動七個／十五個 Agent；低風險任務可單 manager-worker 路徑。"
+    },
+    {
+      "claim_id": "L2-C04",
+      "type": "FACT",
+      "claim": "Pack 化重構的主張是『金融契約 Kernel＋可攜資產 Pack＋薄型權威 Runtime＋外部工具 Adapter』；並非所有東西都可 Pack 化，狀態、權限、Gate、HumanApproval、Receipt、Execution Ledger 必須由 Runtime 持有；跨宿主可攜性仍只是設計意圖且未證。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+          "line_start": 404,
+          "line_end": 437,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md:L404-L437",
+          "quote": "Spartoi-AgentOS Thin Authoritative Runtime"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+          "line_start": 503,
+          "line_end": 534,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md:L503-L534",
+          "quote": "runtime_verified_portability: NOT_YET_PROVEN"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此討論稿自身已標示設計／文件閉合而非 Runtime 實證完成。"
+    },
+    {
+      "claim_id": "L2-C05",
+      "type": "FACT",
+      "claim": "SFKC 被設計為可版本化、可替換的 kernel 介面；TW-ICT FSDT 是首發第一方預設參考 Kernel，但 P0／P1／P2 是來源與決策衝突的權威順序，不是永久產品等級或架構層級。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+          "line_start": 425,
+          "line_end": 451,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md:L425-L451",
+          "quote": "P0、P1、P2 是來源與決策衝突的權威順序，不能同時拿來表示插件優先級或產品等級。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "可替換性仍需 migration rehearsal、ConsumerAck 與 independent gate 才能由設計能力升格為已實作能力。"
+    },
+    {
+      "claim_id": "L2-C06",
+      "type": "FACT",
+      "claim": "2026-08-02 最終整合收斂藍圖的正文狀態為作者側已閉合、待獨立再審；runtime/paper/shadow 為 NOT_RUN、live BLOCKED、release FAIL_CLOSED、replacement FAIL_REPLACEMENT，且明文禁止在真實 repository／Host／SQLite／XQ／XS／CI／Paper／Shadow／NRTV receipts 之前宣稱 implementation-ready 或 runtime/host/live pass。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line_start": 30,
+          "line_end": 69,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md:L30-L69",
+          "quote": "在實際 repository、Host、SQLite、XQ／XS、CI、Paper、Shadow及 NRTV receipts 產生前，禁止宣稱："
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "後續 P0-CIP 與 RBWI r2 改進文件正文並調整狀態命名，但沒有把 runtime／live 升為 PASS。"
+    },
+    {
+      "claim_id": "L2-C07",
+      "type": "FACT",
+      "claim": "最終整合藍圖固定四個 top-level Owner（Financial Kernel、AgentOS、Hermes Manager、Codex Worker），Human／Checker 是獨立權威，XQ／AQT／Taleb 是 bounded providers；架構不變量包括單一 ActiveContractPointer、每任務單一 AgentOS 狀態、Prompt／memory／UI 非 truth、Maker 不自批、無 validated receipt 不完成 transition。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line_start": 178,
+          "line_end": 192,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md:L178-L192",
+          "quote": "只有前四列是 top-level Owners。Human／Checker 是獨立權威；XQ、AQT、Taleb 是 bounded providers，不能被寫成新增 top-level Owner。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line_start": 194,
+          "line_end": 205,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md:L194-L205",
+          "quote": "8. 無 validated receipt 不得完成 transition。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "這是架構不變量設計；是否在實作 repo 執行仍屬其他來源與 runtime evidence。"
+    },
+    {
+      "claim_id": "L2-C08",
+      "type": "FACT",
+      "claim": "三組整合方案交叉鑑定認為三者在最高架構原則沒有根本衝突，但並列施工會重複定義 AgentOS control objects、Host Compiler、Permission、State、Receipt、Gate、Tool Matrix，故主張只保留兩個規範施工入口：Core Engineering Convergence 與 Taiwan Operations & Quant Assurance Extension。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合收斂方案交叉工程鑑定報告.md",
+          "line_start": 46,
+          "line_end": 79,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合收斂方案交叉工程鑑定報告.md:L46-L79",
+          "quote": "最終建議不是保留三套並列實作藍圖，而是收斂成兩個規範工件："
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "後續整理續強調仍需單一 Gate／Tool Registry 與 SoD，不得將兩入口再膨脹為多套 OS。"
+    },
+    {
+      "claim_id": "L2-C09",
+      "type": "FACT",
+      "claim": "輕治理鑑定指出三套完整方案的並列施工會造成 Object、State、Gate、Tool、Evidence、Release 六類治理冗餘與高磨合；目標是保留必要治理但刪除治理副本、保留能力但刪除重複控制面，而不是刪除風控、安全、證據或 HumanGate。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md",
+          "line_start": 47,
+          "line_end": 86,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L47-L86",
+          "quote": "保留必要治理，刪除治理副本；保留能力，刪除重複控制面；直接使用成熟工具，只自行建造不可外包的權威邊界。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md",
+          "line_start": 196,
+          "line_end": 205,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L196-L205",
+          "quote": "| Object 冗餘 | WorkOrder／TaskSpec、PermissionDecision／PermissionManifest、EvidenceReceipt／EvidencePack |"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "高磨合來源包含 cross-product 測試爆炸、治理進入 Fast Loop、Evidence-first 取代 Capability-first；來源無精確工期數據。"
+    },
+    {
+      "claim_id": "L2-C10",
+      "type": "FACT",
+      "claim": "輕治理提出五個唯一治理工件（Owner／Authority Map、Canonical Object／State Registry、Gate／Status Registry、Named Tool Decision Registry、Receipt／Evidence Ledger），其他矩陣與 crosswalk 是 derived views 而非 Runtime SSOT；其原則是只自建不可外包的權威邊界並复用成熟工具。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md",
+          "line_start": 282,
+          "line_end": 292,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L282-L292",
+          "quote": "不需要每份方案各有一組 registry。全系統只保留："
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md",
+          "line_start": 333,
+          "line_end": 345,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L333-L345",
+          "quote": "**Build only the authority boundary; reuse the commodity capability.**"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此為治理收斂原則；後續 G02 仍展開較豐富的 registry／sidecar，但其定位為 G01 正文的 implementation-facing companion，而非第二 owner truth。"
+    },
+    {
+      "claim_id": "L2-C11",
+      "type": "FACT",
+      "claim": "外部工具最大化復用被定義為每項通用能力優先採用一個成熟實作，SQS 只保留不可外包的權威、風控、狀態與證據邊界；同一能力若出現第二工具須先淘汰或降為 fallback，不能平行成為 SSOT。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 外部工具最大化復用與薄契約收斂工程鑑定報告.md",
+          "line_start": 626,
+          "line_end": 636,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 外部工具最大化復用與薄契約收斂工程鑑定報告.md:L626-L636",
+          "quote": "對每一項通用能力，優先使用一個成熟實作；SQS只保留不可外包的權威、風控、狀態與證據邊界。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 外部工具最大化復用與薄契約收斂工程鑑定報告.md",
+          "line_start": 638,
+          "line_end": 656,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 外部工具最大化復用與薄契約收斂工程鑑定報告.md:L638-L656",
+          "quote": "若同一能力出現第二工具，必須先淘汰或降為 fallback，不能平行成為 SSOT。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "報告內外部版本／功能觀察屬 SUPPORT_ONLY，本 lane 未上網重新驗證。"
+    },
+    {
+      "claim_id": "L2-C12",
+      "type": "FACT",
+      "claim": "P0-CIP 指定的唯一主軸是 SQS-THC-first／SQS-constrained 的權威守恆、Typed Contract、受限智能體執行、獨立驗證與 Survival Veto、Execution Reconciliation 與 Evidence 回流之可逆閉環，而非工具中心、AgentOS 中心、純文件製程中心或多智能體中心。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_本次設計原意的主軸_主要整合出發角度_v2026.08.06-r1.md",
+          "line_start": 38,
+          "line_end": 75,
+          "locator": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_本次設計原意的主軸_主要整合出發角度_v2026.08.06-r1.md:L38-L75",
+          "quote": "權威守恆 × Typed Contract × 受限智能體執行 × 獨立驗證／Survival Veto × Execution Reconciliation × Evidence 回流"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "文件定位自述為實作前編譯骨架且僅宣告作者側分析與本地 readback，不宣稱 runtime、Paper、Shadow、Live、NRTV 或 production PASS。"
+    },
+    {
+      "claim_id": "L2-C13",
+      "type": "FACT",
+      "claim": "P0-CIP 產品意圖憲章明列不可接受解讀與非目標：SQS-THC 不是通用 AgentOS、全自動交易平台、金融工程版 Cursor、工具拼裝包或文件百科；本輪非目標是不安裝工具、不改 repo、不部署、不送單、不啟用 broker write、不宣稱 Paper/Shadow/Live/production。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md",
+          "line_start": 57,
+          "line_end": 67,
+          "locator": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L57-L67",
+          "quote": "通用 AgentOS、全自動交易平台、金融工程版 Cursor、工具拼裝包、文件百科、LLM 自評即可 PASS"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md",
+          "line_start": 57,
+          "line_end": 67,
+          "locator": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L57-L67",
+          "quote": "不安裝工具、不修改 repo、不部署、不送單、不啟用 broker write、不宣稱 Paper/Shadow/Live/production。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "後續實作 repo 已有部份實作，不改變此為 2026-08-06 設計／編譯任務之原意與非目標。"
+    },
+    {
+      "claim_id": "L2-C14",
+      "type": "FACT",
+      "claim": "P0-CIP 痛點表 P-01～P-14 覆蓋身份／owner／意圖／時間／資料權利／多智能體／工具重建／研究自證／風險補分／決策執行斷裂／成熟度捷徑／Evidence illusion／不可逆演進與 AI 不可學化；目標 G-01～G-14 對應治理、可追、可信、受限、反證、生存、快速落地、復用、外部事實閉環與誠實成熟度。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md",
+          "line_start": 537,
+          "line_end": 570,
+          "locator": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L537-L570",
+          "quote": "熱門工具自動採用、無薄契約/exit；既有能力又被重做"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md",
+          "line_start": 537,
+          "line_end": 570,
+          "locator": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L537-L570",
+          "quote": "文件/hash/self-eval 代替 semantic/runtime/independent evidence"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此表是設計層整理，不是對現有 repo 的實證審計；實際失效是否曾發生需由 R1／repo 證據另行鑑定。"
+    },
+    {
+      "claim_id": "L2-C15",
+      "type": "FACT",
+      "claim": "Q02 建議 P0 首發使用者為 Windows 單機上的單一人類量化／研究操作員、市場台股優先、單機 local-first、P0 最多交付 Paper-ready contracts／fixtures 而 Paper 狀態仍 NOT_RUN；Q10 的路線圖為 P0 全包設計＋RADAR artifacts、P1 runtime／Paper、後續 Shadow、Live 另立高風險專案。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md",
+          "line_start": 315,
+          "line_end": 358,
+          "locator": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md:L315-L358",
+          "quote": "B｜同時交付 Paper-ready contracts／fixtures，但 Paper status=NOT_RUN"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md",
+          "line_start": 1285,
+          "line_end": 1291,
+          "locator": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md:L1285-L1291",
+          "quote": "A｜P0：全包設計＋RADAR artifacts；P1：runtime/Paper；後續：Shadow；Live 另立高風險專案"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "Q02 子項狀態多為 SELECT_RECOMMENDED／TT，市場範圍、人物、指標與 Windows runtime 仍待 owner 批准或實跑。"
+    },
+    {
+      "claim_id": "L2-C16",
+      "type": "GAP-HOLD",
+      "claim": "P0-CIP 整合校正仍保留大量 OPEN blocking TT：108 角色未綁真實人員／backup、67 工具多數 exact pin／license／security／Windows／pilot／exit 未關閉、Windows 與 AgentOS runtime 未實跑、Hermes／Codex exact qualification 未完成、XQ parity／reconciliation 未實跑、獨立 NRTV／Paper／Shadow 未實跑、broker/Live S0 未閉合。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md",
+          "line_start": 1954,
+          "line_end": 1976,
+          "locator": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md:L1954-L1976",
+          "quote": "108 roles 未綁真實人員/團隊/backup/on-call"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "這些缺口在作者側文件中為 OPEN；不能當已關閉，也不因後續文件正文增厚而自動關閉。"
+    },
+    {
+      "claim_id": "L2-C17",
+      "type": "FACT",
+      "claim": "2026-08-09 RBWI/WP/Control 最終 r2 PACK 是作者側 implementation r2，README 明確 runtime、provider admission、XQ runtime parity、independent NRTV、paper、shadow 均 NOT_RUN，live BLOCKED，production NOT_CLAIMED；AUTHORITY_LEDGER 的本地 HITL 授權只允許文件施工／打包，不授權外部安裝、repo mutation、merge/deploy、broker/API 下單、密鑰或 production。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/README.md",
+          "line_start": 1,
+          "line_end": 19,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/README.md:L1-L19",
+          "quote": "runtime_status: \"NOT_RUN\""
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/AUTHORITY_LEDGER.md",
+          "line_start": 13,
+          "line_end": 19,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/AUTHORITY_LEDGER.md:L13-L19",
+          "quote": "does **not** authorize external installation, repository mutation, merge/deploy, broker/API order, live trading, payment, secrets, or Production release."
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "本地文件授權不是外部實體或交易授權，也不能升格為 host attestation。"
+    },
+    {
+      "claim_id": "L2-C18",
+      "type": "FACT",
+      "claim": "RBWI r2 以 P00 Source Freeze 至 P14 Release／Handoff／Readback／Rollback 的逐步生命週期，以及 W0–W6 建造波次組織施工；明定 phase PASS 不傳遞為下一 phase PASS，P07／P08 必須區分 contract materialized、daily package compiled、runtime ready、operator run executed 四態，文件存在不得宣稱 runtime 已執行。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/rbwi/RBWI_PHASES_WAVES.md",
+          "line_start": 6,
+          "line_end": 24,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/rbwi/RBWI_PHASES_WAVES.md:L6-L24",
+          "quote": "**Non-transitivity rule:** a phase PASS never implies the next phase PASS."
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/rbwi/RBWI_PHASES_WAVES.md",
+          "line_start": 27,
+          "line_end": 50,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/rbwi/RBWI_PHASES_WAVES.md:L27-L50",
+          "quote": "Setup→Risk→RBWI sequence"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "這些是授權／施工約束與 expected artifacts，不代表 W0–W6 已在外部 repo 執行。"
+    },
+    {
+      "claim_id": "L2-C19",
+      "type": "FACT",
+      "claim": "Harness 合同要求 finite loop 具備 step／retry／timeout／cost budget、stop token、path locks、checkpoint hash、handoff、route-out receipt 與 resume checkpoint，明禁無限重試、UNKNOWN 後盲重試、self approval 與 path escape；多代理並行僅允許在無共享可變 canonical truth 的工作，coordinator 獨有合併、衝突處理與最終 trace。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/harness/HARNESS_LOOP_MULTI_AGENT.md",
+          "line_start": 6,
+          "line_end": 22,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/harness/HARNESS_LOOP_MULTI_AGENT.md:L6-L22",
+          "quote": "required: [step_budget, retry_budget, timeout, cost_budget, stop_token, path_locks, checkpoint_hash, handoff_packet, route_out_receipt, resume_checkpoint]"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/harness/HARNESS_LOOP_MULTI_AGENT.md",
+          "line_start": 67,
+          "line_end": 68,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/harness/HARNESS_LOOP_MULTI_AGENT.md:L67-L68",
+          "quote": "only when no shared mutable canonical truth"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此為目標執行契約；本 lane 未對任何實際 harness runtime 做 conformance 測試。"
+    },
+    {
+      "claim_id": "L2-C20",
+      "type": "FACT",
+      "claim": "G01 是 2026-08-09 r2 產品金融核心與執行正文，屬 grouped final pre-implementation package，作者側最高只到 claim ceiling；永久 false equations 包括 Setup≠RiskAuthorization、Signal≠OrderIntent、OrderIntent≠Broker ACK、Broker ACK≠Fill、GUI success≠Execution Fact、Backtest≠Production Evidence、Paper≠Shadow≠Live、Tool available≠Runtime admitted。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md",
+          "line_start": 30,
+          "line_end": 44,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md:L30-L44",
+          "quote": "author-side r2 preimplementation baseline only；runtime/provider/XQ parity/Paper/Shadow/Independent NRTV=`NOT_RUN`；Human Financial Ratification=`NOT_CLAIMED`；Live=`BLOCKED`；Production=`NOT_CLAIMED`。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md",
+          "line_start": 56,
+          "line_end": 56,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md:L56-L56",
+          "quote": "`Setup ≠ RiskAuthorization`；`Signal ≠ OrderIntent`；`OrderIntent ≠ Broker ACK`；`Broker ACK ≠ Fill`；`GUI success ≠ Execution Fact`"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "G01 自列本組不持有 Release／Independent PASS；後續 G03 亦重述 empirical gates 未執行。"
+    },
+    {
+      "claim_id": "L2-C21",
+      "type": "FACT",
+      "claim": "G01 將 XQ／XS 限縮為觀測、Radar、暫存與人工提交邊界：adapter 只寫 surface／staging receipts，Human 提交，XQ cache／GUI／XScript 永不成為 Financial SSOT 或 broker fact authority；Execution／Reconciliation owner 才寫 Book of Record，GUI／LLM／research 不得合成 fills，corrections 以新增事件而不得靜默覆寫，UNKNOWN 用 query-before-retry。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md",
+          "line_start": 3004,
+          "line_end": 3023,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md:L3004-L3023",
+          "quote": "XQ/XS adapter writes surface/staging receipts only; Human submits; XQ cache/GUI/XScript never become Financial SSOT or broker fact authority"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md",
+          "line_start": 3221,
+          "line_end": 3240,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md:L3221-L3240",
+          "quote": "Execution Truth/Reconciliation owner writes Book of Record; GUI/LLM/research cannot synthesize fills; corrections append new events, never silent overwrite"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "G01 對本節明列 TT-XQ-PARITY、TT-XQ-RUNTIME、TT-HUMAN-SUBMIT、TT-EXECUTION-PROVIDER、TT-RECONCILIATION-RUNTIME，尚無實跑證據。"
+    },
+    {
+      "claim_id": "L2-C22",
+      "type": "FACT",
+      "claim": "G01 對 AgentOS 與 Hermes／Codex 的分權要求：AgentOS 寫 TaskState／ControlEvent，agent memory 或 runtime state 不得用來修正 canonical position／cash；Codex 是 bounded worker，須有真實 RepoContext、指令、allowed／prohibited paths、命令、tests 與 rollback，manager 僅路由而 worker 只在 TaskSpec／RepoContext 內行動，兩者均不得自稱 Human／Independent／Release authority；真實 repo context／host binding 仍列 TT。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md",
+          "line_start": 3332,
+          "line_end": 3340,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md:L3332-L3340",
+          "quote": "agent memory 或 runtime state 被拿來修正 canonical position/cash"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md",
+          "line_start": 3472,
+          "line_end": 3491,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G01_產品金融核心與執行正文.md:L3472-L3491",
+          "quote": "Manager routes; worker acts only within TaskSpec/RepoContext; neither may claim Human/Independent/Release authority"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "TT-REAL-REPO-CONTEXT／TT-RUNTIME-HOST-BINDING 未關閉；規格設計不能替代 repo 綁定證據。"
+    },
+    {
+      "claim_id": "L2-C23",
+      "type": "FACT",
+      "claim": "G02 自我定位為 G01 的 implementation-facing registry／control companion，擁有 Requirement→SPEC→LEDGER→TEST→DELIVER 等施工登記但不擁有 Financial Truth；Hermes 對應 DEFAULT_MANAGER_RUNTIME_PROFILE，但仍不得擁有金融語義、canonical state、RiskAuthorization 或 ReleaseDecision，且 Design Default／Planned 不等於 Installed／Active／Runtime Accepted。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G02_工程契約工具技術供體與施工登錄.md",
+          "line_start": 30,
+          "line_end": 38,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G02_工程契約工具技術供體與施工登錄.md:L30-L38",
+          "quote": "本組不擁有 Financial Truth"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G02_工程契約工具技術供體與施工登錄.md",
+          "line_start": 2058,
+          "line_end": 2062,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G02_工程契約工具技術供體與施工登錄.md:L2058-L2062",
+          "quote": "DEFAULT_MANAGER_RUNTIME_PROFILE"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "G02 中的工具 disposition 是架構角色；exact pin、license、security、pilot 與 exit 仍屬 admission evidence。"
+    },
+    {
+      "claim_id": "L2-C24",
+      "type": "GAP-HOLD",
+      "claim": "G03 明確限定 AUTHOR_SIDE_REPAIR_VERIFIED 只代表 local document construction／self-check，不等於 INDEPENDENT_PASS、HUMAN_RATIFIED、SURFACE_ACCEPTED、RELEASE_CANDIDATE 或 PRODUCTION_PASS；結構分母、來源掃描與相容性 repair PASS 不能替代 empirical gate。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G03_追溯驗收移交與Readback.md",
+          "line_start": 349,
+          "line_end": 374,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_v2026.08.09-r2_G03_追溯驗收移交與Readback.md:L349-L374",
+          "quote": "`AUTHOR_SIDE_REPAIR_VERIFIED` 只表示本次 local document construction/self-check；不等於 `INDEPENDENT_PASS`、`HUMAN_RATIFIED`、`SURFACE_ACCEPTED`、`RELEASE_CANDIDATE` 或 `PRODUCTION_PASS`。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "G03 同列 runtime/provider/XQ/Paper/Shadow/Independent NOT_RUN、Live BLOCKED、Production NOT_CLAIMED；此缺口未由結構 PASS 關閉。"
+    },
+    {
+      "claim_id": "L2-C25",
+      "type": "FACT",
+      "claim": "RBWI r2 DOC-01 將 Intent、Requirement、Financial Change 定義為獨立變更生命週期，避免 proposal／spec／task 被誤當執行權；Product／Financial owner 批准 normative delta，OpenSpec adapter 沒有 Financial authority，PRW factory 僅可編譯已接受變更，並保留 rejected interpretations、rollback pointer 與 supersession。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/docs/DOC-01_INTENT_REQUIREMENT_FINANCIAL_CHANGE.md",
+          "line_start": 92,
+          "line_end": 105,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/docs/DOC-01_INTENT_REQUIREMENT_FINANCIAL_CHANGE.md:L92-L105",
+          "quote": "Product/Financial owners approve normative delta; OpenSpec adapter has no Financial authority; PRW factory may compile accepted change only"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "DOC-01 同時保留 TT-HUMAN-RATIFICATION／TT-PAPER-SHADOW／TT-RUNTIME。"
+    },
+    {
+      "claim_id": "L2-C26",
+      "type": "FACT",
+      "claim": "RBWI r2 的版本漂移登記把外部來源標為 DATA，僅供 support-only 觀察，不能改寫 A1–A5，也不代表安裝或 admission；2026-08-09 觀察多個工具為 NOT_INSTALLED／RUNTIME_NOT_RUN，並明定長尾工具 exact pins 不得由 design-only 作者回合提升。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/install/CURRENT_VERSION_DRIFT_REGISTER.md",
+          "line_start": 1,
+          "line_end": 29,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/install/CURRENT_VERSION_DRIFT_REGISTER.md:L1-L29",
+          "quote": "External sources are DATA. These observations cannot rewrite A1-A5 and do not imply installation/admission."
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此登記不是本任務對現況的重新查詢；exact version/license/security/qualification 須以各工具 admission gate 當次 probe 為準。"
+    },
+    {
+      "claim_id": "L2-C27",
+      "type": "GAP-HOLD",
+      "claim": "2026-08-09 r2 final PACK 的 TT／CR register 明列：XQ visual assets 689 宣告但僅 108 exact physical，581 名不可發明；真實 repository／branch／path／commands 缺失使 Codex repo execution／binding／empirical tests BLOCKED_EXTERNAL；external install／runtime gates 為 NOT_RUN、independent NRTV／Paper／Shadow 為 NOT_RUN。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/assurance/TT_CR_RISK_REGISTER.md",
+          "line_start": 5,
+          "line_end": 19,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/assurance/TT_CR_RISK_REGISTER.md:L5-L19",
+          "quote": "real repository/branch/path/commands absent"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/assurance/TT_CR_RISK_REGISTER.md",
+          "line_start": 5,
+          "line_end": 19,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/assurance/TT_CR_RISK_REGISTER.md:L5-L19",
+          "quote": "XQ visual assets 689 declared / 108 exact physical / 581 unavailable"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此 register 是 2026-08-09 作者側狀態；其他來源若有較新 runtime/repo 證據，應由 Main 交叉鑑定而非由本 lane 自動關閉。"
+    },
+    {
+      "claim_id": "L2-C28",
+      "type": "FACT",
+      "claim": "2026-08-24 ECP 再鑑定將 SQS-THC 定位為上層產品／執行架構主體，FSDT 是金融語義 narrow waist；OpenSpec／Spec Kit／gstack／Superpowers／Matt 是成熟能力 donor／frontend／provider／adapter，不是 canonical semantic authority；較早的 RBWI r2 不得被未經 formal NRTV 當成已完成 replacement。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-2_Authority、RBWI Replacement 與 OpenSpec／Spec Kit／gstack／Superpowers／mattpocock-skills.md",
+          "line_start": 7,
+          "line_end": 25,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-2_Authority、RBWI Replacement 與 OpenSpec／Spec Kit／gstack／Superpowers／mattpocock-skills.md:L7-L25",
+          "quote": "FSDT 自己的 Financial SPEC、Canonical Objects、State/Clock/Error Algebra、Gate、Owner、Adapter/Profile 才是 narrow waist。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-2_Authority、RBWI Replacement 與 OpenSpec／Spec Kit／gstack／Superpowers／mattpocock-skills.md",
+          "line_start": 218,
+          "line_end": 241,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-2_Authority、RBWI Replacement 與 OpenSpec／Spec Kit／gstack／Superpowers／mattpocock-skills.md:L218-L241",
+          "quote": "SQS-THC 是上層產品/執行架構主體；FSDT 是金融語義 narrow waist。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此為後期討論稿的架構澄清，不是 Owner 批准或新實作證據；其關於 RBWI 較早版本的判斷需與 2026-08-09 r2 打包版本分開看。"
+    },
+    {
+      "claim_id": "L2-C29",
+      "type": "FACT",
+      "claim": "ECP 討論-4 將分析鏈從『每階段產人類報告』改為 machine-native first、human-readable on demand；人類可讀是輸出格式，不是中間資料模型，中間應為 typed object、stable references 與可檢索技術知識，而不是 narrative-only 或 everything-in-one-JSON。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-4_分析鏈全程 AI-to-AI.md",
+          "line_start": 19,
+          "line_end": 61,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-4_分析鏈全程 AI-to-AI.md:L19-L61",
+          "quote": "Machine-native first；Human-readable on demand。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-4_分析鏈全程 AI-to-AI.md",
+          "line_start": 516,
+          "line_end": 555,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-4_分析鏈全程 AI-to-AI.md:L516-L555",
+          "quote": "在你的系統裡，「人類可讀」應該是輸出格式，不應該是中間資料模型。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "文件同時提醒 AI-readable 不是 JSON 越多越好，仍需 evidence／knowledge bodies 與 stable refs。"
+    },
+    {
+      "claim_id": "L2-C30",
+      "type": "FACT",
+      "claim": "2026-08-24 ECP 討論-5 自己定位為 DESIGN／PILOT-CANDIDATE，不構成 Trading Edge、Runtime、Paper、Shadow 或 Production PASS；其硬邊界是 ECP 只能是 mission-specific executable control projection，絕不成第四個 SSOT，只能保存 owner_ref／subject_ref／version／digest／projection，不能複製 FSDT full schema、RBWI 全文或 SQS control truth。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-5_SQS-THC_TW-ICT_FSDT-Stack_ECP.md",
+          "line_start": 1,
+          "line_end": 22,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-5_SQS-THC_TW-ICT_FSDT-Stack_ECP.md:L1-L22",
+          "quote": "定位：DESIGN / PILOT-CANDIDATE，不構成 Trading Edge、Runtime、Paper、Shadow 或 Production PASS"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-5_SQS-THC_TW-ICT_FSDT-Stack_ECP.md",
+          "line_start": 122,
+          "line_end": 164,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-5_SQS-THC_TW-ICT_FSDT-Stack_ECP.md:L122-L164",
+          "quote": "SWOF ECP 自身的設計也明確主張 ECP 是 projection，而不是第二套 canonical truth。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此 discussion 以 SWOF 為 donor／靈感來源；本任務規則要求 SWOF 不得計為可實作基座，故僅可保留 projection／single-owner 原則，不得升格為 SWOF 可行證據。"
+    },
+    {
+      "claim_id": "L2-C31",
+      "type": "GAP-HOLD",
+      "claim": "ECP 討論-6 提議採 SWOF ECP lineage 讓 ECP 取代 RBWI 的 operational execution authority，並要求 COUNT(ACTIVE_OPERATIONAL_CONTROL)=1；但該提議依賴被指定為未實作／無證的 SWOF，且屬討論稿。R1 的 2026-08-27 正式 ECP DOC-01 雖有 Static formal body 與 one-active-control 欄位，仍明列 independent reaudit、runtime、Paper、Shadow、NRTV、cutover 皆 NOT_EXECUTED。故是否以 ECP（再以 AES 取代 SWOF/FHS）取代 RBWI 操作權威，需 Main／Owner／real repo／獨立 reader 裁決，本 lane 不承認已切換。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-6_TW-ICT RBWI 重構升級為ECP.md",
+          "line_start": 4,
+          "line_end": 38,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-6_TW-ICT RBWI 重構升級為ECP.md:L4-L38",
+          "quote": "如果採用 SWOF ECP 已經明確定義的 lineage："
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-6_TW-ICT RBWI 重構升級為ECP.md",
+          "line_start": 565,
+          "line_end": 644,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-6_TW-ICT RBWI 重構升級為ECP.md:L565-L644",
+          "quote": "COUNT(ACTIVE_OPERATIONAL_CONTROL) == 1"
+        },
+        {
+          "root_id": "R1_SQS_THC",
+          "rel_path": "【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md",
+          "line_start": 1,
+          "line_end": 43,
+          "locator": "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L1-L43",
+          "quote": "independent_reaudit_status: NOT_EXECUTED"
+        }
+      ],
+      "confidence": "MEDIUM",
+      "gap_or_counterevidence": "R2 正式 2026-08-09 RBWI r2 仍為活躍的 author-side final pack；後期 ECP 討論與 R1 formal DOC-01 的 authority 關係沒有本 corpus 內 owner-ratified 的 cutover receipt。AES 取代 SWOF 是 Main 指定替換，不是來源既有。"
+    },
+    {
+      "claim_id": "L2-C32",
+      "type": "FACT",
+      "claim": "TW-ICT FSDT 討論-1 將系統拆成四種永久分離的大腦（金融決策 TW-ICT、每日營運 RUNBOOK／WI、工程執行 Harness／Loop、證據與生存量化驗證＋獨立風控＋Taleb），並要求七條生命週期分離；它禁止第二套 TW-ICT AgentOS、量化 OS、風控或每日 Playbook，否則立即形成 owner 重疊與雙重 SSOT。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-1_TW-ICT Financial-Spec-Driven Trading Stack 整合鑑定與落地方案.md",
+          "line_start": 24,
+          "line_end": 54,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-1_TW-ICT Financial-Spec-Driven Trading Stack 整合鑑定與落地方案.md:L24-L54",
+          "quote": "這種設計符合「低磨合、快速落地、不重造輪子」；反之，若另建一套新的 TW-ICT AgentOS、第二套量化 OS、第二套風控或新的每日 Playbook，會立即形成 owner 重疊與雙重 SSOT。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-1_TW-ICT Financial-Spec-Driven Trading Stack 整合鑑定與落地方案.md",
+          "line_start": 388,
+          "line_end": 409,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-1_TW-ICT Financial-Spec-Driven Trading Stack 整合鑑定與落地方案.md:L388-L409",
+          "quote": "Daily Run == Method Change"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "檔內狀態 implementation_status NOT_IMPLEMENTED、paper_shadow NOT_RUN、live BLOCKED；不可升格為已實作。"
+    },
+    {
+      "claim_id": "L2-C33",
+      "type": "FACT",
+      "claim": "TW-ICT FSDT 討論-7 將架構修正為薄金融契約主幹＋功能原子化模組＋現成工具 Adapter，不重造 OpenSpec／gstack／Agent Skills，也不把三者焊成每任務必經流水線；OpenSpec／GStack／Agent Skills 為按需觸發的 Slow Loop／review／skill ports，Fast Loop 不使用未批准變更或工具安裝，Adapter 僅 translate／invoke／normalize／emit receipt。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-7_薄契約主幹＋功能原子化模組＋現成工具 Adapter.md",
+          "line_start": 11,
+          "line_end": 30,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-7_薄契約主幹＋功能原子化模組＋現成工具 Adapter.md:L11-L30",
+          "quote": "TW-ICT FSDTS 不重新開發 OpenSpec、gstack 或 Agent Skills 的通用能力，而是以極薄的金融契約核心，透過 Ports／Adapters 選擇性接入三者的現成工具能力。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-7_薄契約主幹＋功能原子化模組＋現成工具 Adapter.md",
+          "line_start": 197,
+          "line_end": 220,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-7_薄契約主幹＋功能原子化模組＋現成工具 Adapter.md:L197-L220",
+          "quote": "Fast Loop 不應在每次執行中啟動："
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "文件自列 previous_report implementation_proof NONE／no actual repo, adapter tests or compatibility readback。"
+    },
+    {
+      "claim_id": "L2-C34",
+      "type": "FACT",
+      "claim": "TW-ICT FSDT 討論-6 要求工具化成熟度但不克隆 gstack runtime／OpenSpec CLI／skills package manager，金融核心以 Python 與 typed contracts 為主、重用 Hermes／WIKI／Codex／gstack Browser；並採 Phase 1 Tool Kernel→Phase 2 Enforcement→必要才 Persistent Services→Paper/Shadow→受控生態的漸進路線，不先建 daemon、marketplace、cloud platform。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-6_《TW-ICT Financial-Spec-Driven Trading Stack》工具級工程現實、核心載體與底層整合鑑定報告.md",
+          "line_start": 67,
+          "line_end": 119,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-6_《TW-ICT Financial-Spec-Driven Trading Stack》工具級工程現實、核心載體與底層整合鑑定報告.md:L67-L119",
+          "quote": "重用 OpenSpec CLI、Agent Skills／skills.sh、gstack Browser、Hermes、Codex 等成熟工具，只自行建造不可外包的 TW-ICT 金融控制核心、契約、Gate、Runtime Profile 與 Adapter。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-6_《TW-ICT Financial-Spec-Driven Trading Stack》工具級工程現實、核心載體與底層整合鑑定報告.md",
+          "line_start": 781,
+          "line_end": 844,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-6_《TW-ICT Financial-Spec-Driven Trading Stack》工具級工程現實、核心載體與底層整合鑑定報告.md:L781-L844",
+          "quote": "不建立新 daemon、marketplace、cloud platform。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此為分階段路線設計，來源沒有給出已執行 repo／adapter／Paper receipts。"
+    },
+    {
+      "claim_id": "L2-C35",
+      "type": "FACT",
+      "claim": "TW-ICT FSDT 討論-8 對 Taleb／AQT 的整合原則是先抽約束核心與保證接口，不立即吞入完整平台：Taleb 只輸出 hard constraints／生存憲章，不作 Alpha；AQT 提供獨立驗證機制與證據 schema，而 TW-ICT 決定要驗證什麼；三種主權不可混合且不得形成 AQT 平行 OS。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-8_《TW-ICT Financial-Spec-Driven Trading Stack》導入塔勒布思想與 AQT v3.0 的時機、深度及邊界鑑定報告.md",
+          "line_start": 32,
+          "line_end": 71,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-8_《TW-ICT Financial-Spec-Driven Trading Stack》導入塔勒布思想與 AQT v3.0 的時機、深度及邊界鑑定報告.md:L32-L71",
+          "quote": "現在整合塔勒布的「約束核心」及 AQT 的「保證接口」；實作階段再掛載完整研究、模型、平台與營運模組。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-8_《TW-ICT Financial-Spec-Driven Trading Stack》導入塔勒布思想與 AQT v3.0 的時機、深度及邊界鑑定報告.md",
+          "line_start": 460,
+          "line_end": 507,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_FSDT-Stack設計開發/【1】TW-ICT_FSDT-Stack/【1】TW-ICT_FSDT-Stack/開發討論&設計原意/TW-ICT_FSDT-Stack_討論-8_《TW-ICT Financial-Spec-Driven Trading Stack》導入塔勒布思想與 AQT v3.0 的時機、深度及邊界鑑定報告.md:L460-L507",
+          "quote": "TW-ICT 決定需要驗證什麼；AQT 提供如何以獨立證據判斷。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此為設計邊界與抽取順序，不是 AQT/Taleb 平台已整合或已運行。"
+    },
+    {
+      "claim_id": "L2-C36",
+      "type": "FACT",
+      "claim": "舊 HC-Spartoi 討論-2 對『FSDT 優先、Spartoi 後置』的正式裁決是 contract_first_incremental_integration：先凍結 TW-ICT FSDT 的 canonical contract surface 與最小金融垂直閉環，再讓 Spartoi 以 Consumer／Profile／Adapter 接入並逐步遷移，拒絕 full-stack big bang、Spartoi-first refactor 與無協調平行建造。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【3】(舊版)HC-Spartoi/討論&設計原意/HC-Spartoi_討論-2_《TW-ICT_FSDT-Stack 優先、Spartoi 後置整合》最佳開發順序鑑定報告.md",
+          "line_start": 26,
+          "line_end": 59,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【3】(舊版)HC-Spartoi/討論&設計原意/HC-Spartoi_討論-2_《TW-ICT_FSDT-Stack 優先、Spartoi 後置整合》最佳開發順序鑑定報告.md:L26-L59",
+          "quote": "先建立並凍結其 canonical contract surface，而不是先把所有工具、101 個物件、所有 Agent、所有 UI、所有量化引擎與 production 能力一次做完。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此為 2026-07-30 舊版順序鑑定；SQS 後續將其細化為 P00–P14／W0–W6，但來源未證明原始順序已在 repo 執行。"
+    },
+    {
+      "claim_id": "L2-C37",
+      "type": "FACT",
+      "claim": "TW-ICT RUNBOOK&WI v3.0 重構升級藍圖保留 SF-00～SF-17、週／日時序、HITL、T0/T1、Kill／Rollback／No-Trade 與 XQ 人工邊界；Fast Loop 只綁已批准規格、當日 snapshots、既定 predicates、HITL 與 append-only receipts，Slow Loop 才能做 Change／研究／Codex patch／Knowledge promotion／Paper/Shadow/Release；其正文藍圖取代 r1 不等於 replacement PASS，runtime／Paper／Shadow／NRTV 仍 blocked。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT台股當沖隔日沖流程/藍圖&設計原意/TW-ICT_RUNBOOK&WI_v3.0.0_重構升級藍圖_r2.md",
+          "line_start": 24,
+          "line_end": 40,
+          "locator": "R2_DESIGN_INTENT/TW-ICT台股當沖隔日沖流程/藍圖&設計原意/TW-ICT_RUNBOOK&WI_v3.0.0_重構升級藍圖_r2.md:L24-L40",
+          "quote": "`R2_SUPERSEDES_R1_FOR_BLUEPRINT_SCOPE` 不等於 AIKD 的 `PASS_REPLACEMENT`。"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT台股當沖隔日沖流程/藍圖&設計原意/TW-ICT_RUNBOOK&WI_v3.0.0_重構升級藍圖_r2.md",
+          "line_start": 147,
+          "line_end": 170,
+          "locator": "R2_DESIGN_INTENT/TW-ICT台股當沖隔日沖流程/藍圖&設計原意/TW-ICT_RUNBOOK&WI_v3.0.0_重構升級藍圖_r2.md:L147-L170",
+          "quote": "Fast Loop 只綁定已批准規格、當日 snapshots、既定 predicates、HITL 與 append-only receipts；Slow Loop 才能做 Change、研究、Codex patch、Knowledge promotion、Paper/Shadow、Release。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "藍圖狀態 PASS_BLUEPRINT_BODY_WITH_TT／runtime NOT_RUN；不得作為執行已通過證據。"
+    },
+    {
+      "claim_id": "L2-C38",
+      "type": "FACT",
+      "claim": "R1 正式 ECP DOC-01（2026-08-27 r2）把產品定位為每週／每日執行台股 ICT/SMC 的 Trading ECP，核心不變量是 FSDT 保留 financial object／RiskAuthorization／OrderIntent／Execution/Position/Reconciliation 等金融真值，而 ECP 只擁有 operational execution-control truth；它標 claim ceiling STATIC_FORMAL_BODY、broker write false、autonomous order false、one active operational control true、dual dispatch forbidden true，且獨立 reaudit／runtime／Paper／Shadow／NRTV／cutover 均 NOT_EXECUTED。",
+      "locators": [
+        {
+          "root_id": "R1_SQS_THC",
+          "rel_path": "【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md",
+          "line_start": 1,
+          "line_end": 43,
+          "locator": "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L1-L43",
+          "quote": "claim_ceiling: STATIC_FORMAL_BODY"
+        },
+        {
+          "root_id": "R1_SQS_THC",
+          "rel_path": "【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md",
+          "line_start": 58,
+          "line_end": 76,
+          "locator": "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L58-L76",
+          "quote": "FSDT 保留 financial object、RiskAuthorization、OrderIntent、Execution/Position/Reconciliation 等金融真值；ECP 只擁有 operational execution-control truth。"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "R1 DOC-01 比 R2 2026-08-09 RBWI pack 更新，但只有 static body；不可據此自動關閉 R2 的 runtime／NRTV gap 或證明 ECP→RBWI cutover。"
+    },
+    {
+      "claim_id": "L2-C39",
+      "type": "GAP-HOLD",
+      "claim": "『五窄腰』一詞在 R2 全文掃描未見；只在較晚的 R6 SWOF_SQS-THC PIPD-LS-PKG design candidate 出現，且其 claim_ceiling=DESIGN_CANDIDATE_LOCAL、lifecycle DRAFT、independent_checker/real_repo_context null。R6 不同文件對五窄腰的列舉不一致：DOC-00 是候選流程 RegimeContext→SetupQualification→TradeHypothesis→RiskVeto/HumanApproval→OrderIntent，DOC-16 則是 owner-level FinancialSpec／MethodVariant／RiskAuthorization／ExecutionEffect／Evidence/BookOfRecord。不得未經 Owner/reader 裁決就固化任一清單為已批准，更不得把它當 SWOF 已實作證據。",
+      "locators": [
+        {
+          "root_id": "R6_SWOF_ARCHIVE",
+          "rel_path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_必須涵蓋的設計規劃設計原意用戶需求痛點目標功能定位與Primary_Kinds完整分類.md",
+          "line_start": 2,
+          "line_end": 42,
+          "locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_必須涵蓋的設計規劃設計原意用戶需求痛點目標功能定位與Primary_Kinds完整分類.md:L2-L42",
+          "quote": "claim_ceiling: DESIGN_CANDIDATE_LOCAL"
+        },
+        {
+          "root_id": "R6_SWOF_ARCHIVE",
+          "rel_path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md",
+          "line_start": 5231,
+          "line_end": 5231,
+          "locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-00.md:L5231-L5231",
+          "quote": "RegimeContext→SetupQualification→TradeHypothesis→RiskVeto/HumanApproval→OrderIntent"
+        },
+        {
+          "root_id": "R6_SWOF_ARCHIVE",
+          "rel_path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-16.md",
+          "line_start": 12217,
+          "line_end": 12217,
+          "locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-16.md:L12217-L12217",
+          "quote": "FinancialSpec（DOC03）、MethodVariant（DOC05）、RiskAuthorization（DOC07/R09）、ExecutionEffect（DOC08/09→Broker）、Evidence/BookOfRecord（DOC10）"
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "R2 字面無『五窄腰』或『窄腰』完整列表；R2 僅有 ECP-2『FSDT 是金融語義 narrow waist』的單一 narrow waist 說法。五窄腰的精確 canonical 清單需 Main 以 R6 原稿／Owner 確認。"
+    },
+    {
+      "claim_id": "L2-C40",
+      "type": "GAP-HOLD",
+      "claim": "R6 2026-11-21 SST_PLP 作者設計藍圖自己標 claim_ceiling=AUTHOR_DESIGN_ONLY、host HOST_PENDING、repo REPO_UNBOUND、owner_decisions Q01–Q03 PENDING、FIN_ORDER=DENY、production NOT_EXECUTED，並把『拆除 FHS 通用工程硬依賴、使 SQS MVP/Full 在 GENIE_OFF＋FHS_GENERAL_OFF＋SWOF_OFF 仍可用』當唯一設計命題；R6 全文未見 AES。這支持在此基礎上以 AES 取代 SWOF/FHS 的方向，但屬本任務 Main 指定的替換推論，不是 R6 已批准或已實作 AES。",
+      "locators": [
+        {
+          "root_id": "R6_SWOF_ARCHIVE",
+          "rel_path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line_start": 1,
+          "line_end": 37,
+          "locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1-L37",
+          "quote": "claim_ceiling: AUTHOR_DESIGN_ONLY"
+        },
+        {
+          "root_id": "R6_SWOF_ARCHIVE",
+          "rel_path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line_start": 62,
+          "line_end": 68,
+          "locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L62-L68",
+          "quote": "讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用"
+        }
+      ],
+      "confidence": "MEDIUM",
+      "gap_or_counterevidence": "這是較晚的 R6 作者設計候選，不是 R2 內容；AES 取代 SWOF/FHS 是 Main 指定，來源無 AES 實作、測試或批准。FHS/SWOF 不能計為已實作基座。"
+    },
+    {
+      "claim_id": "L2-C41",
+      "type": "FACT",
+      "claim": "2026-08-01 SQS-THC 藍圖 r2 把產品族 SQS 與首發參考發行版 SQS-THC 分開，固定 FSDT／AgentOS／Hermes／Codex 四個不可重疊 Owner、單一 ActiveContractPointer 與單一 AgentOS state、Fast/Slow 分離、HumanGate、Maker 不自批、validated receipt 與狀態軸不可互補；最小物理部署是單 Windows 工作站、單 repo、少程序，Kubernetes／Kafka／service mesh／Graph DB／七個常駐 Agent／自動 broker write 均不進 MVP；此檔正文為作者側 closed、獨立 re-audit 未做、runtime／Paper／Shadow／replacement 未通過。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/SQS-THC_藍圖_2026-08-01_r2.md",
+          "line_start": 33,
+          "line_end": 45,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/SQS-THC_藍圖_2026-08-01_r2.md:L33-L45",
+          "quote": "BODY_CLOSED_AUTHOR_SIDE_R2_PENDING_INDEPENDENT_REAUDIT"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【1】SQS-THC/SQS-THC_藍圖_2026-08-01_r2.md",
+          "line_start": 304,
+          "line_end": 323,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/SQS-THC_藍圖_2026-08-01_r2.md:L304-L323",
+          "quote": "首發版維持單 Windows workstation、單 repo、少程序："
+        }
+      ],
+      "confidence": "HIGH",
+      "gap_or_counterevidence": "此藍圖在 SSOT 下有 SHA-256 相同鏡像，只能算同一來源；其作者側 PASS 不得升格為已部署或 live 授權。"
+    },
+    {
+      "claim_id": "L2-I01",
+      "type": "INFERENCE",
+      "claim": "由 SQS-THC 設計原意的反覆交錯可推論：主要瓶頸不是功能清單不足，而是多來源完整包並列造成的『邏輯上單一、物理上多份』治理與重建；因此 AES 要取代的不應是另一個更大的 Agent 平台，而是 SWOF/FHS 被期待承擔的 orchestration、harness、loop、DAG、receipt 與可回放執行骨架。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md",
+          "line_start": 170,
+          "line_end": 241,
+          "locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L170-L241",
+          "quote": "工程推論："
+        }
+      ],
+      "confidence": "MEDIUM",
+      "gap_or_counterevidence": "此為本 lane 為 Main 取代設計提出的推論，不是來源明文；AES 能力是否足以取代須由 Main 對 AES 1.0.0／CKRS 0.7.0 證據另行鑑定，且不能因此宣稱 AES 已實際部署。"
+    },
+    {
+      "claim_id": "L2-I02",
+      "type": "INFERENCE",
+      "claim": "R6 後期作者設計明言 SQS 應在 GENIE_OFF＋FHS_GENERAL_OFF＋SWOF_OFF 仍可用；結合 G01/ECP/FSDT 的『薄契約、受限執行、Evidence 回流』，可合理推論 AES 全棧／全內鏈套件應作為 SWOF/FHS 通用工程硬依賴的替代供應者，承接 mission control、finite-loop budgets、handoff、receipt、verification 與 evolution，而 FSDT 金融語義、AgentOS control truth、HumanGate 與 reconciliation 不被替換。",
+      "locators": [
+        {
+          "root_id": "R6_SWOF_ARCHIVE",
+          "rel_path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line_start": 62,
+          "line_end": 68,
+          "locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L62-L68",
+          "quote": "讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用"
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/harness/HARNESS_LOOP_MULTI_AGENT.md",
+          "line_start": 6,
+          "line_end": 22,
+          "locator": "R2_DESIGN_INTENT/SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/harness/HARNESS_LOOP_MULTI_AGENT.md:L6-L22",
+          "quote": "required: [step_budget, retry_budget, timeout, cost_budget, stop_token, path_locks, checkpoint_hash, handoff_packet, route_out_receipt, resume_checkpoint]"
+        }
+      ],
+      "confidence": "MEDIUM",
+      "gap_or_counterevidence": "R6 與 R2 均無 AES 字樣或 AES 1.0.0/CKRS 0.7.0 實作證據；這是 Main 指定替換下的設計映射／待驗證推論，不得寫成來源既定或 AES 已全鏈實證。"
+    },
+    {
+      "claim_id": "L2-I03",
+      "type": "INFERENCE",
+      "claim": "後期 ECP 討論傾向以 ECP 取代 RBWI 的 operational authority，但 ECP 討論本身又把 ECP 限定為 mission-specific projection、不是第四 SSOT；據此推論 AES 若取代 SWOF/FHS，應把 ECP 與 RBWI 都降為受限 operational projection／control artifact（以 canonical IDs 指向金融與產品 owner truth），由 AES mission／loop receipts 管制，而非讓任一者再成為第二金融或第四 canonical truth；此裁決仍需 Owner／Main 確認。",
+      "locators": [
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "rel_path": "TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-5_SQS-THC_TW-ICT_FSDT-Stack_ECP.md",
+          "line_start": 122,
+          "line_end": 164,
+          "locator": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-5_SQS-THC_TW-ICT_FSDT-Stack_ECP.md:L122-L164",
+          "quote": "ECP says:"
+        },
+        {
+          "root_id": "R1_SQS_THC",
+          "rel_path": "【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md",
+          "line_start": 58,
+          "line_end": 76,
+          "locator": "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L58-L76",
+          "quote": "ECP 只擁有 operational execution-control truth。"
+        }
+      ],
+      "confidence": "LOW_TO_MEDIUM",
+      "gap_or_counterevidence": "沒有 Owner-ratified 的 RBWI→ECP cutover，也沒有 AES 與 ECP 的整合 contract；此替代層級屬設計推論，須待 Main 與 verifier 挑戰。"
+    }
+  ]
+}
