@@ -1,0 +1,696 @@
+[
+  {
+    "claim_id": "L6-C01",
+    "claim": "最新 SST r2 主文只主張 AUTHOR_DESIGN_ONLY，host 尚待、repo 未綁、金融委託 DENY、production 未執行。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L32", "quote": "claim_ceiling: AUTHOR_DESIGN_ONLY"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "作者文件自述不等於原始 Reader、Host、R16/R18 或 live 授權；同文自列 host_state HOST_PENDING、repo_binding REPO_UNBOUND、production NOT_EXECUTED。"
+  },
+  {
+    "claim_id": "L6-C02",
+    "claim": "SST r2 的唯一設計命題是拆除 FHS 通用工程硬依賴，使 SQS MVP/Full 在 GENIE_OFF、FHS_GENERAL_OFF、SWOF_OFF 仍可用，再以八個版本化 Shared Ports 可選接 GENIE。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68-L68", "quote": "逐步拆除 FHS 通用工程硬依賴；讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "此為作者設計命題；尚未有原 Owner 對 FHS 退出範圍或 Q02 的裁決，亦無 Windows Host/ProviderOFF 實測。"
+  },
+  {
+    "claim_id": "L6-C03",
+    "claim": "SST r2 區分作者設計成功、PH 工程性替代成功、W/B 施工成功；PH 替代須原 Reader 接受，W/B 須當期 Host/Repo/PolicyEpoch/世界效果 Raw。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L70-L70", "quote": "PH 工程性替代＝原件逐子需求完整落新 PH 且對應原 Reader 真正接受；W/B 施工＝有當期 Host/Repo/PolicyEpoch/世界效果 Raw。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "文末自述四 PH、24 Wave、BATCH 均未 materialize，故不得把本作者文件當成工程替代或 world PASS。"
+  },
+  {
+    "claim_id": "L6-C04",
+    "claim": "安全邊界禁止把 Human Owner 與 R09、R13、R16、R18 權位合併；RISK_VETO、NoCandidate、ABSTAIN 是合法終態，且不存在 broker_live_submit 正測。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L72-L72", "quote": "`RISK_VETO→NO_TRADE`、`NoCandidate`、`ABSTAIN` 必須保留為成功可驗的終態；不存在可授權的 `broker_live_submit` 正測。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "全區仍 FIN_ORDER=DENY；無 R09/R00/R13 真身分或 Broker 授權證據。"
+  },
+  {
+    "claim_id": "L6-C05",
+    "claim": "JTBD-F 要求來源、時鐘、成本可追溯且允許不下單；JTBD-E 要求真 Git PRE/POST、單效應 WriteSet、TestRaw/Undo 可被原 Consumer 重讀。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L143-L145", "quote": "`JTBD-F`：來源、時鐘、成本可追溯，研究也可以「不下單」。`JTBD-E`：不是看板勾選 Done，而是真 Git PRE/POST、單效應 WriteSet、原 Consumer 能重讀 TestRaw/Undo。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "這些是設計 JTBD；同節自述 Host/Repo 待驗，無真正 PRE/POST 或 Consumer Raw。"
+  },
+  {
+    "claim_id": "L6-C06",
+    "claim": "RC01 明列 FHS 必經啟動為首要根因，並以 Hermes 原生 ColdStart、GENIE/FHS OFF 仍可研究作為修復，負例是 FHS 斷線使讀稿中止。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L149-L168", "quote": "| RC01 | FHS 必經啟動 | Hermes 原生 ColdStart；GENIE/FHS OFF 仍可研究 | FHS 斷線使讀稿中止 |"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "RC 表為作者側聚類；原版 RootCause 精確 Span 尚待重釘，且 Hermes ColdStart 沒有 Windows 真機 Raw。"
+  },
+  {
+    "claim_id": "L6-C07",
+    "claim": "SST r2 非目標明確排除未授權實盤、alpha/獲利承諾、第二套 FHS/SBL/HGK、第二金融資料法位、Broker 帳、PIPD Compiler 與強制 GENIE_ON。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L174-L174", "quote": "不追求無授權實盤；不承諾 alpha/獲利；不復刻第二 FHS/SBL/HGK 全套；不建第二金融資料法位、Broker 帳或 PIPD Compiler"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "非目標不能代替可行性證明；來源中仍有 HGK/Owner/Reader 缺口與舊治理義務待裁。"
+  },
+  {
+    "claim_id": "L6-C08",
+    "claim": "產品分期以 Standalone Full 的 SQS 核心可在 GENIE_OFF/FHS_GENERAL_OFF/SWOF_OFF 下使用為目標，Q01 仍待 Owner 裁決；SWOF_SQS 只是有界 Ports 與可選增益。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L180-L186", "quote": "`GENIE_OFF/FHS_GENERAL_OFF/SWOF_OFF` 可用，Q01 待裁"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "BL-01S 是 PROPOSED 而非正式版；PH02 後續 Gate Owner 接受、真實 SQS 核心驗收皆未取得。"
+  },
+  {
+    "claim_id": "L6-C09",
+    "claim": "F12 要求 SW-01..08 各 ABI/權利/Consumer/ProviderOFF 同樣本 parity；上表 POS/NEG 只是設計預期，不是已實跑；單一 Port 關閉使 Core 故障即 SWOF_OFF 反例。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L216-L222", "quote": "上表的 POS/NEG 是**預期，不是已實跑**。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "無同樣本 ON/OFF Portable Parity Raw，也無任何 Port Receiver ACK。"
+  },
+  {
+    "claim_id": "L6-C10",
+    "claim": "SQS 可單獨 MVP/Full；八個 GENIE Ports 是 optional Consumer，不得取走原 R09；任一 Shared Port 拿走 R09 即 SWOF_ABI_HOLD/關閉 Port 回 SQS_ONLY。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L235-L235", "quote": "SW-01..08 各自有 Producer ABI/rights/ACK；SWOF_OFF baseline 可用"},
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L349-L349", "quote": "SQS 可單獨 MVP/Full；八 GENIE Ports 是可選 Consumer"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "仍為 ADR 作者選擇；SWOF_OFF 可用性須有真正 offline SQS 回歸 Raw，尚未執行。"
+  },
+  {
+    "claim_id": "L6-C11",
+    "claim": "SST r2 責任圖把 fsdt/temporal/knowledge/harness/capability 五 Kernel 留在 SQS domain，harness 是 domain type-safe invocation 而非第二 AgentOS；SWOF/GENIE 只能經 SW-01..08 optional ports。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L316-L338", "quote": "harness    domain type-safe invocation (NOT 2nd AgentOS)"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "五 Kernel 的實際 repo ABI/符號/測試 currentness 尚待真實 RepoContext 綁定；圖為作者設計。"
+  },
+  {
+    "claim_id": "L6-C12",
+    "claim": "FHS 七根 Native Exit Graph 按 startup/build/CI/profile/runtime/GENIE/DEV-admission 分域；每條 Edge 須 NativeEquivalent、License/Version、Shadow POS/NEG/Stop、Consumer ACK、ProviderOFF 回退，Legacy ManagedCompatibility 不得當 FHS General Hard 後門。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L370-L382", "quote": "Legacy ManagedCompatibility 的 `Deadline/Scope/Owner/Undo` 待 Q02，不得作 FHS General Hard 的後門。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "H01 Native-first r1 原檔缺失；七根未跑 AST/Config/RuntimeTrace 與 Consumer Probe，Q02 未決。"
+  },
+  {
+    "claim_id": "L6-C13",
+    "claim": "NativeAdmissionSeam 只是接收原 Owner/Policy 可驗 ScopedPermit 的薄入口，不是新許可權威；無真原允許即 POLICY_GATE_UNBOUND，單人政策衝突不得由第二個 AI 人格冒充獨立 Checker。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L386-L416", "quote": "`NativeAdmissionSeam` **不是新的許可權威**"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "OS_SID、Original Issuer、Repo HEAD、PolicyEpoch 均 UNBOUND；H03/H04/H05 未解除。"
+  },
+  {
+    "claim_id": "L6-C14",
+    "claim": "工具准入要求 ToolPinRecord 多欄實證；本輪 tag/installed binary/Windows build/license/first invoke 全為 NOT_OBSERVED，且 ProviderOFF 破 offline SQS 即 HARD_DEPENDENCY_REGRESSION。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L544-L553", "quote": "本次 `TagCommitSHA,InstalledBinary,WindowsBuild,LicenseReceipt,FirstInvokeRaw` 均 `NOT_OBSERVED`"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "無法由網頁/浮動 main 補證；無實際 Installer/ProviderOFF 測試。"
+  },
+  {
+    "claim_id": "L6-C15",
+    "claim": "八個 SWOF/GENIE Shared Typed Ports 共用最低 Envelope，但每個 Port 的 Schema 與 Consumer ACK 不可互代；Port 不得成為金融准入 token 或第九通用授權 Port。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L555-L572", "quote": "不得把 Port 做成金融准入 token 或第九個通用授權 Port。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "8/8 僅 DESIGNED_NOT_BOUND；每 Port 八類負測與真 Receiver 未執行。"
+  },
+  {
+    "claim_id": "L6-C16",
+    "claim": "Fabric FDA/XQ/XS 七效果槽分型，broker_live_submit 零合法正例且無可測 LiveToken；其餘槽也須各自 Build/Lease/Reader Raw，不由 GUI ACK 推 BrokerFill。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L574-L588", "quote": "`broker_live_submit` **零合法正例**，`submit/replace/cancel/modify` 一律 DENY，沒有可測 LiveToken。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "FDA/XQ Windows host、真 Lease、XQ build、Broker World Reader 全未 qualification。"
+  },
+  {
+    "claim_id": "L6-C17",
+    "claim": "SST r2 對兩 Repo/User Guide 僅做唯讀 Brownfield 觀測與最小 WriteSet 設計；本輪所有 WriteSet 均 PROPOSED，未提交 PR/commit、未跑測試、REPO_UNBOUND。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L594-L620", "quote": "本輪所有 WriteSet 均是 `PROPOSED`，未提交 PR/commit，未跑測試，`REPO_UNBOUND`。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "公開 GitHub 歷史 snapshot 不是本機 Host/RepoContext；不得轉成施工或 production 證據。"
+  },
+  {
+    "claim_id": "L6-C18",
+    "claim": "SST r2 明言僅完成 AUTHOR 設計；Formal PIPD SourceFreeze/IntentCard/PI-PKG/PD-PKG/ECP/TQAEP、工程施工、實跑測試、Owner Q01-Q03、Host、Broker write、原 R16/R18/Receiver、四 PH/24W 材料化與舊書正式替代均未做。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1013-L1055", "quote": "**本次文件僅完成 AUTHOR 設計，未做：** Formal PIPD SourceFreeze/IntentCard/PI-PKG/PD-PKG/ECP/TQAEP、工程施工、實跑測試"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "作者檔案結構/本地 SHA 檢查只支持文件可讀，不證明原 Reader 或世界效果。"
+  },
+  {
+    "claim_id": "L6-C19",
+    "claim": "SST r2 最終真值分區把 Shared Ports 標為 8/8 DESIGNED_NOT_BOUND、FDA/XQ 七槽 7/7 DESIGNED_NOT_QUALIFIED、獨立 TQAEP 與 Publisher 為 NOT_EXECUTED、Legacy Supersession 為 PENDING。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L2131-L2157", "quote": "shared_ports: 8/8_DESIGNED_NOT_BOUND"},
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L2158-L2164", "quote": "legacy_supersession: SUPERSESSION_PENDING"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "author_document_supersession 只替換 r1 作者文字；原 92 DOC、81 原 Reader、Host、原 PIPD 權位未被替換。"
+  },
+  {
+    "claim_id": "L6-C20",
+    "claim": "SST r2 證據型附錄是 AUDIT_EVIDENCE_ONLY，明言只供稽核/追溯、不得替代主文；其 frontmatter 為 ORIGINAL_READER_UNBOUND 與 AUTHOR_DESIGN_ONLY，SHA 只證明本地 bytes。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L13-L20", "quote": "source_status: ORIGINAL_READER_UNBOUND"},
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L25-L25", "quote": "本檔只供稽核／追溯、來源摘要與靜態反例；**不得**替代"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "不得把 SOURCE_PRESENT/EXPECTED_POS 當原 Reader、R16/R18、Host/Repo 或世界效應 PASS。"
+  },
+  {
+    "claim_id": "L6-C21",
+    "claim": "證據附錄的本地靜態檢查（精確 ID 差集、92/92 SHA、81 H1 卡等）不是獨立 Checker；已知 H01/H02/H08 原缺口、Q01-Q03 未批准，作者補稿僅啟用作者文字，不授予 Repo/金融 Effect/Compiler/R16/R18/舊書取代。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1885-L1906", "quote": "`AUTHOR_DESIGN_ONLY`、`HOST_PENDING`、`REPO_UNBOUND`、`Q01..03=PENDING`、`H01..12`、`ORIGINAL_CORPUS_SUPERSESSION_PENDING`、`FIN_ORDER=DENY` 都在正文"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "附件自身已列明非 Plugin review_core、非原 R16/TQAEP、非 Hermes Host、非真 Git/GUI/交易世界測試。"
+  },
+  {
+    "claim_id": "L6-C22",
+    "claim": "SF-EELS 被定義為官方文件中的可追溯架構別名，不是新的 runtime、SSOT、公司產品或 canonical R Actor。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L76-L76", "quote": "屬文檔中的可追溯架構別名，不是新的 runtime、SSOT、公司產品或 canonical R Actor。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "仍為 [D] 設計視角；不得把架構別名實體化為新服務或第二財務真相。"
+  },
+  {
+    "claim_id": "L6-C23",
+    "claim": "主體主軸要求雙環（PIPD 前置契約環＋SQS 金融產品環），並規定從 Computed 到 Promoted 的每個金融狀態都不得因名稱相似而合併。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L81-L122", "quote": "`Computed≠ObservedMethod≠QualifiedSetup≠RiskAuthorized≠HumanApproved≠OrderIntent≠SubmitAttempt≠BrokerACK≠Fill≠Position/Cash≠ReconciledBoR≠Promoted`"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "文件自述僅設計起點，未取得正式 PI/PD、獨立驗收、真實施工證據。"
+  },
+  {
+    "claim_id": "L6-C24",
+    "claim": "五個窄腰保留原名與 Owner：Weekly/Daily Bias Profile、MTF Responsibility Profile、Scenario Playbook Contract、Performance Review Profile、Controlled RSI Profile。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L124-L134", "quote": "[S:B:144–154, U vol02 R4-06；原 5 名稱與原 Owner 保留。]"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "表格為融合映射；原 B/U 原件與 Child Span 未完成獨立 Owner 審定。"
+  },
+  {
+    "claim_id": "L6-C25",
+    "claim": "SWOF 七 shared planes 各有允許輸出與禁止輸出；DCCF 八邏輯槽保留但 CR-A06 未裁；四飛輪與六自能力只能產 Candidate/Proposal，真 loop 需獨立 R16 與人類 R18，AI 自評估/自核准/自發布非自舉成就。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_主體主軸核心角度_完整融合整合規劃.md:L322-L346", "quote": "只有獨立 R16 和人類 R18 的接收流程才能形成受控 loop；AI 「自評估=自核准=自發布」是 SoD 破壞，不是自舉成就。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "七 plane 的 Producer/Consumer 為設計映射；無真 Receiver ACK、無實測飛輪改善或 DCCF 服務。"
+  },
+  {
+    "claim_id": "L6-C26",
+    "claim": "正式七 Primary Kinds 為 PRODUCT=1、CAPABILITY=39、ARTIFACT=94、COMPOSITION=16、LIFECYCLE=18、PLATFORM=12、RUNTIME_UNIT=19，合計 199；禁第八 Kind，且 199 身份不等於 199 常駐進程/服務，必要時先 modular monolith + typed ports。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_必須涵蓋的設計規劃設計原意用戶需求痛點目標功能定位與Primary_Kinds完整分類.md:L229-L243", "quote": "native_expected: {PRODUCT: 1, CAPABILITY: 39, ARTIFACT: 94, COMPOSITION: 16, LIFECYCLE: 18, PLATFORM: 12, RUNTIME_UNIT: 19}"},
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_必須涵蓋的設計規劃設計原意用戶需求痛點目標功能定位與Primary_Kinds完整分類.md:L82-L82", "quote": "199 身分對應 199 常駐進程。必要物理實作採 modular-monolith-first + typed ports + 可替換 adapters"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "199/231 僅身份/關聯設計分母，未經 row-level Owner currentness 重簽，也不是已實裝數。"
+  },
+  {
+    "claim_id": "L6-C27",
+    "claim": "需求母集 N-01..N-44 明列最終使用者/研究員若無安全決策與 NoTrade 的產品定位，不是保證獲利；產品失焦來自多 OS/多文件/權限與時鐘混亂。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_必須涵蓋的設計規劃設計原意用戶需求痛點目標功能定位與Primary_Kinds完整分類.md:L115-L115", "quote": "台股當沖分析/操作者要安全決策，不是自動獲利承諾；多 OS 造成產品失焦"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "N-01..N-44 是規劃分類需求，非逐 clause 原子驗收所有需求；需 Owner 原子化。"
+  },
+  {
+    "claim_id": "L6-C28",
+    "claim": "SWOF 共用能力被明令不得輸出 Broker Fill 或最終 RiskAuthorization；MS-CEP fitness 不是風控放行，DCCF 62 筆非全安裝，FAR/TQAEP/RSI 僅候選/驗收/受控演化。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_必須涵蓋的設計規劃設計原意用戶需求痛點目標功能定位與Primary_Kinds完整分類.md:L263-L291", "quote": "`SWN/SWNDF`：來源和市場語義節點、真實世界事實、known_at、source/rights/lineage；不產真 Broker Fill 或最終 RiskAuthorization。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "此為架構線；無現行 SWOF runtime/Reader 證據，不能由來源自述 PASS 推定已運作。"
+  },
+  {
+    "claim_id": "L6-C29",
+    "claim": "來源明列 12 項假陽性：檔案 hash/199 rows/231 rows/工具可載入/界面綠燈/官網規則/多 Persona/好 Sharpe 等均不得升格成 Runtime、合格、獨立 Checker 或 Release。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_必須涵蓋的設計規劃設計原意用戶需求痛點目標功能定位與Primary_Kinds完整分類.md:L455-L468", "quote": "原 7K 正文有 199 ⇒ 不能推斷 199 全部 CURRENT ACTIVE；逐 row 驗 `currentness`。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "這正是 archive 內部的反證規則；任何只數行數或引用作者 PASS 的整合都會犯此錯。"
+  },
+  {
+    "claim_id": "L6-C30",
+    "claim": "整合校正十問自己標 DESIGN_RESEARCH_ONLY；10 問/50 D-ID 只有 D-033、D-044、D-075 三條 locked，其餘 47 條是 AI 建議、Owner approvals=0/47。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md:L26-L26", "quote": "claim_ceiling: DESIGN_RESEARCH_ONLY"},
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md:L46-L46", "quote": "**僅三條 locked**：`D-033`（62 章獨立）、`D-044`（NoTrade/EMPTY/EXPIRED 合法）、`D-075`（Paper/XQ ≠ Broker Fill）。47 條非 locked 給定明確優先研究建議及否決條件，但 `Owner approvals=0/47`，不代表 47 條沒有工作。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "Q08 推薦 A「控制面與七 plane 共享 typed Port」只是 OWNER_APPROVAL_REQUIRED 建議，不是 Owner 已決議。"
+  },
+  {
+    "claim_id": "L6-C31",
+    "claim": "十問作者自列全量 Open-TT 包括 47 D-ID 未簽、Native199/231 逐行 Owner 未確認、Repo ABI、Checker/Receiver、Broker 與資料 PIT 均缺；47/47 人類批准為 NOT_RECEIVED。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md:L4517-L4536", "quote": "**47/47 的正式人工批准狀態**：`NOT_RECEIVED`；三 locked 不再重新徵求規範定案，但其工程執行仍需要有權 Owner/證據。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "文件仍稱這不摧毀 TT，不得把建議答案當批准；工程執行證據亦未完成。"
+  },
+  {
+    "claim_id": "L6-C32",
+    "claim": "SPEC/LEDGER/DELIVER r2 為 DESIGN_ONLY_NOT_PI_READY_NOT_PD_BOUND、claim LOCAL_DESIGN_CANDIDATE；checker/human/release UNBOUND、broker_write DENY、repo NOT_BOUND；文件全部 TEST 預期皆待 Oracle，無真 checker receipt 不填 PASS。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md:L17-L24", "quote": "mode: DESIGN_ONLY_NOT_PI_READY_NOT_PD_BOUND"},
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md:L29-L29", "quote": "無真 checker_execution_receipt 不填 PASS"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "本地設計候選；source manifest 不是合法 freeze，Owner/Reader 未批准。"
+  },
+  {
+    "claim_id": "L6-C33",
+    "claim": "SPEC r2 區分既有雙工程基座：SQS 舊五 Kernel 金融實作與 Fabric FDA，但只限 LOCAL/PAPER/SHADOW/NO-LIVE-WRITE，且 FinancialContractKernel、FDA Desktop Sensor、Broker Fact 三種真相不可互代。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md:L42-L55", "quote": "`FinancialContractKernel ≠ FDA Desktop Sensor ≠ Broker Fact`"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "兩 Repo/Guide 僅歷史唯讀來源；既有 231 tests/Daily 11/11 不繼承為現案獨立 check。"
+  },
+  {
+    "claim_id": "L6-C34",
+    "claim": "SPEC r2 的 REQ-PATCH-01..18 保留舊版盤點、單一金融 SSOT、遺產處置、跨庫法位、不能自動下單與工具分母不縮，且全部為 CANDIDATE_NOT_TESTED；它們可獨立 NACK，不替代原 60 REQ。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md:L289-L317", "quote": "這 18 條是工具整合 r2 已核對的 PATCH 子要求，不替代原 `REQ-SQS-C001～C060`。每項均可獨立 NACK；`AcceptanceCue` 是待執行的 oracle，不是宣稱已 PASS。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "requirements_trace_closure=UNBOUND；18 條皆未執行、未獨立驗收。"
+  },
+  {
+    "claim_id": "L6-C35",
+    "claim": "DOC-01 把 NoTrade 視為成功合規決策而非 0 分 KPI，禁止 KPI 逼系統交易；所有 CH-04 baseline 為 UNMEASURED，不能虛構改善率。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-01.md:L626-L634", "quote": "NoTrade 被當作 0 分成交 KPI | 把 outcome 只定義「下單率」 | `NoTradeReason@1` 視作成功合規決策 | 不許 KPI 逼系統交易 | `KPI_GAMING`"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-01.md:L12739-L12751", "quote": "此處所有 `baseline_status=UNMEASURED`"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "MetricDefinition 為設計契約；Owner 未設門檻，baseline 未量測。"
+  },
+  {
+    "claim_id": "L6-C36",
+    "claim": "DOC-01 的金融決策鏈要求 R09 VETO 或資料/權利/scope 不符即 NoTrade，重試不得另發第二單；R00 批准有 scope/TTL，不可將研究或 shadow 自動升格 live。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-01.md:L12866-L12923", "quote": "任一 R09 veto、資料缺失、權利過期、token scope 不符都導向 NoTrade，不得從事件重試中發出第二張單。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "無真 R09/R00 token 或 Broker 權限；金融權限表全部只是契約設計。"
+  },
+  {
+    "claim_id": "L6-C37",
+    "claim": "DOC-02 的主寫僅限 CH-06/07/08；七 Kind、Native199、SWOF231、H1-23 是不同分母，不可加總成實際部署；R09 Veto、R00 人類、Broker fact 與 NoTrade 是硬邊界。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-02.md:L32-L38", "quote": "七 Kind 是 SQS 本體類別；Native199 是靜態註冊分母；SWOF231 是上游 crosswalk；H1-23 是適用性判定；三者永不加總成實際部署物件。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "本檔最高 DESIGN_AUTHOR_STATIC_ONLY；無 SourceFreeze/Checker/Owner/Runtime。"
+  },
+  {
+    "claim_id": "L6-C38",
+    "claim": "DOC-02 列出的設計痛點包括既有 ICT/SMC、週日研究、五 Kernel 不能推倒重建；外來 SWOF/OSS 易變成第二金融主權；分類混淆、GUI/券商事實混淆、重造輪子與自簽驗收均為失敗。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-02.md:L60-L69", "quote": "既有 ICT/SMC、週/日研究及五 Kernel 不能被推倒重建"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-02.md:L60-L69", "quote": "外來 SWOF／OSS 容易變成第二金融主權"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "是作者 design 摘要，不是 Repo/World 證據；對應負例仍待真 fixture 執行。"
+  },
+  {
+    "claim_id": "L6-C39",
+    "claim": "DOC-03 規定金融事實唯一 canonical writer 是 SQS Finance Domain/source-resolved src/kernel/fsdt；HGK WorkOrder、PIPD lifecycle、Fabric effect 與 SWOF 投影都不能再主寫金融真理。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-03.md:L304-L338", "quote": "金融事實之唯一 canonical writer 屬 SQS Finance Domain／source-resolved `src/kernel/fsdt`，HGK WorkOrder、PIPD lifecycle、Fabric effect 與 SWOF 投影不得在自己的命名空間再主寫金融真理。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "唯一 writer 須真 Repo ABI/API 確認；本檔自述未執行。"
+  },
+  {
+    "claim_id": "L6-C40",
+    "claim": "DOC-03 的五窄腰與 ABI 只准 READ_ONLY/SHADOW/LOCAL_PAPER，不把 OrderSubmit 當效果 token；at-most-once 為最多一次而非必然一次，UNKNOWN 先 readback，rollback 不得宣稱回滾券商事實。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-03.md:L339-L373", "quote": "在本 branch 只准 `READ_ONLY,SHADOW,LOCAL_PAPER`"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "仍是設計分支；R09/R00 原生閘、Broker 回執均 UNBOUND。"
+  },
+  {
+    "claim_id": "L6-C41",
+    "claim": "DOC-14 將 SWOF Shared Fabric 邊界訂為八個具方向/所有權/拒絕規則的 read-only Typed Ports；唯一允許效力是本地設計/觀測 receipt，不是世界效果，也不得攜帶 human_approval/risk_clearance/broker_fill/order_action。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-14.md:L110-L129", "quote": "窄腰為八個具方向、所有權及拒絕規則的 read-only Ports；界線上唯一允許的效力是「寫入本地設計／觀測 receipt」，不是世界效果。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "Port schema 2.0.0 是設計；無真 Owner service/Receiver ACK 或 Windows/Host 實測。"
+  },
+  {
+    "claim_id": "L6-C42",
+    "claim": "DOC-14 對各 Port 的 Provider-off 規定真缺席時回 UNKNOWN/NO_SCREEN_OBSERVATION/UNCONFIRMED 等，不採 CLEAR 或補填；parity 需五種獨立觀測（exact citation、rights/PIT、owner/type、revocation/epoch、NACK/ABSTAIN）。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-14.md:L547-L575", "quote": "Provider-off 需要五種相互獨立的 parity 觀測：引文 exact reconstruction、rights/PIT decision、owner/semantic type、revocation/epoch、NACK/ABSTAIN outcome。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "係設計 Golden Exit；未有實際 provider-off fixture 或真 Receiver raw。"
+  },
+  {
+    "claim_id": "L6-C43",
+    "claim": "DOC-14 要求四個互不替代的 Storage Planes 與三個 Memory 類型（Episodic/Semantic/Procedural）治理分隔；Procedural 需 Owner 批准，不得含 broker token，無真成交或未核准金融規則。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-14.md:L597-L624", "quote": "下列四個儲存面是四種**互不替代的資料責任**，並非為每個面新建一個昂貴 Provider。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-14.md:L766-L780", "quote": "**Episodic** 記一次研究事件及其可重播來源，不等於真實成交；**Semantic** 是帶 source/版本的術語映射，不等於已核准金融規則；**Procedural** 是經 Owner 核准的 SOP 引用，不含 broker token 或操作指令。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "Storage/Reader 為 author schema design；真存取 Reader、rights/withdrawal 實測未完成。"
+  },
+  {
+    "claim_id": "L6-C44",
+    "claim": "DOC-17 的工具章不是安裝令、不是 PI/PD/ECP/TQAEP 收據；工具狀態分清 SOURCE_READ/DESIGN_SELECTED/QUALIFICATION_PENDING 等，全部初選最高 DESIGN_SELECTED，未 pin/license 即 EVAL_ONLY/DEFER。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-17.md:L35-L99", "quote": "本文件全部工具初選最高到 `DESIGN_SELECTED`，無 RepoContext、授權、SBOM pin/准入的資產保持 `EVAL_ONLY/DEFER`。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "八技能有 schema/案例檔可讀，但 NOT_EXECUTED；歷史 GitHub/tool page 不是本機安裝。"
+  },
+  {
+    "claim_id": "L6-C45",
+    "claim": "DOC-17 只讓 OpenSpec/Spec Kit 等成為以 PIPD PI atom 為唯一 canonical source 的派生視圖；工具成功不能取得主寫權，同 change 雙寫 canonical SPEC 即 ERR_DUAL_CANONICAL_WRITER 並隔離。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-17.md:L196-L236", "quote": "工具不得以執行成功取得主寫權。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-17.md:L196-L236", "quote": "同一 change 禁止雙工具同時 write canonical SPEC。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "工具實際版本/licence/ABI 尚待 pin；此為設計 canonical writer 仲裁。"
+  },
+  {
+    "claim_id": "L6-C46",
+    "claim": "DOC-17 保留 43/24/62/257/54 技術與 293→73 工作流分母，禁止以 73 合成 293；293 身份為 UNKNOWN_IDENTITY，不發明 ID，且 62 候選不是 62 服務。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-17.md:L2952-L3039", "quote": "73 real route IDs preserved; 293 claimed original workflow set cannot be synthesized from 73。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "分母保留是靜態 ledger；每列工具 install/license/currentness 與 293 原身份仍未綁。"
+  },
+  {
+    "claim_id": "L6-C47",
+    "claim": "DOC-20 正式更正七 Primary Kinds，WF/Integration/Assurance/Delivery 不得當第八 Kind；199/231 可作設計母表但 REGISTRY_199_231_OWNER_UNRATIFIED，而且 pi_ready=NOT_ISSUED、repo NOT_BOUND。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-20.md:L13596-L13618", "quote": "Workflow、Integration、Assurance、Delivery 是各種型別下的工作流/Port/證據用途，不是新增 Kind。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-20.md:L48789-L48836", "quote": "pi_ready: NOT_ISSUED"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "作者端 CH43 r2 設計，非 Owner 批准；E1/Realtime 更高層級與源條款需獨立復審。"
+  },
+  {
+    "claim_id": "L6-C48",
+    "claim": "DOC-21 把 PI 與 PD 晚綁定分開；本次 SWOF_SQS-THC 真觀測為 NOT_BOUND/NOT_RUN_DESIGN_ONLY，PD-10 PREDEV_READY 16 路均不成立，只能 NOT_ADMITTED_DESIGN_ONLY；PREDEV_READY 也不授 effect。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-21.md:L344-L366", "quote": "對 SWOF_SQS-THC 本次實際觀測值設 `NOT_BOUND / NOT_RUN_DESIGN_ONLY`"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-21.md:L874-L896", "quote": "本文所有實際條件均不滿足，PD-10 決策只能 `NOT_ADMITTED_DESIGN_ONLY`。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "無 Owner 本地 checkout、無 PDR receipt、無 Repo 寫權限；GitHub 只讀觀測不是 LOCAL_GIT。"
+  },
+  {
+    "claim_id": "L6-C49",
+    "claim": "DOC-22 的 effect admission 分 DEV_SQS/DEV_FABRIC/OPS_SERVICE/FDA_DESKTOP/FIN_ORDER，文內任何域都不可真的執行；at-most-once 不是正好一次，UNKNOWN 不第二次 dispatch，Fill 不能由回滾刪除。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-22.md:L31-L58", "quote": "任何域在本篇均不可真的執行。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-22.md:L2978-L3001", "quote": "**at-most-once 不是正好一次。**"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "所有 effect fixture 為合成離線；R00/R09/Token/Repo/Windows 皆未綁定。"
+  },
+  {
+    "claim_id": "L6-C50",
+    "claim": "DOC-23 區分 EvidenceExpectation 規格與真正的 EvidenceReceipt raw observation，沒有 Signed Receipt 不得 PASS；真正 Independent Checker 須與 Maker 不同實體，本輪 TQAEP_NOT_EXECUTED、release NOT_AUTHORIZED。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-23.md:L1378-L1410", "quote": "`EvidenceExpectation` 是設計階段需要何種外部證明的規格；`EvidenceReceipt` 是在被允許的確切環境執行後，捕捉到可稽核 raw observation 與 subject hash 的事實。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-23.md:L2297-L2314", "quote": "TQAEP_NOT_EXECUTED"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "作者體文可讀與 static schema 檢查不等於獨立 TQAEP 或 production。"
+  },
+  {
+    "claim_id": "L6-C51",
+    "claim": "DOC-24 規定六個 Receiver 的 signed challenge 只確認同 candidate bytes，不授予 R00/R16/R18；SWOF 窄腰 read-only projection 排除 broker token/成交/lease，禁止 SWOF scope escalation。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-24.md:L35-L90", "quote": "對六個 Receiver 逐一做 scoped signed challenge；ACK 只確認收到同一 candidate bytes，不授予 R00 金融批准、R16 獨立驗收或 R18 發布。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-24.md:L211-L235", "quote": "project immutable subject_hash/source_ref/rights/time, redact prohibited fields"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "ACK/NACK/Receiver 均未實際收到；所有 observed test receipts NOT_EXECUTED。"
+  },
+  {
+    "claim_id": "L6-C52",
+    "claim": "DOC-25 選擇 modular monolith first + typed ACL + strangler + read-only parity harness + feature-flag OFF，不新增第二 OMS/BoR/Risk/NoTrade/TrialRegistry/AgentOS；分服務若造成第二 Book writer 或重複 Broker dispatch 即 SECOND_FINANCE_WRITER 並回退 ABI。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-25.md:L784-L802", "quote": "**架構裁決**：現時選 `modular-monolith first + typed ACL + strangler + read-only parity harness + explicit feature-flag OFF`"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "沒有真實 workload/SLO 基準，也未實際部署、洗牌或 provider-off 實測。"
+  },
+  {
+    "claim_id": "L6-C53",
+    "claim": "DOC-26 以 SOURCE_ASSERTED、REPO_OBSERVED、DESIGN_PROPOSED、EXECUTION_VERIFIED 四分法防混；五 Kernel 只准 thin wrapper 與 parity，不建立新 financial truth/scheduler/memory writer/capability verifier。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-26.md:L37-L55", "quote": "**事實四分法**：`SOURCE_ASSERTED`（來源主張）、`REPO_OBSERVED`（遠端 SHA／symbol 存在）、`DESIGN_PROPOSED`（此稿 typed 規格）、`EXECUTION_VERIFIED`（只有未來真 checker receipt 可建立）。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "真 repo test/independent acceptance 未做；Kernel ABI 與 caller graph UNBOUND。"
+  },
+  {
+    "claim_id": "L6-C54",
+    "claim": "DOC-27 區分 WorkOrderToken、DesktopCapabilityAdmission、FinancialHumanApproval 三種不可互換 token；GUI/UIA green 絕不轉為 BrokerFill，ProviderOff 只准退化 GUI 額外能力，SQS 五 Kernel/風控/NoTrade/HITL 不可退化。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-27.md:L54-L94", "quote": "`WorkOrderToken`（HGK 執行工作准入）、`DesktopCapabilityAdmission`（Fabric FDA 某個 action/variant/backend 的資格准入）、`FinancialHumanApproval`（R00 或上位金融 owner 的真人金融權限）是三個**不具可賦值關係**的 typed object。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-27.md:L1213-L1260", "quote": "將 UIA green 轉成交易訊號入場門檻或 Broker Fill => FALSE_FILL。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "沒有真 Windows/XQ build/five process/extern effect；所有 fixture SQL/UNIQUE 只是設計。"
+  },
+  {
+    "claim_id": "L6-C55",
+    "claim": "DOC-28 要雙 Repo 各自驗證/變更/rollback，不假設跨庫原子提交；BASE18 全部 ASSET_NOT_BOUND/HOLD；SWOF 只能消費受控投影，ORDER_INTENT 不可直接執行，LIVE_FINANCIAL_EFFECT 永 DENY。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-28.md:L39-L121", "quote": "`ORDER_INTENT` 可由研究產出但不能直接執行；真實效果須後續真實 ECP token／同一效果閘門授權。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-28.md:L1324-L1354", "quote": "所有 `ABI/license/owner approval/fixture execution` 均為 `NOT_OBSERVED→HOLD`，不可假定 BASE18 已具生產資格。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "雙 RepoContext/git blob 逐資產/ABI 未驗；不同 repo 不能假設 atomic commit。"
+  },
+  {
+    "claim_id": "L6-C56",
+    "claim": "DOC-29 最終 Claim Truth = DESIGN_CANDIDATE/NOT_QUALIFIED；未解 SourceFreeze、Owner、Repo、Independent Checker、Receiver ACK、FIN effect DENY、desktop effect DENY、production NOT_AUTHORIZED，50 真 Owner 語義未簽。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-29.md:L12188-L12280", "quote": "`source_freeze=NOT_RATIFIED`, `owner_approval=UNBOUND`, `repo_context=NOT_BOUND`, `independent_checker_receipt=MISSING`, `receiver_ack=MISSING`。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-29.md:L12188-L12280", "quote": "claim_ceiling=DESIGN_CANDIDATE / NOT_QUALIFIED"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "靜態 schema/欄位/章節檢查只支持作者稿件可讀；真獨立檢查與 Windows/Broker 世界測試未做。"
+  },
+  {
+    "claim_id": "L6-C57",
+    "claim": "2026-10-16 總藍圖 r2 自身就是 DESIGN_DRAFT_AUTHOR_STATIC_CHECK，Owner UNBOUND、Repo 未晚綁定、Checker 未有 Receipt、Receiver 無 ACK、Broker write DENY、live trading BLOCKED。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:L1-L26", "quote": "claim_ceiling: \"DESIGN_DRAFT_AUTHOR_STATIC_CHECK\""},
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:L1-L26", "quote": "owner_approval: \"UNBOUND\""}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "作者自述保存 r1 設計原意/分母，不代表已認證 Repo 或交易授權。"
+  },
+  {
+    "claim_id": "L6-C58",
+    "claim": "總藍圖把 Loop-F 金融效果與 Loop-L 知識/研究獨立；SWOF Shared Fabric 只輸送合法授權共用能力，SQS 五 Kernel 才是 Brownfield 主體，FDA 是共享 GUI 限定能力，PIPD 是編譯/驗證/交付程序。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:L115-L118", "quote": "金融 Loop-F 和知識／候選 Loop-L 獨立；SWOF Shared Fabric 只輸送經合法授權的共用能力；SQS 五 Kernel 是 Brownfield 主體；FDA 是共享 GUI 限定型能力；PIPD 用於確定性編譯、驗證與交付。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "屬 r2 高保留審查修補候選；未正式替代原始 92 DOC/原 Owner。"
+  },
+  {
+    "claim_id": "L6-C59",
+    "claim": "R1 早期 SQS 工程 DOC-00 已列明非目標：第二個 Financial Kernel、把 Hermes memory 當 control truth、XQ UI/log 當 Execution BoR、以 human approval 覆寫 survival/security/rights veto、以 ledger/manifest 當正文。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L134-L142", "quote": "非目標包括：建立第二個 Financial Kernel；把 Hermes memory 當 control truth；把 XQ UI／log 當 Execution Book of Record"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "R1 的分母/ClaimCeiling 同樣不等於目前 Host/Repo 驗收；僅作前史原意交叉對照。"
+  },
+  {
+    "claim_id": "L6-C60",
+    "claim": "R1 ECP DOC-07 把 R09 Independent Risk Gate 與 R00 Human Effect Gate 分開；Risk/Ruin/Legal/Rights/Security Veto 不可被 HumanApproval 覆寫；Research/Paper/Shadow 的 broker effect 為 0，LIVE_ASSISTED BLOCKED、AUTONOMOUS_LIVE PROHIBITED。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-07_2026-08-27_r2.md:L74-L116", "quote": "HumanApproval cannot override RiskVeto / LegalVeto / RightsVeto / SecurityVeto / RuinVeto"},
+      {"locator": "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-07_2026-08-27_r2.md:L1403-L1457", "quote": "LIVE_ASSISTED：`BLOCKED` pending separate admission"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "R1 只宣稱 author-side static candidate；不代表已執行或已核准 production。"
+  },
+  {
+    "claim_id": "L6-C61",
+    "claim": "R2 設計原意討論-5 指出 SQS-THC 原命名為 TW-ICT FSDT Kernel, Hermes-Centered Manager, Codex-Primary Worker；Codex 是主要 Worker 而非唯一執行者，Harness 不等於 Codex。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-5_內部簡稱：SQS-THC.md:L36-L106", "quote": "Codex 是**主要 Worker**，但不是所有執行的唯一執行者。"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "這是 2026-08-01 命名討論；後續 r4/SST 的 Host/AgentOS 角色演進需另行 Owner 裁決。"
+  },
+  {
+    "claim_id": "L6-C62",
+    "claim": "R2 2026-08-02 最終收斂藍圖曾把 FSDT 當唯一金融 Kernel、Spartoi AgentOS 當唯一控制真相、Hermes 當預設 Manager、Codex 當受限主 Worker；該當時版本同時標實作/runtime NOT_RUN、Paper/Shadow/Live NOT_RUN/BLOCKED、Release FAIL_CLOSED。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R2_DESIGN_INTENT/SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md:L30-L48", "quote": "**FSDT 是唯一金融 Kernel；Spartoi AgentOS 是唯一控制真相；Hermes 是預設 Manager；Codex 是受限主 Worker；外部成熟能力最大化復用，只自建不可外包的權威、權限、HumanGate、Receipt／Reconciliation、風險否決與薄 Binding。**"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "此 R2 版本較早；SST r2 2026-11-21 主張 FHS 通用工程硬依賴移除並以 Hermes native-first 取代舊控制角色，兩者差異需 Main 以最新 Owner 裁決處理，不可偷偷沿用舊 AgentOS 主權。"
+  },
+  {
+    "claim_id": "L6-C63",
+    "claim": "INFERENCE：SQS 核心應保留在其唯一金融 domain；SWOF Shared Fabric/七 planes/八 ports 的研究、知識、工作交換、工具能力與檔案 evidence 功能應改由 AES 1.0.0 + CKRS 0.7.0 的全棧/全內鏈工程控制與證據鏈承接，而非重建第二套 SWOF 服務。",
+    "type": "INFERENCE",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68-L68", "quote": "逐步拆除 FHS 通用工程硬依賴；讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-03.md:L304-L338", "quote": "金融事實之唯一 canonical writer 屬 SQS Finance Domain／source-resolved `src/kernel/fsdt`，HGK WorkOrder、PIPD lifecycle、Fabric effect 與 SWOF 投影不得在自己的命名空間再主寫金融真理。"}
+    ],
+    "confidence": "Medium-High",
+    "counterevidence_or_gap": "AES/CKRS 不在來源正文內；這是本輪指定替代基座的整合推論，尚未有 Port-by-Port adapter、ProviderOFF 實測或 Owner probe。"
+  },
+  {
+    "claim_id": "L6-C64",
+    "claim": "INFERENCE：FHS 七根工程父依賴應由 AES 的 Goal/Plan/TASKS、JIT/HARNESS/LOOP、lane lease/grant、worktree/receipt/handoff 等全內鏈控制取代；但 AES 只管工程控制與證據，不得取代 Original Issuer、R09/R00/R13/R16/R18 或金融/Repo 真權限。",
+    "type": "INFERENCE",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L370-L382", "quote": "Legacy ManagedCompatibility 的 `Deadline/Scope/Owner/Undo` 待 Q02，不得作 FHS General Hard 的後門。"},
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L386-L416", "quote": "`NativeAdmissionSeam` **不是新的許可權威**"}
+    ],
+    "confidence": "Medium",
+    "counterevidence_or_gap": "AES receipts 自身為 TEST_ENV_ONLY/host_authenticity_verified=false；需 Owner 認可、Adapter 設計及真實 Host/Repo 驗證，尚無 host attestation。"
+  },
+  {
+    "claim_id": "L6-C65",
+    "claim": "INFERENCE：八 Shared Ports 應降格為 AES/CKRS 的 read-only 檔案/artifact/evidence schema 與交付接口（去識別決策摘要、工具證據、受界任務封包、R09 唯讀摘要、螢幕觀測、oracle/fixture、契約 handoff、Broker 已對帳摘要），不得成為新的內部鏈授權 token；所有 R09/R00/Broker 真實 writer 留在金融域。",
+    "type": "INFERENCE",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L555-L572", "quote": "不得把 Port 做成金融准入 token 或第九個通用授權 Port。"},
+      {"locator": "R6_SWOF_ARCHIVE/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-14.md:L110-L129", "quote": "窄腰為八個具方向、所有權及拒絕規則的 read-only Ports；界線上唯一允許的效力是「寫入本地設計／觀測 receipt」，不是世界效果。"}
+    ],
+    "confidence": "Medium",
+    "counterevidence_or_gap": "八個 Port 的具體 AES/CKRS 欄位對映、版本 pin、負例與 same-sample ProviderOFF parity 尚未建立；AES 只是替代工程基座，不是來源內已存在之實作。"
+  },
+  {
+    "claim_id": "L6-C66",
+    "claim": "INFERENCE：Main 應把 SST 2026-11-21 r2 當最新作者級設計整合基線、把 R1/R2 當原始意圖/前史交叉證據；但因原 Reader 未綁、Q01-Q03 未決、H01/H02/H08 及 FHS 五 Seam/七根口徑差異仍在，必須維持 HOLD/ConflictLedger，不能宣稱 archive supersession 或正式 production。",
+    "type": "INFERENCE",
+    "locators": [
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L62-L70", "quote": "`AUTHOR_DESIGN_ONLY`；本輪 r2 作者正文**已啟用**（`USER_DIRECTED_DESIGN_ACTIVE`），原四冊、原 PH、Native Host、正式 PIPD、Repo 及金融領域都沒有宣稱被啟用或取代。"},
+      {"locator": "R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1749-L1749", "quote": "PLP-12｜SWOF 八 Shared Ports、FHS 五 Seam、GENIE Consumer"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "本推論是 bounded lane 的整合建議；Original Reader/Owner 決定不在本 lane 權限，五 Seam 與七根是否同一軸尚待裁決。"
+  },
+  {
+    "claim_id": "L6-C67",
+    "claim": "R1 工程 DOC-00 的角色表把 SQS-THC 定為唯一建置／驗收／交付主體，FSDT 持有金融語義、RBWI 持有人類操作契約、Spartoi AgentOS 持有 canonical task/control state、Hermes 是 replaceable manager host、Codex 是 bounded worker；角色表面不得互換。",
+    "type": "FACT",
+    "locators": [
+      {"locator": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L187-L255", "quote": "SQS-THC 是本次唯一建置、驗收與交付主體。TW-ICT FSDT 持有金融語義；RBWI 持有人類操作契約；Spartoi AgentOS 持有 canonical task/control state；Hermes 是可替換 manager host；Codex 是 bounded worker"}
+    ],
+    "confidence": "High",
+    "counterevidence_or_gap": "此為 2026-08-04 R1 前史角色表，不代表目前 Repo/Host 或 R6 後期 AgentOS/Hermes native 角色已完全一致；需與 SST r2 做 Owner 裁決。"
+  }
+]
