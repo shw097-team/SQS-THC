@@ -1,0 +1,958 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-25T14:31:16.015069+00:00",
+  "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "升級",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_UPGRADE_RESEARCH",
+      "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:upgrade:R3",
+      "kind": "markdown_upgrade_plan_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "升級",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 5649,
+      "locators": [
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 43,
+          "column": 26
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 48,
+          "column": 19
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 70,
+          "column": 25
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 117,
+          "column": 464
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 223,
+          "column": 132
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 304,
+          "column": 6
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1237,
+          "column": 32
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1462,
+          "column": 185
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1604,
+          "column": 27
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1620,
+          "column": 27
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1628,
+          "column": 95
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 9,
+          "column": 8
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 33,
+          "column": 19
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 52,
+          "column": 70
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 90,
+          "column": 34
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 115,
+          "column": 108
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 118,
+          "column": 71
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 119,
+          "column": 90
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 134,
+          "column": 98
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 432,
+          "column": 24
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 5649,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PRIOR_RESEARCH",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "evidence_ref": "prior-task-2026-12-25:principal-angle",
+      "kind": "prior_ckrs_research_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "升級",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 206,
+      "locators": [
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 5,
+          "column": 223
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 81,
+          "column": 226
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 404,
+          "column": 60
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 401,
+          "column": 155
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 409,
+          "column": 155
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 417,
+          "column": 155
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 1117,
+          "column": 159
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 1125,
+          "column": 159
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 1133,
+          "column": 159
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/harness/roots-snapshot.json",
+          "line": 534,
+          "column": 155
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/harness/roots-snapshot.json",
+          "line": 542,
+          "column": 155
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "query-summary.json",
+          "line": 51,
+          "column": 63
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/o1-l2-intent/roots-snapshot.json",
+          "line": 6,
+          "column": 59
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/o1-l2-intent/roots-snapshot.json",
+          "line": 17,
+          "column": 63
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/o1-l2-intent/roots-snapshot.json",
+          "line": 38,
+          "column": 63
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/o1-l2-intent/roots-snapshot.json",
+          "line": 59,
+          "column": 63
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "jit-state.json",
+          "line": 12,
+          "column": 226
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/hitl/query-ledger.json",
+          "line": 417,
+          "column": 155
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/hitl/query-ledger.json",
+          "line": 425,
+          "column": 155
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/hitl/query-ledger.json",
+          "line": 433,
+          "column": 155
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 206,
+      "locators_truncated": true
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 5855,
+      "locators": [
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 43,
+          "column": 26
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 48,
+          "column": 19
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 70,
+          "column": 25
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 117,
+          "column": 464
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 223,
+          "column": 132
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 304,
+          "column": 6
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1237,
+          "column": 32
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1462,
+          "column": 185
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1604,
+          "column": 27
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1620,
+          "column": 27
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1628,
+          "column": 95
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 9,
+          "column": 8
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 33,
+          "column": 19
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 52,
+          "column": 70
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 90,
+          "column": 34
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 115,
+          "column": 108
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 118,
+          "column": 71
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 119,
+          "column": 90
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 134,
+          "column": 98
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+          "line": 432,
+          "column": 24
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_UPGRADE_RESEARCH",
+          "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+          "evidence_ref": "user-task-2026-12-25:upgrade:R3",
+          "kind": "markdown_upgrade_plan_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "升級",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 5649,
+          "locators": [
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 43,
+              "column": 26
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 48,
+              "column": 19
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 70,
+              "column": 25
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 117,
+              "column": 464
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 223,
+              "column": 132
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 304,
+              "column": 6
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 1237,
+              "column": 32
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 1462,
+              "column": 185
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 1604,
+              "column": 27
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 1620,
+              "column": 27
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 1628,
+              "column": 95
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 9,
+              "column": 8
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 33,
+              "column": 19
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 52,
+              "column": 70
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 90,
+              "column": 34
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 115,
+              "column": 108
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 118,
+              "column": 71
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 119,
+              "column": 90
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 134,
+              "column": 98
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
+              "line": 432,
+              "column": 24
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 5649,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_PRIOR_RESEARCH",
+          "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+          "evidence_ref": "prior-task-2026-12-25:principal-angle",
+          "kind": "prior_ckrs_research_baseline",
+          "enabled": true,
+          "authorized": true,
+          "query": "升級",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 206,
+          "locators": [
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 5,
+              "column": 223
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 81,
+              "column": 226
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 404,
+              "column": 60
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 401,
+              "column": 155
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 409,
+              "column": 155
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 417,
+              "column": 155
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 1117,
+              "column": 159
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 1125,
+              "column": 159
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 1133,
+              "column": 159
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/harness/roots-snapshot.json",
+              "line": 534,
+              "column": 155
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/harness/roots-snapshot.json",
+              "line": 542,
+              "column": 155
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "query-summary.json",
+              "line": 51,
+              "column": 63
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/o1-l2-intent/roots-snapshot.json",
+              "line": 6,
+              "column": 59
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/o1-l2-intent/roots-snapshot.json",
+              "line": 17,
+              "column": 63
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/o1-l2-intent/roots-snapshot.json",
+              "line": 38,
+              "column": 63
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/o1-l2-intent/roots-snapshot.json",
+              "line": 59,
+              "column": 63
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "jit-state.json",
+              "line": 12,
+              "column": 226
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/hitl/query-ledger.json",
+              "line": 417,
+              "column": 155
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/hitl/query-ledger.json",
+              "line": 425,
+              "column": 155
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/hitl/query-ledger.json",
+              "line": 433,
+              "column": 155
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 206,
+          "locators_truncated": true
+        }
+      ],
+      "locators_total": 5855,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [],
+  "findings_total": 5855,
+  "findings_returned": 0,
+  "findings_truncated": true,
+  "findings_ref": null,
+  "drilldown": {
+    "required": true,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 5855 findings; full findings deferred until explicit --drilldown"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 5855 findings; full findings deferred until explicit --drilldown"
+  ]
+}

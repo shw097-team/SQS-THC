@@ -1,0 +1,958 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-25T14:31:12.116358+00:00",
+  "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "PIPD",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_UPGRADE_RESEARCH",
+      "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:upgrade:R3",
+      "kind": "markdown_upgrade_plan_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "PIPD",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 5619,
+      "locators": [
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 11,
+          "column": 296
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 46,
+          "column": 99
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 57,
+          "column": 100
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 65,
+          "column": 589
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 94,
+          "column": 30
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1624,
+          "column": 166
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT × MS-CEP_升級總討論.md",
+          "line": 1585,
+          "column": 146
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 14,
+          "column": 17
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 20,
+          "column": 37
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 65,
+          "column": 90
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 358,
+          "column": 127
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 434,
+          "column": 57
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 466,
+          "column": 68
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 470,
+          "column": 48
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 472,
+          "column": 1
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 507,
+          "column": 55
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 535,
+          "column": 9
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 539,
+          "column": 134
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 5619,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PRIOR_RESEARCH",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "evidence_ref": "prior-task-2026-12-25:principal-angle",
+      "kind": "prior_ckrs_research_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "PIPD",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 835,
+      "locators": [
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 5,
+          "column": 84
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 14,
+          "column": 127
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 81,
+          "column": 87
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 402,
+          "column": 74
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 29,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 37,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 45,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 53,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 61,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 69,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 77,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 85,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 93,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 101,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 109,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 117,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 125,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 133,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 141,
+          "column": 37
+        },
+        {
+          "kind": "prior_ckrs_research_baseline",
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 149,
+          "column": 36
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 835,
+      "locators_truncated": true
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 6454,
+      "locators": [
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 11,
+          "column": 296
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 46,
+          "column": 99
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 57,
+          "column": 100
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 65,
+          "column": 589
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 94,
+          "column": 30
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+          "line": 1624,
+          "column": 166
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT × MS-CEP_升級總討論.md",
+          "line": 1585,
+          "column": 146
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 14,
+          "column": 17
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 20,
+          "column": 37
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 33,
+          "column": 3
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 65,
+          "column": 90
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 358,
+          "column": 127
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 434,
+          "column": 57
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 466,
+          "column": 68
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 470,
+          "column": 48
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 472,
+          "column": 1
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 507,
+          "column": 55
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 535,
+          "column": 9
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+          "line": 539,
+          "column": 134
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_UPGRADE_RESEARCH",
+          "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+          "evidence_ref": "user-task-2026-12-25:upgrade:R3",
+          "kind": "markdown_upgrade_plan_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "PIPD",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 5619,
+          "locators": [
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 11,
+              "column": 296
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 46,
+              "column": 99
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 57,
+              "column": 100
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 65,
+              "column": 589
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 94,
+              "column": 30
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
+              "line": 1624,
+              "column": 166
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT × MS-CEP_升級總討論.md",
+              "line": 1585,
+              "column": 146
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 14,
+              "column": 17
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 20,
+              "column": 37
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 33,
+              "column": 3
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 65,
+              "column": 90
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 358,
+              "column": 127
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 434,
+              "column": 57
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 466,
+              "column": 68
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 470,
+              "column": 48
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 472,
+              "column": 1
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 507,
+              "column": 55
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 535,
+              "column": 9
+            },
+            {
+              "kind": "markdown_upgrade_plan_corpus",
+              "root_id": "R3_UPGRADE_PLAN",
+              "family": "knowledge",
+              "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md",
+              "line": 539,
+              "column": 134
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 5619,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "R0_PRIOR_RESEARCH",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_PRIOR_RESEARCH",
+          "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+          "evidence_ref": "prior-task-2026-12-25:principal-angle",
+          "kind": "prior_ckrs_research_baseline",
+          "enabled": true,
+          "authorized": true,
+          "query": "PIPD",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 835,
+          "locators": [
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 5,
+              "column": 84
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 14,
+              "column": 127
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 81,
+              "column": 87
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 402,
+              "column": 74
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 29,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 37,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 45,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 53,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 61,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 69,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 77,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 85,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 93,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 101,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 109,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 117,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 125,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 133,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 141,
+              "column": 37
+            },
+            {
+              "kind": "prior_ckrs_research_baseline",
+              "root_id": "R0_PRIOR_RESEARCH",
+              "family": "knowledge",
+              "path": "searches/design-intent/query-ledger.json",
+              "line": 149,
+              "column": 36
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 835,
+          "locators_truncated": true
+        }
+      ],
+      "locators_total": 6454,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [],
+  "findings_total": 6454,
+  "findings_returned": 0,
+  "findings_truncated": true,
+  "findings_ref": null,
+  "drilldown": {
+    "required": true,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 6454 findings; full findings deferred until explicit --drilldown"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 6454 findings; full findings deferred until explicit --drilldown"
+  ]
+}

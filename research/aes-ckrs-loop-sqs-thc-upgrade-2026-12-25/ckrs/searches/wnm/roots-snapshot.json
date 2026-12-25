@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-25T14:31:07.444144+00:00",
+  "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+  "query": "WnM",
+  "roots": [
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_UPGRADE_RESEARCH",
+      "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:upgrade:R3",
+      "kind": "markdown_upgrade_plan_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "WnM",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 47,
+      "locators": [
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 743,
+          "column": 50
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 744,
+          "column": 42
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 1275,
+          "column": 3
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 1800,
+          "column": 50
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 1858,
+          "column": 22
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 2265,
+          "column": 32
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 2489,
+          "column": 112
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 3046,
+          "column": 13
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 35,
+          "column": 176
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 209,
+          "column": 33
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 356,
+          "column": 41
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 358,
+          "column": 68
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 360,
+          "column": 68
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 362,
+          "column": 66
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 372,
+          "column": 4
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 386,
+          "column": 2
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 435,
+          "column": 10
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 447,
+          "column": 10
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 458,
+          "column": 10
+        },
+        {
+          "kind": "markdown_upgrade_plan_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md",
+          "line": 468,
+          "column": 10
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 47,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PRIOR_RESEARCH",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+      "evidence_ref": "prior-task-2026-12-25:principal-angle",
+      "kind": "prior_ckrs_research_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "WnM",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ]
+}
