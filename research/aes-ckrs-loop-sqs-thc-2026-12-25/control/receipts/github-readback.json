@@ -1,0 +1,46 @@
+{
+  "ok": false,
+  "kind": "GITHUB_PUSH_READBACK",
+  "repo": "shw097-team/SQS-THC",
+  "branch": "published-20261015",
+  "remote_commit": "b4440c544e527ebcb5bce74a4dd808a3887fc57a",
+  "tree_sha": "83d06f0b0247bf31f8f1bd2b0b2660fcd8de6bfb",
+  "commit_message": "research(aes-loop): complete CKRS audit, manifests, AES activation/grant and verifier remediation",
+  "commit_date": "2026-12-25T14:08:53Z",
+  "read_at": "2026-12-25T14:12:01.6824219Z",
+  "checked_paths": [
+    {
+      "id": "report",
+      "path": "research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs/research-report.md",
+      "local_sha256": "b28ce78017f3186c768fee166180aec9fc46ac28de84a9943282909aa463ff78",
+      "remote_sha256": "91806379064181d062516b327cda723824ab2aac0a93325b2a493e2550e43295",
+      "match": false,
+      "bytes": 168342
+    },
+    {
+      "id": "manifest",
+      "path": "research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs/delivery-manifest.json",
+      "local_sha256": "8dcc07a9ac15099280bbbd9782d26c43531258c6a69a5b18a67c061fec78aacd",
+      "remote_sha256": "8dcc07a9ac15099280bbbd9782d26c43531258c6a69a5b18a67c061fec78aacd",
+      "match": true,
+      "bytes": 10216
+    },
+    {
+      "id": "replacement",
+      "path": "research/aes-ckrs-loop-sqs-thc-2026-12-25/replacement/sw-of-fhs-to-aes-matrix.md",
+      "local_sha256": "539cce937bdaca610d45ed0a31206ced9d4bde9ad6faf104c3dce4fdfc19191b",
+      "remote_sha256": "fbc172a828871c23af27267e9fc813cd44f0bbe38b1f0f909f0c2f15b3925f0b",
+      "match": false,
+      "bytes": 13999
+    },
+    {
+      "id": "verifier",
+      "path": "research/aes-ckrs-loop-sqs-thc-2026-12-25/lanes/l3-verifier/verifier-report.md",
+      "local_sha256": "175a1e4dd300524796c67f6f00eabfe9250cc8a028207a50a0dc21e51319930a",
+      "remote_sha256": "741e2b00ea7323eca10adf815bcd7086af11548e261b293b91fb0d905313b521",
+      "match": false,
+      "bytes": 40850
+    }
+  ],
+  "claim_ceiling": "REMOTE_READBACK_ONLY_NOT_RELEASE_OR_HOST_ATTESTATION"
+}

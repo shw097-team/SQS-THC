@@ -60,6 +60,8 @@ This directory is the self-contained research and process-artifact bundle for th
   AES M2 + `--ckrs-full` allows only 2–4 read-only lanes and no fifth `main`
   lane. After verifier review, Main appended revision 2 (`control/execplan-rev2.json`,
   `control/lanes-v2.json`) reassigning each task to the four disjoint scopes so
-  activation/grant validation can run. This is a **structural scope-mapping
-  alignment**, not a claim that gate-level subagents wrote canonical files;
-  Main remained the sole canonical writer as required by the profile.
+  activation/grant validation can run. Revision 3 (`control/execplan-rev3.json`)
+  keeps the same tasks/scopes and re-binds CKRS/AES receipts after LF byte
+  normalization for cross-platform SHA-256 reproducibility. This is a **structural
+  scope-mapping alignment**, not a claim that gate-level subagents wrote
+  canonical files; Main remained the sole canonical writer as required by the profile.

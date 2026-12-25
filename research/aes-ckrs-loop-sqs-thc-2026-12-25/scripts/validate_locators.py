@@ -57,7 +57,7 @@ def main(paths: list[str]) -> int:
         "limitations": "Checks membership, line bounds, and locator syntax only; not semantic entailment.",
     }
     out = RUN_DIR / "evidence" / "locator-validation.json"
-    out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0 if result["ok"] else 1
 

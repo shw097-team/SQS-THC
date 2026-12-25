@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "kind": "DeliveryManifest",
-  "created_at": "2026-12-25T14:05:58.955316+00:00",
+  "created_at": "2026-12-25T14:15:05.821354+00:00",
   "root_ref": ".",
   "canonical_report": "research-report.md",
   "file_count": 51,
-  "total_bytes": 1181200,
+  "total_bytes": 1173998,
   "files": [
     {
       "path": "brief.json",
@@ -16,8 +16,8 @@
     {
       "path": "coverage-matrix.csv",
       "role": "artifact",
-      "bytes": 2260,
-      "sha256": "a1342785f0c1affd55f6e30295084d0f570cd1d0069b2f5c8ad01fec85ea86eb"
+      "bytes": 2247,
+      "sha256": "c09f9b3d6484e5d43151bd4b256b2196ed95a83f70546f3a4176691c8544a93e"
     },
     {
       "path": "coverage-outline.md",
@@ -28,8 +28,8 @@
     {
       "path": "evidence-ledger.md",
       "role": "artifact",
-      "bytes": 2868,
-      "sha256": "3ef985c0d9898c7497fdb3ad13d7edfeec6b1a23ac564097b3bbc8f3f4240bc5"
+      "bytes": 2824,
+      "sha256": "49f55bcaa7b2b9a00ae7f06603f1a8a4bebdd3154cba71f3367e0f3ff7aa1346"
     },
     {
       "path": "intent-quotes.md",
@@ -40,26 +40,26 @@
     {
       "path": "jit-state.json",
       "role": "artifact",
-      "bytes": 17119,
-      "sha256": "371804f0449bc7d6b38a7f393031c6342de43fea1a06105ef086ca92ac20fa51"
+      "bytes": 16959,
+      "sha256": "b91e8d8597ba4785b1b3a1440edea404aa9125182eabecf9dfe97b6597bf17f4"
     },
     {
       "path": "query-summary.json",
       "role": "artifact",
       "bytes": 6938,
-      "sha256": "f5085dbaf21c90085f19f0a6209dbaaa6c9bd44f94f080b02178596d866be49a"
+      "sha256": "b4a39152041a2a949a43b583026291be58ba957b1f169c96e47de014d07a1224"
     },
     {
       "path": "report-audit.json",
       "role": "artifact",
       "bytes": 5908,
-      "sha256": "88974fe582b8e708814cb4a5dab5463a8d7ba6f0449a40f09e1efdcd5196b18f"
+      "sha256": "51d79db75d92af91fa391cacb1f21a22ff85c8c9d1dc1d2c4ccf9955dfd252e1"
     },
     {
       "path": "research-report.md",
       "role": "canonical_report",
-      "bytes": 169684,
-      "sha256": "b28ce78017f3186c768fee166180aec9fc46ac28de84a9943282909aa463ff78"
+      "bytes": 168342,
+      "sha256": "91806379064181d062516b327cda723824ab2aac0a93325b2a493e2550e43295"
     },
     {
       "path": "reverse-audit.md",
@@ -262,14 +262,14 @@
     {
       "path": "source-manifest.json",
       "role": "source_manifest",
-      "bytes": 314379,
-      "sha256": "b2c852b1b3c1a20c50ad160a782fa9ad8015992671097fe165ad7341d499309f"
+      "bytes": 308931,
+      "sha256": "9ea7cb42657bb3c9a5480c643c1fae9b7d50cd4ad1d126c957b5a26416407e7b"
     },
     {
       "path": "verification/c10/challenge-input.json",
       "role": "artifact",
-      "bytes": 1917,
-      "sha256": "bb1e8e0c8602ce9bb695b76d09d4e5443a59d13bffb8d0614ed2fc42d6cb9402"
+      "bytes": 1892,
+      "sha256": "518e3cdcffdea5d065cc2332500aec3fc2feaa809fd2d3c403908d1ff91d6090"
     },
     {
       "path": "verification/c10/challenge-query-3689b8da86ee23d9.json",
@@ -292,14 +292,14 @@
     {
       "path": "verification/c10/verify-input.json",
       "role": "artifact",
-      "bytes": 2570,
-      "sha256": "c47fea86c9e62a8f5fe6646af1595e9ae403fd161a0f28ecbc8586b180579342"
+      "bytes": 2519,
+      "sha256": "92e02aa261af9e95b30025b622da702ecf68fd52f55122fbec662cd6e326219b"
     },
     {
       "path": "verification/challenge-input.json",
       "role": "artifact",
-      "bytes": 6297,
-      "sha256": "78ae92d91d5294e98d07600dea4311ea2f6d388264bcf38b6985b879ad8f74fa"
+      "bytes": 6178,
+      "sha256": "30e52e4c02042bc749c2ec0a71602764ff3f2b34a8dc14f45e86fa0d2784273d"
     },
     {
       "path": "verification/challenge-query-744210cb6f1330d4.json",

@@ -72,7 +72,7 @@ def main() -> int:
         ],
     }
     out = RUN_DIR / "ckrs" / "source-manifest.json"
-    out.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({"ok": True, "out": str(out), "totals": manifest["totals"]}, ensure_ascii=False, indent=2))
     return 0
 

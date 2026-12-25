@@ -159,7 +159,7 @@ def main() -> int:
         "files": records,
     }
     out_json = OUT_DIR / "corpus-inventory.json"
-    out_json.write_text(json.dumps(inventory, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out_json.write_text(json.dumps(inventory, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     md = [
         "# Authorized corpus map",
@@ -195,7 +195,7 @@ def main() -> int:
             f"| {r['source_root_id']} | `{r['rel_path']}` | {r['bytes']/1024:.1f} | "
             f"{r['lines']} | {first_h1} | `{r['sha256'][:12]}` |"
         )
-    (OUT_DIR / "corpus-map.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (OUT_DIR / "corpus-map.md").write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({"ok": True, "inventory": str(out_json), "totals": inventory["totals"]}, ensure_ascii=False, indent=2))
     return 0
 

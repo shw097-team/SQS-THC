@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "OutcomeJitDag",
-  "created_at": "2026-12-25T13:11:47.022081+00:00",
+  "created_at": "2026-12-25T14:14:14.724203+00:00",
   "status": "COMPLETE",
   "brief_sha256": "80433f34e32ffbe787db8d644de8aa1b9d99d27a5036d9de6f529ae6097e2a40",
   "brief_kind": "ResearchBrief",
@@ -234,11 +234,9 @@
       "evidence_refs": [
         "searches/swof/query-ledger.json",
         "searches/fhs/query-ledger.json",
-        "searches/design-intent/query-ledger.json",
-        "searches/harness/query-ledger.json",
-        "searches/raw-intent/query-ledger.json"
+        "searches/design-intent/query-ledger.json"
       ],
-      "note": "14 scoped exact-lexical query ledgers; 3 parallel source lanes launched"
+      "note": "16 scoped exact-lexical query ledgers; 3 parallel source lanes"
     },
     "O2": {
       "id": "O2",
@@ -269,7 +267,7 @@
         "../lanes/l2-design-intent/lane-report.md",
         "../analysis/cross-source-synthesis.md"
       ],
-      "note": "three source lanes merged by Main; 95 distinct source files cited in main+lanes"
+      "note": "three source lanes merged by Main; 95 distinct source files cited"
     },
     "O4": {
       "id": "O4",
@@ -282,7 +280,7 @@
       "status": "DONE",
       "attempts": 1,
       "evidence_refs": [],
-      "note": "coverage gap check: strict report-audit ok, 12/12 dimensions, source coverage 1.0; verifier P1/P2 addressed or documented"
+      "note": "coverage gap check: strict report-audit pending final rerun; verifier P1/P2 addressed or documented"
     },
     "O5": {
       "id": "O5",
@@ -330,7 +328,7 @@
       "status": "DONE",
       "attempts": 1,
       "evidence_refs": [],
-      "note": "canonical report finalized after integrating all 4 lanes and P1/P2 remediation"
+      "note": "canonical report finalized after integrating all 4 lanes and P1/P2 remediation; LF-normalized bytes for cross-platform SHA reproducibility"
     },
     "O8": {
       "id": "O8",
@@ -357,75 +355,75 @@
       "sha256": "58a324d4218d09eeb12ae6ba8c26dfda7a35ed09d3894a982249c5050e822e18",
       "bytes": 2114,
       "node": "O2",
-      "at": "2026-12-25T13:16:31.869862+00:00"
+      "at": "2026-12-25T14:14:15.820307+00:00"
+    },
+    {
+      "path": "report-audit.json",
+      "sha256": "88974fe582b8e708814cb4a5dab5463a8d7ba6f0449a40f09e1efdcd5196b18f",
+      "bytes": 5908,
+      "node": "O4",
+      "at": "2026-12-25T14:14:16.537624+00:00"
     },
     {
       "path": "verification/c10/evidence-result.json",
       "sha256": "031601b8ce20f824bd6530785355c146805821716b565a8a868e31cf70d8e6c0",
       "bytes": 7988,
       "node": "O5",
-      "at": "2026-12-25T13:49:10.934705+00:00"
-    },
-    {
-      "path": "report-audit.json",
-      "sha256": "e0fd020f7dfd8496ceeb11da7118366d84c51c004047cf3702b5dbca9663e493",
-      "bytes": 5908,
-      "node": "O4",
-      "at": "2026-12-25T14:05:08.542046+00:00"
+      "at": "2026-12-25T14:14:16.956504+00:00"
     },
     {
       "path": "verification/challenge-result.json",
       "sha256": "1680fec97075be8a5e552413fdb293d510fd0c49a9622807210a58b8aba77341",
       "bytes": 1795,
       "node": "O6",
-      "at": "2026-12-25T14:05:08.929693+00:00"
+      "at": "2026-12-25T14:14:17.359426+00:00"
     },
     {
       "path": "research-report.md",
-      "sha256": "b28ce78017f3186c768fee166180aec9fc46ac28de84a9943282909aa463ff78",
-      "bytes": 169684,
+      "sha256": "91806379064181d062516b327cda723824ab2aac0a93325b2a493e2550e43295",
+      "bytes": 168342,
       "node": "O7",
-      "at": "2026-12-25T14:05:09.329070+00:00"
+      "at": "2026-12-25T14:14:17.739411+00:00"
     },
     {
       "path": "evidence-ledger.md",
-      "sha256": "3ef985c0d9898c7497fdb3ad13d7edfeec6b1a23ac564097b3bbc8f3f4240bc5",
-      "bytes": 2868,
+      "sha256": "49f55bcaa7b2b9a00ae7f06603f1a8a4bebdd3154cba71f3367e0f3ff7aa1346",
+      "bytes": 2824,
       "node": "O8",
-      "at": "2026-12-25T14:05:57.927064+00:00"
+      "at": "2026-12-25T14:15:05.034457+00:00"
     },
     {
       "path": "coverage-matrix.csv",
-      "sha256": "a1342785f0c1affd55f6e30295084d0f570cd1d0069b2f5c8ad01fec85ea86eb",
-      "bytes": 2260,
+      "sha256": "c09f9b3d6484e5d43151bd4b256b2196ed95a83f70546f3a4176691c8544a93e",
+      "bytes": 2247,
       "node": "O8",
-      "at": "2026-12-25T14:05:57.930056+00:00"
+      "at": "2026-12-25T14:15:05.037449+00:00"
     },
     {
       "path": "source-manifest.json",
-      "sha256": "b2c852b1b3c1a20c50ad160a782fa9ad8015992671097fe165ad7341d499309f",
-      "bytes": 314379,
+      "sha256": "9ea7cb42657bb3c9a5480c643c1fae9b7d50cd4ad1d126c957b5a26416407e7b",
+      "bytes": 308931,
       "node": "O8",
-      "at": "2026-12-25T14:05:57.933048+00:00"
+      "at": "2026-12-25T14:15:05.041439+00:00"
     },
     {
       "path": "reverse-audit.md",
       "sha256": "8620ff6f98c059e337048c9954a96a808108ee1055177cda2321f6ca82ed2430",
       "bytes": 3524,
       "node": "O8",
-      "at": "2026-12-25T14:05:57.936040+00:00"
+      "at": "2026-12-25T14:15:05.044430+00:00"
     },
     {
       "path": "intent-quotes.md",
       "sha256": "fa08be9176168e2f5fd1133a00df95fd0c214bb642c6da3a6f52ae6b2ffe539c",
       "bytes": 3909,
       "node": "O8",
-      "at": "2026-12-25T14:05:57.939032+00:00"
+      "at": "2026-12-25T14:15:05.047422+00:00"
     }
   ],
   "events": [
     {
-      "at": "2026-12-25T13:16:31.125061+00:00",
+      "at": "2026-12-25T14:14:15.106216+00:00",
       "node": "O0",
       "status": "DONE",
       "note": "487 authorized files inventoried with SHA-256, lines, headings and keyword map",
@@ -436,22 +434,20 @@
       "triggered": false
     },
     {
-      "at": "2026-12-25T13:16:31.488881+00:00",
+      "at": "2026-12-25T14:14:15.463262+00:00",
       "node": "O1",
       "status": "DONE",
-      "note": "14 scoped exact-lexical query ledgers; 3 parallel source lanes launched",
+      "note": "16 scoped exact-lexical query ledgers; 3 parallel source lanes",
       "evidence_refs": [
         "searches/swof/query-ledger.json",
         "searches/fhs/query-ledger.json",
-        "searches/design-intent/query-ledger.json",
-        "searches/harness/query-ledger.json",
-        "searches/raw-intent/query-ledger.json"
+        "searches/design-intent/query-ledger.json"
       ],
       "gaps": [],
       "triggered": false
     },
     {
-      "at": "2026-12-25T13:16:31.869862+00:00",
+      "at": "2026-12-25T14:14:15.821304+00:00",
       "node": "O2",
       "status": "DONE",
       "note": "12 requested dimensions and challenge triggers mapped",
@@ -460,10 +456,10 @@
       "triggered": false
     },
     {
-      "at": "2026-12-25T13:49:10.565617+00:00",
+      "at": "2026-12-25T14:14:16.178350+00:00",
       "node": "O3",
       "status": "DONE",
-      "note": "three source lanes merged by Main; 95 distinct source files cited in main+lanes",
+      "note": "three source lanes merged by Main; 95 distinct source files cited",
       "evidence_refs": [
         "../lanes/l6-sw-of-archive/lane-report.md",
         "../lanes/l1-sqs-thc/lane-report.md",
@@ -474,7 +470,16 @@
       "triggered": false
     },
     {
-      "at": "2026-12-25T13:49:10.934705+00:00",
+      "at": "2026-12-25T14:14:16.537624+00:00",
+      "node": "O4",
+      "status": "DONE",
+      "note": "coverage gap check: strict report-audit pending final rerun; verifier P1/P2 addressed or documented",
+      "evidence_refs": [],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-25T14:14:16.956504+00:00",
       "node": "O5",
       "status": "DONE",
       "note": "C10 four-axis evidence verify VERIFIED; C02 challenge RESISTED; other claims remain L1/L2",
@@ -486,16 +491,7 @@
       "triggered": false
     },
     {
-      "at": "2026-12-25T14:05:08.542046+00:00",
-      "node": "O4",
-      "status": "DONE",
-      "note": "coverage gap check: strict report-audit ok, 12/12 dimensions, source coverage 1.0; verifier P1/P2 addressed or documented",
-      "evidence_refs": [],
-      "gaps": [],
-      "triggered": false
-    },
-    {
-      "at": "2026-12-25T14:05:08.929693+00:00",
+      "at": "2026-12-25T14:14:17.359426+00:00",
       "node": "O6",
       "status": "DONE",
       "note": "triggered by claim-ceiling/regression risk; C02/C10 challenges RESISTED; independent fresh verifier ACCEPT_AS_LOCAL_STRUCTURAL_REPORT (0 P0)",
@@ -506,16 +502,16 @@
       "triggered": true
     },
     {
-      "at": "2026-12-25T14:05:09.329070+00:00",
+      "at": "2026-12-25T14:14:17.739411+00:00",
       "node": "O7",
       "status": "DONE",
-      "note": "canonical report finalized after integrating all 4 lanes and P1/P2 remediation",
+      "note": "canonical report finalized after integrating all 4 lanes and P1/P2 remediation; LF-normalized bytes for cross-platform SHA reproducibility",
       "evidence_refs": [],
       "gaps": [],
       "triggered": true
     },
     {
-      "at": "2026-12-25T14:05:57.939032+00:00",
+      "at": "2026-12-25T14:15:05.047422+00:00",
       "node": "O8",
       "status": "DONE",
       "note": "report-audit strict ok; manifest draft verified; locator validation 378 valid/0 invalid; final manifest rebuilt after O8 and verified separately",
@@ -526,7 +522,7 @@
       "triggered": true
     }
   ],
-  "updated_at": "2026-12-25T14:05:57.939032+00:00",
+  "updated_at": "2026-12-25T14:15:05.047422+00:00",
   "budget_snapshot": null,
   "budget_blocked": false,
   "next_actions": [],

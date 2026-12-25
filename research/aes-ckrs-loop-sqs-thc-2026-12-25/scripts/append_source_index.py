@@ -42,7 +42,7 @@ def main() -> int:
     appendix = "\n".join(lines)
     if not text.endswith("\n"):
         text += "\n"
-    REPORT.write_text(text + "\n" + appendix, encoding="utf-8")
+    REPORT.write_text(text + "\n" + appendix, encoding="utf-8", newline="\n")
     print(json.dumps({"ok": True, "report": str(REPORT), "files_listed": len(INV["files"])}))
     return 0
 

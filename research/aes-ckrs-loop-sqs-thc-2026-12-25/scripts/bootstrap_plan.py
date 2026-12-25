@@ -224,7 +224,7 @@ def main() -> int:
         "- GoalCard verification list is checked in `control/acceptance-summary.json`.",
         "- CKRS report-audit strict coverage; manifest-verify; AES closure/loop audit receipts; GitHub readback.",
     ]
-    (RUN_DIR / "PLAN.md").write_text("\n".join(plan_md) + "\n", encoding="utf-8")
+    (RUN_DIR / "PLAN.md").write_text("\n".join(plan_md) + "\n", encoding="utf-8", newline="\n")
 
     lines = ["task_id\tlane\tdepends_on\twrite_scope\texpected\tacceptance_ref"]
     for t in tasks:
@@ -240,7 +240,7 @@ def main() -> int:
                 ]
             )
         )
-    (RUN_DIR / "TASKS.tsv").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (RUN_DIR / "TASKS.tsv").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({"ok": True, "base_commit": base_commit, "tasks": len(tasks), "lanes": len(lane_defs)}, indent=2))
     return 0
 

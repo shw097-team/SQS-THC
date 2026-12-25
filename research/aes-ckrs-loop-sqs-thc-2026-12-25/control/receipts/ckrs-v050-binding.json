@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "AES_CKRS_V050_BINDING_RECEIPT",
-  "created_at": "2026-12-25T14:07:33Z",
+  "created_at": "2026-12-25T14:15:40Z",
   "ok": true,
   "contract_family": "ckrs-v0.5.0",
   "plugin_binding": {
@@ -13,17 +13,17 @@
   "mission_id": "SQS-THC-AES-LOOP-20261225",
   "parent": {
     "goal_digest": "1c679deb39c7594582ced6a743c02edc9ba8376eb01c4e6c46dc76a5e0311949",
-    "plan_digest": "f39510beabc05bfbe0c89a62d318a1f03c80b5ecee350372f9821598c8d001f4"
+    "plan_digest": "29cd3db33f44dbfc2875f1f3e14d14452f5242020de8abfe61d9fd61c37c6120"
   },
   "child_ckrs_run": {
     "run_ref": "ckrs",
     "brief_sha256": "80433f34e32ffbe787db8d644de8aa1b9d99d27a5036d9de6f529ae6097e2a40",
-    "jit_state_sha256": "371804f0449bc7d6b38a7f393031c6342de43fea1a06105ef086ca92ac20fa51",
-    "report_audit_sha256": "88974fe582b8e708814cb4a5dab5463a8d7ba6f0449a40f09e1efdcd5196b18f",
-    "query_summary_sha256": "f5085dbaf21c90085f19f0a6209dbaaa6c9bd44f94f080b02178596d866be49a",
-    "delivery_manifest_sha256": "8dcc07a9ac15099280bbbd9782d26c43531258c6a69a5b18a67c061fec78aacd",
+    "jit_state_sha256": "b91e8d8597ba4785b1b3a1440edea404aa9125182eabecf9dfe97b6597bf17f4",
+    "report_audit_sha256": "51d79db75d92af91fa391cacb1f21a22ff85c8c9d1dc1d2c4ccf9955dfd252e1",
+    "query_summary_sha256": "b4a39152041a2a949a43b583026291be58ba957b1f169c96e47de014d07a1224",
+    "delivery_manifest_sha256": "f17e0d699ebf129c8cbbb75b8320b9d2d80902d4c2704ac5243c5d5b48f69e70",
     "canonical_report": "research-report.md",
-    "canonical_report_sha256": "b28ce78017f3186c768fee166180aec9fc46ac28de84a9943282909aa463ff78",
+    "canonical_report_sha256": "91806379064181d062516b327cda723824ab2aac0a93325b2a493e2550e43295",
     "files_manifest_verified": 51,
     "jit_status": "COMPLETE"
   },
@@ -45,3 +45,4 @@
     "Parent digests are caller-declared mission identifiers; AES activation rechecks them against GoalCard/ExecPlan."
   ]
 }
+

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "kind": "ReportAudit",
-  "at": "2026-12-25T14:05:28.009639+00:00",
+  "at": "2026-12-25T14:14:36.446761+00:00",
   "report_ref": "research-report.md",
-  "report_sha256": "b28ce78017f3186c768fee166180aec9fc46ac28de84a9943282909aa463ff78",
-  "report_bytes": 169684,
+  "report_sha256": "91806379064181d062516b327cda723824ab2aac0a93325b2a493e2550e43295",
+  "report_bytes": 168342,
   "report_lines": 1342,
   "non_whitespace_chars": 116996,
   "requested_dimensions": [

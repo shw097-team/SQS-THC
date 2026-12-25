@@ -1,7 +1,7 @@
 {
   "ok": true,
   "kind": "ManifestVerification",
-  "manifest_sha256": "d0e591f05758c94d6a787ffdca8b280e0fc919e86e5ccd61a91331d948aac5de",
+  "manifest_sha256": "12f7ad6d94fc9a41f5f3d027f51294f6e24399a74e3b75e75554848d865c6ff1",
   "file_count_manifest": 51,
   "file_count_actual": 51,
   "canonical_report": "research-report.md",
@@ -13,3 +13,4 @@
   "duplicate_canonical": [],
   "errors": []
 }
+
