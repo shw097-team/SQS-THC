@@ -1,0 +1,642 @@
+{
+  "lane": "l2-tech-selection",
+  "subject": "R3 upgrade-plan technology selection, external-wheel audit, denominator integrity and AES-first patch to the Phase-1 SQS-THC research",
+  "generated_on": "2026-12-25",
+  "locator_aliases": {
+    "R3_UPGRADE_PLAN": "C:/Projects/Agent_Workspace/SQS-THC_Workspace/source/歷史資料庫/【3】升級規劃",
+    "PHASE1_REPORT": "C:/Projects/Agent_Workspace/SQS-THC_Workspace/repo/SQS-THC/research/aes-ckrs-loop-sqs-thc-2026-12-25"
+  },
+  "notes": [
+    "All R3_UPGRADE_PLAN locators were resolved against the authorized local R3 tree; short_quote is an exact substring of the cited line span except WEB claims, which are search-result summaries and carry URL/query metadata.",
+    "DESIGN_DECISION_NOT_INSTALLED, REUSE_SELECTED, EVAL_ONLY, RESEARCH_ONLY, DESIGN_APPLICABLE, EXPECTED_NOT_OBSERVED and AUTHOR_DESIGN_ONLY are not installation, runtime admission, independent acceptance or production evidence.",
+    "This lane did not read credentials, did not install tools, did not run a native Hermes host, and did not write anything outside the assigned lane directory."
+  ],
+  "claims": [
+    {
+      "claim_id": "U2-C01",
+      "claim": "2026-11-06 技術選型藍圖 r2 的作者端主 Host 設計指定是 Hermes v0.22.5，不是 v0.22.6/0.22.7；本機實際 Host 尚未取得，整份文件僅為作者端修補候選且對 native/finance/independent/release fail-closed。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1-L9"
+      ],
+      "short_quote": "**主 Host 指定**：Hermes **v0.22.5**（不是 v0.22.6/0.22.7；本機實際 Host 尚未取得）",
+      "confidence": "high",
+      "gap_counterevidence": "這是較早 2026-11-06 的作者端設計；2026-11-15 PLP r4 已改以 0.23.1 為 target pin，見 U2-C27。"
+    },
+    {
+      "claim_id": "U2-C02",
+      "claim": "技術選型藍圖的核心架構命題是：原 SQS 五 Kernel／18 BASE 為主真相；Hermes v0.22.5 與 Codex 承接通用 UI/Agent/編碼；440 筆工具與 DOC17 513 筆准入逐項承接；不重造第二 Writer/Queue/Scheduler/FDA，也不刪金融、工具硬性義務、UX 或獨立驗收。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L11-L11"
+      ],
+      "short_quote": "以原 SQS 五 Kernel／18 BASE 為主真相，Hermes v0.22.5 與 Codex 承接通用 UI/Agent/編碼工作，逐項承接原四階段440筆工具與 DOC17 513 筆准入；不重造第二 Writer/Queue/Scheduler/FDA",
+      "confidence": "high",
+      "gap_counterevidence": "此為作者端設計命題，不是五 Kernel、Codex 或工具已在本機 runtime 綁定或驗收的證據；同文件 L8 自限 FAIL-CLOSED。"
+    },
+    {
+      "claim_id": "U2-C03",
+      "claim": "重用順序是 ORIGINAL EXISTING → 既有 Host builtin → 已准入 OSS → thin adapter → 有 Need/FitGap 的新套件 → 有實測容量證據才新服務；440 個來源 ID 或 513 行准入不是 513 個部署套件。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L52-L52"
+      ],
+      "short_quote": "不能因 440 個源 ID 或 DOC17 的 513 行就部署 513 個套件。",
+      "confidence": "high",
+      "gap_counterevidence": "此順序是方法規則；真正的 Need/Owner/Repo/ABI/Licence/Version/Windows 與退出驗收仍未全數取得。"
+    },
+    {
+      "claim_id": "U2-C04",
+      "claim": "技術選型藍圖的 17 技術區塊第 01–02 區是 Native Agent Host（Hermes v0.22.5 Desktop/Chat/Profile/Kanban/Cron/Skill/Plugin SDK）與 Coding Executor（Codex CLI/SDK separate runtime）；前者是 Host 候選，後者是受 HGK/Repo 權限約束的編碼執行器，不可把模型 provider 當 Codex。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L54-L58"
+      ],
+      "short_quote": "Coding Executor | Codex CLI／SDK（Separate Runtime） | Repo搜尋、最小補丁、測試、Resume",
+      "confidence": "high",
+      "gap_counterevidence": "v0.22.6 的 webapp/Cron cancel/Skill Lock 不可在 v0.22.5 呼叫；Codex 也需獨立 runtime/認證/工作樹實測，不能由模型名稱推導。"
+    },
+    {
+      "claim_id": "U2-C05",
+      "claim": "第 03–04 區是 Spec/PI/PD（原 SBL/PIPD 加必要時的 OpenSpec）與 Skill/TDD（Superpowers 小型 Skill 子集、pytest/Hypothesis/Ruff）；RequirementAtom/ACC/NEG/SHA 與金融負例只能由原 Writer/Checker 持有，工具不能生成第二規範或自核 R16。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L59-L60"
+      ],
+      "short_quote": "XS無Delta，S只在有Need用 OpenSpec；M/High走原PIPD",
+      "confidence": "high",
+      "gap_counterevidence": "2026-11-15 PLP r4 另提 OpenSpec v2.0.0 的 .agents/skills 入口變更；任何入口版本變更均需重驗，不能當 PIPD Writer。"
+    },
+    {
+      "claim_id": "U2-C06",
+      "claim": "第 05–06 區是 Language/Schema（原 Python/Pydantic/JSON Schema/uv）與 Local State（原 SQLite/FTS5+WAL）；uv lock、Schema validation、Windows/原 XQ ABI 各自受管，DB 中 task COMPLETE 不等於 Domain WorldRaw。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L61-L62"
+      ],
+      "short_quote": "| Local State | 原 SQLite/FTS5 + WAL | 単機有界 Task/Journal/FTS 索引 |",
+      "confidence": "high",
+      "gap_counterevidence": "SQLite WAL 只是單機 bounded state/FTS 候選，不是分散式 DB；是否已載入與 ABI 相容仍待原 Host/Repo probe。"
+    },
+    {
+      "claim_id": "U2-C07",
+      "claim": "第 07–08 區是 PIT Analytics（現有 DuckDB/Parquet/Arrow）與 Numeric/ETL（NumPy/SciPy；必要時 Polars/pandas/TA-Lib）；DuckDB 2.0 新檔舊讀者可能失敗，僅可 shadow dual-reader requalify；TA-Lib 輸出不是 SQS ICT Canonical Oracle。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L63-L64"
+      ],
+      "short_quote": "DuckDB 2.0 data format newer file old reader fail",
+      "confidence": "high",
+      "gap_counterevidence": "此為版本相容警示，未驗當地 DuckDB/Polars/TA-Lib pin、Windows wheel、效能或 PIT parity；不得因新版本直接升級。"
+    },
+    {
+      "claim_id": "U2-C08",
+      "claim": "第 09–10 區是 Experiment（原 FAR/AMSE/TrialRegistry 加 MLflow/Qlib）與 Knowledge/Retrieval（原 SWNDF 加 FTS5/BM25）；ECP TECH-14/15 的 MLflow/Qlib HARD 不可由新報告改成 OPTIONAL，Knowledge 先 lexical，只有 Recall 證據不足才試向量/GraphRAG。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L65-L66"
+      ],
+      "short_quote": "ECP TECH-14/15 HARD；Original OOS/Promotion",
+      "confidence": "high",
+      "gap_counterevidence": "MLflow/Qlib 的 ECP HARD 與 PIPD RESEARCH_ONLY 是跨來源法位衝突（技術選型討論 L1603）；SWNDF 在替換 SWOF/FHS 後也不得作硬依賴。"
+    },
+    {
+      "claim_id": "U2-C09",
+      "claim": "第 11–12 區是 Chart/UX（Hermes SDK，必要時 Lightweight Charts 或 Streamlit 唯讀備援）與 GitHub CI（GitHub Actions + Actions Lockfiles）；插件不是安全沙箱、ESM import/UX 需實測，CI green 不得冒充 R16/Issuer。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L67-L68"
+      ],
+      "short_quote": "plugin ESM import unknown→UX_NOT_QUALIFIED",
+      "confidence": "high",
+      "gap_counterevidence": "Lightweight Charts/Streamlit 只是 UI 候選/備援，沒有 12 WorkSurfaces 或 Windows Desktop 的完成證據；Actions Lockfiles 仍需 pin/權限/供應鏈審查。"
+    },
+    {
+      "claim_id": "U2-C10",
+      "claim": "第 13–17 區是 Agentic CI（gh-aw 只讀 triage 可選）、XQ/XS Desktop（原 Fabric FDA Router/Lease/SKU/Build，一般 CUA/pywinauto/UFO² 不取代唯一 FDA）、Risk/Finance（原 R02/R09/R00/R13 硬否決與 NoTrade）、Observability/SRE（原 Journal+有界 OTel）與 Supply/Scale（GitHub/OS lock、SLSA/OpenSSF；K8s/Redis/Neo4j 延後）。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L69-L73"
+      ],
+      "short_quote": "NoTrade被AI prompt繞過→FIN_DENY",
+      "confidence": "high",
+      "gap_counterevidence": "Fabric FDA 本身也未被本輪 runtime 驗證；在 AES-first 下只能作 optional external desktop provider，不得取代 R13 或取得金融權。"
+    },
+    {
+      "claim_id": "U2-C11",
+      "claim": "440 筆具名技術是五個獨立 namespace 的合計：ECP_TECH43 的 43 筆、NOBJ24 的 24 筆、DCCF62 的 62 筆、GLOBAL_TECH257 的 257 筆、TOOL_R2_TECH54 的 54 筆；唯一鍵為原 Namespace::原 ID，不按名稱合併。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1109",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1110-L1111",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1157-L1159",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1185-L1187",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1251-L1253",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1512-L1514"
+      ],
+      "short_quote": "**唯一鍵** = `原 Namespace::原 ID`，不按名稱合併；上游 §8 的 10 個欄全部保留",
+      "confidence": "high",
+      "gap_counterevidence": "namespace 合計為 440 是表列分母，不是 440 個互不重複的可部署套件或服務；同名工具可在不同 namespace 重複出現。"
+    },
+    {
+      "claim_id": "U2-C12",
+      "claim": "440 表是設計施工矩陣，不是外部元件採購表；本次不會對真 Repo 安裝任何套件，設計決策不得寫成 Enabled/Qualified。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1109-L1109"
+      ],
+      "short_quote": "下列 440 表是**設計施工矩陣**而非外部元件採購表；不會在本次對真 Repo 安裝任何套件。",
+      "confidence": "high",
+      "gap_counterevidence": "作者端表格逐列仍可含 REUSE_SELECTED/DESIGN_DECISION_NOT_INSTALLED；不代表已安裝或 runtime qualified。"
+    },
+    {
+      "claim_id": "U2-C13",
+      "claim": "DOC17 C.3 的 513 筆 = 440 筆工具准入（ECP43/NOBJ24/DCCF62/GLOBAL257/TOOL54）加 73 個上游 Workflow 路由；513 是准入/路由決策列，不是 513 個外部工具。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1570-L1572"
+      ],
+      "short_quote": "DOC17 §C.3 的 `513` 筆實際包含 `440` 工具准入（ECP43/NOBJ24/DCCF62/GLOBAL257/TOOL54）和 `73` 個上游 Workflow 路由。",
+      "confidence": "high",
+      "gap_counterevidence": "73 個路由在 6.5 全列為 ADAPT_WHEEL 且 ROUTE_ONLY/WF293_CHILD_ID_UNBOUND/NO_FIN_EFFECT；不可將路由列當安裝包。"
+    },
+    {
+      "claim_id": "U2-C14",
+      "claim": "54 個 Golden 是 54 筆具名工具各自的 POS/NEG/EDGE/SEC 設計 fixture；其狀態是 DESIGN_ONLY/NOT_QUALIFIED 與 EXPECTED_NOT_OBSERVED，原 TestRunner/Original Oracle 未綁定，任何自授權均 DENY。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2110-L2113"
+      ],
+      "short_quote": "EXPECTED_NOT_OBSERVED；原TestRunner/Original Oracle須先綁定；SEC任何自授權→DENY",
+      "confidence": "high",
+      "gap_counterevidence": "Golden 是預期謂詞，不是通過的測試結果；本次亦未執行原 TestRunner 或 HGK Owner 驗收。"
+    },
+    {
+      "claim_id": "U2-C15",
+      "claim": "378 個 Tool×Primary Kind 是 54 個工具對 PRODUCT/CAPABILITY/ARTIFACT/COMPOSITION/LIFECYCLE/PLATFORM/RUNTIME_UNIT 七種 kind 的適用性矩陣，包含大量 CONDITIONAL、INDIRECT_ONLY 與不適用，不是 378 個工具、服務或核准實作。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2167-L2170",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2544-L2547"
+      ],
+      "short_quote": "378個 Tool×七種 Primary Kind 差異化適用性（含不適用）",
+      "confidence": "high",
+      "gap_counterevidence": "實際 378 列存在，但多數只是設計適用性；NOT_APPLICABLE_UNTIL_PD/BLOCKED_EFFECT 等不得被當可執行 runtime。"
+    },
+    {
+      "claim_id": "U2-C16",
+      "claim": "18×54=972 只是 BASE18 與 TOOL54 的候選組合數，不是原文現存 972 筆已驗收 Row，也不應按笛卡兒積建 972 份檔案；真正 Repo 需 Fresh ActualPathMap 才能判斷 Existing/ThinAdapter/NoNeed。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2548-L2553"
+      ],
+      "short_quote": "`18×54=972` 是候選組合數，**不是**原文現存972個已驗收 Row。",
+      "confidence": "high",
+      "gap_counterevidence": "18 個 BASE 的 observed blob 多為 BLOB_UNVERIFIED、RepoContext=UNBOUND；不可從表列推導 972 個已存在接線。"
+    },
+    {
+      "claim_id": "U2-C17",
+      "claim": "4 階段藍圖自己保留 ICT_OBJECT35 的歷史差額：R4 宣稱 35 個 ICT Objects，原表實列 34，Projection 才多列 OBJ-D06-035 RouteBackRecord；原 Owner 未補齊/簽認前是 OPEN_UNTIL_ORIGINAL_EVIDENCE。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1511-L1511"
+      ],
+      "short_quote": "R4 ICT_OBJECT35 宣稱 35，實列 34；Projection 真列 35（035 RouteBackRecord）",
+      "confidence": "high",
+      "gap_counterevidence": "技術選型藍圖 L351–L390 已列出 35 列，但 OBJ-D06-035 自身標 CR_ICH35_OWNER_HOLD，不能因作者表補列就宣稱 35/35 approved。"
+    },
+    {
+      "claim_id": "U2-C18",
+      "claim": "OBJ-D06-035 在技術選型藍圖是 S1 原 Projection ID 存在、R4 原 Table 缺列，先 CR_ICH35_OWNER_HOLD；S2 由原 Method Owner 修補原主表/Reader 並再測 parser，S4 才能由原 Owner Checker 再資格化。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L351-L390"
+      ],
+      "short_quote": "S1 原 Projection ID存有、R4原Table缺列，先 CR_ICH35_OWNER_HOLD",
+      "confidence": "high",
+      "gap_counterevidence": "這是本輪來源自承的缺口，不是可誤讀為 35 個 object 全已驗收；必須留 ConflictLedger/HOLD。"
+    },
+    {
+      "claim_id": "U2-C19",
+      "claim": "PLP r4 對 DOC-05 CH-13 的調和結論是：合法主體為 34 筆上游 OBJ-D06-001..034，加 1 個 OWNER_RECONCILIATION_REQUIRED 的 RouteBackRecord 候選；正式口徑是 34+1 candidate，不是 35 approved。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6583-L6583"
+      ],
+      "short_quote": "正式來源已調和分母是 34 + 1 candidate，不是 35 approved",
+      "confidence": "high",
+      "gap_counterevidence": "此為 r4 作者端調和/文本投影，仍受原 DOC-05 Reader U4_HOLD 限制，不能當 Original Checker 簽收。"
+    },
+    {
+      "claim_id": "U2-C20",
+      "claim": "四階段全域整合藍圖 r2（2026-11-05）作者端法位是 AUTHOR_DESIGN_ONLY/SOURCE-BOUND PATCH CANDIDATE，發布裁決 FAIL-CLOSED/HOST_PENDING/OWNER_PENDING/INDEPENDENT_CHECKER_PENDING，未取得原 Owner/HGK Host/R16/R18/券商權利的當次 Grant。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1-L8"
+      ],
+      "short_quote": "`AUTHOR_DESIGN_ONLY / SOURCE-BOUND PATCH CANDIDATE`；**發布裁決** `FAIL-CLOSED / HOST_PENDING / OWNER_PENDING / INDEPENDENT_CHECKER_PENDING`",
+      "confidence": "high",
+      "gap_counterevidence": "此文件明示全文作者端，不是 runtime/Paper/Shadow/Release 證據；不得把其設計修補 PASS 當上線許可。"
+    },
+    {
+      "claim_id": "U2-C21",
+      "claim": "四階段藍圖將金融研究/Paper 與工程閉環視為兩個不可互相抵銷的閉環；完整產品不等於無人值守交易，也不等於安裝 440 種工具，R09/R00/R13/R16/R18 與 FIN_ORDER=DENY 不被 Agent/UI/FDA/SWOF 取得。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L13-L18"
+      ],
+      "short_quote": "完整不等於無人值守交易，也不等於安裝 440 種工具。",
+      "confidence": "high",
+      "gap_counterevidence": "SWOF Shared 是原藍圖 S3/S4 設計；本任務須改以 AES/CKRS 取代 SWOF/FHS 工程功能，並保留金融/風控主權。"
+    },
+    {
+      "claim_id": "U2-C22",
+      "claim": "4 階段藍圖的八個 SWOF Shared Typed Ports 公定 common header 包含 owner/rights/clock/effect_intent=NONE，任何 payload 內 human_approval/risk_clearance/broker_fill/order_action（含巢狀/NULL）一律 NACK；S1/S2 零依賴，只有 S3/S4 才可逐 Port 驗證，SharedOff 保留 SQS。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L991-L992",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1004-L1004"
+      ],
+      "short_quote": "任何 payload 裡的 `human_approval/risk_clearance/broker_fill/order_action`（包括巢狀/NULL）一律 NACK；每個 Port 的 `Source Owner` 不因 Shared Consumer 成為同一 Writer。",
+      "confidence": "high",
+      "gap_counterevidence": "此為 SWOF Shared 設計合約；本輪改以 AES/CKRS read-only evidence/handoff 承接，故只能降格為可選唯讀 adapter，不得重建 SWOF Runtime 或新增 issuer。"
+    },
+    {
+      "claim_id": "U2-C23",
+      "claim": "XQ/XS 七效果槽分開資格與 Finance Fact：watch_ui/radar_signal/xs_compile/xs_backtest/at_simulated_order/broker_external_event_read/broker_live_submit；broker_live_submit 只屬 S4 另案且由 Original Broker ECP 而非 FDA GUI，所有前階段 DENY。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1076-L1087"
+      ],
+      "short_quote": "| broker_live_submit | Original financial Live permit+R09+R00+Broker legal | Original Broker ECP, NOT FDA GUI |",
+      "confidence": "high",
+      "gap_counterevidence": "七槽是分階段效果資格設計；本輪沒有 XQ Build/SKU/Lease/broker receipt，S1 僅 read-only 候選且 FIN_ORDER=DENY。"
+    },
+    {
+      "claim_id": "U2-C24",
+      "claim": "四階段藍圖 20 Roles、21 Skills、18 BASE 明示角色不是獨立 GitHub 使用者或權限 principal；Agent 職稱/人格模擬不能通過 R09/R00/R16/R18 獨立性，maker/risk/checker/publisher 必須對應原 Scope 的受限主體。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1089-L1090",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1140-L1142"
+      ],
+      "short_quote": "*角色不代表獨立的 GitHub 使用者或權限 principal*。Agent 職稱與人格模擬不能通過原 R09/R00/R16/R18 的獨立性；每個 WorkOrder 的 maker、risk、checker、publisher 必與原 Scope 受限對應。",
+      "confidence": "high",
+      "gap_counterevidence": "AES lane 名稱/role label 不能補組織 SoD；18 BASE 多為 observed/path-unbound，需真 Repo FreshHead。"
+    },
+    {
+      "claim_id": "U2-C25",
+      "claim": "四階段藍圖最終裁決是 DOCUMENT_R2_SUBSTANTIVE_PATCH_CANDIDATE / ORIGINAL_OWNER_REVIEW_REQUIRED / NATIVE_E2E_NOT_RUN / RELEASE_FAIL_CLOSED；原 Host effective load、合法盤中 Provider、Original Owner、XQ Build/SKU/Lease、原 SBL/HGK Checker/Publisher、自然人語義認定、License/Pin、42 格 threshold、ICT Object35 差額均未能關閉。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L2123-L2128"
+      ],
+      "short_quote": "`DOCUMENT_R2_SUBSTANTIVE_PATCH_CANDIDATE / ORIGINAL_OWNER_REVIEW_REQUIRED / NATIVE_E2E_NOT_RUN / RELEASE_FAIL_CLOSED`",
+      "confidence": "high",
+      "gap_counterevidence": "本輪不得用作者端修補、CI、匯出文字或 golden fixture 宣稱原生 E2E 或 release；需原 Owner 具名關閉。"
+    },
+    {
+      "claim_id": "U2-C26",
+      "claim": "PLP r4（2026-11-15）明列 claim_ceiling=AUTHOR_DESIGN_ONLY、original_reader_ack=NOT_OBSERVED、original_t4_t5=HOLD、native_host=NOT_PROBED、independent_checker=NOT_RUN、release=NOT_GRANTED、financial_order=DENY_UNLESS_SEPARATE_ORIGINAL_AUTHORIZATION。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1-L18",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L23-L23"
+      ],
+      "short_quote": "**作者端修補裁決**：`DOCUMENT_REPAIRED_WITH_SCOPED_HOLDS`　**原生/獨立/正式發布**：`FAIL-CLOSED`。",
+      "confidence": "high",
+      "gap_counterevidence": "正確原文為「作者端修補裁決」，短引僅用以確認作者端/FAIL-CLOSED；本輪不將其升格為正式發布或 runtime PASS。"
+    },
+    {
+      "claim_id": "U2-C27",
+      "claim": "PLP r4 將 Hermes v0.23.1 設為設計 target pin，並明示舊 v0.22.5 只保留來源血緣與升級前測試基準；其 Desktop Installer/Microsoft Store/CLI/Docker/Cloud 發佈節奏不同，不能看版本標籤就假設 Windows Desktop 已跑 0.23.1。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L157-L163"
+      ],
+      "short_quote": "新 r3 設計以 0.23.1 作 Pin，**舊 0.22.5 只保留來源血緣與升級前測試基準**。",
+      "confidence": "high",
+      "gap_counterevidence": "這是作者設計層的版本更新，不是本機 host qualification；在 AES-first 下 Hermes 只可作 optional UX/chat host，不得取代 AES control truth 或 SQS Finance。"
+    },
+    {
+      "claim_id": "U2-C28",
+      "claim": "PLP r4 的 Hermes 資格狀態六分要求 DESIRED_VERSION→DOWNLOADED_ARTIFACT→INSTALLED_BINARY→LOADED_RUNTIME→ACTUAL_INVOKED→ORIGINAL_CONSUMER_QUALIFIED，任一跳級即 HOST_NOT_QUALIFIED；ModelDesired/Selected/Qualified/ActualServed 分欄，退役 Lane 不得靜默 fallback。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L159-L163"
+      ],
+      "short_quote": "`ModelDesired / ModelSelected / ModelQualified / ActualServed` 各寫獨立字段，退役 Lane 不得 fallback 靜默復活。",
+      "confidence": "high",
+      "gap_counterevidence": "本輪只讀文件與執行 AES/CKRS doctor/version；沒有 Windows Hermes Binary SHA/PID/Gateway/ActualServed 證據，host 仍 HOST_PENDING。"
+    },
+    {
+      "claim_id": "U2-C29",
+      "claim": "PLP r4 的 17 區選型演算法要求每個決策記 NeedID/OriginalID/SourceSHA/Owner/CurrentOccupant/ABI/PIN/License/CVE/OS/Cost/ProviderOff/POS/NEG/Exit/Original R17 Decision；缺 license 或 original HARD 佐證即 NACK，pinned 不代表 latest，也不自動升級。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L178-L200"
+      ],
+      "short_quote": "`Exact Original Need + Requiredness → Search Existing BASE/Repo Reader → Hermes v0.23.1 Qualified Builtin → Already Admitted OSS → One Thin Adapter → One New Package only if FitGap+License+Exit → New Service only proven capacity need`。",
+      "confidence": "high",
+      "gap_counterevidence": "該演算法是 selection gate，不等於 17 區都已完成 qualification；本輪沒有 install、source pin 或 R17 receipt。"
+    },
+    {
+      "claim_id": "U2-C30",
+      "claim": "PLP r4 對 OpenSpec v2.0.0 的設計 pin 明示 2026-11-11 改為 .agents/skills、舊 /opsx:* 不應作新指令；gstack v1.99.2.0 為 FHS 設計 pin 且有後繼 1.99.3.0，固定原規劃版本不因較新自動升版；Superpowers/Spec Kit/OpenSSF 不因名氣改原 PIPD/Checker。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L202-L202"
+      ],
+      "short_quote": "OpenSpec `v2.0.0` 在 2026-11-11 改為 `.agents/skills/`、舊 `/opsx:*` 不應當其新指令",
+      "confidence": "high",
+      "gap_counterevidence": "此為 R3 11-15 版本觀察；fresh web_search 2026-12-25 可補強 OpenSpec 2.0 已發行與 skill 入口，見 WEB-U2-01，但不可當已安裝、Windows 相容或 PIPD Writer。"
+    },
+    {
+      "claim_id": "U2-C31",
+      "claim": "PLP r4 的二源門只承認不同發布者對同一技術命題的獨立相容佐證；官方 release+轉載/Mirror 只算一個原始來源；Host runtime 需本地原 Reader Raw，Security 需有效掃描，License 需逐版本授權；缺雙源者僅 TECH_SUPPORT_PARTIAL 候選，不能全域 rollout。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L204-L206"
+      ],
+      "short_quote": "`TWO_INDEPENDENT_SUPPORT` 只代表兩個獨立發布者在**同一技術命題**上的相容佐證；官方 release + 轉載／Mirror **只算一個原始來源**。",
+      "confidence": "high",
+      "gap_counterevidence": "本輪 fresh web_search 只有 3 個主題取得公開摘要；其他工具只能沿用 R3 SUPPORT，不得冒稱 2026-12-25 獨立第二源或 provider acceptance。"
+    },
+    {
+      "claim_id": "U2-C32",
+      "claim": "PLP r4 的五條 FHS Typed Seam S1–S5 在本 L0 僅為作者端映射，FLOW-* 是不同 namespace 的規劃投影，不能重新分配 Producer/Consumer；原 Schema $id、版本與 Reader ACK 未取得前一律 ABI_BIND_HOLD，不能把 @2 Sidecar 當正式 Canonical。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5483-L5508"
+      ],
+      "short_quote": "原 Schema `$id`、版本與 Reader ACK 未取得前一律 `ABI_BIND_HOLD`。",
+      "confidence": "high",
+      "gap_counterevidence": "本任務改以 AES/CKRS 取代 FHS 工程依賴；無真正 FHS producer/reader ACK 時，相關 port 應 optional/NOT_AUTO_APPLICABLE，不得假裝繼承 ABI。"
+    },
+    {
+      "claim_id": "U2-C33",
+      "claim": "PLP r4 對 FHS 149 Child 的預設是 NOT_AUTO_APPLICABLE，只有 SQS 某 PH 原 Requirement 與真 FHS Producer/ABI 同時對應才加入 ConsumerMap；39 個 ModeGate 不轉成 SQS PH Gate 別名，需逐 gate 查真源。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5510-L5512",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5666-L5666"
+      ],
+      "short_quote": "**SQS 准入的預設是 `NOT_AUTO_APPLICABLE`**，只有 SQS 某 PH 原 Requirement 與真 FHS Producer/ABI 同時對應才加入其 `SQS_FHS_CONSUMER_MAP`。",
+      "confidence": "high",
+      "gap_counterevidence": "因此不得把 149 項/39 gates 當已實作或已綁定；替換後需以 AES 七根/八 Ports 的 scoped contract 逐項重綁並保留 N/A。"
+    },
+    {
+      "claim_id": "U2-C34",
+      "claim": "SQS-SCOPED ENGINEERING CONVERGENCE r2（2026-10-10）是 PATCH_CONSTRUCTED/LOCAL_TESTS_PASS/EXTERNAL_AUDIT_MISSING/RELEASE_FAIL_CLOSED；指定獨立 AUDIT 未上傳/未檢得，CR-017 未關，不能宣稱已解決所有未知 finding。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md:L1-L9"
+      ],
+      "short_quote": "`PATCH_CONSTRUCTED / LOCAL_TESTS_PASS / EXTERNAL_AUDIT_MISSING / RELEASE_FAIL_CLOSED`",
+      "confidence": "high",
+      "gap_counterevidence": "此為 2026-10-10 較早設計；後續 11-06/11-15 的 PLP r4 取代其部分 SWOF/FHS 主線，但其 fail-closed/分母警語仍適用。"
+    },
+    {
+      "claim_id": "U2-C35",
+      "claim": "Convergence 藍圖明確把 199/231 與 43/24/62/257 等視為追溯分母，不是部署目標；沒有 90 天 star/contributor 熱度資料，不能宣 COMMUNITY_HOTTEST/BEST_BY_POPULARITY，也不能以熱門度作為安裝或准入證據。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md:L129-L138",
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md:L1925-L1939"
+      ],
+      "short_quote": "199/231 與 43/24/62/257 等是追溯分母，不是部署目標",
+      "confidence": "high",
+      "gap_counterevidence": "分母保留用於 lineage/coverage，不代表服務數；實際 17 區工具仍須逐 Need/Owner/Exit 選型。"
+    },
+    {
+      "claim_id": "U2-C36",
+      "claim": "Convergence 的工具採納表把 durable job/effect 的 Temporal/Restate 放在 measured gap 後的 single trial 候選，Spec/PRW 的 OpenSpec/Spec Kit/Superpowers/gstack 只 scoped；其較早偏好 Existing Spartoi/EventJournal/SQS-SWOF IR 的部分在 AES-first 下需改由 AES/CKRS 承接。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md:L1925-L1939"
+      ],
+      "short_quote": "Durable job/effect | Existing Spartoi/EventJournal | Restate OR Temporal single trial after measured gap | readback/recovery + no duplicate dispatch",
+      "confidence": "high",
+      "gap_counterevidence": "Early convergence 仍含 SWOF/Spartoi-as-base 思路；依本任務與 PLP r4 latest 需以 AES thin control + CKRS evidence 取代，Temporal/Restate 仍僅 defer，不新增第二 scheduler/queue。"
+    },
+    {
+      "claim_id": "U2-C37",
+      "claim": "AQT×SWOF×SQS×外部輪子 r2 的 2026 SUPPORT 段只作技術 support/drift observation，不是 provider acceptance；採納主張需至少 2 個 distinct independent_group，否則只能 UNVERIFIED/CR_OPEN；其版本觀察（如 DuckDB 1.5.6 2026-09-28）是觀察值不是 pin。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/AQT×SWOF×SQS×外部輪子_抽取整合升級藍圖.md:L297-L329"
+      ],
+      "short_quote": "本節只建立外部技術 support 與 drift observation；**不是 provider acceptance**。採用主張的 machine rule 是 `>=2 distinct independent_group`，否則只能 `UNVERIFIED/CR_OPEN`。",
+      "confidence": "high",
+      "gap_counterevidence": "AQT 的 DuckDB/OTel/promptfoo/RD-Agent/Qlib/Nautilus 等 observations 均在 2026-10-07，非本輪 2026-12-25 版本 pin；無安裝、Windows、License、SBOM 或 runtime 證據。"
+    },
+    {
+      "claim_id": "U2-C38",
+      "claim": "AQT r2 的 NAMED_TECHNOLOGY_TERMINAL_DISPOSITION_LEDGER 是 140/140（43 canonical + 97 additional source-ledger rows）；install_required=conditional 只在 capability gap/qualification 成立時可安裝，不是自動 dependency；此表亦僅設計裁決。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/AQT×SWOF×SQS×外部輪子_抽取整合升級藍圖.md:L419-L420"
+      ],
+      "short_quote": "此表完整承接 AUDIT §6 的 **43 canonical + 97 additional** source-ledger rows。`install_required=conditional` 只表示若 capability gap/qualification 成立可安裝；不是自動 dependency。",
+      "confidence": "high",
+      "gap_counterevidence": "140 是 AQT 的 named-tech disposition 分母；與 440 namespace 合計/513 C.3/54 golden/378 kind 是不同分母，不可相加當服務數。"
+    },
+    {
+      "claim_id": "U2-C39",
+      "claim": "AQT r2 最終 Implementation/Release 裁決是 FAIL-CLOSED/BLOCKED_EXTERNAL，理由為缺 real RepoContext、immutable pins、License/SBOM/CVE/provenance、EnvironmentLock actual values、sandbox/pilot/parity/exit runtime evidence、independent checker/Human acceptance；adoption/activation 必須 source quorum，不可只憑網頁或版本熱度。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/AQT×SWOF×SQS×外部輪子_抽取整合升級藍圖.md:L2399-L2411",
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/AQT×SWOF×SQS×外部輪子_抽取整合升級藍圖.md:L2424-L2427"
+      ],
+      "short_quote": "# **FAIL-CLOSED / BLOCKED_EXTERNAL**",
+      "confidence": "high",
+      "gap_counterevidence": "AQT r2 為 2026-10-07 作者端修補，不是 2026-12-25 runtime；亦明示不宣 installed/qualified/PAPER/SHADOW/LIVE/production。"
+    },
+    {
+      "claim_id": "U2-C40",
+      "claim": "Taleb×外部輪子 r2（2026-10-07）只把 skfolio/MAPIE 列 P0 qualification priority，pyextremes P1 research-only、PyOD optional/classic API；同維護者的 README+PyPI 不算兩獨立來源，缺 independent security/health receipt 前是 QUARANTINE，不得 bind/activate。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【10】Taleb&外部整合/SWOF×SQS×Taleb×外部輪子_抽取整合升級藍圖_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCH.md:L381-L400",
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【10】Taleb&外部整合/SWOF×SQS×Taleb×外部輪子_抽取整合升級藍圖_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCH.md:L903-L939"
+      ],
+      "short_quote": "**同維護者的 README + PyPI 不算兩個獨立來源。**",
+      "confidence": "high",
+      "gap_counterevidence": "此為 2026-10-07 觀察；本輪未 web_search 或 runtime 驗證 skfolio/MAPIE，且不得把它們當 RiskAuthorization/execution authority。"
+    },
+    {
+      "claim_id": "U2-C41",
+      "claim": "FDA/XQXS/FDA r2（2026-10-07）以 Bind/Repair/Requalify not Build 為原則：Provider != Truth、Capability != Permission、UI success != financial effect、Observation != Reconciliation；Seven Primary Kinds 不新增第八類、第二 AgentOS/scheduler/Order/Fill/BoR，且 external wheel 不能取得 Strategy/Risk/Human/Financial/Release 權。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【8】XQXS &外部整合/SWOF_SQS_FDA_XQXS_外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md:L20-L47"
+      ],
+      "short_quote": "`Provider != Truth`；`Capability != Permission`；`UI success != financial effect`；`Observation != Reconciliation`。",
+      "confidence": "high",
+      "gap_counterevidence": "Source 是 author-side r2 fail-closed；Fabric FDA 本身未 runtime bound，AES 只可記錄/治理，不得取代 FDA 或 R13。"
+    },
+    {
+      "claim_id": "U2-C42",
+      "claim": "FDA/XQXS r2 要求 router 只服從 promoted matrix 的 routing.preferred/alternate，不含品牌政策；named-tech ledger 將 OpenSpec 設 inherited brownfield、pytest 設 UNCHANGED_QUARANTINE/not installed，僅為 slot/disposition，不是安裝或核准。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【8】XQXS &外部整合/SWOF_SQS_FDA_XQXS_外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md:L185-L218",
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【8】XQXS &外部整合/SWOF_SQS_FDA_XQXS_外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md:L445-L529"
+      ],
+      "short_quote": "**唯一 routing truth 是 promoted matrix 的 `routing.preferred` / `routing.alternate`**",
+      "confidence": "high",
+      "gap_counterevidence": "XQ/fda matrix 與 ledger 是作者端設計，不是當前 XQ Build/SKU/Lease/Windows 掃描或 broker receipt；使用者未授權可執行 broker write。"
+    },
+    {
+      "claim_id": "U2-C43",
+      "claim": "FDA/XQXS r2 最終明列 implementation_changeset=CANDIDATE_NOT_EXECUTED、current_runtime=NOT_PROVEN、current_provider_binding=TEMP_CLOSED、live_write=DENY、release=FAIL_CLOSED、production=NOT_CLAIMED；不能宣 CURRENT_RUNTIME_PASS/PAPER/SHADOW/LIVE/RELEASE/PRODUCTION PASS。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【8】XQXS &外部整合/SWOF_SQS_FDA_XQXS_外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md:L904-L934",
+        "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【8】XQXS &外部整合/SWOF_SQS_FDA_XQXS_外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md:L1196-L1202"
+      ],
+      "short_quote": "implementation_changeset: CANDIDATE_NOT_EXECUTED",
+      "confidence": "high",
+      "gap_counterevidence": "本輪沒有 XQ/FDA runtime 或 broker fact；所有 XQ 效果僅 read-only/optional，live_write 保持 DENY。"
+    },
+    {
+      "claim_id": "U2-C44",
+      "claim": "R3 技術選型討論的用戶要求在 2026-11-05 是要整合四階段藍圖與 MVP，對各版本全部產品/技術/功能/能力域/外部輪子/開源工具產出完整總表並適當分區；報告須區分原文已規劃、討論提出、建議新增與尚待驗證，不能把候選當已核准。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_技術選型／外部輪子_討論.md:L12-L24"
+      ],
+      "short_quote": "你必須針對「SWOF_SQS-THC」4階段版本，各版本所規劃和相關的全部「產品、技術、功能、能力域、預計整合導入的外界技術選型/現有輪子/開源工具」，產出完整總表，並進行適當的區塊劃分。",
+      "confidence": "high",
+      "gap_counterevidence": "用戶要完整總表/分區/核驗；這不是授權安裝全部工具或自動核准 440/513 個項目；實際版本/Repo 邊界在後續討論以 0.22.5 修正。"
+    },
+    {
+      "claim_id": "U2-C45",
+      "claim": "技術選型討論其後修正為保留全部已確立產品能力與驗收義務，只移除重複的通用實作、用成熟輪子承擔通用部分，只為 SQS 獨有的金融語義/業務流程/權限/安全/UX 開發薄整合；前輪 24 項刪減不得被解讀成刪掉必要能力。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_技術選型／外部輪子_討論.md:L1443-L1493"
+      ],
+      "short_quote": "**保留全部已確立的產品能力與驗收義務，移除重複的通用實作，改用成熟輪子承擔通用部分，只為 SQS 獨有的金融語義、業務流程、權限、安全與使用者體驗開發薄型整合。**",
+      "confidence": "high",
+      "gap_counterevidence": "此為『避免重複自製工程』，不是降低原 Requiredness/ACC/NEG/Canonical Writer；24 項中 11 項被列高字面刪除風險。"
+    },
+    {
+      "claim_id": "U2-C46",
+      "claim": "24 項自製工作改採三種處置：REPLACE_GENERIC_IMPLEMENTATION（替換通用實作但保留完整功能）、WRAP_EXISTING_WITH_DOMAIN_ADAPTER（保留輪子補領域 adapter）、DEFER_INFRASTRUCTURE_ONLY（只延後未有證據支持的大型基礎設施）；三者皆不得自動改原 Requiredness/Acceptance/Canonical Writer。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_技術選型／外部輪子_討論.md:L1541-L1555"
+      ],
+      "short_quote": "這三種處置均不得自動修改原 Requiredness、Acceptance 或 Canonical Writer。",
+      "confidence": "high",
+      "gap_counterevidence": "此為討論中的工程裁決；不等於任何一項已刪 WorkPackage 或已節省工時，需真 Repo Diff 與原 Owner 簽認。"
+    },
+    {
+      "claim_id": "U2-C47",
+      "claim": "2026-11-05 討論明示當時用戶使用 Hermes v0.22.5，並要求以其為版本基準重評前輪全部設計；此為用戶當時實況/版本命題，與 2026-11-15 PLP r4 的 0.23.1 設計 target pin 有時間差，必須在 Main 報告分開目標版本與實際 host 狀態。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_技術選型／外部輪子_討論.md:L1930-L1947"
+      ],
+      "short_quote": "目前用戶是使用Hermes `v0.22.`5，你必須以此版本為主，並對「本篇對話前輪提出全部內容、SWOF_SQS-THC_4階段版本_全域整合工程藍圖、SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖、SQS_PLP_MVP_討論」全部相關設計規畫進行對應逐項評估、修改，最終提出完整Hermes `v0.22.`5修改報告。",
+      "confidence": "high",
+      "gap_counterevidence": "實際 Windows Desktop 版本在本輪仍未 probe；0.22.5 討論是 11-05 的基準，r4 11-15 改成 0.23.1 target，但兩者都不能被宣稱 host qualified。"
+    },
+    {
+      "claim_id": "U2-C48",
+      "claim": "討論的外部輪子主用表以 Hermes v0.22.5 為 AI Host 主用候選、Codex 條件主用、OpenSpec 設計主用（PIPD lossless delta）、Superpowers 選定 skills、uv 設計主用候選、原 SQLite/FTS5/DuckDB/Parquet 維持、MLflow/Qlib 按原 ECP Requiredness、GitHub Actions/Lockfiles、FDA/XQ 維持原主權；但要求 Host/Executor/OpenSpec/Superpowers/Python/DuckDB/FDA/XQ/GitHub Actions 分別 pin 版本與相容性，不把 Hermes Python 當 SQS Python。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_技術選型／外部輪子_討論.md:L2450-L2478"
+      ],
+      "short_quote": "正確做法是將 Hermes Host、外部 Coding Executor、OpenSpec、Superpowers、Python、DuckDB、FDA、XQ 及 GitHub Actions **分別指定版本和相容性**。",
+      "confidence": "high",
+      "gap_counterevidence": "此表是 v0.22.5 期的設計主用/候選，不是 runtime qualification；在 AES-first 下 Hermes 角色降為 optional UX，FDA 角色降為 optional external provider，不能升格為控制主權。"
+    },
+    {
+      "claim_id": "U2-C49",
+      "claim": "討論明示主用輪子應少而明確、條件工具可插拔，不把 54 個技術槽或 440 個具名技術全部裝入 MVP；S2 必須在 SWOF OFF 時運作，不能把 SWOF Shared 當 SQS 自有能力必要依賴。",
+      "type": "FACT",
+      "locators": [
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_技術選型／外部輪子_討論.md:L1660-L1660",
+        "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/討論/SQS_PLP_技術選型／外部輪子_討論.md:L1788-L1800"
+      ],
+      "short_quote": "S2 必須能在 SWOF OFF 的情況下運作；不要求每項工具都能完全離線使用，但不能把 SWOF Shared 當成 SQS 自有能力的必要依賴。",
+      "confidence": "high",
+      "gap_counterevidence": "SWOF OFF 是設計目標；更強的本任務要求是連 FHS/SWOF 的工程功能需求都以 AES 全棧/外部已驗證 adapter 取代，且不以 SWOF_OFF 名義保留第二 runtime。"
+    },
+    {
+      "claim_id": "U2-W01",
+      "claim": "OpenSpec 是 AI-native spec-driven development 工具；2026-12-25 web_search 結果顯示 v2.0.0（2026-11-11）把工作流改到 .agents/skills 並有升級/相容 notes；可作 Brownfield spec/proposal/delta 的外部 adapter 候選，但不能取代 SBL/PIPD Canonical Writer、AES PlanRevision 或金融規格權威。",
+      "type": "WEB",
+      "locators": [],
+      "urls": [
+        "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.0.0",
+        "https://openspec.dev/changelog/",
+        "https://github.com/Fission-AI/OpenSpec/blob/main/docs/supported-tools.md"
+      ],
+      "query": "OpenSpec 2.0 official docs changelog .agents/skills Fission AI",
+      "accessed_on": "2026-12-25",
+      "short_quote": "OpenSpec is an AI-native system for spec-driven development. v2.0.0 (published Nov 11, 2026) moves workflows under .agents/skills and includes upgrade and compatibility notes.",
+      "confidence": "medium",
+      "gap_counterevidence": "web_search result is public documentation support only; no local install, exact license/pin, Windows compatibility, round-trip lossless test or runtime admission was performed."
+    },
+    {
+      "claim_id": "U2-W02",
+      "claim": "Temporal 官方文件把 workflow 描述為 durable、retryable、stateful execution，具 event-sourced replay 與版本管理，故可作外部 durable execution donor 的條件候選；本案 AES-first 下不得以 Temporal 取代 Native Codex/AES EffectAttempt/Lease scheduler，且無實測 durability gap 時保持 DEFER/候選。",
+      "type": "WEB",
+      "locators": [],
+      "urls": [
+        "https://docs.temporal.io/",
+        "https://docs.temporal.io/workflow-execution",
+        "https://docs.temporal.io/workflows"
+      ],
+      "query": "Temporal durable execution official documentation workflows activities",
+      "accessed_on": "2026-12-25",
+      "short_quote": "Temporal's official docs describe durable workflow execution: workflows are retryable, stateful executions with event-sourced replay and versioning; Temporal Cloud and self-hosted deployments are documented.",
+      "confidence": "medium",
+      "gap_counterevidence": "web_search result supplies capability documentation only; no cluster/SDK install, durability-gap benchmark, security review, Windows test, or second scheduler admission exists."
+    },
+    {
+      "claim_id": "U2-W03",
+      "claim": "MLflow 是 open-source AI/ML platform，官方文件提供 experiment tracking、evaluation、observability/tracing、prompt management 等功能；可作 R3 Experiment 區的外部 tracking/evaluation adapter 候選，但保留 FAR/AMSE/TrialRegistry、OOS/promotion、R09/R00/R13/R16/R18 與 SQS 金融真相，且 ECP TECH-14 HARD 法位不得悄悄降級。",
+      "type": "WEB",
+      "locators": [],
+      "urls": [
+        "https://www.mlflow.org/docs/latest/genai/",
+        "https://mlflow.org/docs/latest/",
+        "https://github.com/mlflow/mlflow"
+      ],
+      "query": "MLflow tracking official documentation experiments runs model registry",
+      "accessed_on": "2026-12-25",
+      "short_quote": "MLflow is an open source AI/ML platform for tracking experiments, evaluating models, tracing and monitoring deployments, and managing prompts.",
+      "confidence": "medium",
+      "gap_counterevidence": "web_search result is public docs only; not installed/qualified, no experiment parity, no license/SBOM/security receipt, no TrialRegistry integration or runtime promotion evidence."
+    },
+    {
+      "claim_id": "U2-P01",
+      "claim": "Phase 1 實跑掛載版 AES loop audit 的結果是 FAIL_CLOSED，原因含 packaged runtime 缺 TRC probe/consumer、JIT decisions、EDL report 與 FSOC trust-anchor evidence；因此 Phase 1 不把 AES 全棧 LOOP 說成 integrated PASS，而以 CKRS O0–O8 研究 DAG 呈現可驗項目並保留失敗項。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "PHASE1_REPORT/ckrs/research-report.md:L652-L658",
+        "PHASE1_REPORT/ckrs/research-report.md:L739-L741"
+      ],
+      "short_quote": "本研究實跑掛載版 `aes loop audit --root <plugin runtime>`，結果為 `FAIL_CLOSED`；",
+      "confidence": "high",
+      "gap_counterevidence": "本 lane 只讀 Phase 1 報告與 R3；本次未執行或重掛完整 AES release bundle，不能把 FAIL_CLOSED 冒稱已修復；需要真 packaged r14 evidence/trust anchor。"
+    },
+    {
+      "claim_id": "U2-P02",
+      "claim": "Phase 1 明示其本機實際 aes loop audit 的 TRC verdict 為 FAIL_CLOSED：8 個 mandatory tools 全數有 TOOL_CONSUMER_RECEIPT_MISSING:T206 與 TOOL_PROBE_REF_INVALID:missing；本次沒有可用的 live TRC tool realization/consumer receipt，故只能把 R3 工具選型視為設計 candidate，不可當 runtime admission。",
+      "type": "GAP-HOLD",
+      "locators": [
+        "PHASE1_REPORT/ckrs/research-report.md:L419-L426"
+      ],
+      "short_quote": "`TOOL_CONSUMER_RECEIPT_MISSING:T206`",
+      "confidence": "high",
+      "gap_counterevidence": "不能以本地 web/docs、doctor version 或本文 §5 外部工具表補造 TRC live receipt；Main 必須用完整 AES r14 toolchain probes/consumer 與真 Host 重驗。"
+    }
+  ]
+}

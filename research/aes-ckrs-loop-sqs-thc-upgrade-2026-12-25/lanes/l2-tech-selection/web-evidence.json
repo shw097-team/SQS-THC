@@ -1,0 +1,268 @@
+{
+  "lane": "l2-tech-selection",
+  "generated_on": "2026-12-25",
+  "access_date": "2026-12-25",
+  "evidence_policy": {
+    "classification": "PUBLIC_WEB_SEARCH_SUPPORT_ONLY",
+    "normative_effect": "NONE",
+    "runtime_admission": "NOT_ADMITTED",
+    "origin_rule": "No external page or search summary can override R3/SQS/HGK/FSMA/FDA/Finance owners, grant rights, or establish runtime qualification.",
+    "local_quote_rule": "Only the three WEB-U2 items were returned by the platform web_search tool in this session. The R3_SECONDARY items are official-URL references already recorded in authorized R3 documents and read locally on 2026-12-25; they are not fresh web_search hits."
+  },
+  "search_execution": {
+    "tool": "web_search",
+    "queries_attempted": [
+      "OpenSpec 2.0 official docs changelog .agents/skills Fission AI",
+      "Temporal durable execution official documentation workflows activities",
+      "MLflow tracking official documentation experiments runs model registry",
+      "DuckDB official documentation concurrency multiple processes single process",
+      "pytest official documentation test framework",
+      "Hypothesis official documentation property based testing",
+      "SQLite FTS5 official documentation full text search",
+      "Restate official documentation durable execution service"
+    ],
+    "queries_returned_with_content": [
+      "OpenSpec 2.0 official docs changelog .agents/skills Fission AI",
+      "Temporal durable execution official documentation workflows activities",
+      "MLflow tracking official documentation experiments runs model registry"
+    ],
+    "queries_not_returned": [
+      "DuckDB official documentation concurrency multiple processes single process",
+      "pytest official documentation test framework",
+      "Hypothesis official documentation property based testing",
+      "SQLite FTS5 official documentation full text search",
+      "Restate official documentation durable execution service"
+    ],
+    "partial_result_warning": "The platform returned results for three topics and then stopped this turn's web_search allowance. This lane therefore cannot honestly claim four fresh web_search checks; it records three fresh checks plus seven R3-secondary official-URL checks and leaves the fresh-check gap open."
+  },
+  "items": [
+    {
+      "web_id": "WEB-U2-01",
+      "tool": "OpenSpec",
+      "purpose_in_r3": "Brownfield change proposal / spec delta view; optional adapter under SBL/PIPD and AES PlanRevision",
+      "query": "OpenSpec 2.0 official docs changelog .agents/skills Fission AI",
+      "accessed_on": "2026-12-25",
+      "evidence_status": "WEB_SEARCH_PUBLIC_SUPPORT",
+      "urls": [
+        "https://github.com/Fission-AI/OpenSpec/releases/tag/v2.0.0",
+        "https://openspec.dev/changelog/",
+        "https://github.com/Fission-AI/OpenSpec/blob/main/docs/supported-tools.md",
+        "https://github.com/Fission-AI/OpenSpec/blob/main/CHANGELOG.md"
+      ],
+      "observed_public_summary": "Search result identifies OpenSpec as AI-native spec-driven development software; reports v2.0.0 released 2026-11-11 with skills under .agents/skills, upgrade/compatibility notes and supported coding tools.",
+      "why_consider": "Could reduce bespoke brownfield proposal/delta UI if a real SQS consumer needs it; matches R3 11-15 PLP r4 version note.",
+      "adoption_boundary": [
+        "Not installed, pinned, license-reviewed or Windows-tested in this session.",
+        "Cannot be SBL/PIPD canonical writer or second PI/PD SSOT.",
+        "Must round-trip exact RequirementAtom/ACC/NEG/Owner/SourceSHA without loss before any pilot.",
+        "Under AES-first, any proposal must bind to AES PlanRevision/Task IDs, not create another plan ledger."
+      ],
+      "limitations": "Search result is documentation/press summary, not independent execution evidence; no runtime admission."
+    },
+    {
+      "web_id": "WEB-U2-02",
+      "tool": "Temporal",
+      "purpose_in_r3": "Durable workflow execution donor; DEFER/single-trial after measured durability gap; never ECP or second scheduler",
+      "query": "Temporal durable execution official documentation workflows activities",
+      "accessed_on": "2026-12-25",
+      "evidence_status": "WEB_SEARCH_PUBLIC_SUPPORT",
+      "urls": [
+        "https://docs.temporal.io/",
+        "https://docs.temporal.io/workflow-execution",
+        "https://docs.temporal.io/workflows"
+      ],
+      "observed_public_summary": "Official documentation describes durable workflow execution with retryable/stateful workflows, event-sourced replay and workflow versioning; both Temporal Cloud and self-hosted deployments are documented.",
+      "why_consider": "Only a conditional donor if AES Native Codex + local SQLite/AES EffectAttempt ledger cannot satisfy a measured durability/recovery gap that exceeds the local modular monolith.",
+      "adoption_boundary": [
+        "No local install/cluster/SDK probe, no license/SBOM/CVE/security review, no capacity or failure benchmark.",
+        "Cannot replace Native Codex scheduler, AES Goal/Plan/Lane/Lease/EffectAttempt, HGK WorkOrder or SQS finance/control truth.",
+        "Must remain DEFER/CANDIDATE until a named need, owner, Windows/ops cost, provider-off exit and independent receipt exist.",
+        "Do not add a second queue/scheduler/daemon; same-effect idempotency and UNKNOWN reconcile must stay in AES/HGK contract."
+      ],
+      "limitations": "Capability documentation is not a statement that SQS needs Temporal; search result did not establish a current exact version/pin."
+    },
+    {
+      "web_id": "WEB-U2-03",
+      "tool": "MLflow",
+      "purpose_in_r3": "Experiment tracking/evaluation/model trace candidate under ECP TECH-14 HARD; research comparator only",
+      "query": "MLflow tracking official documentation experiments runs model registry",
+      "accessed_on": "2026-12-25",
+      "evidence_status": "WEB_SEARCH_PUBLIC_SUPPORT",
+      "urls": [
+        "https://www.mlflow.org/docs/latest/genai/",
+        "https://mlflow.org/docs/latest/",
+        "https://github.com/mlflow/mlflow"
+      ],
+      "observed_public_summary": "MLflow documentation describes an open-source AI/ML platform covering experiment tracking, evaluation, observability/tracing and prompt management.",
+      "why_consider": "Could replace bespoke non-canonical experiment dashboards/tracking UI if an admitted SQS research workflow needs it; preserves R3 ECP TECH-14 HARD obligation for an owner Fit/Gap ruling.",
+      "adoption_boundary": [
+        "No install, exact pin/license/SBOM/CVE, Windows/Python compatibility or experiment parity was verified.",
+        "Cannot become FAR/AMSE/TrialRegistry canonical writer, OOS/Cost/Walk-forward promotion mechanism, RiskAuthorization or execution permission.",
+        "Must export immutable evidence/lineage into SQS/CKRS-held contract; no self-promotion of model/strategy.",
+        "If legacy FAR/AMSE/TrialRegistry is absent because it was a SWOF-only concept, preserve the research-governance requirement in AES/CKRS + MLflow adapter; never silently drop ECP HARD."
+      ],
+      "limitations": "Public docs summary only; no ECP owner disposition, no MLflow version pinned by this search, no software supply-chain receipt."
+    },
+    {
+      "web_id": "WEB-R3-01",
+      "tool": "DuckDB",
+      "purpose_in_r3": "Local analytical/parquet engine under SQS data_plane; not PIT/rights/authority or canonical writer",
+      "query": null,
+      "accessed_on": null,
+      "reviewed_on": "2026-12-25",
+      "evidence_status": "R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH",
+      "upstream_observed_dates": [
+        "2026-10-07",
+        "2026-11-05",
+        "2026-11-15"
+      ],
+      "urls": [
+        "https://github.com/duckdb/duckdb/releases",
+        "https://duckdb.org/2026/10/21/announcing-duckdb-200",
+        "https://duckdb.org/faq"
+      ],
+      "observed_public_summary": "R3 AQT r2 recorded DuckDB 1.5.6 (2026-09-28) and P1 qualification if an analytics gap is measured; R3 discussion later records 2.0.0 LTS (2026-10-21) with a warning that newer files may not be readable by older versions.",
+      "why_consider": "Existing local analytical baseline may reduce duplicate SQL/Parquet machinery; shadow/parity only if a named measured gap exists.",
+      "adoption_boundary": [
+        "No fresh 2026-12-25 direct check; fresh web_search did not return for DuckDB.",
+        "No DuckDB 2.0 in-place upgrade, no format migration, no canonical active pointer or finance truth.",
+        "Must preserve rights/closed-bar/Five Clocks/PIT and provider-off local read-only path.",
+        "Requires shadow dual-reader parity, exact pin, rollback and measured workload before version change."
+      ],
+      "limitations": "R3 SECONDARY only; the official URLs are recorded in R3 but were not fetched directly in this session."
+    },
+    {
+      "web_id": "WEB-R3-02",
+      "tool": "SQLite WAL / FTS5",
+      "purpose_in_r3": "Single-workstation bounded journal/catalog and lexical-first full-text retrieval baseline",
+      "query": null,
+      "accessed_on": null,
+      "reviewed_on": "2026-12-25",
+      "evidence_status": "R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH",
+      "upstream_observed_dates": [
+        "2026-11-05",
+        "2026-11-15"
+      ],
+      "urls": [
+        "https://www.sqlite.org/wal.html"
+      ],
+      "observed_public_summary": "R3 tech selection retains SQLite/FTS5+WAL as local bounded Task/Journal/FTS baseline and explicitly says WAL is not a distributed DB; PLP r4 records SQLite single-writer WAL and DuckDB in-process analytics separately.",
+      "why_consider": "Low-operations local state/index baseline for Windows single Owner; works with CKRS locator/evidence ledger without new service.",
+      "adoption_boundary": [
+        "No fresh 2026-12-25 direct check; official FTS5 page was not independently searched.",
+        "Cannot be SQS Financial Truth/BoR or a second canonical control state.",
+        "WAL concurrency is local single-writer; no network/multi-writer assumption.",
+        "Indexes are rebuildable projections; rights revocation/TTL must remove visibility."
+      ],
+      "limitations": "R3 SECONDARY only; the cited URL is the official WAL page, not a fresh qualification of FTS5."
+    },
+    {
+      "web_id": "WEB-R3-03",
+      "tool": "Hypothesis (property-based tests)",
+      "purpose_in_r3": "Property/negative/edge test candidate alongside pytest/Ruff; does not replace independent R16/TQAEP oracle",
+      "query": null,
+      "accessed_on": null,
+      "reviewed_on": "2026-12-25",
+      "evidence_status": "R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH",
+      "upstream_observed_dates": [
+        "2026-11-06",
+        "2026-11-15"
+      ],
+      "urls": [
+        "https://hypothesis.readthedocs.io/en/latest/tutorial/introduction.html"
+      ],
+      "observed_public_summary": "R3 tech blueprint/PLP r4 lists Hypothesis as property-based test support; PLP r4 classifies its two-source support as SECOND_SAME_CLAIM_MISSING and says author tests are not an independent Oracle.",
+      "why_consider": "Useful for schema/state-machine negative and edge cases in AES/CKRS verification fixtures, if local Python compatibility is tested.",
+      "adoption_boundary": [
+        "No fresh 2026-12-25 direct check; no install/pin/Windows qualifier.",
+        "Cannot self-certify R16, financial MethodVariant or release; independent checker/SameScope receipts still required.",
+        "No secret or broker effect in property tests; test fixtures must be deterministic and side-effect bounded."
+      ],
+      "limitations": "R3 SECONDARY only; R3 itself says support is partial."
+    },
+    {
+      "web_id": "WEB-R3-04",
+      "tool": "GitHub Actions Lockfiles + secure-use pinning",
+      "purpose_in_r3": "Deterministic CI execution and recursive action/dependency pin; non-privileged automation",
+      "query": null,
+      "accessed_on": null,
+      "reviewed_on": "2026-12-25",
+      "evidence_status": "R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH",
+      "upstream_observed_dates": [
+        "2026-10-10",
+        "2026-11-06",
+        "2026-11-15"
+      ],
+      "urls": [
+        "https://github.blog/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/",
+        "https://docs.github.com/en/actions/reference/security/secure-use"
+      ],
+      "observed_public_summary": "R3 records GitHub Actions workflow lockfiles GA (2026-10-28) and full-SHA/least-privilege recommendations; CI green is not R16/Issuer and agentic CI must not get release authority.",
+      "why_consider": "Reuse the existing host's deterministic CI/supply-chain layer; pin actions/lock dependencies and feed raw logs/artifacts to AES verification receipts.",
+      "adoption_boundary": [
+        "No fresh 2026-12-25 direct check; no repo-specific workflow/runner/RequiredCheck qualification.",
+        "No merge/release/issuer credentials in untrusted PR jobs; gh-aw optional read-only triage only.",
+        "CI cannot replace HGK Issuer, R16 Checker, R18 Publisher or AES acceptance.",
+        "Lockfile is not proof of dependency security/compatibility; license/CVE/SBOM/provenance review still required."
+      ],
+      "limitations": "R3 SECONDARY only; GitHub public docs are not SQS repo admission."
+    },
+    {
+      "web_id": "WEB-R3-05",
+      "tool": "XQ / XScript + XQ Log Viewer",
+      "purpose_in_r3": "Optional external Taiwan desktop provider and observation surface; never broker/Finance Book of Record",
+      "query": null,
+      "accessed_on": null,
+      "reviewed_on": "2026-12-25",
+      "evidence_status": "R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH",
+      "upstream_observed_dates": [
+        "2026-10-07"
+      ],
+      "urls": [
+        "https://xq.com.tw/announce/",
+        "https://xq.com.tw/lesson/advanced/log-viewer/"
+      ],
+      "observed_public_summary": "R3 FDA/XQXS records XQ current-build/broker-login drift and Log Viewer non-durable observation semantics; File(...) is a durable evidence candidate; structured observation precedes visual.",
+      "why_consider": "Could act as optional read-only/host-bound data/observation provider for Taiwan workflow, subject to actual Windows/XQ build/SKU/lease probe.",
+      "adoption_boundary": [
+        "No fresh 2026-12-25 check and no XQ host probe; all R3 states are author-side.",
+        "No broker write/live submit; FDA is not Finance Truth or R13 Broker Book of Record.",
+        "Log Viewer is non-durable; screenshot/GUI ACK cannot become BrokerFill.",
+        "Provider-off must preserve SQS local-only read/research; no second desktop router."
+      ],
+      "limitations": "R3 SECONDARY only; exact build, SKU, lease, rights and broker session are UNBOUND."
+    },
+    {
+      "web_id": "WEB-R3-06",
+      "tool": "skfolio / MAPIE (research-only external wheels)",
+      "purpose_in_r3": "Portfolio/risk research and uncertainty/abstention evidence candidate under Taleb r2; not RiskAuthorization",
+      "query": null,
+      "accessed_on": null,
+      "reviewed_on": "2026-12-25",
+      "evidence_status": "R3_SUPPORT_ONLY_NOT_FRESH_WEB_SEARCH",
+      "upstream_observed_dates": [
+        "2026-10-07"
+      ],
+      "urls": [
+        "https://pypi.org/project/skfolio/1.4.12/",
+        "https://github.com/skfolio/skfolio",
+        "https://pypi.org/project/MAPIE/",
+        "https://mapie.readthedocs.io/en/stable/content/exchangeability-testing/"
+      ],
+      "observed_public_summary": "R3 Taleb r2 records skfolio 1.4.12 and MAPIE 1.5.0 official/PyPI observations and P0 QUALIFY priority for research; same-maintainer repo+registry is not independent evidence and security/health quorum is not frozen.",
+      "why_consider": "Could reduce bespoke research code for portfolio/risk diagnostics and uncertainty/abstention evidence if a named research need is admitted.",
+      "adoption_boundary": [
+        "No fresh web_search/direct check in this session; no install/runtime parity/license/security receipt.",
+        "Research evidence only; infeasible/non-rejection cannot silently relax hard risk limits.",
+        "No RiskAuthorization, OrderIntent, broker write, policy promotion or executable sizing truth.",
+        "Must preserve known_at/asof, temporal order, delayed labels, distribution shift and provenance."
+      ],
+      "limitations": "R3 SECONDARY only; R3 itself marks them QUARANTINE_FOR_ADOPTION / QUALIFICATION_PRIORITY_ALLOWED."
+    }
+  ],
+  "not_claimed": [
+    "No external tool is installed, pinned, license-cleared, SBOM-cleared, runtime-qualified or admitted.",
+    "No web result overrides SQS/FSDT/ECP/HGK/R00/R09/R13/R16/R18 or creates a second writer/queue/scheduler.",
+    "No fresh 2026-12-25 direct check was obtained for items WEB-R3-01..06; they remain R3-secondary."
+  ]
+}
