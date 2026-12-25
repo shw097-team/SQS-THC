@@ -23,7 +23,8 @@
    加一個 `BL-01S-PROPOSED` Gate、PH00 Foundation Fit；金融真相仍由原 SQS 五 Kernel/
    原 R02/R09/R00/R13 等持有（`R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md:L33-L40,L145-L158`）。
 
-2. **R3 最新代際為 2026-11-15 r4 微重構藍圖/方案，超前 Phase 1 的 2026-11-21 SST_PLP r2 補充視角。**
+2. **R3 最新主線為 2026-11-15 r4 微重構藍圖/方案；Phase 1 另引 2026-11-21 R6 SST_PLP r2，日期較晚且屬另一條來源/軸。**
+   Phase 2 以 Phase 1 為主角度並列整合，**不以 r4 覆寫較晚的 R6 七根/Exit 方向**。
    r4 自標 `AUTHOR_DESIGN_ONLY`、`original_reader_ack: NOT_OBSERVED`、`native_host: NOT_PROBED`、
    `independent_checker: NOT_RUN`、`release: NOT_GRANTED`、`financial_order: DENY...`
    （`R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1-L25`）。
@@ -84,7 +85,7 @@
    `AES loop audit` 的 packaged runtime 失敗已如實保留，不冒充 TRC live PASS。
 
 10. **升級版完整結論：保留 SQS 金融主權 + 採納 R3 的結構化升級資產 + 以 AES 作薄控制/證據平面 + 外部工具作可退 adapter。**
-    建議執行 `W0 邊界凍結 → W1 R3/AES crosswalk → W2 PH00/FHS S1–S5 取代 → W3 WnM/B + AES Grant/DAG → W4 17 區工具 TRC → W5 真 Repo/Host late binding → W6 R16/R18/Release`；
+    建議執行 `U0 邊界凍結 → U1 R3/AES crosswalk → U2 PH00/FHS S1–S5 取代 → U3 WnM/B 施工包 → U4 AES+CKRS 整合 → U5 17 區塊工具 TRC → U6 真 Repo/Host late binding → U7 獨立 R16/R18/Release`（與 §12.2 表一致；舊 Phase 1 `W0–W6` 與 R3 `G0–G10` 僅為 lineage，不再作現行施工 wave 名）；
     在此之前全部維持 `AUTHOR_DESIGN_ONLY / TEST_ENV_ONLY`。
 
 ---
@@ -246,6 +247,7 @@ rework、復原時間；若 B 提升整合成本，退 1B 或縮 W（`...藍圖_
 - **2026-11-05**：4-stage 全域整合工程藍圖 r2；PIPD 微重構、MVP 討論。
 - **2026-11-06**：技術選型/外部輪子藍圖 r2（Hermes v0.22.5、17 blocks、440/513）。
 - **2026-11-15**：r4 微重構藍圖 + 整合方案 r1（Hermes v0.23.1 target、WnM/B、PH00 Foundation、五 seams）。
+- **2026-11-21**：R6 `SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md`（Phase 1 基線；日期較晚、屬 R6 軸，與 R3 r4 並列，不互相覆寫）。
 - **2026-12-25**：本 Phase 2 研究以 Phase 1 AES/CKRS 結果重新整合，提出 AES-first 升級。
 
 ---
@@ -266,7 +268,7 @@ rework、復原時間；若 B 提升整合成本，退 1B 或縮 W（`...藍圖_
 | REQ-U06 | 每 B 最小 ReadSet/Scope/Effect/Owner/Oracle/Recovery/Evidence | B 需完整可消費，不能超 Scope/超 Token；W 全部 B Done 不自動 W PASS | r4 L361-L429 |
 | REQ-U07 | 兩個獨立 FUO：金融 research/Paper/Replay 與工程 Native E2E | CI-only/CLI demo 不代非工程新手 UX；NoTrade 是合法成功 | 方案 L141-L158 |
 | REQ-U08 | 金融真相與原 R02/R09/R00/R13/R16/R18 主權 | AI/GUI/RAG/Swarm 改寫 veto/fill→DENY；Paper≠BrokerFill | 方案 L155-L158；r4 L431-L480 |
-| REQ-U09 | 五時鐘/PIT/Rights/RuleSnapshot/Five Clocks 全鏈 | future/unclosed/rights revoked/current rule 改過去→LOOKAHEAD_REJECT/RIGHTS_DENY | r4 L440-L450；4stage L158 |
+| REQ-U09 | 五時鐘/PIT/Rights/RuleSnapshot/Five Clocks 全鏈 | future/unclosed/rights revoked/current rule 改過去→LOOKAHEAD_REJECT/RIGHTS_DENY | r4 L450,L5739；4stage L158 |
 | REQ-U10 | 440/513/54/378/199/101/42/34 Legacy/37-43 WP 原身份不可壓平 | 不可把 count 當服務數/安裝數；不可加總不同 namespace | 方案 L183-L195；技術選型 L11 |
 | REQ-U11 | 原 30 DOC/199/101/42/440 等逐 identity 追蹤，不用摘要代替 | 刪任一 ID/Child/NEG→TRACE_HOLD；不造新 P1/P2 | r4 L504-L548,6493-6524；方案 L39 |
 | REQ-U12 | 17 技術區塊 Use-before-Build + Fit/Gap + NoFit/Exit | 未 pin/license/probe/consumer/ProviderOFF→HOLD；外部熱門不能當 admission | r4 L178-L229；技術選型 L52-L70 |
@@ -354,8 +356,10 @@ Provider-off、F15 台股全日/XQ/XS、F16 SRE/Release/Exit 覆蓋全部 PH 與
   `BASE_REQUIRED__PROBE=3`。`HARD` 是來源義務，不等於今天安裝。
 - **513 = 440 tools + 73 SWOF workflow routes**：73 routes 全部 `ADAPT_WHEEL`，
   `ROUTE_ONLY / WF293_CHILD_ID_UNBOUND / NO_FIN_EFFECT`（技術選型 L1570-L1572,L1975-L2050）。
-- **54 Golden**：54 個 `GOLD-D17-TECH-001..054`，狀態
-  `DESIGN_ONLY / NOT_QUALIFIED; EXPECTED_NOT_OBSERVED`，原 TestRunner/Oracle 未綁定（L2110-L2113）。
+- **54 Golden**：54 個 `GOLD-D17-TECH-001..054` 全部含 `EXPECTED_NOT_OBSERVED`；
+  其中 50 列為 `DESIGN_ONLY / NOT_QUALIFIED`，4 列（`GOLD-D17-TECH-038/040/041/044`）
+  為更嚴的 `FINANCIAL_EFFECT_DENY / NO_TRADE`；兩類都不是 runtime pass、原
+  TestRunner/Oracle 均未綁定（技術選型 L2110-L2113；lane l4 P2-03 校正）。
 - **378 Tool×Kind**：54×7；逐列 `DESIGN_APPLICABLE=181`、`CONDITIONAL=94`、
   `NOT_APPLICABLE_UNTIL_PD=50`、`INDIRECT_ONLY=35`、
   `NOT_APPLICABLE_TO_NATIVE_COMPOSITION=14`、`BLOCKED_EFFECT=4`（L2167-L2170,L2544-L2547）。
@@ -520,14 +524,15 @@ SWOF_OFF 仍核心可用。
     Fit/Gap 裁決（`R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1110-L1111` 等）。
 12. **r4 FHS/GENIE bytes 自相矛盾**：r4 L29 說 FHS/GENIE 原始 bytes 可讀並重算 SHA，
     但同檔 CR19 也把 GENIE/FHS 四上游附件列 bytes 無法本地 SHA 核對；需 Original Reader
-    澄清，不可單邊採信（`...藍圖_r4.md:L29`；`...方案...` CR 清單）。
+    澄清，不可單邊採信（`R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L29,L6349`；方案只有 SST-CR-01..18，無 CR19）。
 13. **SWOF 八 Port 作者候選命名不一致**：r4 §3.16/4stage L991-L1004 的官方 Port 名稱，
     與 r4 §09.4 另列的作者候選 `UNVERIFIED_PORT_MAPPING/SWOF_OFF` 語義可能不一致；
     `SW-01..08` 只能按官方 PIPD DOC-14 schema 對映，另一套未證命名不得實作。
-14. **FiveClocks 欄位 alias 漂移**：R3 r4 L440-L450 使用 `event_at/observed_at/available_at/
+14. **FiveClocks 欄位 alias 漂移**：R3 r4 L5739 使用 `event_at/observed_at/available_at/
     known_at/decision_as_of`，Phase 1 引用的 FSDT DOC-06 canonical 為
     `event_time/observed_at/technical_ready_at/authorized_available_at/decision_time`；
-    欄位版本/alias 未關閉，AES adapter 必須 explicit mapping，不得猜（U3-C57）。
+    欄位版本/alias 未關閉，AES adapter 必須 explicit mapping，不得猜（U3-C57；
+    `R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5739`）。
 15. **SBL U04 cutover 範圍有限**：R3 所稱 SBL `integrations/pipd/` current writer 只是
     Source Writer cutover 文件 claim，不等於 34 Legacy PI/PD 已轉移；本地未綁 SBL repo，
     需真 Repo late binding（U3-C65）。

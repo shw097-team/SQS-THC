@@ -3,6 +3,9 @@
 > 研究提案，非 Owner 核准，不是 runtime/host/finance 許可。
 > 來源：R3【3】升級規劃 + Phase 1 封存研究 + 本輪 Main/3 lanes。所有 `SWOF`/`FHS`
 > 前提均為尚未實作、無證可行；保留 R3 原始義務，但不把其設計當實作。
+> **INFERENCE LABEL**：R3 65 檔全語料 `AES=0`、`CKRS=0`、`PA-ASES=0`、`七根=0`；
+> 本矩陣所有「SWOF/FHS → AES/CKRS」對應均為 Phase 2 的工程推論/候選映射，
+> **不是** R3 已作的技術選型或 Owner 決策，必須經 Owner CR 才能成為正式選型。
 
 ## 1. 最高邊界：AES 取代工程基座，不取代金融／世界權威
 

@@ -7,7 +7,6 @@
     "ckrs\\evidence-ledger.md",
     "ckrs\\reverse-audit.md",
     "ckrs\\intent-quotes.md",
-    "ckrs\\coverage-matrix.csv",
     "analysis\\harness-loop.md",
     "README.md",
     "lanes\\l1-upgrade-intent\\lane-report.md",
@@ -18,12 +17,12 @@
     "replacement\\sw-of-fhs-to-aes-upgrade-matrix.md",
     "tools\\external-tool-evidence.md"
   ],
-  "locator_occurrences": 327,
+  "locator_occurrences": 329,
   "editorial_ellipsis_skipped": 24,
-  "valid_locator_occurrences": 303,
+  "valid_locator_occurrences": 305,
   "distinct_cited_source_files": 15,
   "by_root": {
-    "R3_UPGRADE_PLAN": 303
+    "R3_UPGRADE_PLAN": 305
   },
   "invalid_count": 0,
   "limitations": "Membership and line bounds only; not semantic entailment."

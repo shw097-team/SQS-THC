@@ -33,3 +33,5 @@ R3 r4 CR/HOLD、Phase1 DR-01..10、本研究新升級衝突。
 | U-DR-08 | `AES loop audit` FAIL_CLOSED / TRC live receipt | AES release bundle/環境 Owner | 重掛完整 release bundle 或明示無法 pass；不造 receipt | BLOCKED_PACKAGED_EVIDENCE |
 | U-DR-09 | 外部工具 OpenSpec/Temporal/MLflow/DuckDB/Arrow/SQLite/pytest/Hypothesis admission | AES TRC/SBB + 原 Need/Owner | 逐一 pin/license/probe/consumer/ProviderOFF/rollback | NOT_ADMITTED |
 | U-DR-10 | 真 Repo/Host/Windows/XQ/市場 rights/Broker facts | Owner/Repo/Host/Data/Broker | 全部 OUT_OF_SCOPE/HOLD；不宣 production/live | BLOCKED_OUT_OF_SCOPE |
+| U-DR-11 | r4 L29 稱 FHS/GENIE bytes 可本地重算 SHA vs r4 L6349 CR19 稱 bytes 無法本地 SHA 核對 | Original Source/Attachment Owner + Original Reader | 以 CR19 為保守預設；未取得原 bytes 前不得宣稱 SHA 已核；保留矛盾 | CONFLICT_HOLD |
+| U-DR-12 | SBL U04 source-writer cutover claim 是否等於 34 Legacy PI/PD 已遷 | SBL/PIPD Owner + Legacy Reader | 只承認 source-writer 文件 claim；34 Legacy 仍須 Shadow/Parity/Owner Adoption；不得提前 archive | LEGACY_SCOPE_UNVERIFIED |

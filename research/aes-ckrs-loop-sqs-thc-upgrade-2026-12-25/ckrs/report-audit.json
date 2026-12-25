@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "kind": "ReportAudit",
-  "at": "2026-12-25T18:03:39.300578+00:00",
+  "at": "2026-12-25T18:16:29.122777+00:00",
   "report_ref": "research-report.md",
-  "report_sha256": "a249b4bd0326646f96781a1e9db45af3254f789e9f895d548c87eff19bb8392d",
-  "report_bytes": 73962,
-  "report_lines": 754,
-  "non_whitespace_chars": 48006,
+  "report_sha256": "612a7cba37adc2c9d13620574bc6191ccd82ae3e2638508c6b63a1f30a43409e",
+  "report_bytes": 75278,
+  "report_lines": 763,
+  "non_whitespace_chars": 48843,
   "requested_dimensions": [
     "original_intent",
     "design_intent",
@@ -36,12 +36,12 @@
     "limitations"
   ],
   "missing_dimensions": [],
-  "locator_count": 249,
-  "distinct_locator_count": 133,
+  "locator_count": 252,
+  "distinct_locator_count": 135,
   "locator_pattern_counts": {
     "file_ref": 1,
     "bracket_ref": 0,
-    "L_ref": 248,
+    "L_ref": 251,
     "line_cn": 0,
     "filename_line": 0
   },
