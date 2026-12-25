@@ -443,7 +443,7 @@ GitHub stars 升格；Temporal/Restate 只在原生 scheduler 有實測瓶頸時
 | SWOF 八 ports read-only 的原則 | 保留 SW-01..08 逐 payload/owner/權限；加入 S1/S2 zero dependence、S3/S4、OFF parity | 4stage L991-L1004；Phase 1 SST_PLP L555-L572 |
 | PIPD/SBL 邊界由 Phase 1 的高階描述 | 補上 R3 所稱 SBL `integrations/pipd/` U04 current writer、`sbl-tpm-sp` view、原 Reader 未綁 | r4 L147；方案 L259 |
 | 440/54/199 只列為母數 | 加入 440=43+24+62+257+54、513=440+73、54 Golden、378 Kind、101/34 gap、18 BASE/34 Legacy/37-43 WP | 方案 L183-L195；技術選型 L11-L13 |
-| 原外 部工具 no live web | 新增 live web supplement + URL/日期/限制，不作 runtime claim | `tools/external-tool-evidence.md` |
+| 原外部工具未做 fresh web 查核 | 新增 web supplement：fresh `web_search` 3 主題（OpenSpec/Temporal/MLflow）＋6 項 R3-secondary URL，URL/日期/限制齊全，`GAP-WEB-01` 保留，不作 runtime claim | `tools/external-tool-evidence.md` |
 
 完整修補清單與決策見 `patch/phase1-to-phase2-delta.md`、`patch/decision-register.md`、
 `replacement/sw-of-fhs-to-aes-upgrade-matrix.md`。
