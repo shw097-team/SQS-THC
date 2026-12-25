@@ -334,6 +334,33 @@ Provider-off、F15 台股全日/XQ/XS、F16 SRE/Release/Exit 覆蓋全部 PH 與
 | 工作件事 | SQS Upgrade 37 WP、L1 Master 43 Proposal、FHS 22 WP/36 Edge | 不同 namespace，多對多 crosswalk（4stage L82-94） |
 | 17 技術區塊 | Host/Codex/PIPD/Skill/Python/Local state/PIT/Numeric/Experiment/Knowledge/UX/CI/Agentic CI/XQ/Finance/SRE/Supply | 是選型邊界，不是 17 個服務（r4 L178-202） |
 
+### 6.2A 440/513/54/378 的逐列審計（lane-l2 增量）
+
+- **440 五 namespace**：`ECP_TECH43=43`、`NOBJ24=24`、`DCCF62=62`、
+  `GLOBAL_TECH257=257`、`TOOL_R2_TECH54=54`，合計 440；唯一鍵是
+  `原 Namespace::原 ID`，不是 440 個不同軟體包。DOC17 初選欄逐列實數：
+  `REUSE_SELECTED=209`、`DEFER_WITH_TRIGGER=126`、`RESEARCH_ONLY=62`、
+  `ADAPT_WHEEL=43`；440 列狀態均帶 `DESIGN_DECISION_NOT_INSTALLED`
+  （`R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1109,L1110-L1111,L1157-L1159,L1185-L1187,L1251-L1253,L1512-L1514`）。
+- **440 的 Requiredness/action 異質**：ECP_TECH43 有 18 列 `HARD`
+  （Python/Pydantic/JSON Schema/pytest/Hypothesis/Parquet/DuckDB/MLflow/Qlib/
+  OTel/GitHub Actions/CODEOWNERS/SBOM/Attestation/SLSA/Sigstore/OpenSSF/XQ-XS）；
+  全表 action：`NO_INSTALL_UNTIL_NAMED_NEED=237`、`EVAL_ONLY_PENDING_ECP_NEED=142`、
+  `REUSE_EXISTING_FIRST__PROBE=40`、`HARD_SOURCE_OBLIGATION__FITGAP_OR_OWNER_CR=18`、
+  `BASE_REQUIRED__PROBE=3`。`HARD` 是來源義務，不等於今天安裝。
+- **513 = 440 tools + 73 SWOF workflow routes**：73 routes 全部 `ADAPT_WHEEL`，
+  `ROUTE_ONLY / WF293_CHILD_ID_UNBOUND / NO_FIN_EFFECT`（技術選型 L1570-L1572,L1975-L2050）。
+- **54 Golden**：54 個 `GOLD-D17-TECH-001..054`，狀態
+  `DESIGN_ONLY / NOT_QUALIFIED; EXPECTED_NOT_OBSERVED`，原 TestRunner/Oracle 未綁定（L2110-L2113）。
+- **378 Tool×Kind**：54×7；逐列 `DESIGN_APPLICABLE=181`、`CONDITIONAL=94`、
+  `NOT_APPLICABLE_UNTIL_PD=50`、`INDIRECT_ONLY=35`、
+  `NOT_APPLICABLE_TO_NATIVE_COMPOSITION=14`、`BLOCKED_EFFECT=4`（L2167-L2170,L2544-L2547）。
+- **BASE18×TOOL54=972**：只是候選組合，不是 972 份已驗收 Row；不應建 972 個服務/檔案
+  （技術選型 L2548-L2550）。18 BASE RepoPath 多為 `BLOB_UNVERIFIED`、`RepoContext=UNBOUND`。
+- **ICT 34+1**：35 Objects 中 34 上游原列 + 1 個 `RouteBackRecord` 候選仍
+  `OWNER_RECONCILIATION_REQUIRED`/`CR_ICT_34_35`；PLP r4 CH-13 用
+  「34 Upstream + 1 Owner Pending candidate」，不是 35 approved（4stage L1511；r4 L6583）。
+
 ### 6.3 階段交付/治理功能
 
 - PH00 Foundation manifest/authority routing/host capability/no-fit/fallback；
@@ -378,14 +405,15 @@ R3 技術選型（2026-11-06）與方案（11-15）共識：優先順序為
 ### 7.2 外部工具 web 查核
 
 本輪對 R3 提及之公開工具進行 live web search（搜尋日 2026-12-25；非 runtime
-qualification）。已取得來源：OpenSpec changelog/release 2.0、Temporal Docs
-develop/temporal、Restate durable execution、DuckDB Parquet overview、Apache Arrow
-docs、SQLite WAL/FTS5、MLflow tracking、pytest/Hypothesis 等；細節與 URL 見
-`tools/external-tool-evidence.md`（若 lane l2 另有 `web-evidence.json` 以其為準）。
-**裁決**：外部工具只可作 R3 提出且經 AES TRC/SBB Fit/Gap 的 adapter；不因
-搜尋命中或 GitHub stars 升格；Temporal/Restate 只在原生 scheduler 有實測瓶頸時作互斥試點，
-不是單機預設；DuckDB/Arrow/SQLite/pytest/Hypothesis 為保留的可退工具，MLflow/OpenSpec
-為條件候選，Notebook/瀏覽器/QLib 等未證不預設。
+qualification）。Lane l2 的 web_search 額度只回傳 OpenSpec/Temporal/MLflow 三主題並
+如實記 `GAP-WEB-01`；Main 另一次 web_search 補充取得 OpenSpec、Temporal/Restate、
+DuckDB/Parquet、Apache Arrow、SQLite WAL/FTS5、MLflow、pytest/Hypothesis 的官方文件摘要。
+兩組來源、URL、查核日與限制記於 `lanes/l2-tech-selection/web-evidence.json` 與
+`tools/external-tool-evidence.md`。**裁決**：外部工具只可作 R3 提出且經 AES TRC/SBB
+Fit/Gap 的 adapter；不因搜尋命中或 GitHub stars 升格；Temporal/Restate 只在原生
+scheduler 有實測瓶頸時作互斥試點，不是單機預設；DuckDB/Arrow/SQLite/pytest/Hypothesis
+為保留的可退工具，MLflow/OpenSpec 為條件候選（且 MLflow/Qlib ECP HARD 不得作者降級），
+Notebook/瀏覽器/QLib 等未證不預設。
 
 ---
 
@@ -473,6 +501,27 @@ SWOF_OFF 仍核心可用。
 10. **AES 不是萬能**：Phase 1 `aes loop audit` packaged runtime `FAIL_CLOSED`（TRC/JIT/EDL/
     FSOC evidence 缺）；本輪同樣重跑並保留；AES local receipts `TEST_ENV_ONLY`，不能冒充
     R16/R18，也不可取代金融真相。
+11. **MLflow/Qlib Requiredness 衝突**：ECP TECH-14/15 是 `HARD`，但 TOOL54 欄列
+    `EVAL_ONLY_WHEN_GAP`/`EVAL_ONLY_COMPARATOR`；不得作者私降 OPTIONAL，須原 ECP Owner
+    Fit/Gap 裁決（`R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1110-L1111` 等）。
+12. **r4 FHS/GENIE bytes 自相矛盾**：r4 L29 說 FHS/GENIE 原始 bytes 可讀並重算 SHA，
+    但同檔 CR19 也把 GENIE/FHS 四上游附件列 bytes 無法本地 SHA 核對；需 Original Reader
+    澄清，不可單邊採信（`...藍圖_r4.md:L29`；`...方案...` CR 清單）。
+13. **SWOF 八 Port 作者候選命名不一致**：r4 §3.16/4stage L991-L1004 的官方 Port 名稱，
+    與 r4 §09.4 另列的作者候選 `UNVERIFIED_PORT_MAPPING/SWOF_OFF` 語義可能不一致；
+    `SW-01..08` 只能按官方 PIPD DOC-14 schema 對映，另一套未證命名不得實作。
+14. **FiveClocks 欄位 alias 漂移**：R3 r4 L440-L450 使用 `event_at/observed_at/available_at/
+    known_at/decision_as_of`，Phase 1 引用的 FSDT DOC-06 canonical 為
+    `event_time/observed_at/technical_ready_at/authorized_available_at/decision_time`；
+    欄位版本/alias 未關閉，AES adapter 必須 explicit mapping，不得猜（U3-C57）。
+15. **SBL U04 cutover 範圍有限**：R3 所稱 SBL `integrations/pipd/` current writer 只是
+    Source Writer cutover 文件 claim，不等於 34 Legacy PI/PD 已轉移；本地未綁 SBL repo，
+    需真 Repo late binding（U3-C65）。
+16. **早期 SWOF 整合假設 vs 最新可選 SWOF**：2026-10-13 早期升級藍圖仍以 SWOF Shared
+    Fabric 為前提；最新 r4/方案把 SWOF 降為 PH03/PH04 optional Shared Ports、`SWOF_OFF`
+    保持核心；舊假設不得覆蓋最新代際（U3-C66）。
+17. **R3 無 AES/CKRS/PA-ASES 字面**：65 檔 R3 均無本輪替換技術名稱；SWOF/FHS→AES/CKRS
+    是 Phase 2 的設計推論/工程映射，不是 R3 已作技術選型或 Owner 決策（U3-C68）。
 
 ### 10.1 R3 方案明列 Open CR（保留）
 
