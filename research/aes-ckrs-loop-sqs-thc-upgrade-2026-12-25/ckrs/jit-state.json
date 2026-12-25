@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "OutcomeJitDag",
   "created_at": "2026-12-25T14:33:38.574685+00:00",
-  "status": "IN_PROGRESS",
+  "status": "COMPLETE",
   "brief_sha256": "4c02c4f2a3447385e16808730e916c5f1376befbbf7962f9203505c6e5d3fd35",
   "brief_kind": "ResearchBrief",
   "research_mode": "adaptive",
@@ -313,10 +313,14 @@
       "trigger": "contrary_or_high_risk_or_decision_flip",
       "budget_role": "triggered_verification",
       "optional": true,
-      "status": "READY",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": "triggered by claim ceiling and SWOF/FHS replacement decision risk; waiting fresh verifier and challenge receipts"
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../lanes/l4-verifier/verifier-report.md",
+        "verification/p2-release-ceiling/challenge-result.json",
+        "verification/p2-five-narrow-waists/challenge-result.json"
+      ],
+      "note": "fresh l4-verifier review commit 64e7a21 (verdict FAIL on pre-receipt commit: 1 P0 + 3 P1); 2 real challenges RESISTED; Main resolved P1/P2, P0 receipts completed after"
     },
     "O7": {
       "id": "O7",
@@ -328,10 +332,12 @@
       "purpose": "single canonical report finalization",
       "trigger": "always",
       "budget_role": "core_reading",
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "research-report.md"
+      ],
+      "note": "canonical upgraded report finalized with 65-file R3 index and verifier fixes"
     },
     "O8": {
       "id": "O8",
@@ -341,10 +347,14 @@
       "purpose": "coverage, citations, manifest, budget and consistency check",
       "trigger": "always",
       "budget_role": "orchestration",
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "report-audit.json",
+        "source-manifest.json",
+        "verification/verification-summary.json"
+      ],
+      "note": "strict report-audit ok=true (12 dims, coverage 1.0); ledger-summary; manifest build/verify and AES receipts recorded separately"
     }
   },
   "triggered": true,
@@ -441,18 +451,49 @@
       "evidence_refs": [],
       "gaps": [],
       "triggered": true
+    },
+    {
+      "at": "2026-12-25T18:16:50.060764+00:00",
+      "node": "O6",
+      "status": "DONE",
+      "note": "fresh l4-verifier review commit 64e7a21 (verdict FAIL on pre-receipt commit: 1 P0 + 3 P1); 2 real challenges RESISTED; Main resolved P1/P2, P0 receipts completed after",
+      "evidence_refs": [
+        "../lanes/l4-verifier/verifier-report.md",
+        "verification/p2-release-ceiling/challenge-result.json",
+        "verification/p2-five-narrow-waists/challenge-result.json"
+      ],
+      "gaps": [],
+      "triggered": true
+    },
+    {
+      "at": "2026-12-25T18:16:50.495352+00:00",
+      "node": "O7",
+      "status": "DONE",
+      "note": "canonical upgraded report finalized with 65-file R3 index and verifier fixes",
+      "evidence_refs": [
+        "research-report.md"
+      ],
+      "gaps": [],
+      "triggered": true
+    },
+    {
+      "at": "2026-12-25T18:16:50.903034+00:00",
+      "node": "O8",
+      "status": "DONE",
+      "note": "strict report-audit ok=true (12 dims, coverage 1.0); ledger-summary; manifest build/verify and AES receipts recorded separately",
+      "evidence_refs": [
+        "report-audit.json",
+        "source-manifest.json",
+        "verification/verification-summary.json"
+      ],
+      "gaps": [],
+      "triggered": true
     }
   ],
-  "updated_at": "2026-12-25T18:06:31.644567+00:00",
+  "updated_at": "2026-12-25T18:16:50.903034+00:00",
   "budget_snapshot": null,
   "budget_blocked": false,
-  "next_actions": [
-    "O6"
-  ],
-  "required_missing": [
-    "O6",
-    "O7",
-    "O8"
-  ],
+  "next_actions": [],
+  "required_missing": [],
   "pending_gap_closure": false
 }

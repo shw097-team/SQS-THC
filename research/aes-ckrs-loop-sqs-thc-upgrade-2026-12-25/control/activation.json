@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "kind": "AES_ACTIVATION_RECEIPT_V2",
+  "ok": true,
+  "status": "LOCAL_TEST_ENV_ONLY",
+  "activation_id": "act2-6f0e0cb5a03db0ac",
+  "profile": "aes-joint",
+  "mission_id": "SQS-THC-AES-UPGRADE-20261225",
+  "mode": "M2",
+  "goal_binding_digest": "e7dbdee2011b75ff9c02c47cce73c9edd7c66c51e04846d46bcd86595754a0a9",
+  "goal_digest": "48274d837fa299a06383430f6cf32b9bd0e9d06741fd571daf78cfe13a579eba",
+  "plan_id": "plan-sqs-thc-aes-upgrade-loop",
+  "plan_revision": 1,
+  "plan_digest": "1ad1a25a3a82c5bfafcfeaccfc82dc4aaefab967f31d5675295a6924ddc9e66d",
+  "lane_matrix_digest": "d4ec9efa5e4d9db9ec841b4a3ad973db6e6dbe71c9347ac1302d7bfad12388f3",
+  "host_capability_digest": "db86421364b431abdd3055c6e8f7c277c0f8a6e83bdb53b028e042c9c8e2e879",
+  "ckrs_binding_digest": "2467f431205e153f8f95f7f8c6f2d11b34f12b4a877461f969a9424de5069925",
+  "lanes": [
+    {
+      "lane_id": "l3-upgrade-blueprint",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l3-upgrade-blueprint",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/evidence",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/analysis",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/README.md",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/PLAN.md",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/TASKS.tsv"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt2\\wt-u3",
+      "base_commit": "ff0a73234a9efed05aa9f54e2b6f7760aac7dc7f",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l1-upgrade-intent",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l1-upgrade-intent",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/patch"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt2\\wt-u1",
+      "base_commit": "ff0a73234a9efed05aa9f54e2b6f7760aac7dc7f",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l2-tech-selection",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l2-tech-selection",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/replacement",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/tools"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt2\\wt-u2",
+      "base_commit": "ff0a73234a9efed05aa9f54e2b6f7760aac7dc7f",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l4-verifier",
+      "role": "verifier_readonly",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l4-verifier",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/control"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt2\\wt-u4",
+      "base_commit": "ff0a73234a9efed05aa9f54e2b6f7760aac7dc7f",
+      "single_lane_reason": null
+    }
+  ],
+  "lane_waves": [
+    3,
+    1
+  ],
+  "authorized_by": "main",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "created_at": "2026-12-25T18:17:11Z",
+  "digest": "9d2d1ec006c1220f63fb7ea0e3618c8ef5ef55fecd10df4b77909a9e6f84a344"
+}

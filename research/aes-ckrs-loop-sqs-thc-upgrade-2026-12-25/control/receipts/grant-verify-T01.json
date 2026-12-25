@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-b8b434b7b9a38dde",
+  "grant_id": "grant-cafd4a5d9b686733",
+  "mission_id": "SQS-THC-AES-UPGRADE-20261225",
+  "lease_id": "lease-f1850ba5d94e63ce",
+  "attempt_id": "17301682f92b8ef242fd7b093d1b9bd97caac65c5bc184826c8fff391f42dd62",
+  "fencing_token": "fb8a28448aa6b420e2acf1392aeebae7",
+  "role": "researcher",
+  "verified_at": "2026-12-25T18:17:27Z",
+  "state_revision": 5,
+  "inputs_digest": "8ea61951faa4bdec19349fadace18d2dcf6c58611784dc4705cd32b5c516ed84",
+  "decision": "ALLOW",
+  "reasons": [],
+  "task_id": "T01",
+  "lane_id": "l3-upgrade-blueprint",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/evidence"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "9e7c1df4e5db30d0547d97c9042761c1283123ea840a7be5498f20e167e074b5",
+  "ok": true,
+  "exit_code": 0
+}

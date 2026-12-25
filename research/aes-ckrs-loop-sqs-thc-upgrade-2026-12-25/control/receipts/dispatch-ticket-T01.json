@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "DISPATCH_TICKET",
+  "mission_id": "SQS-THC-AES-UPGRADE-20261225",
+  "plan_id": "plan-sqs-thc-aes-upgrade-loop",
+  "plan_revision": 1,
+  "plan_digest": "1ad1a25a3a82c5bfafcfeaccfc82dc4aaefab967f31d5675295a6924ddc9e66d",
+  "activation_id": "act2-6f0e0cb5a03db0ac",
+  "task_id": "T01",
+  "lane_id": "l3-upgrade-blueprint",
+  "role": "researcher",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/evidence"
+  ],
+  "base_commit": "ff0a73234a9efed05aa9f54e2b6f7760aac7dc7f",
+  "expected_output_schema": "AES_TASK_RESULT_V1",
+  "single_use_nonce": "94c041bf2421d43a8547e700c95940eb",
+  "issued_by": "main",
+  "issued_at": "2026-12-25T18:17:19Z",
+  "expires_at": 1798222939.3890455,
+  "state": "ISSUED",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "ticket_id": "tkt-d9c139d4764ff26a",
+  "digest": "9eaebfaf46d3a4b688903ce62a7b274553ee03c09797cd927e7565d051db3a66"
+}

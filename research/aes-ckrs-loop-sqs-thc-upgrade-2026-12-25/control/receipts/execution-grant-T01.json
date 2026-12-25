@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "EXECUTION_GRANT",
+  "activation_id": "act2-6f0e0cb5a03db0ac",
+  "activation_digest": "9d2d1ec006c1220f63fb7ea0e3618c8ef5ef55fecd10df4b77909a9e6f84a344",
+  "mission_id": "SQS-THC-AES-UPGRADE-20261225",
+  "goal_digest": "48274d837fa299a06383430f6cf32b9bd0e9d06741fd571daf78cfe13a579eba",
+  "plan_id": "plan-sqs-thc-aes-upgrade-loop",
+  "plan_revision": 1,
+  "plan_digest": "1ad1a25a3a82c5bfafcfeaccfc82dc4aaefab967f31d5675295a6924ddc9e66d",
+  "task_id": "T01",
+  "lane_id": "l3-upgrade-blueprint",
+  "role": "researcher",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/evidence"
+  ],
+  "profile": "aes-joint",
+  "mode": "M2",
+  "ticket_id": "tkt-d9c139d4764ff26a",
+  "attempt_id": "17301682f92b8ef242fd7b093d1b9bd97caac65c5bc184826c8fff391f42dd62",
+  "issuer": "main",
+  "lease_id": "lease-f1850ba5d94e63ce",
+  "fencing_token": "fb8a28448aa6b420e2acf1392aeebae7",
+  "aes_state_db": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-upgrade-2026-12-25\\control\\state.db",
+  "issued_at": "2026-12-25T18:17:27Z",
+  "expires_at": 1798222939.3890455,
+  "state": "ACTIVE",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "grant_id": "grant-cafd4a5d9b686733",
+  "digest": "80d5bae4b6a8f1be84248f295cf9cca9263566e24de6594a7adcaa44c76b8fc1"
+}
