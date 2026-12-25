@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-25T13:13:40.711461+00:00",
+  "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "query": "FHS",
+  "roots": [
+    {
+      "root_id": "R6_SWOF_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R6",
+      "kind": "markdown_design_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "FHS",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 38,
+      "locators": [
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 1749,
+          "column": 47
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_證據型附錄_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 1862,
+          "column": 208
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 68,
+          "column": 230
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 74,
+          "column": 203
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 89,
+          "column": 80
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 123,
+          "column": 36
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 151,
+          "column": 10
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 164,
+          "column": 10
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 174,
+          "column": 69
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 184,
+          "column": 244
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 244,
+          "column": 12
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 293,
+          "column": 347
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 301,
+          "column": 142
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 304,
+          "column": 14
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 310,
+          "column": 331
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 320,
+          "column": 59
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 348,
+          "column": 10
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 357,
+          "column": 31
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 374,
+          "column": 74
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md",
+          "line": 382,
+          "column": 392
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 38,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R1",
+      "kind": "markdown_engineering_docs",
+      "enabled": true,
+      "authorized": true,
+      "query": "FHS",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R2",
+      "kind": "markdown_intent_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "FHS",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ]
+}

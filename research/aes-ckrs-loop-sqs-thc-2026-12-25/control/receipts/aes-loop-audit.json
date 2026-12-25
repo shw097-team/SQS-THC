@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "kind": "AES_LOOP_AUDIT_RECEIPT",
+  "revision": "2026.12.23-r14",
+  "version": "1.0.0",
+  "ok": false,
+  "status": "FAIL_CLOSED",
+  "authority": "STRUCTURAL_ONLY",
+  "can_accept_mission": false,
+  "checks": {
+    "dop": {
+      "ok": true,
+      "purpose": "PERSONAL_PRIVATE_COMMUNITY",
+      "nonblocking": [
+        "OWNER_WORK_LICENSE_SELECTION",
+        "EXTERNAL_INDEPENDENT_EVALUATION",
+        "J5_HOST_SIGNATURE"
+      ],
+      "owner_decision_required": []
+    },
+    "rcc": {
+      "ok": true,
+      "status": "STRUCTURAL_PASS_ONLY",
+      "authority": "STRUCTURAL_ONLY",
+      "can_accept_mission": false,
+      "requirements": 130,
+      "tasks": 208,
+      "cases": 228,
+      "cohort_requirements": [
+        "REQ-AES-107",
+        "REQ-AES-108",
+        "REQ-AES-109",
+        "REQ-AES-110",
+        "REQ-AES-111",
+        "REQ-AES-112",
+        "REQ-AES-113",
+        "REQ-AES-114",
+        "REQ-AES-115",
+        "REQ-AES-116",
+        "REQ-AES-117",
+        "REQ-AES-118",
+        "REQ-AES-119",
+        "REQ-AES-120",
+        "REQ-AES-121",
+        "REQ-AES-122",
+        "REQ-AES-123",
+        "REQ-AES-124",
+        "REQ-AES-125",
+        "REQ-AES-126",
+        "REQ-AES-127",
+        "REQ-AES-128",
+        "REQ-AES-129",
+        "REQ-AES-130"
+      ],
+      "non_pass_cases": []
+    },
+    "trc": {
+      "ok": false,
+      "tools": 8,
+      "active": 8,
+      "errors": [
+        "git:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+        "git:TOOL_PROBE_REF_INVALID:missing",
+        "mise:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+        "mise:TOOL_PROBE_REF_INVALID:missing",
+        "node:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+        "node:TOOL_PROBE_REF_INVALID:missing",
+        "openspec:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+        "openspec:TOOL_PROBE_REF_INVALID:missing",
+        "pytest:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+        "pytest:TOOL_PROBE_REF_INVALID:missing",
+        "python:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+        "python:TOOL_PROBE_REF_INVALID:missing",
+        "rea:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+        "rea:TOOL_PROBE_REF_INVALID:missing",
+        "zizmor:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+        "zizmor:TOOL_PROBE_REF_INVALID:missing"
+      ]
+    },
+    "jit": {
+      "ok": false,
+      "error": "JIT_DECISIONS_MISSING"
+    },
+    "edl": {
+      "ok": false,
+      "error": "EDL_REPORT_MISSING"
+    },
+    "fsoc": {
+      "ok": false,
+      "scope_digest": "b5c7b5894be9470d624d41e133d5c66302dba5b6b86b0cfce6b64adef8bccc1a",
+      "required_outcomes": 24,
+      "errors": [
+        "TRUST_ANCHOR_EVIDENCE_MISSING"
+      ]
+    }
+  },
+  "errors": [
+    "EDL_ERROR:EDL_REPORT_MISSING",
+    "FSOC:TRUST_ANCHOR_EVIDENCE_MISSING",
+    "JIT_ERROR:JIT_DECISIONS_MISSING",
+    "TRC:git:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:git:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:mise:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:mise:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:node:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:node:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:openspec:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:openspec:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:pytest:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:pytest:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:python:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:python:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:rea:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:rea:TOOL_PROBE_REF_INVALID:missing",
+    "TRC:zizmor:TOOL_CONSUMER_RECEIPT_MISSING:T206",
+    "TRC:zizmor:TOOL_PROBE_REF_INVALID:missing"
+  ],
+  "purpose": "PERSONAL_PRIVATE_COMMUNITY",
+  "owner_decision_required": [],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false
+}

@@ -1,0 +1,678 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-25T13:13:07.111433+00:00",
+  "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "AES",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "R6_SWOF_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R6",
+      "kind": "markdown_design_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R1",
+      "kind": "markdown_engineering_docs",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 29,
+      "locators": [
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-00_2026-08-26_r2.md",
+          "line": 988,
+          "column": 101
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 4478,
+          "column": 172
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 7551,
+          "column": 137
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 17460,
+          "column": 141
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 1500,
+          "column": 233
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 3122,
+          "column": 134
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 6140,
+          "column": 267
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-33.md",
+          "line": 2210,
+          "column": 65
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-33.md",
+          "line": 3749,
+          "column": 100
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-32.md",
+          "line": 2468,
+          "column": 113
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-32.md",
+          "line": 4090,
+          "column": 101
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 1670,
+          "column": 96
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 2684,
+          "column": 329
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 2764,
+          "column": 453
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-38.md",
+          "line": 1820,
+          "column": 185
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-38.md",
+          "line": 3359,
+          "column": 172
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-31.md",
+          "line": 3662,
+          "column": 195
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-31.md",
+          "line": 8494,
+          "column": 68
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-35.md",
+          "line": 3255,
+          "column": 86
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-37.md",
+          "line": 5282,
+          "column": 260
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 29,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R2",
+      "kind": "markdown_intent_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 29,
+      "locators": [
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-00_2026-08-26_r2.md",
+          "line": 988,
+          "column": 101
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 4478,
+          "column": 172
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 7551,
+          "column": 137
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 17460,
+          "column": 141
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 1500,
+          "column": 233
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 3122,
+          "column": 134
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 6140,
+          "column": 267
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-33.md",
+          "line": 2210,
+          "column": 65
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-33.md",
+          "line": 3749,
+          "column": 100
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-32.md",
+          "line": 2468,
+          "column": 113
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-32.md",
+          "line": 4090,
+          "column": 101
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 1670,
+          "column": 96
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 2684,
+          "column": 329
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 2764,
+          "column": 453
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-38.md",
+          "line": 1820,
+          "column": 185
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-38.md",
+          "line": 3359,
+          "column": 172
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-31.md",
+          "line": 3662,
+          "column": 195
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-31.md",
+          "line": 8494,
+          "column": 68
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-35.md",
+          "line": 3255,
+          "column": 86
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-37.md",
+          "line": 5282,
+          "column": 260
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+          "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+          "evidence_ref": "user-task-2026-12-25:R6",
+          "kind": "markdown_design_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "AES",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+          "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+          "evidence_ref": "user-task-2026-12-25:R1",
+          "kind": "markdown_engineering_docs",
+          "enabled": true,
+          "authorized": true,
+          "query": "AES",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 29,
+          "locators": [
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-00_2026-08-26_r2.md",
+              "line": 988,
+              "column": 101
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+              "line": 4478,
+              "column": 172
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+              "line": 7551,
+              "column": 137
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+              "line": 17460,
+              "column": 141
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+              "line": 1500,
+              "column": 233
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+              "line": 3122,
+              "column": 134
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+              "line": 6140,
+              "column": 267
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-33.md",
+              "line": 2210,
+              "column": 65
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-33.md",
+              "line": 3749,
+              "column": 100
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-32.md",
+              "line": 2468,
+              "column": 113
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-32.md",
+              "line": 4090,
+              "column": 101
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+              "line": 1670,
+              "column": 96
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+              "line": 2684,
+              "column": 329
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+              "line": 2764,
+              "column": 453
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-38.md",
+              "line": 1820,
+              "column": 185
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-38.md",
+              "line": 3359,
+              "column": 172
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-31.md",
+              "line": 3662,
+              "column": 195
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-31.md",
+              "line": 8494,
+              "column": 68
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-35.md",
+              "line": 3255,
+              "column": 86
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-37.md",
+              "line": 5282,
+              "column": 260
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 29,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+          "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+          "evidence_ref": "user-task-2026-12-25:R2",
+          "kind": "markdown_intent_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "AES",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 29,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [],
+  "findings_total": 29,
+  "findings_returned": 0,
+  "findings_truncated": true,
+  "findings_ref": null,
+  "drilldown": {
+    "required": true,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 29 findings; full findings deferred until explicit --drilldown"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 29 findings; full findings deferred until explicit --drilldown"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "ChallengeQueryReceipt",
+  "query": "production: PASS",
+  "query_sha256": "744210cb6f1330d41a9c11cbcf2b305add4933457eb80a6855f764d47f5c9219",
+  "executed_at": "2026-12-25T13:29:50.676950+00:00",
+  "query_exit": 0,
+  "execution_basis": "LOCAL_SOURCE_SCAN",
+  "claim_id": "C02-design-only",
+  "claim_digest": null,
+  "tested_candidates": 14,
+  "searched_source_hashes": [
+    "028333c92b4b19e7a0293a3a0146db1ba590f421719cd82ff1dc916a7f893445",
+    "2f3455827555728cfde36174b1d84da0ef446ad677dccf4a24588a37b315a8cf",
+    "3a4085af8fdfc24bc4bc816b952fdedecbb4182844f29c3bcc6db9037850d996",
+    "513663907f34b76b7b7aee0e248c7bb8c02e62bdccf8855ad5631ed8328a74af",
+    "5d547c501da7b3a7f059918a4e0efd50b2340dd42d17013dfb5c0008dda27a58",
+    "712646540896ae54b1bf7f801d76719daa4453673a0f06707b5fea2bb3e3327d",
+    "84439af3e2f2de6569ce5884e29ca5f28c8dbad3262fa580e70d4eab71643840",
+    "90d5a0ed83db235066784b6e83d6c7f2ce120963cdd376f31cd336b22ad7474a",
+    "abc28d68481998c9b687751f4c4acae40ef032f0823a9418eb5412396abdaefc",
+    "bc93f8fc59abed64b46fc03e368be31c9f74327ae4270a772c3d1c0db03300e6",
+    "cb90d882563e1d0f719c0fcd94543cb68164eb69fb7a3286e8a76026c259b5fb",
+    "d1fa642f5d28c543d2b8a82f13b8d83cffbe4b95a6620a7998ba2af1e7dc9b4a",
+    "e2d5ef809cdbb0be20607562d9b26c434a3024e5549ad35d7262403bc1175ea2",
+    "e527ab14a9fbb30c026471b9690f9386ce9cb3e69eae2bf9bc79aefce8d4518a"
+  ],
+  "matched_source_ids": [],
+  "matched_locators": [],
+  "counterexamples": []
+}

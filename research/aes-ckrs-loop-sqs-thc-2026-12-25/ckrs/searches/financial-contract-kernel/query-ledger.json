@@ -1,0 +1,1322 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-25T13:13:07.421185+00:00",
+  "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "Financial Contract Kernel",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "R6_SWOF_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R6",
+      "kind": "markdown_design_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "Financial Contract Kernel",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 101,
+      "locators": [
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-09.md",
+          "line": 533,
+          "column": 45
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+          "line": 1331,
+          "column": 140
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+          "line": 1335,
+          "column": 28
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+          "line": 3287,
+          "column": 28
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-10.md",
+          "line": 1391,
+          "column": 16
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 6715,
+          "column": 22
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 6751,
+          "column": 50
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 6837,
+          "column": 22
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-22.md",
+          "line": 3370,
+          "column": 24
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-22.md",
+          "line": 3507,
+          "column": 24
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-03.md",
+          "line": 2671,
+          "column": 22
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_不可降級不可壓平成小節或附錄的一級章節_r2.md",
+          "line": 2412,
+          "column": 22
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 665,
+          "column": 50
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2304,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2362,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2420,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2478,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2536,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 3823,
+          "column": 154
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 3826,
+          "column": 53
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 101,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R1",
+      "kind": "markdown_engineering_docs",
+      "enabled": true,
+      "authorized": true,
+      "query": "Financial Contract Kernel",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 37,
+      "locators": [
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md",
+          "line": 163,
+          "column": 26
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
+          "line": 63,
+          "column": 15
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
+          "line": 181,
+          "column": 26
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
+          "line": 185,
+          "column": 32
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
+          "line": 1448,
+          "column": 152
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+          "line": 115,
+          "column": 221
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+          "line": 164,
+          "column": 85
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+          "line": 171,
+          "column": 6
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+          "line": 181,
+          "column": 22
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+          "line": 185,
+          "column": 13
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+          "line": 1433,
+          "column": 3
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
+          "line": 241,
+          "column": 17
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
+          "line": 321,
+          "column": 26
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
+          "line": 846,
+          "column": 36
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
+          "line": 2816,
+          "column": 29
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-11_2026-08-04_r2.md",
+          "line": 68,
+          "column": 77
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-07_2026-08-04_r2.md",
+          "line": 3174,
+          "column": 33
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md",
+          "line": 4287,
+          "column": 325
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md",
+          "line": 4288,
+          "column": 327
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md",
+          "line": 4289,
+          "column": 326
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 37,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R2",
+      "kind": "markdown_intent_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "Financial Contract Kernel",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 346,
+      "locators": [
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-5_內部簡稱：SQS-THC.md",
+          "line": 25,
+          "column": 13
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+          "line": 5,
+          "column": 139
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+          "line": 20,
+          "column": 61
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+          "line": 99,
+          "column": 53
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+          "line": 658,
+          "column": 66
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+          "line": 5,
+          "column": 273
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+          "line": 100,
+          "column": 27
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+          "line": 135,
+          "column": 7
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+          "line": 450,
+          "column": 11
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+          "line": 490,
+          "column": 188
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+          "line": 498,
+          "column": 20
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md",
+          "line": 316,
+          "column": 15
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/Hermes／Spartoi v2.0／總系統級_SP-TS→ SQS-THC/整合原意&方案討論/SQS-THC 三方案整合收斂與 Hermes 優先策略鑑定報告.md",
+          "line": 169,
+          "column": 20
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/SQS-THC_藍圖_2026-08-01_r2.md",
+          "line": 45,
+          "column": 75
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【1】SQS-THC/SQS-THC_藍圖_2026-08-01_r2.md",
+          "line": 82,
+          "column": 35
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/Hermes／Spartoi v2.0／總系統級_SP-TS→ SQS-THC/整合原意&方案討論/Spartoi v2.0 → SQS-THC 分析、抽取與整合實作方案.md",
+          "line": 490,
+          "column": 21
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/Hermes_AGENT_SPEC_HG-KSEOS_SDLC_PRW_HLPE_to_SQS-THC_整合收斂藍圖_2026-08-02_r2.md",
+          "line": 136,
+          "column": 36
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/XQXS／AQT／Taleb→ SQS-THC/整合原意&方案討論/SQS-THC × 塔勒布思想二次整合方案.md",
+          "line": 76,
+          "column": 39
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/AI_AGENT_SPEC／HG-KSEOS／SDLC_PRW_HLPE → SQS-THC/整合原意&方案討論/SQS-THC Agent Engineering 三方案整合收斂鑑定.md",
+          "line": 219,
+          "column": 17
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_專家角色職位與專精領域總表_v2026.08.06-r1.md",
+          "line": 100,
+          "column": 28
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 346,
+      "locators_truncated": true
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 484,
+      "locators": [
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-09.md",
+          "line": 533,
+          "column": 45
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+          "line": 1331,
+          "column": 140
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+          "line": 1335,
+          "column": 28
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+          "line": 3287,
+          "column": 28
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-10.md",
+          "line": 1391,
+          "column": 16
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 6715,
+          "column": 22
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 6751,
+          "column": 50
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 6837,
+          "column": 22
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-22.md",
+          "line": 3370,
+          "column": 24
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-22.md",
+          "line": 3507,
+          "column": 24
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-03.md",
+          "line": 2671,
+          "column": 22
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_不可降級不可壓平成小節或附錄的一級章節_r2.md",
+          "line": 2412,
+          "column": 22
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 665,
+          "column": 50
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2304,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2362,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2420,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2478,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 2536,
+          "column": 61
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 3823,
+          "column": 154
+        },
+        {
+          "kind": "markdown_design_corpus",
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+          "line": 3826,
+          "column": 53
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "R6_SWOF_ARCHIVE",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+          "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+          "evidence_ref": "user-task-2026-12-25:R6",
+          "kind": "markdown_design_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "Financial Contract Kernel",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 101,
+          "locators": [
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-09.md",
+              "line": 533,
+              "column": 45
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+              "line": 1331,
+              "column": 140
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+              "line": 1335,
+              "column": 28
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-08.md",
+              "line": 3287,
+              "column": 28
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-10.md",
+              "line": 1391,
+              "column": 16
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+              "line": 6715,
+              "column": 22
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+              "line": 6751,
+              "column": 50
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+              "line": 6837,
+              "column": 22
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-22.md",
+              "line": 3370,
+              "column": 24
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-22.md",
+              "line": 3507,
+              "column": 24
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-03.md",
+              "line": 2671,
+              "column": 22
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_不可降級不可壓平成小節或附錄的一級章節_r2.md",
+              "line": 2412,
+              "column": 22
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+              "line": 665,
+              "column": 50
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+              "line": 2304,
+              "column": 61
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+              "line": 2362,
+              "column": 61
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+              "line": 2420,
+              "column": 61
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+              "line": 2478,
+              "column": 61
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+              "line": 2536,
+              "column": 61
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+              "line": 3823,
+              "column": 154
+            },
+            {
+              "kind": "markdown_design_corpus",
+              "root_id": "R6_SWOF_ARCHIVE",
+              "family": "knowledge",
+              "path": "P0/SWOF_SQS-THC_PIPD-LS-PKG_整合校正10問_回答.md",
+              "line": 3826,
+              "column": 53
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 101,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+          "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+          "evidence_ref": "user-task-2026-12-25:R1",
+          "kind": "markdown_engineering_docs",
+          "enabled": true,
+          "authorized": true,
+          "query": "Financial Contract Kernel",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 37,
+          "locators": [
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md",
+              "line": 163,
+              "column": 26
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
+              "line": 63,
+              "column": 15
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
+              "line": 181,
+              "column": 26
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
+              "line": 185,
+              "column": 32
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
+              "line": 1448,
+              "column": 152
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+              "line": 115,
+              "column": 221
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+              "line": 164,
+              "column": 85
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+              "line": 171,
+              "column": 6
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+              "line": 181,
+              "column": 22
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+              "line": 185,
+              "column": 13
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-02_2026-08-04_r2.md",
+              "line": 1433,
+              "column": 3
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
+              "line": 241,
+              "column": 17
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
+              "line": 321,
+              "column": 26
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
+              "line": 846,
+              "column": 36
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
+              "line": 2816,
+              "column": 29
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-11_2026-08-04_r2.md",
+              "line": 68,
+              "column": 77
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-07_2026-08-04_r2.md",
+              "line": 3174,
+              "column": 33
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md",
+              "line": 4287,
+              "column": 325
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md",
+              "line": 4288,
+              "column": 327
+            },
+            {
+              "kind": "markdown_engineering_docs",
+              "root_id": "R1_SQS_THC",
+              "family": "knowledge",
+              "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md",
+              "line": 4289,
+              "column": 326
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 37,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+          "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+          "evidence_ref": "user-task-2026-12-25:R2",
+          "kind": "markdown_intent_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "Financial Contract Kernel",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 346,
+          "locators": [
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-5_內部簡稱：SQS-THC.md",
+              "line": 25,
+              "column": 13
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+              "line": 5,
+              "column": 139
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+              "line": 20,
+              "column": 61
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+              "line": 99,
+              "column": 53
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-4_Spartoi 產品架構與命名重新鑑定報告.md",
+              "line": 658,
+              "column": 66
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+              "line": 5,
+              "column": 273
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+              "line": 100,
+              "column": 27
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+              "line": 135,
+              "column": 7
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+              "line": 450,
+              "column": 11
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+              "line": 490,
+              "column": 188
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-3_可攜式金融智能體工程擴充棧.md",
+              "line": 498,
+              "column": 20
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/討論&設計原意/SQS-THC_討論-2_TW-ICT FSDT-Stack＋Spartoi：多智能體約束與循環工程金融 SPEC 擴充棧鑑定報告.md",
+              "line": 316,
+              "column": 15
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/Hermes／Spartoi v2.0／總系統級_SP-TS→ SQS-THC/整合原意&方案討論/SQS-THC 三方案整合收斂與 Hermes 優先策略鑑定報告.md",
+              "line": 169,
+              "column": 20
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/SQS-THC_藍圖_2026-08-01_r2.md",
+              "line": 45,
+              "column": 75
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【1】SQS-THC/SQS-THC_藍圖_2026-08-01_r2.md",
+              "line": 82,
+              "column": 35
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/Hermes／Spartoi v2.0／總系統級_SP-TS→ SQS-THC/整合原意&方案討論/Spartoi v2.0 → SQS-THC 分析、抽取與整合實作方案.md",
+              "line": 490,
+              "column": 21
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/Hermes_AGENT_SPEC_HG-KSEOS_SDLC_PRW_HLPE_to_SQS-THC_整合收斂藍圖_2026-08-02_r2.md",
+              "line": 136,
+              "column": 36
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/XQXS／AQT／Taleb→ SQS-THC/整合原意&方案討論/SQS-THC × 塔勒布思想二次整合方案.md",
+              "line": 76,
+              "column": 39
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/AI_AGENT_SPEC／HG-KSEOS／SDLC_PRW_HLPE → SQS-THC/整合原意&方案討論/SQS-THC Agent Engineering 三方案整合收斂鑑定.md",
+              "line": 219,
+              "column": 17
+            },
+            {
+              "kind": "markdown_intent_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_專家角色職位與專精領域總表_v2026.08.06-r1.md",
+              "line": 100,
+              "column": 28
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 346,
+          "locators_truncated": true
+        }
+      ],
+      "locators_total": 484,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [],
+  "findings_total": 484,
+  "findings_returned": 0,
+  "findings_truncated": true,
+  "findings_ref": null,
+  "drilldown": {
+    "required": true,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 484 findings; full findings deferred until explicit --drilldown"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 484 findings; full findings deferred until explicit --drilldown"
+  ]
+}

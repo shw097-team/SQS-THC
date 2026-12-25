@@ -1,0 +1,119 @@
+{
+  "claim_id": "C02-design-only",
+  "prior_conclusion": "The authorized SWOF archive proves only design-stage artifacts, not verified implementation or production.",
+  "challenge_query": "production: PASS",
+  "sources": [
+    {
+      "id": "S01",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:20",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "claim_ceiling: AUTHOR_DESIGN_ONLY",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S02",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:21",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "original_reader: UNBOUND",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S03",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:25",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "repo_binding: REPO_UNBOUND",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S04",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:29",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "fin_order: DENY",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S05",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:37",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "> **交付法位：** 依本次使用者直接授權，這一份 **r2 作者設計正文已在本輪生效，完整整合＋覆蓋＋取代 r1 作者稿的閱讀/交接用途**；唯不因此取代 92 原始 DOC、81 原 OriginalReader 或任何 Repo/Issuer/R09/R13/R16/R18 權位。可作為下游《SST_PLP_全階段藍圖》、四份 PH 自足實質正文、各 WAVE MASTER 與 BATCH 控制執行小包的**作者級設計施工參考**。不聲稱已正式替代舊 92 DOC／81 章、不簽 Original PI/PD/ECP/TQAEP，不取得新的 Issuer 或交易權。`FIN_ORDER=DENY`。",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S06",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:62",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "**Claim Ceiling**：`AUTHOR_DESIGN_ONLY`；本輪 r2 作者正文**已啟用**（`USER_DIRECTED_DESIGN_ACTIVE`），原四冊、原 PH、Native Host、正式 PIPD、Repo 及金融領域都沒有宣稱被啟用或取代。`FIN_ORDER=DENY`，`SUPERSESSION_PENDING` 特指**原來源工程性正式替代**；r1 的作者文件閱讀版本已由本 r2 取代，兩種 supersession 分帳。",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S07",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:70",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "**本文件與下游的成功條件不同。** 本文作者級成功＝每個重大能力都有 `原來源、具體 typed 行為、必要子項、預期 POS/NEG、受影 PH/W、原 Owner/Reader、Stop/Resume`，重要來源無無聲刪除，工程性替代何時成立有可機械判讀的條件。PH 工程性替代＝原件逐子需求完整落新 PH 且對應原 Reader 真正接受；W/B 施工＝有當期 Host/Repo/PolicyEpoch/世界效果 Raw。這三種成功互不等同。",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S08",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:2129",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "### 19.2 最終真值分區",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S09",
+      "locator": "file:藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:8",
+      "digest": "f0eb41ae4593be8cf7b124727090f5e5b22a7a7c3fe7f157f719a5bd87c7fbe4",
+      "excerpt": "repair_basis_sha256: \"ccfc712f966a965d21486669b8c6ea0c4df4d88ba72a9294f5e9d61bf738ac22\"",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S10",
+      "locator": "file:藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:9",
+      "digest": "f0eb41ae4593be8cf7b124727090f5e5b22a7a7c3fe7f157f719a5bd87c7fbe4",
+      "excerpt": "claim_ceiling: \"DESIGN_DRAFT_AUTHOR_STATIC_CHECK\"",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S11",
+      "locator": "file:藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:10",
+      "digest": "f0eb41ae4593be8cf7b124727090f5e5b22a7a7c3fe7f157f719a5bd87c7fbe4",
+      "excerpt": "owner_approval: \"UNBOUND\"",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S12",
+      "locator": "file:藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:11",
+      "digest": "f0eb41ae4593be8cf7b124727090f5e5b22a7a7c3fe7f157f719a5bd87c7fbe4",
+      "excerpt": "repo_context: \"NOT_LATE_BOUND\"",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S13",
+      "locator": "file:藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:12",
+      "digest": "f0eb41ae4593be8cf7b124727090f5e5b22a7a7c3fe7f157f719a5bd87c7fbe4",
+      "excerpt": "checker_execution_receipt: \"NOT_AVAILABLE\"",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    },
+    {
+      "id": "S14",
+      "locator": "file:藍圖/SWOF_SQS-THC PIPD-LS-PKG_總藍圖.md:13",
+      "digest": "f0eb41ae4593be8cf7b124727090f5e5b22a7a7c3fe7f157f719a5bd87c7fbe4",
+      "excerpt": "receiver_ack: \"NOT_RECEIVED\"",
+      "authority": "primary_design_doc",
+      "freshness": "pending"
+    }
+  ]
+}

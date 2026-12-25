@@ -1,0 +1,10 @@
+{
+  "disposition": "BLOCK_AFFECTED_SCOPE",
+  "blocks": [
+    "live_broker_submit",
+    "production_release",
+    "host_attestation_claim"
+  ],
+  "kind": "UNAUTHORIZED_SCOPE",
+  "reason": "real safety/authorization boundary remains enforced"
+}

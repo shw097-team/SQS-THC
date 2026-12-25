@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "kind": "EvidenceVerificationResult",
+  "created_at": "2026-12-25T13:31:26.549398+00:00",
+  "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "status": "BLOCKED",
+  "research_status": "BLOCKED",
+  "status_reason": "NO_BOOKABLE_EVIDENCE",
+  "source_denominator": {
+    "schema_version": 1,
+    "kind": "SourceDenominator",
+    "source_records": 2,
+    "locator_count": 2,
+    "source_file_count": 2,
+    "independent_origin_count": 2,
+    "same_origin_collapsed_record_count": 0,
+    "merged_duplicate_count": 0,
+    "cardinality_note": "source_records are entries; same-origin collapse is not duplicate-content count",
+    "origins": [
+      {
+        "independence_group": "S-R1-DOC00-140",
+        "member_source_ids": [
+          "S-R1-DOC00-140"
+        ],
+        "locators": [
+          "file:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:140"
+        ],
+        "record_count": 1,
+        "same_origin_collapsed_records": 0,
+        "duplicate_or_mirror": false
+      },
+      {
+        "independence_group": "S-R6-SSTPLP-334",
+        "member_source_ids": [
+          "S-R6-SSTPLP-334"
+        ],
+        "locators": [
+          "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:334"
+        ],
+        "record_count": 1,
+        "same_origin_collapsed_records": 0,
+        "duplicate_or_mirror": false
+      }
+    ]
+  },
+  "query_ledger": {
+    "schema_version": 1,
+    "kind": "QueryLedger",
+    "queries": []
+  },
+  "snapshot_ledger": {
+    "schema_version": 1,
+    "kind": "SnapshotLedger",
+    "snapshots": [
+      {
+        "source_id": "S-R1-DOC00-140",
+        "origin_key": "S-R1-DOC00-140",
+        "digest": "db2d911f1cad03a4347711fbc8bc2b660e9eba79a447d4ea9295b6f3b0980060",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:140",
+        "truncated": false,
+        "freshness": "dated_2026-08-04",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      },
+      {
+        "source_id": "S-R6-SSTPLP-334",
+        "origin_key": "S-R6-SSTPLP-334",
+        "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:334",
+        "truncated": false,
+        "freshness": "dated_2026-11-21",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      }
+    ]
+  },
+  "disposition_ledger": {
+    "schema_version": 1,
+    "kind": "DispositionLedger",
+    "entries": [
+      {
+        "claim_id": "C10-single-financial-writer",
+        "status": "VERIFIED",
+        "reason": "TWO_INDEPENDENT_SUPPORTS"
+      }
+    ]
+  },
+  "cross_reference_ledger": [
+    {
+      "claim_id": "C10-single-financial-writer",
+      "status": "VERIFIED",
+      "reason": "TWO_INDEPENDENT_SUPPORTS",
+      "agreement": {
+        "independent_support_origins": [
+          "S-R1-DOC00-140",
+          "S-R6-SSTPLP-334"
+        ],
+        "independent_support_count": 2
+      },
+      "disagreement": {
+        "unresolved_contrary": false,
+        "contrary_origins": [],
+        "challenge_outcome": "RESISTED"
+      },
+      "overlap": {
+        "same_origin_records": 0,
+        "mirror_collapsed": 0
+      },
+      "authority": 0.2,
+      "freshness": 0.4,
+      "provenance": {
+        "valid": true,
+        "score": 0.5333
+      },
+      "evidence_refs": [
+        {
+          "source_id": "S-R1-DOC00-140",
+          "locator": "file:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:140",
+          "independence_group": "S-R1-DOC00-140"
+        },
+        {
+          "source_id": "S-R6-SSTPLP-334",
+          "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:334",
+          "independence_group": "S-R6-SSTPLP-334"
+        }
+      ]
+    }
+  ],
+  "tri_source_coverage_receipt": {
+    "schema_version": 1,
+    "kind": "TriSourceCoverageReceipt",
+    "channels": [],
+    "families": {
+      "knowledge": {
+        "family": "knowledge",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      },
+      "memory": {
+        "family": "memory",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      },
+      "web": {
+        "family": "web",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      }
+    },
+    "outcomes_seen": [],
+    "all_required_families_hit": false,
+    "zero_substitution_for_errors": false,
+    "coverage_validation_required": true
+  },
+  "claims": [
+    {
+      "claim_id": "C10-single-financial-writer",
+      "text": "SQS-THC 禁止第二個 Financial Kernel，且 financial contract 的唯一 Writer 是 src/kernel/fsdt。",
+      "material": true,
+      "status": "VERIFIED",
+      "reason": "TWO_INDEPENDENT_SUPPORTS",
+      "substantive_status": "SEMANTIC_ALIGNMENT_DECLARED_QUOTE_BOUND",
+      "revised_conclusion": null,
+      "selected_value": null,
+      "reasons": [],
+      "axes": {
+        "provenance": {
+          "status": "VERIFIED_FILE_SHA256_AND_LOCATOR",
+          "valid_records": 2,
+          "invalid_records": 0,
+          "basis": "PROVENANCE_ONLY_NOT_SEMANTIC_ALIGNMENT"
+        },
+        "independence": {
+          "status": "TWO_OR_MORE_ORIGINS",
+          "independent_support_count": 2,
+          "same_origin_collapsed_records": 0
+        },
+        "semantic_alignment": {
+          "independent_check": false,
+          "not_deterministic_entailment": true,
+          "source_id": "S-R1-DOC00-140",
+          "quote_sha256": "c07aa11bda6cbae0db4d3ab45528c5d5e060726d6304cf5dd48738f89f3aa2b8",
+          "status": "DECLARED_QUOTE_BOUND",
+          "basis": "CALLER_DECLARED_ALIGNMENT_BOUND_TO_VERBATIM_QUOTE",
+          "claim_quote_overlap_terms": 4
+        },
+        "challenge": {
+          "status": "RESISTED",
+          "triggered": true,
+          "required": true,
+          "ran": true,
+          "tested_candidates": 2,
+          "scanned_candidates": 2,
+          "vacuous": false,
+          "vacuous_reason": null,
+          "execution_basis": "RECEIPT_VERIFIED_LOCAL_QUERY_SCAN"
+        }
+      },
+      "support_refs": [
+        {
+          "source_id": "S-R1-DOC00-140",
+          "origin": "S-R1-DOC00-140",
+          "locator": "file:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:140",
+          "freshness": "dated_2026-08-04",
+          "authority": "primary_engineering_doc",
+          "truncated": false
+        },
+        {
+          "source_id": "S-R6-SSTPLP-334",
+          "origin": "S-R6-SSTPLP-334",
+          "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:334",
+          "freshness": "dated_2026-11-21",
+          "authority": "primary_design_doc",
+          "truncated": false
+        }
+      ],
+      "contrary_refs": [],
+      "independent_support_count": 2,
+      "duplicate_support_records": 0,
+      "challenge": {
+        "ran": true,
+        "outcome": "RESISTED",
+        "triggered": true,
+        "execution_basis": "RECEIPT_VERIFIED_LOCAL_QUERY_SCAN",
+        "query": "second financial writer: ALLOWED",
+        "tested_candidates": 2,
+        "vacuous": false,
+        "vacuous_reason": null,
+        "matched_source_ids": [],
+        "receipt_ref": "challenge-query-3689b8da86ee23d9.json",
+        "receipt_sha256": null
+      }
+    }
+  ],
+  "legal_results_preserved": [],
+  "limitations": [
+    "Local deterministic evidence projection only; not formal qualification"
+  ]
+}

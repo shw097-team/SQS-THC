@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-25T13:13:08.677564+00:00",
+  "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "query": "全棧",
+  "roots": [
+    {
+      "root_id": "R6_SWOF_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R6",
+      "kind": "markdown_design_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "全棧",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R1",
+      "kind": "markdown_engineering_docs",
+      "enabled": true,
+      "authorized": true,
+      "query": "全棧",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-17_2026-07-31_r2.md",
+          "line": 467,
+          "column": 129
+        },
+        {
+          "kind": "markdown_engineering_docs",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-17_2026-07-31_r2.md",
+          "line": 469,
+          "column": 155
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 2,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "evidence_ref": "user-task-2026-12-25:R2",
+      "kind": "markdown_intent_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "全棧",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 23,
+      "locators": [
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_專家角色職位與專精領域總表_v2026.08.06-r1.md",
+          "line": 112,
+          "column": 113
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_專家角色職位與專精領域總表_v2026.08.06-r1.md",
+          "line": 518,
+          "column": 11
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_專家角色職位與專精領域總表_v2026.08.06-r1.md",
+          "line": 666,
+          "column": 9
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_痛點目標功能目的定位_v2026.08.06-r1.md",
+          "line": 425,
+          "column": 65
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_痛點目標功能目的定位_v2026.08.06-r1.md",
+          "line": 426,
+          "column": 61
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_痛點目標功能目的定位_v2026.08.06-r1.md",
+          "line": 458,
+          "column": 7
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_相關要求_驗收_標準_檢測_交付_SPEC_LEDGER_v2026.08.06-r1.md",
+          "line": 247,
+          "column": 142
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_不可降級_不可壓平成小節或附錄的一級章節_v2026.08.06-r1.md",
+          "line": 203,
+          "column": 98
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_不可降級_不可壓平成小節或附錄的一級章節_v2026.08.06-r1.md",
+          "line": 229,
+          "column": 192
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_不可降級_不可壓平成小節或附錄的一級章節_v2026.08.06-r1.md",
+          "line": 244,
+          "column": 35
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_不可降級_不可壓平成小節或附錄的一級章節_v2026.08.06-r1.md",
+          "line": 701,
+          "column": 59
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_整合校正10問_v2026.08.06-r1.md",
+          "line": 328,
+          "column": 51
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_整合校正10問_v2026.08.06-r1.md",
+          "line": 1450,
+          "column": 9
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_草案_v2026.08.06-draft-r2.md",
+          "line": 494,
+          "column": 589
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_草案_v2026.08.06-draft-r2.md",
+          "line": 614,
+          "column": 464
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_草案_v2026.08.06-draft-r2.md",
+          "line": 674,
+          "column": 324
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_指定整合_基座_導入_壓製_工具開源方法工作流架構PromptSkills角色設計_v2026.08.06-r1.md",
+          "line": 300,
+          "column": 159
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_指定整合_基座_導入_壓製_工具開源方法工作流架構PromptSkills角色設計_v2026.08.06-r1.md",
+          "line": 337,
+          "column": 9
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_整合校正10問_回答_v2026.08.06-r1.md",
+          "line": 2232,
+          "column": 9
+        },
+        {
+          "kind": "markdown_intent_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md",
+          "line": 960,
+          "column": 159
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 23,
+      "locators_truncated": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "claim_id": "C10-single-financial-writer",
+  "prior_conclusion": "SQS-THC forbids a second Financial Kernel and keeps src/kernel/fsdt as the single financial contract writer.",
+  "challenge_query": "second financial writer: ALLOWED",
+  "sources": [
+    {
+      "id": "S-R1-DOC00-140",
+      "locator": "file:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:140",
+      "digest": "db2d911f1cad03a4347711fbc8bc2b660e9eba79a447d4ea9295b6f3b0980060",
+      "excerpt": "非目標包括：建立第二個 Financial Kernel；把 Hermes memory 當 control truth；把 XQ UI／log 當 Execution Book of Record；把工具人氣當 admission；以 checksum 取代 semantic/runtime evidence；以 human approval 覆寫 survival/security/rights veto；把 source ledger 或 manifest 當作正文。",
+      "authority": "primary_engineering_doc",
+      "freshness": "dated_2026-08-04",
+      "source_id": "S-R1-DOC00-140"
+    },
+    {
+      "id": "S-R6-SSTPLP-334",
+      "locator": "file:藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:334",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "**Single-writer Matrix**：financial contract → `src/kernel/fsdt`; as-of/clock → `temporal` 的 typed truth；original receipts → 原 R13；source/knowledge/cache → `knowledge` projection not financial truth；task scheduling → Hermes native queue only；technical admission → original policy/consumer with `capability` registry view；original PIPD normative PI/PD/ECP/TQAEP → original writer；R09/R16/R18 → original independent actors。對同名資料加 `ProvenanceRef/SchemaVersion/Owner/Consumer`，決不讓 AI consensus 替代 typed oracle。",
+      "authority": "primary_design_doc",
+      "freshness": "dated_2026-11-21",
+      "source_id": "S-R6-SSTPLP-334"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "scope_id": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+  "allowed_base": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫",
+  "roots": [
+    {
+      "root_id": "R6_SWOF_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-25:R6",
+      "path": "【6】舊版封存/SWOF_SQS-THC_PIPD-LS-PKG",
+      "kind": "markdown_design_corpus"
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-25:R1",
+      "path": "【1】SQS-THC",
+      "kind": "markdown_engineering_docs"
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_RESEARCH_SCOPE",
+      "scope": "scope:sqs-thc-authorized-3-roots-2026-12-25",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-25:R2",
+      "path": "【2】設計原意",
+      "kind": "markdown_intent_corpus"
+    }
+  ]
+}

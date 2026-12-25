@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "ChallengeQueryReceipt",
+  "query": "second financial writer: ALLOWED",
+  "query_sha256": "3689b8da86ee23d93063fabb1c5752a0dd887a6f97da681d356f6cefa8d2a8ba",
+  "executed_at": "2026-12-25T13:31:26.070678+00:00",
+  "query_exit": 0,
+  "execution_basis": "LOCAL_SOURCE_SCAN",
+  "claim_id": "C10-single-financial-writer",
+  "claim_digest": null,
+  "tested_candidates": 2,
+  "searched_source_hashes": [
+    "11b266755678059255d1caa501b3a85209963534a42406014b4c97ebb68361b3",
+    "c9c5f845efb447dd9226638686fb8112265dff9f033e697b7f2260df780ee6c8"
+  ],
+  "matched_source_ids": [],
+  "matched_locators": [],
+  "counterexamples": []
+}

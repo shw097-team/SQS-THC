@@ -1,0 +1,13 @@
+case_id	task_id	expected	verification	status
+AC-01	T01	487 source files have deterministic inventory, SHA-256, lines, headings, keyword map and duplicate groups	evidence/corpus-inventory.json totals and evidence/corpus-map.md	PLANNED
+AC-02	T02	CKRS brief and JIT DAG exist and start from O0-O8 coverage obligations	ckrs/brief.json + ckrs/jit-state.json	PLANNED
+AC-03	T03	SWOF archive lane reads primary R6 documents with exact locators and separates FACT/INFERENCE/GAP	lanes/l6-sw-of-archive/lane-report.md + claims.json	PLANNED
+AC-04	T04	SQS-THC current stack lane reads primary R1 documents, extracts requirements/tech choices/boundaries	lanes/l1-sqs-thc/lane-report.md + claims.json	PLANNED
+AC-05	T05	Design intent lane deduplicates mirrors and reconstructs original intent/pain/goals	lanes/l2-design-intent/lane-report.md + claims.json	PLANNED
+AC-06	T06	Cross-source synthesis covers 12 requested dimensions and records conflicts/counterevidence	analysis/cross-source-synthesis.md + crosswalk.tsv	PLANNED
+AC-07	T07	SWOF/FHS functional needs mapped to AES full-stack/full-inner-chain components with retained boundaries	replacement/sw-of-fhs-to-aes-matrix.md + replacement/boundaries.md	PLANNED
+AC-08	T08	Single canonical report is self-sufficient, detailed, locator-bound, and covers all requested intents/goals/requirements	ckrs/research-report.md	PLANNED
+AC-09	T09	Fresh verifier lane challenges claims, overclaims, scope and replacement mapping	lanes/l3-verifier/verifier-report.md	PLANNED
+AC-10	T10	Evidence ledger, coverage matrix, source manifest, reverse audit, intent quotes and README completed	ckrs/evidence-ledger.md + coverage-matrix.csv + source-manifest.json + reverse-audit.md + intent-quotes.md + README.md	PLANNED
+AC-11	T11	CKRS strict report audit, ledger summary, delivery manifest, AES CKRS binding and loop receipts verified	control/receipts/* + ckrs/*	PLANNED
+AC-12	T12	Commit pushed to GitHub and remote HEAD + key files read back	control/receipts/github-readback.json	PLANNED
