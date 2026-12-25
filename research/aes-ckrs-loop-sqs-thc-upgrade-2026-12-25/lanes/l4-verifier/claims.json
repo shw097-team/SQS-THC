@@ -1,0 +1,156 @@
+[
+  {
+    "id": "V-C01",
+    "claim": "本 fresh verifier lane 在 worktree wt2/wt-u4、branch upgrade/l4-verifier、reviewed commit 3e888d127dda6c5c8513f19d83bb76441c051b09 上，只讀 Phase 2 run 目錄並只新增 lanes/l4-verifier 的報告與 claims。",
+    "kind": "FACT",
+    "evidence": "git rev-parse HEAD = 3e888d127dda6c5c8513f19d83bb76441c051b09；git status 初始為 clean；本 lane 僅建立 lanes/l4-verifier/verifier-report.md 與 lanes/l4-verifier/claims.json。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C02",
+    "claim": "R3_UPGRADE_PLAN 實際為 65 檔、23,260,953 bytes、212,468 lines；本 lane 重新計算全部 65 檔的 bytes/lines/SHA-256，0 mismatch。",
+    "kind": "FACT",
+    "evidence": "inline Python 重新走訪 source/歷史資料庫/【3】升級規劃 的 65 檔，比對 evidence/corpus-inventory.json；結果 65 files / 23,260,953 bytes / 212,468 splitlines / 0 mismatch。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C03",
+    "claim": "R3 全語料 literal 計數 AES=0、CKRS=0、PA-ASES=0、七根=0、五窄腰=28（9 檔）；R2 全語料 literal 五窄腰=0。",
+    "kind": "FACT",
+    "evidence": "本 lane 逐檔 decode R3/R2 後直接 count；與 canonical 報告與 lane l1/l3 的 0 literal / 28 次敘述一致。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C04",
+    "claim": "440 五 namespace=43+24+62+257+54；DOC17 初選 209/126/62/43；action 237/142/40/18/3；513=440+73，73 routes 全 ADAPT_WHEEL；378=54×7 且 counts 181/94/50/35/14/4 均與 lane l2/canonical 相符。",
+    "kind": "FACT",
+    "evidence": "本 lane 直接 parse 技術選型藍圖 L1110-L1568、L1975-L2050、L2110-L2547 的 Markdown 表列：440 rows、513 rows、73 routes、54 Golden rows、378 Tool×Kind rows；逐類 Counter 結果與報告一致。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C05",
+    "claim": "54 Golden 全部為 EXPECTED_NOT_OBSERVED；其中 50 列為 DESIGN_ONLY / NOT_QUALIFIED，4 列（GOLD-D17-TECH-038/040/041/044）為 FINANCIAL_EFFECT_DENY / NO_TRADE；把 54 列全部說成 DESIGN_ONLY / NOT_QUALIFIED 屬 P2 精度問題。",
+    "kind": "FACT",
+    "evidence": "技術選型藍圖 L2113-L2166 逐列；canonical L351-L355、lane l2 L58/L116、l2 claims U2-C14 的統一口徑過度概括；4 列為 2150、2152、2153、2156。",
+    "status": "FINDING_P2"
+  },
+  {
+    "id": "V-C06",
+    "claim": "R3 明定 WnM 是唯一 W 級聚合主包、B 是 bounded execution card；每 W 必評估 B、不造空 B、W 全 B done 不自動 W PASS；AES mapping 保持 Native Codex 單一 scheduler/不建第二 queue 的邊界。",
+    "kind": "FACT",
+    "evidence": "r4 L275-L295、L365-L415；方案 L365-L415；討論 L9-L20；canonical §4.3、§9.2；replacement matrix §7。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C07",
+    "claim": "R3 r4/方案/4stage 的 claim ceiling 均為 AUTHOR_DESIGN_ONLY / FAIL_CLOSED / OWNER_PENDING / HOST_PENDING / INDEPENDENT_CHECKER_PENDING；報告未把它們升為 Owner ACK、host 或 release。",
+    "kind": "FACT",
+    "evidence": "r4 L1-L25；方案 L1-L17、L987-L1010；4stage L1-L9；canonical header/§10/§13。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C08",
+    "claim": "R3 4stage 明示 FHS 是 NAVIGATION_ONLY、source_state=PROPOSED_NOT_OWNER_RATIFIED、effect_permission=NONE；SWOF W0 開始但 W1-W5 尚未派發；報告/矩陣沒有把 SWOF/FHS 當已實作基座。",
+    "kind": "FACT",
+    "evidence": "4stage L25、L31；r4 L5483-L5512；lane l3 §5.2；replacement matrix 全文掃描；“尚未實作、無證可行”前提在 canonical header 與 matrix 首段均明示。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C09",
+    "claim": "金融唯一 canonical writer 仍是 SQS src/kernel/fsdt（R02/R09/R00/R13/R16/R18 不變）；AES/CKRS 只讀/evidence/handoff，沒有被寫成金融真相或世界權威。",
+    "kind": "FACT",
+    "evidence": "R6 DOC-03 L304-L338（尤其 L307、L310、L313、L337）；R6 DOC-00 L2774；canonical §1/§9/§12；replacement matrix §1；未見 AES 生成/解除 veto/BrokerFact 的肯定句。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C10",
+    "claim": "五 Kernel 與五語義窄腰 exact list 在 r4 L126、4stage L63、方案 L156 一致；Phase 1 的 R2 無 literal 仍為真，R3 新清單只能算作者端設計而非 Owner 核定。",
+    "kind": "FACT",
+    "evidence": "r4 L126；4stage L63；方案 L154-L156；本 lane 對 R2 全量 count 五窄腰=0；canonical §4.2 與 lane l3 §4.1 保留 Owner 未簽 caveat。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C11",
+    "claim": "本 session fresh web_search 只有 OpenSpec/Temporal/MLflow 3 個主題成功返回；另有 6 項 R3-secondary official URL，GAP-WEB-01 保留，且沒把搜尋命中升為 installed/qualified/runtime。",
+    "kind": "FACT",
+    "evidence": "lanes/l2-tech-selection/web-evidence.json 的 search_execution：8 queries attempted、3 returned、5 not returned；tools/external-tool-evidence.md 的 Correction notice 與 §A/B/C；canonical §7.2。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C12",
+    "claim": "重大衝突仍保留為 HOLD/OPEN：MLflow/Qlib ECP HARD vs TOOL54 EVAL_ONLY、FiveClocks alias、FHS 五 Seam vs 七根、r4 L29 vs CR19、SWOF 官方 8 Ports vs r4 §09.4 UNVERIFIED_PORT_MAPPING、SBL U04/34 Legacy 範圍。",
+    "kind": "FACT",
+    "evidence": "canonical §10 items 4/5/11/12/13/14/15；patch/decision-register.md U-DR-03/04/05/06/07；r4 L29、L5739、L5777、L6349、L6583；技術選型 L1126-L1127、L1541、L1549；4stage L991-L1004。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C13",
+    "claim": "以 AES 1.0.0 + CKRS 0.7.0 取代 SWOF/FHS 工程需求是 Phase 2 的 INFERENCE/研究提案，不是 R3 已作決策，也不是 Owner 已核准。",
+    "kind": "INFERENCE",
+    "evidence": "R3 65 檔 AES/CKRS/PA-ASES literal=0；canonical §10 item17、U3-C68；replacement matrix 首段自限研究提案；lane l1/l3 將 AES mapping 標 INFERENCE。",
+    "status": "CONFIRMED_AS_INFERENCE"
+  },
+  {
+    "id": "V-C14",
+    "claim": "三個 lane 的 claims.json locator 路徑與行號均在範圍內（l1 99 claims/192 locators、l2 54 claims/65 R3+3 Phase1 locator strings、l3 71 claims/87 locators）；每筆 claim 至少一個所引 span 可真實包含 short_quote。",
+    "kind": "FACT",
+    "evidence": "本 lane 以 inline Python 重讀 claims.json 與原始 R3/R0 檔；l1/l3 逐 locator quote 全中；l2 68 個有 quote 的 locator 中 51 個單獨中、17 個只在同 claim 其他 locator span 中，所有 claim 至少一個命中。",
+    "status": "CONFIRMED"
+  },
+  {
+    "id": "V-C15",
+    "claim": "Canonical §10 item14 的 FiveClocks alias locator（r4 L440-L450）語義不符；alias 原文在 r4 L5739。Canonical §10 item12 說 CR19 在方案 CR 清單，實際 CR19 在 r4 L6349。",
+    "kind": "FACT",
+    "evidence": "r4 L440-L449 為 Pipeline N03-N11、L450 僅泛提 FiveClocks/ClosedBar；r4 L5739 才列 event_at/observed_at/available_at/known_at/decision_as_of；r4 L6349 為 CR19；方案 L987-L1010 僅 SST-CR-01..18。",
+    "status": "FINDING_P1"
+  },
+  {
+    "id": "V-C16",
+    "claim": "Canonical report 宣稱已完成的 CKRS report-audit/manifest、AES binding/activation/grant、acceptance/GitHub readback 與 TASKS acceptance file 在 reviewed commit 實不存在；ckrs/jit-state.json 仍 IN_PROGRESS 且 required_missing 含 O3,O4,O5,O7,O8。",
+    "kind": "FACT",
+    "evidence": "ckrs/research-report.md L60、L118-L136、L303-L305、L510-L512、L659、L671-L679；ckrs/jit-state.json status=IN_PROGRESS、required_missing=[O3,O4,O5,O7,O8]、nodes.O3=READY、artifacts 僅 coverage-outline.md；Test-Path：analysis/acceptance-cases.tsv、ckrs/{evidence-ledger.md,coverage-matrix.csv,source-manifest.json,reverse-audit.md,intent-quotes.md,report-audit.json,query-summary.json,delivery-manifest.json}、AES-DELIVERY-MANIFEST.json、control/{state.db,activation.json}、control/receipts/{aes-loop-audit.json,github-readback.json} 均 false；control/receipts 僅 aes-doctor/aes-version/ckrs-version。",
+    "status": "FINDING_P0"
+  },
+  {
+    "id": "V-C17",
+    "claim": "Canonical L26 說 2026-11-15 r4「超前」2026-11-21 SST_PLP r2，與檔案日期及 lane l3 的世代判定相反；R6 SST_PLP r2 日期較晚，不可被 r4 覆寫。",
+    "kind": "FACT",
+    "evidence": "ckrs/research-report.md L26；R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md 檔名; lanes/l3-upgrade-blueprint/lane-report.md L98、L439。",
+    "status": "FINDING_P1"
+  },
+  {
+    "id": "V-C18",
+    "claim": "lane l2 的 R3 line counts 使用 split('\\n') 結尾多算 1 行/檔，寫成 212,501 lines（技術選型 3,087/4stage 2,129/r4 6,859），與 inventory/canonical 的 212,468/3,086/2,128/6,858 不一致。",
+    "kind": "FACT",
+    "evidence": "lanes/l2-tech-selection/lane-report.md L20、L24-L26；inventory R3 totals 212,468；本 lane 對核心檔實際 bytes 與 splitlines 重算，確認差異為 split('\\n') 的末尾空元素。",
+    "status": "FINDING_P2"
+  },
+  {
+    "id": "V-C19",
+    "claim": "lane l2 兩處把 SW-05 官方名稱寫成 ScreenObservationProjection；官方 4stage L999 與 replacement matrix L68 是 ScreenObservationEnvelope。",
+    "kind": "FACT",
+    "evidence": "lanes/l2-tech-selection/lane-report.md L190、L198；4stage L999；replacement/sw-of-fhs-to-aes-upgrade-matrix.md L68。",
+    "status": "FINDING_P2"
+  },
+  {
+    "id": "V-C20",
+    "claim": "PLAN.md 宣稱 Main 是唯一 canonical writer，但 TASKS.tsv 把寫 canonical report/ckrs/README/PLAN/TASKS 的 T08/T10 指派 l3，把寫 control receipts 的 T11/T12 指派 l4；lanes.json 又標 l3/l4 canonical_writer=false。",
+    "kind": "FACT",
+    "evidence": "PLAN.md L18；TASKS.tsv L9、L11-L13；control/lanes.json 各 lane canonical_writer=false；l3/l4 的 role/write_scope 與上述指派互相張力。",
+    "status": "FINDING_P1"
+  },
+  {
+    "id": "V-C21",
+    "claim": "replacement matrix 在設計/提案層把 SWOF/FHS 的 5 Seams、7 roots、8 Ports、17 blocks、PH00、WnM/B 逐項改由 AES/CKRS/外部工具承載，無殘留把它們當已實作基座的肯定句；但頁首未明寫 R3 AES/CKRS literal=0 與所有 mapping 為 INFERENCE。",
+    "kind": "FACT",
+    "evidence": "replacement matrix §§1-7；canonical §10 item17；R3 literal recount 0；matrix 首段僅說研究提案，缺 explicit R3-zero/INFERENCE 句（P2-05）。",
+    "status": "CONFIRMED_WITH_FINDING"
+  },
+  {
+    "id": "V-C22",
+    "claim": "本 lane 是與 Phase 2 研究者同模型家族的內部 verifier；不是外部 R16/R18、不是人類簽章、不是 host attestation；未獨立執行 CKRS/AES、未重上網、未逐行重讀全部 281MB/664 檔。",
+    "kind": "GAP",
+    "evidence": "本任務身分限制與本 lane 實際工具使用紀錄；verifier-report.md 的 metadata/§2.4/§8/§10。",
+    "status": "LIMITATION"
+  }
+]
