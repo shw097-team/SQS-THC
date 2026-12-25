@@ -261,10 +261,15 @@
       "purpose": "deep read and cross-document synthesis",
       "trigger": "always",
       "budget_role": "core_reading",
-      "status": "READY",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../lanes/l6-sw-of-archive/lane-report.md",
+        "../lanes/l1-sqs-thc/lane-report.md",
+        "../lanes/l2-design-intent/lane-report.md",
+        "../analysis/cross-source-synthesis.md"
+      ],
+      "note": "three source lanes merged by Main; 95 distinct source files cited in main+lanes"
     },
     "O4": {
       "id": "O4",
@@ -274,7 +279,7 @@
       "purpose": "coverage gap check",
       "trigger": "always",
       "budget_role": "orchestration",
-      "status": "PENDING",
+      "status": "READY",
       "attempts": 0,
       "evidence_refs": [],
       "note": ""
@@ -287,10 +292,13 @@
       "purpose": "material-claim provenance and evidence axes",
       "trigger": "when_material_claims",
       "budget_role": "evidence",
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "verification/c10/evidence-result.json",
+        "verification/challenge-result.json"
+      ],
+      "note": "C10 four-axis evidence verify VERIFIED; C02 challenge RESISTED; other claims remain L1/L2"
     },
     "O6": {
       "id": "O6",
@@ -346,6 +354,13 @@
       "bytes": 2114,
       "node": "O2",
       "at": "2026-12-25T13:16:31.869862+00:00"
+    },
+    {
+      "path": "verification/c10/evidence-result.json",
+      "sha256": "031601b8ce20f824bd6530785355c146805821716b565a8a868e31cf70d8e6c0",
+      "bytes": 7988,
+      "node": "O5",
+      "at": "2026-12-25T13:49:10.934705+00:00"
     }
   ],
   "events": [
@@ -383,18 +398,42 @@
       "evidence_refs": [],
       "gaps": [],
       "triggered": false
+    },
+    {
+      "at": "2026-12-25T13:49:10.565617+00:00",
+      "node": "O3",
+      "status": "DONE",
+      "note": "three source lanes merged by Main; 95 distinct source files cited in main+lanes",
+      "evidence_refs": [
+        "../lanes/l6-sw-of-archive/lane-report.md",
+        "../lanes/l1-sqs-thc/lane-report.md",
+        "../lanes/l2-design-intent/lane-report.md",
+        "../analysis/cross-source-synthesis.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-25T13:49:10.934705+00:00",
+      "node": "O5",
+      "status": "DONE",
+      "note": "C10 four-axis evidence verify VERIFIED; C02 challenge RESISTED; other claims remain L1/L2",
+      "evidence_refs": [
+        "verification/c10/evidence-result.json",
+        "verification/challenge-result.json"
+      ],
+      "gaps": [],
+      "triggered": false
     }
   ],
-  "updated_at": "2026-12-25T13:16:31.869862+00:00",
+  "updated_at": "2026-12-25T13:49:10.934705+00:00",
   "budget_snapshot": null,
   "budget_blocked": false,
   "next_actions": [
-    "O3"
+    "O4"
   ],
   "required_missing": [
-    "O3",
     "O4",
-    "O5",
     "O7",
     "O8"
   ]
