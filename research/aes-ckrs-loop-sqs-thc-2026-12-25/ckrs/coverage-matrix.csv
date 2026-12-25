@@ -1,0 +1,13 @@
+dimension,report_section,primary_sources_or_artifact,coverage_status,evidence_caveat
+original_intent,§3 R2/R6/R1 intent & JTBD,SWOF mainline L64-L69; SST_PLP L141-L145; SQS discussion-5 L82-L110; R2 must-cover document,COVERED,documentary design intent not owner approval of this new AES mapping
+design_intent,§4 & §9.1A FSDT-first/Brownfield,FSDT DOC-01 L82-L91/L165; SQS DOC-00 L140; R2 cross-audit L22-L68; SST_PLP L594-L620,COVERED,author-side docs and design candidates
+requirements,§5 REQ-01..22 & §5.1 denominators,SWOF mainline L122/L136-L146; SPEC_LEDGER L28-L30/L49-L66; R1 ECP DOC-00..18,COVERED,requirements families mapped; not every clause semantically verified
+pain_points,§6 P01-P14,R6 mainline L64-L69; SST_PLP RC01-RC18; R2 P0-CIP L80; R2 cross-audit L22-L68,COVERED,root causes are author-side cluster labels in latest SST_PLP
+functions,§7.1-§7.4 financial/engineering/8 ports/7 FHS roots,SWOF mainline L124-L134; SST_PLP L357-L382/L555-L572; R1 ECP titles,COVERED,function inventory not runtime proof
+goals,§8 G1-G6,AES MASTER-BLUEPRINT §3/§6; SST_PLP L141-L145/L594-L620; SQS DOC-01 L73-L82,COVERED,goals are proposed acceptance direction
+comparison,§9-§10 three-source & SWOF/FHS-to-AES,R6/R1/R2 crosswalk; replacement/sw-of-fhs-to-aes-matrix.md,COVERED,crosswalk is new research synthesis not historical adoption
+counterevidence,§11 challenges and §15 claims,SWOF total blueprint L3-L18; SPEC_LEDGER L28-L30; ten-question L104-L121; SST_PLP L20-L32; AES loop audit receipt,COVERED,real counterexamples/challenges; some AI-author conclusions remain HOLD
+tradeoffs,§12 six tradeoffs,above plus AES MASTER §2/§4/§6.9,COVERED,qualitative tradeoffs not quantitative benchmark
+recommendation,§13 W0-W6 & backlog,above plus AES 1.0.0/CKRS 0.7.0 capabilities,COVERED,recommendation only; no production/live approval
+evidence,§15 claims & appendices,corpus inventory 487 files; 14 query ledgers; ckrs/verification/c10/evidence-result.json,COVERED,C10 four-axis verified; other claims are L1/L2/L3 not all semantic-verified
+limitations,§14 & report header,evidence/corpus-inventory.json; control/receipts/aes-loop-audit.json,COVERED,253MB corpus; no external web/host/broker; AES packaged loop audit FAIL_CLOSED

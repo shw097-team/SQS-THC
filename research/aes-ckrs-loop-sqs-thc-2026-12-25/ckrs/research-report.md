@@ -455,6 +455,37 @@ Original Consumer ACK→受權切換→Grace Window→ProviderOFF 回退實測�
 | 世界效果 | Typed effect + bounded token + readback/rollback；live write DENY | GUI click 當 broker fill、未知 effect 盲重試、模型自核准 | SST_PLP L574-L590；AES EffectAttempt；R6 主線 L122 |
 | 角色/治理 | 明分 R00/R09/R16/R18；SoD；同一模型切角色非獨立 | 77 EX 當真 77 agents、同一 Human 假裝兩 checker | R6 主線 L65-L69,L351-L352；SST_PLP L74 |
 
+### 9.1A R1 現行工程/ECP 的具體落地約束（lane-l1 整合）
+
+- **R1 的正式主體**：SQS 是上位產品家族與 conformance authority，SQS-THC 是
+  本輪唯一建置／驗收／交付主體；最新 2026-08-27 ECP 定義其為
+  `TradingExecutionControlPack`，服務每週／每日台股當沖技術操盤鏈，ICT-first、
+  SMC 僅輔助、TWSE/TPEx 在地化，而不是 generic Agent OS 或 autonomous robot
+  （`R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-00_2026-08-26_r2.md:L14-L24,L620-L624`）。
+- **安全起點**：`RADAR_ONLY`、`broker_write_enabled=false`、
+  `autonomous_order_submission=false`、`HITL MANDATORY`、`external_actions OFF`、
+  `live_status BLOCKED`；ECP ProductMode 將 RESEARCH/PAPER/SHADOW 的 material
+  broker effect 都限 0，`LIVE_ASSISTED` 也 `BLOCKED_CURRENTLY`
+  （`R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L73-L82`；
+  `R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L407-L440`）。
+- **資料/技術選型**：Windows-first、single-workstation、local-first；
+  Parquet 作 immutable/versioned columnar artifact，DuckDB 只作 local analytical/
+  parity engine 且不持有 active pointer，SQLite 作 metadata/receipt/catalog
+  generated view，Git 保存 source/config/schema/diff evidence
+  （`R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md:L621-L643,L705-L713`）。
+  Knowledge SSOT 是 approved prose/versioned contract/canonical source，
+  chunk/embedding/index/graph/summary/memory/cache 都只是可重建 projection，
+  並以 lexical-first、SQLite FTS5 作本地 exact-bearing baseline
+  （`R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L74-L80,L256-L260,L295-L299`）。
+- **工具/權限**：工具治理分 Visibility/Selection/Admission/Execution 四軸；
+  預設 `DEFAULT_DENY`，只有具 time-bounded `PermissionGrant`、capability/path/
+  network/process/secret class/side-effect scope 才能執行；secret 以 SecretRef
+  表示且不回顯原值（`R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-06_2026-08-04_r2.md:L391-L427`）。
+- **執行真相**：Execution truth 只來自 external broker/clearing facts；
+  OrderIntent/SubmitAttemptReceipt/BrokerAck/ExecutionEvent/Fill/Projection/
+  ReconciliationDecision 分層，timeout=UNKNOWN，事件 append-only，未對帳不得盲重試
+  （`R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-10_2026-08-04_r2.md:L755-L811`）。
+
 ### 9.2 候選架構比較
 
 | 方案 | 優點 | 致命風險 | 本研究裁決 |
@@ -592,6 +623,8 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | AES `TEST_ENV_ONLY` vs 用戶要完整交付 | AES doctor/activation 是 local receipts | 用户要求完整可用報告與可後續開發 | 交付「可用研究/工程規劃 + 可重跑 receipts」；不冒充 production/runtime |
 | 199/231 分母 vs 不建 microservices | R6 主線保留 denominator | 同檔非目標禁止 199 microservices | 分母作 traceability，不是服務數；implement 薄 contracts + selected tools |
 | FHS only 54 hits vs 需大篇幅取代 | R6 大部分沒有 FHS | SST_PLP 是新主線 | FHS 是後期才明確化的概念；本研究不捏造早期原文，明確按 SST_PLP 行號映射 |
+| Five Clocks 多版本並存 | SQS DOC-02 用 event/exchange/ingest/decision/effective；DOC-03 用 event_at/published_at/available_at/observed_at/decision_at；ECP DOC-09 又列 event_at/effective_at/known_at/received_at/asof_at | 最新 ECP DOC-03 指定 FSDT DOC-06 為 canonical clock owner，使用 `event_time / observed_at / technical_ready_at / authorized_available_at / decision_time`（order_time 只作執行邊界） | **HOLD/TT**：AES adapter 不得自猜欄位；必須 explicit alias/version mapping、UNKNOWN 保留、fail-closed；需 FSDT owner 正式裁決 (`R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L443-L488`；`R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L396-L436`) |
+| SWOF 在 R1 的真實角色 vs R6 巨大 Fabric | R1 SWOF 只以 `SWOF_ECP_SKILLS_PLUGIN/GRP-00..09` 控制/路由/skill policy/session 介面出現，不成第二金融/ICT truth | R6 SWOF 設計包含 SWNDF/MS-CEP/DCCF/FAR/MARCA/TQAEP | **INFERENCE**：R1 支持「SWOF 是控制插件角色」，故 AES 取代此控制插件最直接；R6 其餘 Shared Fabric 需求只作 design obligations，未落地 |
 
 ---
 
@@ -708,6 +741,8 @@ oracle 與 manifest；同時保留金融 Kernel、R09/R00/R13 與 HGK 正式治�
 | C16 | FACT | SST_PLP broker_live_submit 零正例、GUI ACK 非 Fill | `R6_SWOF_ARCHIVE/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L586-L588` | 「broker_live_submit 禁建任何 Token／Connector」「GUI ACK 冒 Fill → BROKER_FACT_MISSING」 |
 | C17 | FACT | AES 1.0.0 本地已封裝/測試但只到 TEST_ENV_ONLY | `control/receipts/aes-version-doctor.json`；`control/receipts/aes-loop-audit.json` | AES `1.0.0`/`2026.12.23-r14`、doctor ok；loop audit `FAIL_CLOSED`（packaged evidence 缺） |
 | C18 | FACT | 三來源沒有 CKRS/AES-CKRS/PA-ASES 採納紀錄 | `evidence/corpus-map.md` keyword totals | `CKRS 0`、`AES-CKRS 0`、`PA-ASES 0`；`AES 30`（零散） |
+| C19 | FACT | R1 多份文件 Five Clocks 欄位互相衝突，最新 ECP 指定 FSDT DOC-06 canonical | `R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-03_2026-08-27_r2.md:L443-L488`；`R1_SQS_THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L396-L436` | `event_time / observed_at / technical_ready_at / authorized_available_at / decision_time`；尚需 owner 裁決 |
+| C20 | FACT | R1 SWOF 僅為控制/路由/skills plugin 角色，非金融真相 | `R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-04_2026-08-27_r2.md:L105-L119,L1701-L1712` | `SWOF_ECP_SKILLS_PLUGIN／GRP-00..09`；不成第二 Trading/Financial/ICT truth |
 
 > 限制：C01–C16 為 corpus-internal 文件事實（L1/L2）；C17–C18 為本次工具/掃描事實（L3）。
 > 沒有任何 Cxx 宣稱 L4/L5。

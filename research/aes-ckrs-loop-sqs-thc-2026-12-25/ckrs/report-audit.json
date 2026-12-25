@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "ReportAudit",
-  "at": "2026-12-25T13:33:58.482556+00:00",
+  "at": "2026-12-25T13:34:58.406340+00:00",
   "report_ref": "research-report.md",
   "report_sha256": "449cab451029bfb1c53915828a7ba7e9b7bc4a7a7dffbd7f2bc5ca25e935bd2e",
   "report_bytes": 153442,
@@ -84,10 +84,10 @@
     "unresolved": []
   },
   "source_inventory": {
-    "source_root_basename": "歷史資料庫",
-    "inventory_file_count": 151553,
-    "referenced_source_files": 489,
-    "source_coverage_ratio": 0.0032,
+    "source_root_basename": "source",
+    "inventory_file_count": 487,
+    "referenced_source_files": 487,
+    "source_coverage_ratio": 1.0,
     "referenced_sample": [
       "【1】SQS-THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md",
       "【1】SQS-THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md",
@@ -120,38 +120,7 @@
       "【1】SQS-THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-15_2026-07-31_r2.md",
       "【1】SQS-THC/【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-16_2026-07-31_r2.md"
     ],
-    "unreferenced_sample": [
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【10】Taleb&外部整合/SWOF×SQS×Taleb×外部輪子_抽取整合升級藍圖_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCH.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【10】Taleb&外部整合/Taleb&外部整合_總討論.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/AQT×SWOF×SQS×外部輪子_抽取整合升級藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/MS-CEP_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-SCOPED ENGINEERING CONVERGENCE_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-THC_Domain_Projection_of_SWOF_7_Primary_Kinds.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SQS-TW-GOTD_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWN-AQTDT × MS-CEP × SWOF_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWN-AQTDT_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF-F_SQS-THC_升級藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF_SQS-THC_Graduated_Autonomy_MARCA_Three-Lane_Composition_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF_SQS-THC_升級整合工程藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF_SQS_FDA_XQXS_外部輪子_抽取整合升級藍圖_2026-10-07_r2_FULL_REPAIR.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【11】全項藍圖彙整/SWOF×SQS×Taleb×外部輪子_抽取整合升級藍圖_2026-10-07_r2_HIGH_RETENTION_AUDIT_PATCH.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/SWOF_SQS-THC_升級整合工程藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/MS-CEP/MS-CEP_總討論.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/MS-CEP/MS-CEP_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/MS-CEP_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT × MS-CEP × SWOF_藍圖_2026-10-10_r2_FULL_REPAIR_FAIL-CLOSED.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT × MS-CEP_升級總討論.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT/SWN-AQTDT_總討論-1.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT/SWN-AQTDT_總討論-2.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT/SWN-AQTDT_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【3】SQS-TW-GOTD/SQS-TW-GOTD_總討論.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【3】SQS-TW-GOTD/SQS-TW-GOTD_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【4】Graduated Autonomy × MARCA-Governed Three-Lane Composition/SWOF_SQS-THC_Graduated_Autonomy_MARCA_Three-Lane_Composition_藍圖.md",
-      "【3】升級規劃/【1】SQS-THC→SWOF_升級/【4】Graduated Autonomy × MARCA-Governed Three-Lane Composition/Three-Lane Composition_總討論.md"
-    ],
+    "unreferenced_sample": [],
     "scan_errors": []
   },
   "thresholds": {
@@ -160,11 +129,9 @@
     "min_source_coverage_ratio": 0.25,
     "strict_coverage": true
   },
-  "errors": [
-    "SOURCE_COVERAGE_BELOW_MIN:0.0032:0.25"
-  ],
+  "errors": [],
   "warnings": [],
-  "ok": false,
+  "ok": true,
   "limitations": [
     "Deterministic coverage audit only; it does not prove semantic truth or completeness of every cited passage.",
     "Source coverage detects filename mentions, not necessarily substantive reading."

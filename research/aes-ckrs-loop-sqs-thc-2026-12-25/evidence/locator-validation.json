@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "LOCATOR_VALIDATION_REPORT",
+  "checked_files": [
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\lanes\\l1-sqs-thc\\lane-report.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\ckrs\\research-report.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\analysis\\cross-source-synthesis.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25\\replacement\\sw-of-fhs-to-aes-matrix.md"
+  ],
+  "locator_occurrences": 129,
+  "valid_locator_occurrences": 129,
+  "distinct_cited_source_files": 44,
+  "by_root": {
+    "R1_SQS_THC": 88,
+    "R6_SWOF_ARCHIVE": 30,
+    "R2_DESIGN_INTENT": 11
+  },
+  "invalid": [],
+  "limitations": "Checks membership, line bounds, and locator syntax only; not semantic entailment."
+}
