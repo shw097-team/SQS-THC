@@ -1,0 +1,35 @@
+{
+  "goal_id": "goal-sqs-thc-aes-upgrade-loop",
+  "mission_id": "SQS-THC-AES-UPGRADE-20261225",
+  "objective": "以前輪 SQS-THC AES/CKRS 研究結果為主角度，對【3】升級規劃進行深度研究、交叉比對、鑑定評估；將 SQS-THC 用戶原始意圖、設計/升級原意、需求/痛點、技術選型、目標與要求完整升級、修補與擴充；以 AES 1.0.0 全棧/全內鏈或已查證外部工具取代 SWOF/FHS 未證基座需求；完成可用升級版整合報告、證據、process receipts、PLAN/TASKS、manifest 並上傳讀回 GitHub。",
+  "constraints": [
+    "R3 為主標的；Phase 1 前輪研究為主角度；R1/R2/R6 僅作升級連續性交叉核對",
+    "SWOF/FHS 仍是未實作無證基座；功能需求須以 AES full-stack/full-inner-chain 或外部可用工具取代",
+    "Main 是唯一 canonical writer；lane 子代理只於 disjoint scope 與 worktree 寫作",
+    "不得把設計文件、作者自檢、local structural receipts 升格 runtime/production/host attestation",
+    "外部 web 只作補充選型證據，須保存來源 URL、檢索日與限制；不得取代原金融/治理權威",
+    "憑證不落入任何 log、artifact 或 git 歷史"
+  ],
+  "verification": [
+    "AES doctor + CKRS 0.7.0 live binding 通過",
+    "664 份五授權 root corpus 全量 inventory 完成",
+    "CKRS brief/jit-init/jit-advance O0-O8 COMPLETE；必要 O6 challenge 完成",
+    "3 條來源/技術 lane + 1 條 fresh verifier lane 均有精確 locator、短引與 commit",
+    "升級版 canonical report 通過 CKRS strict report-audit（12 維度）",
+    "完整 upgrade/patch 矩陣：SWOF/FHS→AES 或外部工具；R3 W/B、PH00-04、440 tools、PIPD/Finance 邊界",
+    "upgrade matrix、decision register、evidence ledger、coverage matrix、source manifest、reverse audit 完成",
+    "CKRS ledger-summary/manifest-verify；AES bind/activation/grant/verify；GOAL/PLAN/TASKS驗收",
+    "GitHub push 成功且遠端 HEAD/關鍵檔案 SHA-256 readback 一致"
+  ],
+  "stop_conditions": [
+    "授權來源不可讀或超出 scope",
+    "CKRS 或 AES 必要 gate fail 且無誠實處理方式",
+    "來源衝突無法以原 Owner/權威裁決時保留 HOLD/TT，不捏造 closure",
+    "GitHub push/readback 失敗時明示 BLOCKED_PUSH",
+    "使用者取消"
+  ],
+  "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/analysis/acceptance-cases.tsv",
+  "scope_ref": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+  "source": "PORTABLE_GOAL",
+  "native_goal_ref": "goals__create_goal:01a2ad4c-fc0f-7c12-a5b5-ef4586750678"
+}

@@ -1,0 +1,62 @@
+{
+  "lanes": [
+    {
+      "lane_id": "l3-upgrade-blueprint",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l3-upgrade-blueprint",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/evidence",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/analysis",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/README.md",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/PLAN.md",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/TASKS.tsv"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt2\\wt-u3",
+      "base_commit": "e9f06de31ea807f9f56b1d2762d74f57f4cc7a93",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l1-upgrade-intent",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l1-upgrade-intent",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/patch"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt2\\wt-u1",
+      "base_commit": "e9f06de31ea807f9f56b1d2762d74f57f4cc7a93",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l2-tech-selection",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l2-tech-selection",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/replacement",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/tools"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt2\\wt-u2",
+      "base_commit": "e9f06de31ea807f9f56b1d2762d74f57f4cc7a93",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l4-verifier",
+      "role": "verifier_readonly",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l4-verifier",
+        "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/control"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\wt2\\wt-u4",
+      "base_commit": "e9f06de31ea807f9f56b1d2762d74f57f4cc7a93",
+      "single_lane_reason": null
+    }
+  ]
+}

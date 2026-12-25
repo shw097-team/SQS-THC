@@ -1,0 +1,47 @@
+{
+  "scope_id": "scope:sqs-thc-upgrade-r3-prior-2026-12-25",
+  "status": "RESOLVED",
+  "authorization_basis": "USER_EXPLICIT_UPGRADE_RESEARCH_TASK_2026_12_25",
+  "authorized_sources": [
+    {
+      "id": "R3_UPGRADE_PLAN",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【3】升級規劃",
+      "read_only": true,
+      "role": "primary_target_upgrade_plan"
+    },
+    {
+      "id": "R0_PRIOR_RESEARCH",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\repo\\SQS-THC\\research\\aes-ckrs-loop-sqs-thc-2026-12-25",
+      "read_only": true,
+      "role": "principal_angle_phase1_baseline"
+    },
+    {
+      "id": "R1_SQS_THC",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【1】SQS-THC",
+      "read_only": true,
+      "role": "secondary_crosscheck_originals"
+    },
+    {
+      "id": "R2_DESIGN_INTENT",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【2】設計原意",
+      "read_only": true,
+      "role": "secondary_crosscheck_originals"
+    },
+    {
+      "id": "R6_SWOF_ARCHIVE",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【6】舊版封存\\SWOF_SQS-THC_PIPD-LS-PKG",
+      "read_only": true,
+      "role": "secondary_crosscheck_originals"
+    }
+  ],
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25"
+  ],
+  "public_web": "ALLOWED_SUPPLEMENTARY_FOR_EXTERNAL_TOOL_SELECTION_ONLY",
+  "constraints": [
+    "only authorized roots and public web GET/search for external tool selection",
+    "no secrets in artifacts",
+    "SWOF/FHS remain unverified; replace their needs by AES full-stack/full-inner-chain or verified external tool choices",
+    "no live trading, production, broker write, host attestation or formal release claim"
+  ]
+}
