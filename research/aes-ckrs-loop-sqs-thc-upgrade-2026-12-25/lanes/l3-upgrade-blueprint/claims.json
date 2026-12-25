@@ -1,0 +1,1060 @@
+[
+  {
+    "claim_id": "U3-C01",
+    "claim": "R3 最新 PLP r4 自限為作者端設計（AUTHOR_DESIGN_ONLY）；原 Reader 未觀測、T4/T5 HOLD、Host 未探測、獨立 Checker 未跑、Release 未授予，金融真單另需原始授權，原檔未修改。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1-L19",
+        "quote": "claim_ceiling: AUTHOR_DESIGN_ONLY"
+      }
+    ],
+    "short_quote": "claim_ceiling: AUTHOR_DESIGN_ONLY",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "作者端欄位不是原 Reader/Host/Release 證書。"
+  },
+  {
+    "claim_id": "U3-C02",
+    "claim": "R3 PLP r4 的作者端修補裁決為 WITH_SCOPED_HOLDS，原生、獨立與正式發布均 FAIL-CLOSED。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L23-L23",
+        "quote": "**原生/獨立/正式發布**：`FAIL-CLOSED`。"
+      }
+    ],
+    "short_quote": "**原生/獨立/正式發布**：`FAIL-CLOSED`。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "不等於真主機已執行；須原 Reader/Owner 同 scope 重驗。"
+  },
+  {
+    "claim_id": "U3-C03",
+    "claim": "R3 PLP r4 的核心架構是保留原 SQS 產品與金融/研究/工程源，以 PH00 Foundation Consumer、PH01–PH04、逐 PH 全波次、唯一 WnM 及最小 B 包接入 Hermes v0.23.1 Native-first。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L25-L25",
+        "quote": "完整保留 SQS 原產品/金融/研究/工程源；以 PH00 Foundation Consumer、PH01–PH04、逐 PH 全波次、唯一 WnM 及最小 B 包接入 Hermes v0.23.1 Native-first。"
+      }
+    ],
+    "short_quote": "完整保留 SQS 原產品/金融/研究/工程源；以 PH00 Foundation Consumer、PH01–PH04、逐 PH 全波次、唯一 WnM 及最小 B 包接入 Hermes v0.23.1 Native-first。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "仍為作者端設計；Hermes Target 不等於本機已安裝或載入。"
+  },
+  {
+    "claim_id": "U3-C04",
+    "claim": "R3 明確禁止新增第二 Scheduler、Queue、Issuer、PolicyDB 或 Proof Store，且單一真人 Owner 不等於安全 Principal 合併。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L40-L40",
+        "quote": "不得新增第二 Scheduler／Queue／Issuer／PolicyDB／Proof Store，唯一單人 Human Owner 不等於安全 Principal 合併。"
+      }
+    ],
+    "short_quote": "不得新增第二 Scheduler／Queue／Issuer／PolicyDB／Proof Store，唯一單人 Human Owner 不等於安全 Principal 合併。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "此為設計不變量；AES 導入時仍需指定唯一 active scheduler 的 CR/ADR。"
+  },
+  {
+    "claim_id": "U3-C05",
+    "claim": "PH00 是 Foundation Fit，不是發行版、GENIE PH00 或舊技術 PH-00。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L54-L54",
+        "quote": "Foundation Fit；**不是**發行版、GENIE PH00 或舊技術 PH-00"
+      }
+    ],
+    "short_quote": "Foundation Fit；**不是**發行版、GENIE PH00 或舊技術 PH-00",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "PH00 仍須真原 Consumer ACK 才 READY；不是金融產品 Edition。"
+  },
+  {
+    "claim_id": "U3-C06",
+    "claim": "PH01/BL-01 同時要求兩條獨立首個有用成果：金融研究 NoTrade/Paper/Replay/可重開報告，以及原 SBL→HGK→Codex/Runner 的真 Repo patch/test/readback。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L55-L55",
+        "quote": "①有權資料→FiveClocks/PIT→Context→ICT/SMC→Scenario→R09→`NO_TRADE` 或 Paper/Replay→可重開報告；②原 SBL→HGK→Codex/Runner→真 Repo patch/test/readback"
+      }
+    ],
+    "short_quote": "①有權資料→FiveClocks/PIT→Context→ICT/SMC→Scenario→R09→`NO_TRADE` 或 Paper/Replay→可重開報告；②原 SBL→HGK→Codex/Runner→真 Repo patch/test/readback",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "兩條不能互相替代；FIN_ORDER=DENY。"
+  },
+  {
+    "claim_id": "U3-C07",
+    "claim": "PH02/BL-01S-PROPOSED 分三個獨立 Gate：S2_CORE_OFFLINE、S2_XQ_QUALIFIED、S2_OVERALL；缺原 Product Owner 核准不得發正式 Standalone 版。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L56-L56",
+        "quote": "三個**分開**門：`S2_CORE_OFFLINE`／`S2_XQ_QUALIFIED`／`S2_OVERALL`；缺原 Product Owner ratification 不發正式 Standalone 版"
+      }
+    ],
+    "short_quote": "三個**分開**門：`S2_CORE_OFFLINE`／`S2_XQ_QUALIFIED`／`S2_OVERALL`；缺原 Product Owner ratification 不發正式 Standalone 版",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "BL-01S 是 Proposed，僅 Phase Gate；核心 PASS 不代表 XQ 或 Overall PASS。"
+  },
+  {
+    "claim_id": "U3-C08",
+    "claim": "PH03/BL-02 在不改寫 SQS 原金融 Writer 的前提下，只做 SW-01..08 唯讀 Shared Port 的具名 ON/OFF 研究增益。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L57-L57",
+        "quote": "在不改寫 SQS 原金融 Writer 前提下，八個 `SW-01..08` Read-only Shared Port 的具名 ON/OFF 改善"
+      }
+    ],
+    "short_quote": "在不改寫 SQS 原金融 Writer 前提下，八個 `SW-01..08` Read-only Shared Port 的具名 ON/OFF 改善",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "須同 Dataset/Version/Rights/PIT/OOS/成本對照；SWOF_OFF 保持核心可用。"
+  },
+  {
+    "claim_id": "U3-C09",
+    "claim": "PH04/BL-03 Full 仍不自動開啟券商 Live；真單是另案 FIN_ORDER 授權。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L58-L58",
+        "quote": "**完整版仍不自動有券商 Live**，真單是另案 `FIN_ORDER` 授權"
+      }
+    ],
+    "short_quote": "**完整版仍不自動有券商 Live**，真單是另案 `FIN_ORDER` 授權",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "Full 不是無人值守交易，也不等於 Live。"
+  },
+  {
+    "claim_id": "U3-C10",
+    "claim": "R3 r4 明列域內五 Kernel：Financial Contract (fsdt)、Temporal/PIT FiveClocks、Knowledge/Provenance、Harness/WorkOrder/Receiver、Capability/Qualification。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L126-L126",
+        "quote": "**域內五 Kernel（邏輯分離）**：Finance Contract (`fsdt`)、Temporal/PIT FiveClocks、Knowledge/Provenance、Harness/WorkOrder/Receiver、Capability/Qualification。"
+      }
+    ],
+    "short_quote": "**域內五 Kernel（邏輯分離）**：Finance Contract (`fsdt`)、Temporal/PIT FiveClocks、Knowledge/Provenance、Harness/WorkOrder/Receiver、Capability/Qualification。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "邏輯責任不是五套新微服務；原文為作者設計，尚待 Owner/Reader 核。"
+  },
+  {
+    "claim_id": "U3-C11",
+    "claim": "R3 r4 明列五個語義窄腰：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation；五對五不是微服務拓撲，也不改原 Source-of-Truth。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L126-L126",
+        "quote": "**語義五窄腰**：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。五對五不是微服務拓撲，不改原 Source-of-Truth。"
+      }
+    ],
+    "short_quote": "**語義五窄腰**：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。五對五不是微服務拓撲，不改原 Source-of-Truth。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "這是 R3 升級設計清單，非 R2 原文；仍待 Owner 正式核決。"
+  },
+  {
+    "claim_id": "U3-C12",
+    "claim": "2026-11-05 四階段 r2 已以同一組文字明列五窄腰，並明言 Kernel 與窄腰非一對一、不是五個微服務。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L63-L63",
+        "quote": "**五窄腰**：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。Kernel ≠ 窄腰一對一，並非五個微服務。"
+      }
+    ],
+    "short_quote": "**五窄腰**：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。Kernel ≠ 窄腰一對一，並非五個微服務。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "仍為 DOCUMENT_R2_SUBSTANTIVE_PATCH_CANDIDATE 的作者設計，未變更正式 Owner 法位。"
+  },
+  {
+    "claim_id": "U3-C13",
+    "claim": "2026-11-15 方案 r1 再次以同一組五個語義窄腰予以承接，且五 Kernel 為邏輯責任而非五套新微服務。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md:L154-L156",
+        "quote": "五個語義窄腰分別管理 Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。"
+      }
+    ],
+    "short_quote": "五個語義窄腰分別管理 Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "方案 r1 自標 AUTHOR_DESIGN_ONLY；不可當 Owner 核准。"
+  },
+  {
+    "claim_id": "U3-C14",
+    "claim": "七 Primary Kinds 的唯一正典分類為 PRODUCT / CAPABILITY / ARTIFACT / COMPOSITION / LIFECYCLE / PLATFORM / RUNTIME_UNIT，不得引入第八類。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【7】SQS-THC_7_Primary_Kinds/SQS-THC_Domain_Projection_of_SWOF_7_Primary_Kinds.md:L17-L17",
+        "quote": "The only canonical classification denominator remains exactly seven Primary Kinds: `PRODUCT / CAPABILITY / ARTIFACT / COMPOSITION / LIFECYCLE / PLATFORM / RUNTIME_UNIT`; no eighth taxonomy is introduced."
+      }
+    ],
+    "short_quote": "The only canonical classification denominator remains exactly seven Primary Kinds: `PRODUCT / CAPABILITY / ARTIFACT / COMPOSITION / LIFECYCLE / PLATFORM / RUNTIME_UNIT`; no eighth taxonomy is introduced.",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "分類正典不等於部署架構；工具不是第八 Kind。"
+  },
+  {
+    "claim_id": "U3-C15",
+    "claim": "199 canonical SQS rows 的分布為 1 PRODUCT、39 CAPABILITY、94 ARTIFACT、16 COMPOSITION、18 LIFECYCLE、12 PLATFORM、19 RUNTIME_UNIT；199 是追溯分母，不是憲法目標或服務數。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【7】SQS-THC_7_Primary_Kinds/SQS-THC_Domain_Projection_of_SWOF_7_Primary_Kinds.md:L19-L19",
+        "quote": "the distribution is repaired to `1 PRODUCT / 39 CAPABILITY / 94 ARTIFACT / 16 COMPOSITION / 18 LIFECYCLE / 12 PLATFORM / 19 RUNTIME_UNIT`. The number 199 is informative, not a constitutional target."
+      }
+    ],
+    "short_quote": "the distribution is repaired to `1 PRODUCT / 39 CAPABILITY / 94 ARTIFACT / 16 COMPOSITION / 18 LIFECYCLE / 12 PLATFORM / 19 RUNTIME_UNIT`. The number 199 is informative, not a constitutional target.",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "199 行仍須原 Reader 逐義 U4；不可當 199 個服務。"
+  },
+  {
+    "claim_id": "U3-C16",
+    "claim": "r4 將 199 類比為 ProductRoot/OriginalID/Typed IO/Requiredness 的保全，明確不是 199 個服務。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L87-L87",
+        "quote": "ProductRoot/OriginalID/Typed IO/Requiredness；不是199個服務"
+      }
+    ],
+    "short_quote": "ProductRoot/OriginalID/Typed IO/Requiredness；不是199個服務",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "ProductRoot 的 exact ID 在 r4 仍列 UNBOUND。"
+  },
+  {
+    "claim_id": "U3-C17",
+    "claim": "440 個技術身份是 Need、本地 BASE、License、Effect 的逐項資格，不是 440 個依賴。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L88-L88",
+        "quote": "見原 Need／本地BASE／License／Effect；不是440個依賴"
+      }
+    ],
+    "short_quote": "見原 Need／本地BASE／License／Effect；不是440個依賴",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "440 是跨五 namespace 的決策身份，不可當全裝分母。"
+  },
+  {
+    "claim_id": "U3-C18",
+    "claim": "513 DOC-17 Admission 是異維准入決策，不可與 440 互相相減推定缺件，並須保留逐項資格語義。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L89-L89",
+        "quote": "不是與440互相減出缺件；保留逐項資格語義"
+      }
+    ],
+    "short_quote": "不是與440互相減出缺件；保留逐項資格語義",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "513 包含 Workflow Route 等非工具身份。"
+  },
+  {
+    "claim_id": "U3-C19",
+    "claim": "513 的決策身份由 43 ECP + 24 NOBJ + 62 DCCF + 257 GLOBAL + 73 Workflow Route + 54 TOOL 組成；它是准入身份，不是 513 套工具。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L2764-L2764",
+        "quote": "決策身份 `43 ECP + 24 NOBJ + 62 DCCF + 257 GLOBAL + 73 Workflow Route + 54 TOOL = 513`；這是**准入身份**，不是 513 套工具。"
+      }
+    ],
+    "short_quote": "決策身份 `43 ECP + 24 NOBJ + 62 DCCF + 257 GLOBAL + 73 Workflow Route + 54 TOOL = 513`；這是**准入身份**，不是 513 套工具。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "73 是路由；440+73=513 不可用來推服務數或缺件數。"
+  },
+  {
+    "claim_id": "U3-C20",
+    "claim": "101 ICT/SMC 技術分為 35 Objects、28 Modules、19 Workflows、19 Grammars；與六金融 WF、73 SWOF Workflow Route 是不同軸。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L90-L90",
+        "quote": "Object35、Module28、Workflow19、Grammar19，DOC05 CH12–15，四階段 §9"
+      }
+    ],
+    "short_quote": "Object35、Module28、Workflow19、Grammar19，DOC05 CH12–15，四階段 §9",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "各類分工與方法所有權仍待原 Method Owner 逐項核。"
+  },
+  {
+    "claim_id": "U3-C21",
+    "claim": "DOC-05 的 ICT_OBJECT35 標題與歷史 34-row 主表差額維持 CR-ICT-34-35，禁止生成虛構第 35 物件。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L90-L90",
+        "quote": "`ICT_OBJECT35` vs 34-row 歷史差額仍 `CR-ICT-34-35`，不得生成虛構第35物件"
+      }
+    ],
+    "short_quote": "`ICT_OBJECT35` vs 34-row 歷史差額仍 `CR-ICT-34-35`，不得生成虛構第35物件",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "35/34 屬 Owner UNRESOLVED；不得以補號假裝閉合。"
+  },
+  {
+    "claim_id": "U3-C22",
+    "claim": "R3 的 42 MS-CEP 是七關係乘六 Fitness 的觀測原子，每格有獨立度量、Window、POS、NEG；無閾值或樣本不可用 0 或 PASS 代填。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L983-L986",
+        "quote": "每格自有Measure、Window、POS、NEG；無閾值/樣本不能用0或PASS代填。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L914–L960`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]"
+      }
+    ],
+    "short_quote": "每格自有Measure、Window、POS、NEG；無閾值/樣本不能用0或PASS代填。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L914–L960`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "目前多數 threshold=OWNER_POLICY_PENDING、window=SOURCE_WINDOW_UNBOUND；不得稱已實測。"
+  },
+  {
+    "claim_id": "U3-C23",
+    "claim": "六金融 Workflow 與 18 相位是季/月/週/日/研究/事故流程及週 W0–W8、日 D0–D8；不能與工程 W0–W6 混同。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1031-L1033",
+        "quote": "##### 3.12 六個金融 Workflow"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1043-L1045",
+        "quote": "##### 3.13 18 週W0–W8／日D0–D8相位"
+      }
+    ],
+    "short_quote": "##### 3.12 六個金融 Workflow",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "只是作者端金融時鐘設計；真資料/規則/Oracle 未綁。"
+  },
+  {
+    "claim_id": "U3-C24",
+    "claim": "17 個技術區塊是選型的責任區塊，內含 440 工具身份之逐項裁決；兩者不可相加當成安裝數或服務數。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1819-L1823",
+        "quote": "## 04｜17 個技術區塊與 440 個逐項工具身份：Need／Owner／四期／Typed IO／POS/NEG／退出全欄當期生效"
+      }
+    ],
+    "short_quote": "## 04｜17 個技術區塊與 440 個逐項工具身份：Need／Owner／四期／Typed IO／POS/NEG／退出全欄當期生效",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "原 HARD Requiredness 不得因新 17 區摘要改為 OPTIONAL。"
+  },
+  {
+    "claim_id": "U3-C25",
+    "claim": "54 Golden 與 378 Tool×七 Primary Kind 是正負/邊/安案例與逐 Kind 適用性；NOT_APPLICABLE 不可視為未提供，亦不可假裝 378 種已安裝。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L2766-L2766",
+        "quote": "本版採用**：513 個差異化准入原欄、54 Golden 正/負/邊/安以及 378 Tool×Kind 對應原位接收"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L4265-L4267",
+        "quote": "每項 `GOLD-D17-TECH-001..054` 各自保正負例輸入/輸出/首錯/SEC/EDGE；每個 `TECH-001..054::7Kinds` 保原適用性/原 Consumer，不能將 `NOT_APPLICABLE` 誤作未提供，亦不能假裝 378 種已安裝。完整當期行為已在 §05 原 §6.7/6.8 表。"
+      }
+    ],
+    "short_quote": "本版採用**：513 個差異化准入原欄、54 Golden 正/負/邊/安以及 378 Tool×Kind 對應原位接收",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "Original Runner/Case Registry 未綁，全部只到 ADMISSION_NOT_GRANTED/ORIGINAL_RUNNER_UNBOUND。"
+  },
+  {
+    "claim_id": "U3-C26",
+    "claim": "50 個 DecisionAtoms 是原 DOC-29 的 Owner 決策保留；Owner 未裁決仍 OPEN，報告或 AI 不得自行關閉。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1417-L1422",
+        "quote": "Owner未裁決仍OPEN；狀態不得由報告或AI關閉。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1365–L1418`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]"
+      }
+    ],
+    "short_quote": "Owner未裁決仍OPEN；狀態不得由報告或AI關閉。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1365–L1418`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "DOC-29 50 決策未被新 r4 取代，也不能由新 CR 靜默覆蓋。"
+  },
+  {
+    "claim_id": "U3-C27",
+    "claim": "34 份 Legacy PI/PD 過渡包必須先 Shadow/Parity/Owner Adoption 後才可 Archive，不能因 Hermes Plugin Installed 就切換。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1473-L1478",
+        "quote": "先Shadow/Parity/OwnerAdoption再Archive，不能因Hermes Plugin Installed就切換。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1421–L1458`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]"
+      }
+    ],
+    "short_quote": "先Shadow/Parity/OwnerAdoption再Archive，不能因Hermes Plugin Installed就切換。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1421–L1458`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "18 PI+16 PD 的 Owner Adoption/Archive 尚未完成，仍維持舊讀口。"
+  },
+  {
+    "claim_id": "U3-C28",
+    "claim": "原四階段藍圖的 40 Findings 不等於本輪新 36 Findings/repair codes；每項 FirstFail、Owner、Evidence 都不得遺失。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1513-L1515",
+        "quote": "原40 Finding 不等於本輪新36 Finding；原FirstFail/Owner/Evidence不得遺失。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1461–L1504`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]"
+      }
+    ],
+    "short_quote": "原40 Finding 不等於本輪新36 Finding；原FirstFail/Owner/Evidence不得遺失。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1461–L1504`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "40 A01–A40 與原40 Finding、36 historical repair、16 product F 是不同 namespace。"
+  },
+  {
+    "claim_id": "U3-C29",
+    "claim": "r4 將 40/40 AUDIT findings 納入正文並標 AUTHOR_DESIGN_PATCHED；只代表作者端已提供可審查設計，不代表原 Domain U4、Host、Native、Independent 或 Release 已解。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6174-L6178",
+        "quote": "**40/40** 個 AUDIT Finding 已按來源、具名工程改動、負例與停止界線納入本文；標 `AUTHOR_DESIGN_PATCHED` 指當期可審查的文書/原表/程式候選已提供"
+      }
+    ],
+    "short_quote": "**40/40** 個 AUDIT Finding 已按來源、具名工程改動、負例與停止界線納入本文；標 `AUTHOR_DESIGN_PATCHED` 指當期可審查的文書/原表/程式候選已提供",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "所有 A01–A40 狀態仍為 AUTHOR_DESIGN_PATCHED / ORIGINAL_ACK_HOLD。"
+  },
+  {
+    "claim_id": "U3-C30",
+    "claim": "即使已做機械保全，沒有完整原 Reader U0–U4 接收，不可宣稱每筆自動達語義 U4 閉合。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L101-L101",
+        "quote": "上述集合各有原 `namespace,source_sha,original_id,owner,requiredness,applicability,producer,consumer,POS,NEG,case`。沒有完整原 Reader U0–U4 接收，不可宣稱每筆機械保全自動完成語義 U4。特別注意 CH-07/CH-19 的 Markdown H2/H1 層級差異仍須 OriginalReader 釐清。"
+      }
+    ],
+    "short_quote": "上述集合各有原 `namespace,source_sha,original_id,owner,requiredness,applicability,producer,consumer,POS,NEG,case`。沒有完整原 Reader U0–U4 接收，不可宣稱每筆機械保全自動完成語義 U4。特別注意 CH-07/CH-19 的 Markdown H2/H1 層級差異仍須 OriginalReader 釐清。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "本輪 lane 只核文字/行位/短引，未做來源原 Reader 認證。"
+  },
+  {
+    "claim_id": "U3-C31",
+    "claim": "r4 machine summary 自列 source_semantic_u4=NOT_ORIGINAL_CHECKER_VERIFIED，原 Reader 為 EXECUTOR_UNBOUND、T4/T5 HOLD。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6390-L6396",
+        "quote": "  \"source_semantic_u4\": \"NOT_ORIGINAL_CHECKER_VERIFIED\","
+      }
+    ],
+    "short_quote": "  \"source_semantic_u4\": \"NOT_ORIGINAL_CHECKER_VERIFIED\",",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "作者摘要不是 Host 或 checker receipt。"
+  },
+  {
+    "claim_id": "U3-C32",
+    "claim": "r4 machine summary 自列 native=NOT_RUN、independent=NOT_RUN、publisher=NOT_GRANTED、financial_live=FIN_ORDER_DENY。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6397-L6398",
+        "quote": "  \"native\": \"NOT_RUN\","
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6398-L6398",
+        "quote": "  \"independent\": \"NOT_RUN\","
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6399-L6399",
+        "quote": "  \"publisher\": \"NOT_GRANTED\","
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6400-L6400",
+        "quote": "  \"financial_live\": \"FIN_ORDER_DENY\","
+      }
+    ],
+    "short_quote": "  \"native\": \"NOT_RUN\",",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "作者摘要不是 Host 或 checker receipt。"
+  },
+  {
+    "claim_id": "U3-C33",
+    "claim": "r4 的本地合成測試只有 24 筆預期結果，real_world=0，不能當原工具正典測試或 R16 獨立驗收。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6402-L6406",
+        "quote": "    \"real_world\": 0"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6363-L6365",
+        "quote": "1 筆來源/兩 Batch 正常 fixture、23 筆 MUT，**24/24 得到預期 local PASS/REJECT"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6365-L6365",
+        "quote": "不構成原工具正典測試或 R16 獨立驗收。"
+      }
+    ],
+    "short_quote": "    \"real_world\": 0",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "synthetic oracle 不等原 Runner/獨立 Checker；本輪未執行測試環境以外效果。"
+  },
+  {
+    "claim_id": "U3-C34",
+    "claim": "FHS 的 PH00 受影響路徑可獨立先行：合法 READ、隔離 DRAFT、合法歷史 Replay 與已准研究可繼續；只對依賴具名 FHS Consumer 的 B 設 BLOCKED_BY，不要求 FHS W0–W4 全完成才展開 SQS PH01。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L140-L140",
+        "quote": "**SQS 可獨立先行**：合法來源 READ、隔離 PLP 草稿、離線可取得的歷史 Replay、現有獲准的金融核心研究；只對依賴 FHS 某個原 Consumer 的 *具名 B* 設 `BLOCKED_BY`。不推導 FHS 必須 `W0–W4` 全部 FINISHED 才能展開 SQS PH01。"
+      }
+    ],
+    "short_quote": "**SQS 可獨立先行**：合法來源 READ、隔離 PLP 草稿、離線可取得的歷史 Replay、現有獲准的金融核心研究；只對依賴 FHS 某個原 Consumer 的 *具名 B* 設 `BLOCKED_BY`。不推導 FHS 必須 `W0–W4` 全部 FINISHED 才能展開 SQS PH01。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "可先行條文不使 FHS ABI 或該 B 合格；仍需原 Consumer ACK。"
+  },
+  {
+    "claim_id": "U3-C35",
+    "claim": "R3 r4 定義五條 FHS Typed Seam S1–S5，分別為 Source/Intent/Profile→PI、PI→PD/ECP/TQAEP、PLAN/Policy→HGK Admission、Work→Hermes/Codex→World、Raw/Oracle→Checker/Publisher。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5485-L5485",
+        "quote": "### 07.1 五 Typed Seam（逐件在 SQS 中的合法接入）"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5489-L5493",
+        "quote": "S1 Source/Intent/Profile→PI | SQS PLP Phase/B 的受影 Intent/Original Requirement 交 SBL 原 PIPD"
+      }
+    ],
+    "short_quote": "### 07.1 五 Typed Seam（逐件在 SQS 中的合法接入）",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "S1–S5 是 Typed Seam 軸，不是 R6 11-21 的七根硬依賴軸。"
+  },
+  {
+    "claim_id": "U3-C36",
+    "claim": "S1–S5 識別符在 FHS L0 定義；在原 Schema $id、版本與 Reader ACK 取得前一律 ABI_BIND_HOLD；不得重分配 Producer/Consumer 或把 FLOW-* 當同軸。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5495-L5498",
+        "quote": "`S1..S5` 的識別符在本 L0 **僅於本節定義**；§04.5 的 `FLOW-*` 是不同 namespace 的規劃投影，不能對五 Seam 重新分配 Producer/Consumer。原 Schema `$id`、版本與 Reader ACK 未取得前一律 `ABI_BIND_HOLD`。"
+      }
+    ],
+    "short_quote": "`S1..S5` 的識別符在本 L0 **僅於本節定義**；§04.5 的 `FLOW-*` 是不同 namespace 的規劃投影，不能對五 Seam 重新分配 Producer/Consumer。原 Schema `$id`、版本與 Reader ACK 未取得前一律 `ABI_BIND_HOLD`。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "原 FHS Writer/原 Consumer 對接與 ACK 未觀測。"
+  },
+  {
+    "claim_id": "U3-C37",
+    "claim": "FHS 149 Child 與 39 ModeGate 對 SQS 的預設是不自動適用；只有 SQS 某 PH 原 Requirement 與真 FHS Producer/ABI 同時對應，才加入 SQS_FHS_CONSUMER_MAP。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5510-L5512",
+        "quote": "**SQS 准入的預設是 `NOT_AUTO_APPLICABLE`**，只有 SQS 某 PH 原 Requirement 與真 FHS Producer/ABI 同時對應才加入其 `SQS_FHS_CONSUMER_MAP`。"
+      }
+    ],
+    "short_quote": "**SQS 准入的預設是 `NOT_AUTO_APPLICABLE`**，只有 SQS 某 PH 原 Requirement 與真 FHS Producer/ABI 同時對應才加入其 `SQS_FHS_CONSUMER_MAP`。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "149/39 不得整體搬入 SQS，也不得當已合格；ModeGate39 多為 HOLD_NOT_OBSERVED。"
+  },
+  {
+    "claim_id": "U3-C38",
+    "claim": "R3 r4 只證 FHS L0/L1/L2 與 GENIE 原始 bytes 可讀且本輪重算 SHA，明言不表示原有效 Reader 已接受。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5481-L5483",
+        "quote": "本輪僅證可重算來源 bytes，**不表示**原有效 Reader 已接受。"
+      }
+    ],
+    "short_quote": "本輪僅證可重算來源 bytes，**不表示**原有效 Reader 已接受。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "bytes 可讀只到 SOURCE_SHA 級，不是 ABI/語義/實作接受。"
+  },
+  {
+    "claim_id": "U3-C39",
+    "claim": "PIPD 微重構 r2 將 Fabric/INTEGRATION/FHS 定義為 NAVIGATION_ONLY source route，不在 Runtime 執行鏈中授權。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md:L140-L140",
+        "quote": "`Fabric/INTEGRATION/FHS` 只是一個 `NAVIGATION_ONLY` source route，不在 Runtime 執行鏈中授權。"
+      }
+    ],
+    "short_quote": "`Fabric/INTEGRATION/FHS` 只是一個 `NAVIGATION_ONLY` source route，不在 Runtime 執行鏈中授權。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "導航只提供指標；不可自簽 Issuer、WorkOrder 或金融權限。"
+  },
+  {
+    "claim_id": "U3-C40",
+    "claim": "PIPD 微重構 r2 記錄 FHS 原始設計 2026-11-04 仍標 local_native_e2e=NOT_RUN、independent_checker=NOT_RUN；本案需要新 Host 證據時維持 CR_OPEN-HOST。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md:L141-L141",
+        "quote": "2026-11-04 的 FHS 設計文件原文仍標示 `local_native_e2e: NOT_RUN`、`independent_checker: NOT_RUN`。"
+      }
+    ],
+    "short_quote": "2026-11-04 的 FHS 設計文件原文仍標示 `local_native_e2e: NOT_RUN`、`independent_checker: NOT_RUN`。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "上游設計自述與歷史 Snapshot 不得提升為當期 SQS 實作。"
+  },
+  {
+    "claim_id": "U3-C41",
+    "claim": "四階段 r2 記錄 FHS-NAV/v2 的 effect_permission=NONE，來源狀態 source_state=PROPOSED_NOT_OWNER_RATIFIED，不得把 FHS 自簽授權或生成 Native WorkOrder。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L25-L25",
+        "quote": "`FHS-NAV/v2`、`repository-map.json`、`effect_permission=NONE`（原 GitHub）"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L25-L25",
+        "quote": "source_state=PROPOSED_NOT_OWNER_RATIFIED"
+      }
+    ],
+    "short_quote": "`FHS-NAV/v2`、`repository-map.json`、`effect_permission=NONE`（原 GitHub）",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "屬早期 R3 導航定位；無 Owner Ratification 或實作證據。"
+  },
+  {
+    "claim_id": "U3-C42",
+    "claim": "r4 將 CR-FHS-ORIGINAL-ABI 列為重要 OPEN：五 Seam、149 Child、39 Gate 未由 SQS 原 Reader 核。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6221-L6223",
+        "quote": "`CR-FHS-ORIGINAL-ABI`（五Seam/149Child/39 Gate 未由SQS原 Reader核）"
+      }
+    ],
+    "short_quote": "`CR-FHS-ORIGINAL-ABI`（五Seam/149Child/39 Gate 未由SQS原 Reader核）",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "Owner/ABI Reader 未關閉前，FHS consumer 不能稱 bound。"
+  },
+  {
+    "claim_id": "U3-C43",
+    "claim": "r4 對 FHS/GENIE 原始 bytes 的 SHA 狀態自相矛盾：L29 說本輪 bytes 實際可讀並重算 SHA，CR19 卻仍列 GENIE/FHS 四上游附件 bytes 無法在本地 SHA 核對。",
+    "type": "GAP",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L29-L29",
+        "quote": "FHS L0/L1/L2 與 GENIE 本輪原始位元組在容器實際可讀並有本輪重算 SHA（不沿用 r3 的 Content-only 狀態）"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L6349-L6349",
+        "quote": "本輪 GENIE/FHS 四上游附件 bytes 無法在本地 SHA 核對"
+      }
+    ],
+    "short_quote": "FHS L0/L1/L2 與 GENIE 本輪原始位元組在容器實際可讀並有本輪重算 SHA（不沿用 r3 的 Content-only 狀態）",
+    "confidence": "MEDIUM",
+    "counterevidence_or_gap": "須 Main/Owner 校正 CR19 或補重驗；無論何者都不到原 Reader ACK 或實作。"
+  },
+  {
+    "claim_id": "U3-C44",
+    "claim": "R3 r4 §3.16 的八個 Shared Port 是 PIPD DOC-14 CH29 原 Typed Ports，S1/S2 零 Shared 依賴，每 Port 的方向、RightEpoch、ABI、OffPath 不可合併；效果只許 NONE。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1098-L1103",
+        "quote": "S1/S2零Shared依賴，每Port方向/RightEpoch/ABI/OffPath不可合。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L993–L1005`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1103-L1103",
+        "quote": "SW-01 FinancialDecisionProjection — 去識別研究結論"
+      }
+    ],
+    "short_quote": "S1/S2零Shared依賴，每Port方向/RightEpoch/ABI/OffPath不可合。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L993–L1005`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "仍需原 Producer/Consumer/Schema ACK；無 Host/Writer 時只到 SHARED_OFF_LOCAL_ONLY。"
+  },
+  {
+    "claim_id": "U3-C45",
+    "claim": "r4 §09.4 對 SW-01..08 給出另一套作者候選命名並自標 UNVERIFIED_PORT_MAPPING / SWOF_OFF，與 §3.16/四階段 r2 的官方 Port 表語義不一致，不可直接實作。",
+    "type": "GAP",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5764-L5777",
+        "quote": "未獲 Original Reader 確認前 **`UNVERIFIED_PORT_MAPPING / SWOF_OFF`**，不可因表格看似具體而推斷原 Port 本來就是這些語義。"
+      }
+    ],
+    "short_quote": "未獲 Original Reader 確認前 **`UNVERIFIED_PORT_MAPPING / SWOF_OFF`**，不可因表格看似具體而推斷原 Port 本來就是這些語義。",
+    "confidence": "MEDIUM",
+    "counterevidence_or_gap": "須 Owner/Original Reader 裁決唯一 mapping；本 lane 只採 §3.16/四階段原表作追索。"
+  },
+  {
+    "claim_id": "U3-C46",
+    "claim": "FIN_ORDER 在本輪全部施工禁用，預設 FIN_ORDER=DENY/NO_TRADE；DEV/Paper/GUI 成功不得成為券商實單或 BrokerFill 的授權。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5721-L5729",
+        "quote": "| FIN_ORDER | 原 R09 veto、R00真人、R13 Broker/BoR，另案 | 必另有法規/券商/Original Grant（本文不提供） | **全部本輪施工禁用** | `FIN_ORDER=DENY/NO_TRADE` |"
+      }
+    ],
+    "short_quote": "| FIN_ORDER | 原 R09 veto、R00真人、R13 Broker/BoR，另案 | 必另有法規/券商/Original Grant（本文不提供） | **全部本輪施工禁用** | `FIN_ORDER=DENY/NO_TRADE` |",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "未取得原 R09/R00/R13/法規/券商/Grant；本報告也無交易或實單執行。"
+  },
+  {
+    "claim_id": "U3-C47",
+    "claim": "對 UNKNOWN 效果只允 UNKNOWN→ORIGINAL_RECONCILE→APPLIED/NOT_APPLIED/UNRESOLVED；已應用不重派，未應用須當期有效准入才可重試，未解則 HOLD。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L489-L489",
+        "quote": "只允 `UNKNOWN→ORIGINAL_RECONCILE→(ALREADY_APPLIED|NOT_APPLIED|UNRESOLVED)`，前者 **不重派**，中者須當期有效准入才可重試，後者 HOLD。"
+      }
+    ],
+    "short_quote": "只允 `UNKNOWN→ORIGINAL_RECONCILE→(ALREADY_APPLIED|NOT_APPLIED|UNRESOLVED)`，前者 **不重派**，中者須當期有效准入才可重試，後者 HOLD。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "原 World Reader/Reconcile 未在本輪執行；不能用 Kanban retry 或新 OperationID 盲重送。"
+  },
+  {
+    "claim_id": "U3-C48",
+    "claim": "B 的正式切分是（單一 FUO 或不可拆分 Outcome）交（單一 Owner/Effect/Permission/WriteSet/Repo/Oracle/Recovery）；每 W 必須評估，一批可行即 1，一般從 2 批起步，禁止形式空 B。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L286-L294",
+        "quote": "`B≔(單一 FUO 或不可拆分 Outcome) ∩ (單一 Owner/Effect/Permission/WriteSet/Repo/Oracle/Recovery)`。每 W **必評估**批次分配，一批可行就 1（禁止為形式多建一個空 B）；一般從 2 批開始"
+      }
+    ],
+    "short_quote": "`B≔(單一 FUO 或不可拆分 Outcome) ∩ (單一 Owner/Effect/Permission/WriteSet/Repo/Oracle/Recovery)`。每 W **必評估**批次分配，一批可行就 1（禁止為形式多建一個空 B）；一般從 2 批開始",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "批數 1/2/3–6 屬 PROPOSED，非已證最佳；不可拆原子或混 Effect。"
+  },
+  {
+    "claim_id": "U3-C49",
+    "claim": "WnM 是完整 W 的唯一作者主包（整合 Oracle、Coverage、批次 Registry），B 小包才是 Hermes 最小受限執行輸入；不再產出與 WM 重複的無 M W 大文。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L255-L255",
+        "quote": "**WnM 是完整 W 唯一作者主包**（完整整合 Oracle、Coverage、批次Registry），**B 小包才是 Hermes 最小受限執行輸入**；不再另外產出一份與 WM 重複的無 M `Wn` 大文。"
+      }
+    ],
+    "short_quote": "**WnM 是完整 W 唯一作者主包**（完整整合 Oracle、Coverage、批次Registry），**B 小包才是 Hermes 最小受限執行輸入**；不再另外產出一份與 WM 重複的無 M `Wn` 大文。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "WM/B 是作者端規劃 Sidecar，不是原 PIPD Canonical、ECP 或 HGK Permit。"
+  },
+  {
+    "claim_id": "U3-C50",
+    "claim": "WM 必保留整波 Requirement 分母：每個原 ID/ACC/NEG/Case 必須派到 B、交 W-level Oracle 接收，或具名 NOT_APPLICABLE 並附原 Owner 證據；未處置即 TRACE_HOLD。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L275-L284",
+        "quote": "**全波 Requirement 分母**：每個原 ID/ACC/NEG/Case 要么指派唯一/多個 B，要么由 W-level 原整合 Oracle 接收，要么具名 `NOT_APPLICABLE+原Owner證據`；任何未處置 ID → `TRACE_HOLD`。"
+      }
+    ],
+    "short_quote": "**全波 Requirement 分母**：每個原 ID/ACC/NEG/Case 要么指派唯一/多個 B，要么由 W-level 原整合 Oracle 接收，要么具名 `NOT_APPLICABLE+原Owner證據`；任何未處置 ID → `TRACE_HOLD`。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "Author 端處置不等原 Reader U4；缺真 Runner/Owner 僅 HOLD。"
+  },
+  {
+    "claim_id": "U3-C51",
+    "claim": "一般 Worker 的最小 ReadSet 只含當前 B、適用 WM Parent、Pinned Original SourceSlice 與必要的真 Repo/Host Readback；長篇正文不進日常 Token Context。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5711-L5717",
+        "quote": "一般 Worker 的最小 ReadSet 只含 **當前 B** + 適用 WM Parent + `Pinned Original SourceSlice` + 需要的真 Repo/Host Readback；長篇正文不在日常 Token Context。"
+      }
+    ],
+    "short_quote": "一般 Worker 的最小 ReadSet 只含 **當前 B** + 適用 WM Parent + `Pinned Original SourceSlice` + 需要的真 Repo/Host Readback；長篇正文不在日常 Token Context。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "B 若缺必要負例/許可仍須精確回取，不能截斷安全條款。"
+  },
+  {
+    "claim_id": "U3-C52",
+    "claim": "方案 r1 將 B 控制卡 2k–4k Tokens 定義為非強制初始目標，並禁止因字數上限截斷 Rights、R09、Permission、原 TQAEP、Rollback 或跨批不變式。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md:L633-L637",
+        "quote": "可將 B 控制卡 **2k～4k Tokens** 作*非強制的初始撰寫目標*，但絕不能因字數上限而截斷 Rights、R09、Permission、原 TQAEP、Rollback 或跨批不變式。"
+      }
+    ],
+    "short_quote": "可將 B 控制卡 **2k～4k Tokens** 作*非強制的初始撰寫目標*，但絕不能因字數上限而截斷 Rights、R09、Permission、原 TQAEP、Rollback 或跨批不變式。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "2k–4k 只是撰寫目標，無實測節省百分比。"
+  },
+  {
+    "claim_id": "U3-C53",
+    "claim": "當 RequiredBatchSet 全部回傳且 W-level IntegrationOracleSet 通過，仍只到 W_INTEGRATION_TESTED；原 R16 與 Publisher 是不同登記。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L427-L429",
+        "quote": "當 `RequiredBatchSet` 全部回傳且 W-level `IntegrationOracleSet` 通過**仍只到** `W_INTEGRATION_TESTED`，原 R16 和 Publisher 仍是不同登記。"
+      }
+    ],
+    "short_quote": "當 `RequiredBatchSet` 全部回傳且 W-level `IntegrationOracleSet` 通過**仍只到** `W_INTEGRATION_TESTED`，原 R16 和 Publisher 仍是不同登記。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "B/Task Done 或 CI green 不完成 WM；W 仍需跨 B Oracle/原 Reader。"
+  },
+  {
+    "claim_id": "U3-C54",
+    "claim": "PLP r4 明定永不在 PLP 建第二 PIPD Writer、HGK Issuer、Kanban Queue、Risk Veto 或 Broker SSOT。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L543-L545",
+        "quote": "永不在 PLP 建第二 PIPD Writer／HGK Issuer／Kanban Queue／Risk Veto／Broker SSOT。"
+      }
+    ],
+    "short_quote": "永不在 PLP 建第二 PIPD Writer／HGK Issuer／Kanban Queue／Risk Veto／Broker SSOT。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "AES/CKRS 導入須遵守此不變量，不可成為新的第二 orchestrator/issuer。"
+  },
+  {
+    "claim_id": "U3-C55",
+    "claim": "工具/技術資格分離：Selected≠Installed≠Loaded≠Invoked≠Qualified；設計選型不是已部署或已合格。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1843-L1843",
+        "quote": "Selected≠Installed≠Loaded≠Invoked≠Qualified。"
+      }
+    ],
+    "short_quote": "Selected≠Installed≠Loaded≠Invoked≠Qualified。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "R3 沒有實機 Windows/Hermes/Codex/Plugin UC 探測證據。"
+  },
+  {
+    "claim_id": "U3-C56",
+    "claim": "Hermes v0.23.1 的官方 Release 與 plugin catalog 2→16MiB 修補為設計支援，但 .exe/.dmg Desktop 可能未變更安裝包，故逐入口實測不可省。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5681-L5682",
+        "quote": "該 patch 特別修正 Plugin Catalog 客戶端 2→16 MiB cap；官方更新說明 `.exe/.dmg` Desktop 此 patch 可能**沒有變更安裝包**，故逐入口實測不可省。"
+      }
+    ],
+    "short_quote": "該 patch 特別修正 Plugin Catalog 客戶端 2→16 MiB cap；官方更新說明 `.exe/.dmg` Desktop 此 patch 可能**沒有變更安裝包**，故逐入口實測不可省。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "Release tag/官方說明不是本機 Installed/Loaded/ActualServed。"
+  },
+  {
+    "claim_id": "U3-C57",
+    "claim": "R3 r4 的 FiveClocks 欄位用 event_at/observed_at/available_at/known_at/decision_as_of，與 Phase 1 引用 FSDT DOC-06 的 event_time/observed_at/technical_ready_at/authorized_available_at/decision_time 不同；R3 未關閉欄位 alias/版本衝突。",
+    "type": "GAP",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5735-L5739",
+        "quote": "用 FiveClocks `event_at/observed_at/available_at/known_at/decision_as_of` 比對"
+      }
+    ],
+    "short_quote": "用 FiveClocks `event_at/observed_at/available_at/known_at/decision_as_of` 比對",
+    "confidence": "MEDIUM",
+    "counterevidence_or_gap": "本 lane 未取得 FSDT Owner 裁決；不得自猜 ABI 或把任一組口語當已綁。"
+  },
+  {
+    "claim_id": "U3-C58",
+    "claim": "四階段 r2 最終裁決為 DOCUMENT_R2_SUBSTANTIVE_PATCH_CANDIDATE / ORIGINAL_OWNER_REVIEW_REQUIRED / NATIVE_E2E_NOT_RUN / RELEASE_FAIL_CLOSED。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L2128-L2128",
+        "quote": "**最終裁決**：`DOCUMENT_R2_SUBSTANTIVE_PATCH_CANDIDATE / ORIGINAL_OWNER_REVIEW_REQUIRED / NATIVE_E2E_NOT_RUN / RELEASE_FAIL_CLOSED`。"
+      }
+    ],
+    "short_quote": "**最終裁決**：`DOCUMENT_R2_SUBSTANTIVE_PATCH_CANDIDATE / ORIGINAL_OWNER_REVIEW_REQUIRED / NATIVE_E2E_NOT_RUN / RELEASE_FAIL_CLOSED`。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "作者端修補候選，並非 Owner/R16/R18 核准。"
+  },
+  {
+    "claim_id": "U3-C59",
+    "claim": "PIPD 微重構 r2 分層自標 DESIGN=REPAIRED_CANDIDATE、STATIC=AUTHOR_TESTED、ORIGINAL_READER=UNBOUND、FORMAL_T4_T5=HOLD、NATIVE=NOT_RUN、CHECKER=NOT_GRANTED、RELEASE=FAIL-CLOSED。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md:L3-L9",
+        "quote": "`DESIGN=REPAIRED_CANDIDATE | STATIC=AUTHOR_TESTED | ORIGINAL_READER=UNBOUND | FORMAL_T4_T5=HOLD | NATIVE=NOT_RUN | CHECKER=NOT_GRANTED | RELEASE=FAIL-CLOSED`"
+      }
+    ],
+    "short_quote": "`DESIGN=REPAIRED_CANDIDATE | STATIC=AUTHOR_TESTED | ORIGINAL_READER=UNBOUND | FORMAL_T4_T5=HOLD | NATIVE=NOT_RUN | CHECKER=NOT_GRANTED | RELEASE=FAIL-CLOSED`",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "只是作者設計狀態矩陣；不可由 STATIC 推原生。"
+  },
+  {
+    "claim_id": "U3-C60",
+    "claim": "PIPD 微重構 r2 的核心使命是保留原 30 冊及金融原意/主權、不推倒金融 Kernel，三個 BL 為同產品 Parent+Delta；FHS/GENIE 依具名能力證據而非整產品完工作為准入。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md:L10-L10",
+        "quote": "保留原 `SWOF_SQS-THC_PIPD-LS-PKG_DOC-00～29` 與金融領域來源的全部原意及主權，以 `SWOF_SQS-THC_PLP` 建立**單一日常工程入口**、三個產品基線、全 PH 索引與受影 W 施工包；FHS／GENIE 依**具名能力證據**而非整產品完工作為准入，先證明 SQS MVP 的雙切片 Native E2E，再演進至完整產品。"
+      }
+    ],
+    "short_quote": "保留原 `SWOF_SQS-THC_PIPD-LS-PKG_DOC-00～29` 與金融領域來源的全部原意及主權，以 `SWOF_SQS-THC_PLP` 建立**單一日常工程入口**、三個產品基線、全 PH 索引與受影 W 施工包；FHS／GENIE 依**具名能力證據**而非整產品完工作為准入，先證明 SQS MVP 的雙切片 Native E2E，再演進至完整產品。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "使命敘述不能當實作；原 SBL U04 Canonical 與 34 Legacy 是不同切換層級。"
+  },
+  {
+    "claim_id": "U3-C61",
+    "claim": "199 Native 與 231 Crosswalk 不可加算成 430 功能；NEG 明列只抽樣或把 231 加算成 430 即 FAIL。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1431-L1433",
+        "quote": "僅抽樣表或任意把 231 加算成 430 功能則 FAIL | `OWNER_DECISION_UNBOUND`; `SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md:L921@f264565f0446` | DECISION_PENDING_OR_SOURCE_DESIGN_ONLY；不可由本檔關閉原裁決；原Host/原Checker/OriginalOwner依各列負例重查 | SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1378 |"
+      }
+    ],
+    "short_quote": "僅抽樣表或任意把 231 加算成 430 功能則 FAIL | `OWNER_DECISION_UNBOUND`; `SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md:L921@f264565f0446` | DECISION_PENDING_OR_SOURCE_DESIGN_ONLY；不可由本檔關閉原裁決；原Host/原Checker/OriginalOwner依各列負例重查 | SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L1378 |",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "231 是投影/關聯軸，不同於 199 原實體分母。"
+  },
+  {
+    "claim_id": "U3-C62",
+    "claim": "七 Kinds 投影 r2 明言任何新型 DB/service/agent/provider 都未被該產物授權；具名技術表只是反降級與適用性台帳，不是安裝清單。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【7】SQS-THC_7_Primary_Kinds/SQS-THC_Domain_Projection_of_SWOF_7_Primary_Kinds.md:L26-L26",
+        "quote": "No new DB/service/agent/provider is authorized by this artifact. Named technology tables are anti-downgrade/applicability ledgers, not install lists."
+      }
+    ],
+    "short_quote": "No new DB/service/agent/provider is authorized by this artifact. Named technology tables are anti-downgrade/applicability ledgers, not install lists.",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "不可把 R3 名稱表自動落成第二平台或服務。"
+  },
+  {
+    "claim_id": "U3-C63",
+    "claim": "MS-CEP/SWN r2 保留身份不變量：R15 != R16 != R18；Risk/Setup/Human/Order/Reality Writer 不互換；DCCF 只回傳計算證據不產生授權；研究與下單熱路徑分離。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【2】SWN-AQTDT × MS-CEP_升級/SWN-AQTDT × MS-CEP × SWOF_藍圖_2026-10-10_r2_FULL_REPAIR_FAIL-CLOSED.md:L10-L13",
+        "quote": "**身份不變量**：`R15 != R16 != R18`；Risk/Setup/Human/Order/Reality Writer 不互換；DCCF 回傳計算證據，不產生授權；SREM 不轉移權限；F4 OFF 不能阻擋 F1-F3；研究和下單熱路徑分離。"
+      }
+    ],
+    "short_quote": "**身份不變量**：`R15 != R16 != R18`；Risk/Setup/Human/Order/Reality Writer 不互換；DCCF 回傳計算證據，不產生授權；SREM 不轉移權限；F4 OFF 不能阻擋 F1-F3；研究和下單熱路徑分離。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "不等於已取得獨立金融 NRTV 或原 Owner Method 量化核准。"
+  },
+  {
+    "claim_id": "U3-C64",
+    "claim": "2026-11-05 PIPD 微重構 r2 的 567 個來源視圖行不可推導為 567/567 Native/PASS；原分母仍分 TECH54、REQTECH54、ECP43、NOBJ24、DCCF62、GLOBAL257、WF73 等不同集合。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md:L2339-L2342",
+        "quote": "本文的 567 件是 source row projections，**不能**由機器推導 `567/567 NATIVE/PASS`"
+      }
+    ],
+    "short_quote": "本文的 567 件是 source row projections，**不能**由機器推導 `567/567 NATIVE/PASS`",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "來源列投影不是已安裝工具；513 是其中六主表行的准入身份，不是全部 567 視圖。"
+  },
+  {
+    "claim_id": "U3-C65",
+    "claim": "SBL U04 將 canonical source 接到 SBL，其歷史 archive 意義只限 Source Writer cutover，不得延伸為 34 legacy PI/PD 也已完成轉移。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PIPD-LS-PKG_微重構升級_藍圖.md:L2344-L2344",
+        "quote": "4. SBL U04 雖把 canonical source 接到 SBL，原 PIPD historical archive 的意義只限 Source Writer cutover，不得延伸宣稱本產品的 34 legacy PI/PD 也完成轉移。"
+      }
+    ],
+    "short_quote": "4. SBL U04 雖把 canonical source 接到 SBL，原 PIPD historical archive 的意義只限 Source Writer cutover，不得延伸宣稱本產品的 34 legacy PI/PD 也完成轉移。",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "34 Legacy 仍須 Shadow/Parity/Owner Adoption，未得原 Owner 不 Archive。"
+  },
+  {
+    "claim_id": "U3-C66",
+    "claim": "較早世代（2026-10-13 升級整合工程藍圖 r4）仍以「SWOF 現有 Shared Fabric」為整合前提、且自標 REPO_NOT_BOUND/LIVE_BLOCKED；此早期假設不得覆蓋最新 r4 將 SWOF 降為 PH03/PH04 可選 Shared Ports 與 SWOF_OFF。",
+    "type": "GAP",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/SWOF_SQS-THC_升級整合工程藍圖.md:L3-L7",
+        "quote": "FAIL-CLOSED / DOCUMENT_PATCHED / AUDIT_FINDINGS_DESIGN_REPAIRED_WITH_OPEN_EXTERNAL_EVIDENCE / REPO_NOT_BOUND / LIVE_BLOCKED"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/SWOF_SQS-THC_升級整合工程藍圖.md:L7-L7",
+        "quote": "透過 SWOF 現有 Shared Fabric、真正的 Owner 裁決、受影響範圍驗證與 Search-Before-Build"
+      }
+    ],
+    "short_quote": "FAIL-CLOSED / DOCUMENT_PATCHED / AUDIT_FINDINGS_DESIGN_REPAIRED_WITH_OPEN_EXTERNAL_EVIDENCE / REPO_NOT_BOUND / LIVE_BLOCKED",
+    "confidence": "MEDIUM",
+    "counterevidence_or_gap": "使用本任務前提：SWOF/FHS 未實作、無證可行；早期敘述僅作世代線索，不作基座證明。"
+  },
+  {
+    "claim_id": "U3-C67",
+    "claim": "2026-09-18 SWOF-F r2 自標 Runtime/Release 為 FAIL-CLOSED / NOT_EXECUTED，並保留 SQS/FSDT/TW-ICT/ECP 金融主權與 1 Root + 6 Workflow 主脊及五窄腰契約。",
+    "type": "FACT",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/SWOF-F_SQS-THC_升級藍圖_2026-09-18_r2.md:L8-L10",
+        "quote": "**最終 Runtime/Release 裁決：** **FAIL-CLOSED / NOT_EXECUTED**"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【1】SQS-THC→SWOF_升級/【6】SWOF-F_SQS-THC/SWOF-F_SQS-THC_升級藍圖_2026-09-18_r2.md:L8-L10",
+        "quote": "保留 SQS/FSDT/TW-ICT/ECP 的交易與金融主權與 1 Root + 6 Workflow 主脊"
+      }
+    ],
+    "short_quote": "**最終 Runtime/Release 裁決：** **FAIL-CLOSED / NOT_EXECUTED**",
+    "confidence": "HIGH",
+    "counterevidence_or_gap": "最早 R3 世代亦非實作；不得由設計文件推論 SWOF 有可運行基座。"
+  },
+  {
+    "claim_id": "U3-C68",
+    "claim": "R3 全文沒有 AES、CKRS 或 PA-ASES 字面，也未見「七根」；因此以 AES/CKRS 取代 SWOF/FHS 是 Phase 2 的設計推論與工程映射，不是 R3 已作成的技術選型或 Owner 決定。",
+    "type": "INFERENCE",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L157-L161",
+        "quote": "本輪公開證據：** NousResearch [v0.23.1"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5481-L5485",
+        "quote": "### 07.1 五 Typed Seam（逐件在 SQS 中的合法接入）"
+      }
+    ],
+    "short_quote": "本輪公開證據：** NousResearch [v0.23.1",
+    "confidence": "MEDIUM",
+    "counterevidence_or_gap": "本 lane 嚴格文字掃描 R3 65 檔，AES/CKRS/PA-ASES/七根命中皆 0；須在最終報告標 INFERENCE，保留 Owner CR。"
+  },
+  {
+    "claim_id": "U3-C69",
+    "claim": "建議把 PH00 五 Typed Seam 與 WnM/B 映到 AES Goal/PlanRevision/LaneMatrix/Grant-Lease/EffectAttempt 及 CKRS 證據/交接，但不建立第二 orchestrator、queue 或 scheduler；AES/CKRS 僅為單一 native scheduler 提供控制契約與唯讀證據投影。",
+    "type": "INFERENCE",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L255-L255",
+        "quote": "**WnM 是完整 W 唯一作者主包**（完整整合 Oracle、Coverage、批次Registry），**B 小包才是 Hermes 最小受限執行輸入**；不再另外產出一份與 WM 重複的無 M `Wn` 大文。"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L415-L415",
+        "quote": "WorkRef/Goal/JTBD/FUO/Subject/OriginalID/SourceSHA/ParentSHA/Source Rights/Repo/Host/Effect/Permission/Original Receiver/ABI/Runner/WriteSet/Preimage/Runbook/POS/NEG/EDGE/SEC/WorldRaw/Failure Radius/Idempotency/Retry/Timeout/Lease/Fence/Cost/Stop/Resume/Compensate/Checker/Publisher`"
+      }
+    ],
+    "short_quote": "**WnM 是完整 W 唯一作者主包**（完整整合 Oracle、Coverage、批次Registry），**B 小包才是 Hermes 最小受限執行輸入**；不再另外產出一份與 WM 重複的無 M `Wn` 大文。",
+    "confidence": "MEDIUM",
+    "counterevidence_or_gap": "R3 沒有 AES/CKRS 實作事實；此為本研究建議，須指定唯一 active dispatcher 並由 Owner 核。"
+  },
+  {
+    "claim_id": "U3-C70",
+    "claim": "SWOF 八 Shared Port 及 SWNDF/Shared 知識需求在 AES 全棧下應降格為 CKRS 可驗證唯讀 envelope/manifest/challenge 與既有 SQS Knowledge/Provenance + FTS5 的受影投影，不可重建 SWOF Runtime 或再成第九 Issuer。",
+    "type": "INFERENCE",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1595-L1611",
+        "quote": "Hermes Memory` 只能持有 Agent 作業脈絡，不能代替來源 SSOT、方法版本或金融來源合法性。`SourceRevocation` 必須令引用、摘要、FTS 索引、已衍生結果與報告讀取經 `RightsEpoch` 再驗證；不存在合法撤銷補償時返回 WITHHELD 而非用舊快取。"
+      },
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L1098-L1100",
+        "quote": "S1/S2零Shared依賴，每Port方向/RightEpoch/ABI/OffPath不可合。 [NORMATIVE_CANDIDATE 原位 source：`SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L993–L1005`；原文件完整 SHA `632ff4ec2cf6395bb5d8d4df065ef07038eb4aada3700f3aa26334dff8742473`]"
+      }
+    ],
+    "short_quote": "Hermes Memory` 只能持有 Agent 作業脈絡，不能代替來源 SSOT、方法版本或金融來源合法性。`SourceRevocation` 必須令引用、摘要、FTS 索引、已衍生結果與報告讀取經 `RightsEpoch` 再驗證；不存在合法撤銷補償時返回 WITHHELD 而非用舊快取。",
+    "confidence": "MEDIUM",
+    "counterevidence_or_gap": "不得把 R3 以 SWNDF 原 Writer 作前提的段落當 SWOF 可運行證據；實際 schema/owner 待裁。"
+  },
+  {
+    "claim_id": "U3-C71",
+    "claim": "五語義窄腰在 AES 導入時應只做唯讀邊界與 evidence handoff：Intent=Goal/Plan 投影、Method/Analysis=來源 bound 研究方法引用、Risk/NoTrade=R09 鎖存只讀、External Execution Facts=R13 投影、Evidence/Reconciliation=CKRS manifest+獨立 R16/R18 分流；AES 不成為任何窄腰 Writer。",
+    "type": "INFERENCE",
+    "locators": [
+      {
+        "locator": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L126-L126",
+        "quote": "**語義五窄腰**：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。五對五不是微服務拓撲，不改原 Source-of-Truth。"
+      }
+    ],
+    "short_quote": "**語義五窄腰**：Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation。五對五不是微服務拓撲，不改原 Source-of-Truth。",
+    "confidence": "MEDIUM",
+    "counterevidence_or_gap": "R3 未指定 AES 映射；原 Source-of-Truth 與金融 Owner 保持，映射僅供 Phase 2 Main 整合。"
+  }
+]
