@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-342227019650bacc",
+  "grant_id": "grant-c62c7d8997af9364",
+  "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
+  "lease_id": "lease-dc886794d0912936",
+  "attempt_id": "d8048750af0a0b00b97ee4924e26979eac5ec771a32e8fb77e0b813c3ce4a136",
+  "fencing_token": "1ef3ee6a6f2c5a72d65eec8f6851028c",
+  "role": "researcher",
+  "verified_at": "2026-12-26T02:17:36Z",
+  "state_revision": 5,
+  "inputs_digest": "a1de59435b112ff3406b6edf2b8a2f5d430bc35c94825794344a94ef5358f6d8",
+  "decision": "ALLOW",
+  "reasons": [],
+  "task_id": "T01",
+  "lane_id": "l1-professional-domain",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "116f379d7404fe5f6ec7726780585a589ea0494d693267aa911e5b40a461a08c",
+  "ok": true,
+  "exit_code": 0
+}

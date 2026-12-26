@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_ACCEPTANCE_SUMMARY",
+  "created_at": "2026-12-26T02:18:52.026895+00:00",
+  "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
+  "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_ONLY_AND_LOCAL_STRUCTURAL_RECEIPTS",
+  "host_authenticity_verified": false,
+  "checks": {
+    "T01": true,
+    "T02": true,
+    "T03": true,
+    "T04": true,
+    "T05": true,
+    "T06": true,
+    "T07": true,
+    "T08": true,
+    "T09": true,
+    "T10": true,
+    "T11": true,
+    "T12": true,
+    "T13": false
+  },
+  "passed": 12,
+  "total": 13,
+  "ok": false,
+  "receipt_hashes": {
+    "aes_doctor": "3c3db9cc5bcc364f65b63e3a9b9e39582fbb72b0fcc0aef394815c5ac4e4f6df",
+    "ckrs_report_audit": "0a7cd4655aacfee752327ae6fdd4496e928b34ed72f176df836714d22b67095d",
+    "ckrs_verification_summary": "6f26da9c8feec03c3a137c59d37c24b7bbf5724919cc4d4bde61ae65c1137c87",
+    "ckrs_manifest_verify": "537e1b5ee8cca9eb623075ad3abfcab01b27d73e19967d9448f3464f6003bb27",
+    "ckrs_binding": "d42091cf2459e883210b46c8f22ccb0fa14e910144fc1f3e2ce21334a14be883",
+    "aes_activation": "534bf638c22ea6cb059f62e718a4494bdf1d59c0b705312baf46d854dffbc1be",
+    "aes_grant_verify": "62b89d326c997a0f8ea6a9ad1d9cd1c85fc88d7846990b3ffd6c252b50c8855d",
+    "aes_loop_audit": "0e634e37fcf90383606173030793accaba42e2d5014ebdb1261dcefc8eab7fe5",
+    "locator_validation": "04e97241ea6d89e7fc5331d82aa0b62c8f850572ee39e2e246c9c1f223dcc833",
+    "verifier_rereview": "1f5c3ef91b257da96e3b324249ef966e2105455d6296a08acc0dd31248849f81"
+  },
+  "limitations": [
+    "Checks are local structural/file checks only; not semantic truth, runtime or production acceptance.",
+    "AES packaged loop audit FAIL_CLOSED is preserved separately and not hidden by this summary.",
+    "Internal verifier lane is same-model, not external R16/R18 or host attestation.",
+    "CKRS overall research_status=BLOCKED because coverage channels are empty; only 2 material claims are claim-level VERIFIED.",
+    "GitHub readback proves remote path presence and SHA-256 equality only, not release or host attestation.",
+    "All source corpus files are author-side design/research documents; R3/R5 contain AES/CKRS literal 0."
+  ]
+}

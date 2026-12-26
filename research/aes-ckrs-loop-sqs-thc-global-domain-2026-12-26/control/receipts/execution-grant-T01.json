@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "EXECUTION_GRANT",
+  "activation_id": "act2-9aeffa1ca5428752",
+  "activation_digest": "4d21f9648185b37c034d84a5b93f5cb6716b07abf3b421c74f5c79089fb90250",
+  "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
+  "goal_digest": "dac4cb00872b9fd82b2979b3a8689ff36ad850890f1ec611e465ab83ad049965",
+  "plan_id": "plan-sqs-thc-global-domain-loop",
+  "plan_revision": 1,
+  "plan_digest": "20935ebc659e9b733db1dc4ab81bbeb31ee9ec1e0e2fb4a8e815abb8a5c86837",
+  "task_id": "T01",
+  "lane_id": "l1-professional-domain",
+  "role": "researcher",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
+  ],
+  "profile": "aes-joint",
+  "mode": "M2",
+  "ticket_id": "tkt-c050a14815522641",
+  "attempt_id": "d8048750af0a0b00b97ee4924e26979eac5ec771a32e8fb77e0b813c3ce4a136",
+  "issuer": "main",
+  "lease_id": "lease-dc886794d0912936",
+  "fencing_token": "1ef3ee6a6f2c5a72d65eec8f6851028c",
+  "aes_state_db": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-global-domain-2026-12-26\\control\\state.db",
+  "issued_at": "2026-12-26T02:17:36Z",
+  "expires_at": 1798251755.9754922,
+  "state": "ACTIVE",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "grant_id": "grant-c62c7d8997af9364",
+  "digest": "a34cf9ce2093b7472b73c7aa0a57f7c0987a507f5ec25887c527065e1b6f7e5f"
+}

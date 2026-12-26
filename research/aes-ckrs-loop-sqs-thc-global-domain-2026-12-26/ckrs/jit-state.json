@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "OutcomeJitDag",
   "created_at": "2026-12-26T01:06:50.756727+00:00",
-  "status": "IN_PROGRESS",
+  "status": "COMPLETE",
   "brief_sha256": "df6ed12834c3d4add75d50fe0327a9874762c35ee3675f77e3a1b35c03f3a120",
   "brief_kind": "ResearchBrief",
   "research_mode": "adaptive",
@@ -330,10 +330,15 @@
       "trigger": "contrary_or_high_risk_or_decision_flip",
       "budget_role": "triggered_verification",
       "optional": true,
-      "status": "READY",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": "triggered by author-design-only / Hermes version / SWOF-FHS replacement risk; awaiting l4-verifier and challenge receipts"
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../lanes/l4-verifier/verifier-report.md",
+        "../lanes/l4-verifier/rereview.md",
+        "verification/p3-author-design-only/challenge-result.json",
+        "verification/p3-hermes-version-drift/challenge-result.json"
+      ],
+      "note": "fresh l4-verifier first review FAIL (4 P0 fixes) then rereview PASS_WITH_FINDINGS (all 4 P0 + 3 P1 CLOSED); 2 challenges RESISTED"
     },
     "O7": {
       "id": "O7",
@@ -345,10 +350,12 @@
       "purpose": "single canonical report finalization",
       "trigger": "always",
       "budget_role": "core_reading",
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "research-report.md"
+      ],
+      "note": "canonical report finalized at 204940 bytes with 13 dims, 680 appendix and P0/P1 fixes"
     },
     "O8": {
       "id": "O8",
@@ -358,10 +365,15 @@
       "purpose": "coverage, citations, manifest, budget and consistency check",
       "trigger": "always",
       "budget_role": "orchestration",
-      "status": "PENDING",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "report-audit.json",
+        "source-manifest.json",
+        "verification/verification-summary.json",
+        "../evidence/locator-validation.json"
+      ],
+      "note": "strict report-audit ok=true, 13/13 dims, coverage 1.0 heuristic; source-manifest 680; 2 claims claim-level VERIFIED overall research_status BLOCKED; validator 827/827"
     }
   },
   "triggered": true,
@@ -464,18 +476,51 @@
       "evidence_refs": [],
       "gaps": [],
       "triggered": true
+    },
+    {
+      "at": "2026-12-26T02:15:08.865058+00:00",
+      "node": "O6",
+      "status": "DONE",
+      "note": "fresh l4-verifier first review FAIL (4 P0 fixes) then rereview PASS_WITH_FINDINGS (all 4 P0 + 3 P1 CLOSED); 2 challenges RESISTED",
+      "evidence_refs": [
+        "../lanes/l4-verifier/verifier-report.md",
+        "../lanes/l4-verifier/rereview.md",
+        "verification/p3-author-design-only/challenge-result.json",
+        "verification/p3-hermes-version-drift/challenge-result.json"
+      ],
+      "gaps": [],
+      "triggered": true
+    },
+    {
+      "at": "2026-12-26T02:15:09.242909+00:00",
+      "node": "O7",
+      "status": "DONE",
+      "note": "canonical report finalized at 204940 bytes with 13 dims, 680 appendix and P0/P1 fixes",
+      "evidence_refs": [
+        "research-report.md"
+      ],
+      "gaps": [],
+      "triggered": true
+    },
+    {
+      "at": "2026-12-26T02:15:09.642034+00:00",
+      "node": "O8",
+      "status": "DONE",
+      "note": "strict report-audit ok=true, 13/13 dims, coverage 1.0 heuristic; source-manifest 680; 2 claims claim-level VERIFIED overall research_status BLOCKED; validator 827/827",
+      "evidence_refs": [
+        "report-audit.json",
+        "source-manifest.json",
+        "verification/verification-summary.json",
+        "../evidence/locator-validation.json"
+      ],
+      "gaps": [],
+      "triggered": true
     }
   ],
-  "updated_at": "2026-12-26T01:57:01.326853+00:00",
+  "updated_at": "2026-12-26T02:15:09.642034+00:00",
   "budget_snapshot": null,
   "budget_blocked": false,
-  "next_actions": [
-    "O6"
-  ],
-  "required_missing": [
-    "O6",
-    "O7",
-    "O8"
-  ],
+  "next_actions": [],
+  "required_missing": [],
   "pending_gap_closure": false
 }

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "DISPATCH_TICKET",
+  "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
+  "plan_id": "plan-sqs-thc-global-domain-loop",
+  "plan_revision": 1,
+  "plan_digest": "20935ebc659e9b733db1dc4ab81bbeb31ee9ec1e0e2fb4a8e815abb8a5c86837",
+  "activation_id": "act2-9aeffa1ca5428752",
+  "task_id": "T01",
+  "lane_id": "l1-professional-domain",
+  "role": "researcher",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
+  ],
+  "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+  "expected_output_schema": "AES_TASK_RESULT_V1",
+  "single_use_nonce": "4a4052b68d2cd6907f378739bcf2434e",
+  "issued_by": "main",
+  "issued_at": "2026-12-26T02:17:35Z",
+  "expires_at": 1798251755.9754922,
+  "state": "ISSUED",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "ticket_id": "tkt-c050a14815522641",
+  "digest": "216791f5f8097b7cc240d57554ae6d3f6592f576389378bbb9dcc7118eda8788"
+}

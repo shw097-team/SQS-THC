@@ -11,10 +11,10 @@
     "objective_digest": "01b6a18a7428a37577fc8c414dbe14f8c8b2550a7035e279a9684b0d7b66c1e3",
     "native_goal_ref": null,
     "source": "PORTABLE_GOAL",
-    "bound_at": "2026-12-26T01:11:22Z",
+    "bound_at": "2026-12-26T02:17:24Z",
     "host_receipt_id": null,
     "host_authenticity_verified": false,
-    "digest": "68ae4a01152e9a0a3de0009816b104d97fd4b2b00bfb6377a54e4be51d2efc20",
+    "digest": "7ecd1207c695446a52a7596c3eda049836fb7fa81e91dbae3e0a826852e1fec8",
     "reused": false
   },
   "plan_revision": {
@@ -134,7 +134,6 @@
         ],
         "lane_id": "l3-upgrade-evolution",
         "write_scope": [
-          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/master-table",
           "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables"
         ],
         "expected": "產生全域產品、技術、功能、能力域及外部技術整合總表（CSV/JSON/MD）與 generation/traceability matrix",
@@ -148,10 +147,9 @@
           "T02",
           "T08"
         ],
-        "lane_id": "l3-upgrade-evolution",
+        "lane_id": "l2-original-design",
         "write_scope": [
-          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/research-report.md",
-          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables"
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/research-report.md"
         ],
         "expected": "撰寫 canonical 完整研究報告（覆蓋所有 dimensions、三代演進、域劃分、總表、證據與限制）",
         "input_digest": "cae666aad6c1171e1ef1162a8f3dd821656372839837a8e2c76646ffa19b6b1b",
@@ -179,10 +177,9 @@
           "T09",
           "T10"
         ],
-        "lane_id": "l1-professional-domain",
+        "lane_id": "l2-original-design",
         "write_scope": [
-          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs",
-          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs"
         ],
         "expected": "CKRS evidence verify/challenge、report-audit、ledger/coverage/source manifest/reverse audit/intent quotes、修正 verifier findings",
         "input_digest": "83db16b65034d1a4f1ba5369875a3dade1657928867fabfe387b510bf51898ba",
@@ -219,10 +216,10 @@
         "rollback_ref": "git revert <commit-for-T13>; regenerate from control/state.db and scripts/"
       }
     ],
-    "change_reason": "Initial Phase-3 global product/tech/function/capability domain and external integration total-table research plan",
+    "change_reason": "Align Phase-3 task write scopes to four disjoint lanes after activation scope check",
     "actor": "main",
-    "created_at": "2026-12-26T01:11:22Z",
-    "digest": "6888020ae149ad52885f4765198a7a96fcd443a4ce314174b9e2dd4db0f97122"
+    "created_at": "2026-12-26T02:17:24Z",
+    "digest": "20935ebc659e9b733db1dc4ab81bbeb31ee9ec1e0e2fb4a8e815abb8a5c86837"
   },
   "reused": false
 }

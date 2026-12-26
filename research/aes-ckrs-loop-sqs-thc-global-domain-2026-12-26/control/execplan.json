@@ -3,7 +3,7 @@
   "goal_id": "goal-sqs-thc-global-domain-loop",
   "plan_version": 1,
   "status": "ACTIVE",
-  "change_reason": "Initial Phase-3 global product/tech/function/capability domain and external integration total-table research plan",
+  "change_reason": "Align Phase-3 task write scopes to four disjoint lanes after activation scope check",
   "tasks": [
     {
       "task_id": "T01",
@@ -112,7 +112,6 @@
       ],
       "lane_id": "l3-upgrade-evolution",
       "write_scope": [
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/master-table",
         "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables"
       ],
       "expected": "產生全域產品、技術、功能、能力域及外部技術整合總表（CSV/JSON/MD）與 generation/traceability matrix",
@@ -126,10 +125,9 @@
         "T02",
         "T08"
       ],
-      "lane_id": "l3-upgrade-evolution",
+      "lane_id": "l2-original-design",
       "write_scope": [
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/research-report.md",
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables"
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/research-report.md"
       ],
       "expected": "撰寫 canonical 完整研究報告（覆蓋所有 dimensions、三代演進、域劃分、總表、證據與限制）",
       "input_digest": "cae666aad6c1171e1ef1162a8f3dd821656372839837a8e2c76646ffa19b6b1b",
@@ -157,10 +155,9 @@
         "T09",
         "T10"
       ],
-      "lane_id": "l1-professional-domain",
+      "lane_id": "l2-original-design",
       "write_scope": [
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs",
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs"
       ],
       "expected": "CKRS evidence verify/challenge、report-audit、ledger/coverage/source manifest/reverse audit/intent quotes、修正 verifier findings",
       "input_digest": "83db16b65034d1a4f1ba5369875a3dade1657928867fabfe387b510bf51898ba",

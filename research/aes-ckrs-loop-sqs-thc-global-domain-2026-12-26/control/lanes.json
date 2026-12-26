@@ -4,7 +4,8 @@
       "lane_id": "l1-professional-domain",
       "role": "researcher",
       "write_scope": [
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l1-professional-domain"
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l1-professional-domain",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
       ],
       "read_only": true,
       "canonical_writer": false,
@@ -17,7 +18,10 @@
       "lane_id": "l2-original-design",
       "role": "researcher",
       "write_scope": [
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l2-original-design"
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l2-original-design",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/tools",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/replacement"
       ],
       "read_only": true,
       "canonical_writer": false,
@@ -30,7 +34,9 @@
       "lane_id": "l3-upgrade-evolution",
       "role": "researcher",
       "write_scope": [
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l3-upgrade-evolution"
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l3-upgrade-evolution",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/taxonomy",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables"
       ],
       "read_only": true,
       "canonical_writer": false,
@@ -43,7 +49,9 @@
       "lane_id": "l4-verifier",
       "role": "verifier_readonly",
       "write_scope": [
-        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l4-verifier"
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l4-verifier",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/control",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/README.md"
       ],
       "read_only": true,
       "canonical_writer": false,

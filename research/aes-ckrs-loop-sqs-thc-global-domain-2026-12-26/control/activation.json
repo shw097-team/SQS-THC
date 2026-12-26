@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "kind": "AES_ACTIVATION_RECEIPT_V2",
+  "ok": true,
+  "status": "LOCAL_TEST_ENV_ONLY",
+  "activation_id": "act2-9aeffa1ca5428752",
+  "profile": "aes-joint",
+  "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
+  "mode": "M2",
+  "goal_binding_digest": "7ecd1207c695446a52a7596c3eda049836fb7fa81e91dbae3e0a826852e1fec8",
+  "goal_digest": "dac4cb00872b9fd82b2979b3a8689ff36ad850890f1ec611e465ab83ad049965",
+  "plan_id": "plan-sqs-thc-global-domain-loop",
+  "plan_revision": 1,
+  "plan_digest": "20935ebc659e9b733db1dc4ab81bbeb31ee9ec1e0e2fb4a8e815abb8a5c86837",
+  "lane_matrix_digest": "9209fe1db89e14a4535ce3896527fcfc195f5a0e7bfc757a37acd0f1840bf023",
+  "host_capability_digest": "f9b4517cb4f458b003ee842a0bf7f2e3ead7f2ca883cd3716b24fb3a378a5d61",
+  "ckrs_binding_digest": "f107fa102186d47cb5aaec400449ed9b03a6a2288ed8d44e3983995300e0fa51",
+  "lanes": [
+    {
+      "lane_id": "l1-professional-domain",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l1-professional-domain",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-u1",
+      "branch": "phase3/l1-professional-domain",
+      "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l2-original-design",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l2-original-design",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/tools",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/replacement"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-u2",
+      "branch": "phase3/l2-original-design",
+      "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l3-upgrade-evolution",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l3-upgrade-evolution",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/taxonomy",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-u3",
+      "branch": "phase3/l3-upgrade-evolution",
+      "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l4-verifier",
+      "role": "verifier_readonly",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l4-verifier",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/control",
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/README.md"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-u4",
+      "branch": "phase3/l4-verifier",
+      "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+      "single_lane_reason": null
+    }
+  ],
+  "lane_waves": [
+    3,
+    1
+  ],
+  "authorized_by": "main",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "created_at": "2026-12-26T02:17:25Z",
+  "digest": "4d21f9648185b37c034d84a5b93f5cb6716b07abf3b421c74f5c79089fb90250"
+}
