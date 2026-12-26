@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "kind": "AES_DELIVERY_MANIFEST",
-  "created_at": "2026-12-26T03:40:40Z",
+  "created_at": "2026-12-26T03:42:04Z",
   "file_count": 112,
-  "total_bytes": 7956225,
+  "total_bytes": 7956256,
   "files": [
     {
       "path": "PLAN.md",
@@ -22,8 +22,8 @@
     },
     {
       "path": "analysis/acceptance-cases.tsv",
-      "sha256": "fbad584487d95108c8303ba179f7b1f6b4bc7b3db9840504d5f0211a19ef7f20",
-      "bytes": 2807
+      "sha256": "fa427fff4a86e787fdb47c64a456cca2a3d5df5a59e8e6bbd3a193c430b6c8a1",
+      "bytes": 2803
     },
     {
       "path": "analysis/cross-source-synthesis.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "analysis/harness-loop.md",
-      "sha256": "b85bc2e18037de78122d599203fb6ba99f1b67c4d9c24a8ddae58abbb5860126",
-      "bytes": 3422
+      "sha256": "da2cbeef802c36ceab2d323906be0949709d874bcf2505d940566fcb956a79cb",
+      "bytes": 3493
     },
     {
       "path": "ckrs/brief.json",
@@ -272,8 +272,8 @@
     },
     {
       "path": "control/acceptance-summary.json",
-      "sha256": "ce92ea9e7eb3a80e7f21533609f36cb3b78235e90acb305c421aa6cea1c50c21",
-      "bytes": 3424
+      "sha256": "4ae4af14560a0c3929e7f8330b2bd3aaa2b2619b316a36d0a799ec822242d21f",
+      "bytes": 3422
     },
     {
       "path": "control/activation.json",
@@ -352,8 +352,8 @@
     },
     {
       "path": "control/receipts/github-readback.json",
-      "sha256": "f3e0e9c1df2441304f63af7f38006d372e737059104721d4a32d962bdec075af",
-      "bytes": 19425
+      "sha256": "6bb48156031d9a01a88fcb1f72eeabc93558fef5669abe67fe5ae77a72d1678f",
+      "bytes": 19391
     },
     {
       "path": "control/receipts/grant-verify-T01.json",

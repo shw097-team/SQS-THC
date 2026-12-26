@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "PHASE4_RESEARCH_ACCEPTANCE_SUMMARY",
-  "created_at": "2026-12-26T03:40:39.719608+00:00",
+  "created_at": "2026-12-26T03:41:54.793154+00:00",
   "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
   "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_AND_LOCAL_STRUCTURAL_RECEIPTS_ONLY",
   "host_authenticity_verified": false,
@@ -17,11 +17,11 @@
     "T09": true,
     "T10": true,
     "T11": true,
-    "T12": false
+    "T12": true
   },
-  "passed": 11,
+  "passed": 12,
   "total": 12,
-  "ok": false,
+  "ok": true,
   "artifact_facts": {
     "corpus_files": 680,
     "candidate_rows": 61,
@@ -54,7 +54,7 @@
     "aes_activation": "77efa41eee1113c44489a6c163832fed7221e00865e8ccb0a20dbb4dea505b3e",
     "aes_grant_verify": "7529655021ce4b567d31ab1416511bd3751e17560029363e21c3d5e32d5a36bf",
     "aes_loop_audit": "f2b2db7f2795c25d07b8ad860ad0d525578f2b7adaab4d0705b75161d552a62a",
-    "github_readback": "f3e0e9c1df2441304f63af7f38006d372e737059104721d4a32d962bdec075af",
+    "github_readback": "6bb48156031d9a01a88fcb1f72eeabc93558fef5669abe67fe5ae77a72d1678f",
     "locator_validation": "7a13d002a1a7fad6824fcbf8e442444c3cd020c6ad26a885ca10043e0a52b8ad",
     "verifier_report": "9c5d3688ca20264964fd8d3ee7eac1975314ef394334d194c120f918cedc5e17",
     "verifier_rereview": "60238cf4be8aa5c19a0ca6aa05e836f9f03e92edd0175aaf942f0cdea6ce7efa"

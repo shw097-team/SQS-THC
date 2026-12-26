@@ -32,7 +32,7 @@
 | `l1-external-adoption` | `research/_worktrees/wt-p4-u1` | `phase4/l1-external-adoption` | `lanes/l1-external-adoption/lane-report.md` + `claims.json` | 72 | DONE + cherry-pick |
 | `l2-minimal-core` | `research/_worktrees/wt-p4-u2` | `phase4/l2-minimal-core` | `lanes/l2-minimal-core/lane-report.md` + `claims.json` | 50 | DONE + cherry-pick |
 | `l3-source-wheels` | `research/_worktrees/wt-p4-u3` | `phase4/l3-source-wheels` | `lanes/l3-source-wheels/lane-report.md` + `claims.json` | 65 | DONE + cherry-pick |
-| `l4-verifier` | `research/_worktrees/wt-p4-u4` | `phase4/l4-verifier` | `lanes/l4-verifier/verifier-report.md` + `claims.json` + rereview | verifier | 見 verifier receipts |
+| `l4-verifier` | `research/_worktrees/wt-p4-u4` | `phase4/l4-verifier` | `lanes/l4-verifier/verifier-report.md` + `claims.json` + `rereview.md` | 20 | verifier report commit `0b9b14e`; rereview commit `6e1744e`; verdict PASS_WITH_FINDINGS; P0=0 |
 
 Research lane commits：
 - l1 `efef1f8bec5ba5e779aadd4ee4146bae30bcaf87`（cherry-pick `fa01a0e`）

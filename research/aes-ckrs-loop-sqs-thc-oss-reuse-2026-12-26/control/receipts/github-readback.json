@@ -3,12 +3,12 @@
   "kind": "GITHUB_PUSH_READBACK",
   "repo": "shw097-team/SQS-THC",
   "branch": "published-20261015",
-  "remote_commit": "6afcaba8c8c649be23b11eab6ee66add4d468e9a",
-  "local_head_at_readback": "6afcaba8c8c649be23b11eab6ee66add4d468e9a",
+  "remote_commit": "7058d961f41e400eb9f806a8cda328b86975d30e",
+  "local_head_at_readback": "7058d961f41e400eb9f806a8cda328b86975d30e",
   "head_matches": true,
-  "commit_message": "research(phase4): integrate external adoption master table, canonical report, CKRS/AES receipts and manifests",
-  "commit_date": "2026-12-26T03:38:40Z",
-  "read_at": "2026-12-26T03:39:41.224877+00:00",
+  "commit_message": "research(phase4): add GitHub readback receipt and normalize delivery manifest",
+  "commit_date": "2026-12-26T03:40:48Z",
+  "read_at": "2026-12-26T03:41:42.180181+00:00",
   "checked_paths": [
     {
       "id": "report",
@@ -364,10 +364,10 @@
     {
       "id": "acceptance_summary",
       "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control/acceptance-summary.json",
-      "local_sha256": "dbab4ed6dc8bd5259c65dca950df07e4353e020f589ca3e6882abda62000df13",
-      "remote_sha256": "dbab4ed6dc8bd5259c65dca950df07e4353e020f589ca3e6882abda62000df13",
+      "local_sha256": "ce92ea9e7eb3a80e7f21533609f36cb3b78235e90acb305c421aa6cea1c50c21",
+      "remote_sha256": "ce92ea9e7eb3a80e7f21533609f36cb3b78235e90acb305c421aa6cea1c50c21",
       "match": true,
-      "bytes": 3333,
+      "bytes": 3424,
       "local_status": "PRESENT"
     },
     {
@@ -418,14 +418,14 @@
     {
       "id": "aes_delivery_manifest",
       "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/AES-DELIVERY-MANIFEST.json",
-      "local_sha256": "df90cdc51d3e15d955bd5194cdc40bb631405fe979ba28747ba0b4fe369351c9",
-      "remote_sha256": "229ec224fe3c6768376b5416ad5ce643c76a61b415f2d954ac2c84da9e4e9c67",
-      "match": false,
-      "bytes": 19295,
+      "local_sha256": "4e0183e27edf95d3eba9c20cfce04f35997a1248f34c84c72dba7b550f49ddea",
+      "remote_sha256": "4e0183e27edf95d3eba9c20cfce04f35997a1248f34c84c72dba7b550f49ddea",
+      "match": true,
+      "bytes": 19468,
       "local_status": "PRESENT"
     }
   ],
-  "all_listed_files_match": false,
+  "all_listed_files_match": true,
   "claim_ceiling": "REMOTE_READBACK_ONLY_NOT_RELEASE_OR_HOST_ATTESTATION",
   "limitation": "Remote readback proves GitHub branch/content presence and SHA-256 equality for listed paths at the read commit; not production/host/R16/R18 attestation."
 }
