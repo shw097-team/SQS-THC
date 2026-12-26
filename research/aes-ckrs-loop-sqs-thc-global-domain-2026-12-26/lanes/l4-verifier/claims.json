@@ -1,0 +1,177 @@
+[
+  {
+    "id": "V-L4-01",
+    "claim": "source/歷史資料庫 5 roots 共 680 檔、381159982 bytes、2476689 lines、24174972 CJK chars；與 evidence/corpus-inventory.json totals 完全一致。",
+    "kind": "FACT",
+    "evidence": "獨立回讀 680 原檔逐檔重算 bytes/SHA/lines/CJK；evidence/corpus-inventory.json totals；本報告 §2.1",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "V-L4-02",
+    "claim": "680 檔唯一 SHA-256 為 635、重複 SHA 群為 41，逐檔 bytes/SHA mismatch 0。",
+    "kind": "FACT",
+    "evidence": "獨立 sha256 全量重算；evidence/corpus-inventory.json totals 與 duplicate_groups；本報告 §2.1",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "V-L4-03",
+    "claim": "raw heuristic 世代為 G0=547/G1=110/G2=23；14 檔 R3/R5（R3 6、R5 8）因內文引用日污染改歸 G1，校正後為 533/124/23。",
+    "kind": "FACT",
+    "evidence": "獨立列出 R3/R5 raw G0 14 檔日期；evidence/generation-corrections.md；taxonomy/domain_taxonomy.md:L54-L58；ckrs/source-manifest.json generation_buckets_corrected",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "V-L4-04",
+    "claim": "研究報告 §15 附錄有 680 個資料列，逐列 root/relative path/lines/bytes/generation/effective_date/SHA prefix 與 inventory 一致。",
+    "kind": "FACT",
+    "evidence": "ckrs/research-report.md:L614-L1293 逐列解析比對；0 mismatch；raw generation 列分佈 547/110/23",
+    "status": "VERIFIED_WITH_CAVEAT_RAW_BUCKETS"
+  },
+  {
+    "id": "V-L4-05",
+    "claim": "199=1+39+94+16+18+12+19；440=43+24+62+257+54；513=440+73；54=50+4；378=54×7；18 BASE、34 Legacy/50 Decision、20 Roles/21 Skills/12 WorkSurface、24 WnM/80–83 B 均可由來源與登記表核對，且明確不可相加或當服務／安裝。",
+    "kind": "FACT",
+    "evidence": "R3 能力鑑定 L74-L86/L381-L432/L444-L466/L1047-L1169；R3 技術選型 L1570-L1578/L2110-L2166/L2167-L2547；R5 PLP L1848-L1857；R5 全階段藍圖 CR 80-VS-83_OPEN；deliverables/*registry*.tsv",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "V-L4-06",
+    "claim": "external_technology_registry_440.tsv 有 440 列且 namespace 43/24/62/257/54；Requiredness HARD=18/OPTIONAL=209/CONDITIONAL=109；action 237+142+40+18+3=440；所有 440 個 source_locator 行號唯一且 id/name/requiredness/action/DOC17 selection 對回原文。",
+    "kind": "FACT",
+    "evidence": "deliverables/external_technology_registry_440.tsv 逐列重算；R3 技術選型 L1113-L1568；本報告 §2.3–2.4",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "V-L4-07",
+    "claim": "direct literal scan R3 65 檔與 R5 82 檔：AES=0、CKRS=0、PA-ASES=0；R4 117 檔：SWOF/FHS/SQS-THC/GENIE/OpenSpec/AQTDT=0。",
+    "kind": "FACT",
+    "evidence": "獨立逐檔大小寫不敏感 literal scan；inventory kw_counts 交叉；R4 AES=35 屬 AQT 文件內其他字義，不改 R3/R5=0 主張",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "V-L4-08",
+    "claim": "ckrs/verification 為 2 個 material claims claim-level VERIFIED、3 independent origins、challenge RESISTED；整體 research_status 為 BLOCKED；不是 206 claims 全部 verified 或 production/release 證明。",
+    "kind": "FACT",
+    "evidence": "ckrs/verification/verification-summary.json；challenge-result.json；evidence-result.json；ckrs/evidence-ledger.md:L6-L18；ckrs/reverse-audit.md:L14-L15",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "V-L4-09",
+    "claim": "claim ceiling 文字仍低於 Owner/Host/runtime/R16/R18/production，且未宣 R3/R5 已採 AES/CKRS、SWOF/FHS 已實作、AES receipts 為 host attestation，或 206 claims 全 VERIFIED。",
+    "kind": "FACT",
+    "evidence": "ckrs/research-report.md:L8-L14/L540-L564；ckrs/reverse-audit.md；ckrs/evidence-ledger.md；replacement/sw-of-fhs-to-aes-phase3-matrix.md:L3-L7",
+    "status": "VERIFIED_NO_CEILING_BREACH"
+  },
+  {
+    "id": "V-L4-10",
+    "claim": "locator-validation.json 的 441 occurrences/107 distinct/0 invalid 可由目前 10 個 checked_files 重算吻合；claims.json 全部 206 個 locator 行界有效且 short_quote 正規化空白後 206/206 可於原文範圍精確匹配。",
+    "kind": "FACT",
+    "evidence": "獨立執行同 regex 重算 441/107/0；206 claims quote comparison 0 miss；本報告 §4",
+    "status": "VERIFIED"
+  },
+  {
+    "id": "V-L4-11",
+    "claim": "本審查抽樣的 40 條代表性 R1–R5 locator（含 R4 Taleb/AQT/TW-ICT/XQ 10 條）均存在、行號界線有效，其原文支持或不違反報告／總表摘要；例外是 T-09 的 ICT v6 DOC-00 L1 為 title-only 弱引用。",
+    "kind": "FACT",
+    "evidence": "本報告 §4 表逐條原 corpus 回讀；master T-09 evidence 另見 GLOBAL_MASTER_TABLE.md:L58",
+    "status": "VERIFIED_WITH_P1_WEAK_CITATION"
+  },
+  {
+    "id": "V-L4-12",
+    "claim": "ckrs/report-audit.json 未綁定現行 ckrs/research-report.md：audit report_sha256=711663af... 與 report_bytes=204645，實際報 bytes=205940、sha256=da0940afe35fad696b319c9807da0fda3ee7ff343ba6683a98707a815bbcb52b、lines=1295。",
+    "kind": "FACT",
+    "evidence": "ckrs/report-audit.json report_sha256/report_bytes；實際檔案 byte hash；本報告 P0-01",
+    "status": "FAIL"
+  },
+  {
+    "id": "V-L4-13",
+    "claim": "核心總表含有未清理的佔位／可疑字串：N-02 formula 有 999?，E-01 有 212+?，E-11 有 D-Wave?；680 原文無 D-Wave 命中。",
+    "kind": "FACT",
+    "evidence": "denominator_registry.tsv 第3列；generation_evolution.tsv 第2、12列；GLOBAL_MASTER_TABLE.json/.md 同列；全 corpus D-Wave scan 0；本報告 P0-02",
+    "status": "FAIL"
+  },
+  {
+    "id": "V-L4-14",
+    "claim": "denominator_registry.tsv N-04 有 7 個 tab cells 對 6 欄 header，trailing note 成 unnamed None 欄；GLOBAL_MASTER_TABLE.md:L119 同列 7 cells；JSON N-04 卻無該尾註。",
+    "kind": "FACT",
+    "evidence": "csv.DictReader 檢查 denominator_registry.tsv 第5資料列；GLOBAL_MASTER_TABLE.md:L119；GLOBAL_MASTER_TABLE.json denominator_registry N-04；本報告 P0-03",
+    "status": "FAIL"
+  },
+  {
+    "id": "V-L4-15",
+    "claim": "N-08 evidence 引用 lanes/l4-verifier 之 P2-03 校準，但 a61eee0 提交時 l4-verifier 目錄與報告均不存在，屬審查前不存在的未來引用（假 provenance）。",
+    "kind": "FACT",
+    "evidence": "denominator_registry.tsv N-08；GLOBAL_MASTER_TABLE.json/.md N-08；a61eee0 檔案樹無 l4-verifier；本報告 P0-04",
+    "status": "FAIL"
+  },
+  {
+    "id": "V-L4-16",
+    "claim": "claim ceiling 字串在報告、evidence-ledger、GLOBAL_MASTER_TABLE.md、GLOBAL_MASTER_TABLE.json 四處不一致，但都不構成 owner/host/runtime 升格。",
+    "kind": "FACT",
+    "evidence": "ckrs/research-report.md:L8；ckrs/evidence-ledger.md:L3；GLOBAL_MASTER_TABLE.md:L3；GLOBAL_MASTER_TABLE.json claim_ceiling；本報告 P1-01",
+    "status": "VERIFIED_INCONSISTENCY"
+  },
+  {
+    "id": "V-L4-17",
+    "claim": "T-09 使用的 ICT v6 DOC-00 r2.md:L1 只是一階文件標題，不是 35/28/19/19=101 或方法語義的支持句；其餘 D-04/T-09 相關條文仍需以實質行支持。",
+    "kind": "FACT",
+    "evidence": "GLOBAL_MASTER_TABLE.md:L58；source ICT_專業技術文檔_v6.0_DOC-00_r2.md:L1；本報告 P1-02",
+    "status": "VERIFIED_WEAK_CITATION"
+  },
+  {
+    "id": "V-L4-18",
+    "claim": "README 與 report §14 以現在式列出多個尚未存在的交付物／receipts，包括中文檔名副本、analysis trace、ckrs/delivery-manifest.json、control/acceptance-summary.json 與 activation/grant/manifest verify 等；它們在 a61eee0 僅屬 pending finalization。",
+    "kind": "FACT",
+    "evidence": "README.md 交付表；ckrs/research-report.md:L581-L599；實際 run 檔案清單；control/state.db；本報告 P1-03 與 §6",
+    "status": "PENDING_FINALIZATION"
+  },
+  {
+    "id": "V-L4-19",
+    "claim": "control/state.db 目前無 activations、dispatch_tickets、execution_grants、grant_verifications、lane_leases、task_results 或 mission_states 資料；AES phase3 finalization 尚未執行。",
+    "kind": "FACT",
+    "evidence": "唯讀查詢 control/state.db 16 表；counts=0；control/receipts 僅 aes-doctor/aes-version/ckrs-version/plan-import；本報告 §6",
+    "status": "PENDING_NOT_CONTENT_FAIL"
+  },
+  {
+    "id": "V-L4-20",
+    "claim": "aes loop audit packaged runtime 被報告／ledger 記為 FAIL_CLOSED，且規則要求保留不得造假；因 receipt 尚未生成，本次無法重驗 FAIL_CLOSED 實體 receipt，只能確認文內未升級為 PASS。",
+    "kind": "GAP",
+    "evidence": "ckrs/research-report.md:L354-L355/L555-L558；ckrs/evidence-ledger.md:L46-L47；無 control/receipts/aes-loop-audit.json",
+    "status": "PENDING_RECEIPT_NOT_VERIFIABLE"
+  },
+  {
+    "id": "V-L4-21",
+    "claim": "fresh web 交付檔只列 3 組（OpenSpec、DuckDB/SQLite、pytest/Hypothesis），MLflow/Temporal 明列本輪未回傳並沿用 Phase 2 baseline；未把 440 技術說成逐項 web 查核或已安裝。",
+    "kind": "FACT",
+    "evidence": "tools/external-tool-evidence-phase3.md §1–§4；tools/web-evidence-phase3.json；ckrs/research-report.md:L359-L365；Phase2 tools/external-tool-evidence.md",
+    "status": "CONSISTENT_SELF_LIMITED"
+  },
+  {
+    "id": "V-L4-22",
+    "claim": "平台 web_search 當次實際回傳哪些主題無法由本地交付獨立重播驗證；本審查只確認 fresh/baseline 分帳、版本、限制與不升格陳述一致。",
+    "kind": "GAP",
+    "evidence": "tools/web-evidence-phase3.json platform_call/allowance_note；無原始平台回應 log 可重播",
+    "status": "NOT_INDEPENDENTLY_VERIFIABLE"
+  },
+  {
+    "id": "V-L4-23",
+    "claim": "source-manifest.json 頂層 generation_buckets_corrected 為 533/124/23，但 sources[] 列級 generation_bucket 仍是 raw 547/110/23；報告附錄亦用 raw heuristic。",
+    "kind": "FACT",
+    "evidence": "ckrs/source-manifest.json sources 統計；ckrs/research-report.md:L614-L1293 列分佈；本報告 P2-01",
+    "status": "VERIFIED_MACHINE_READABILITY_ISSUE"
+  },
+  {
+    "id": "V-L4-24",
+    "claim": "source-manifest.json cited_distinct_files=107 與 locator-validation.json 10 檔窄範圍重算一致，但不是全部交付的引用聯集（claims 另見 125 distinct locators、主要文件另見 140）。",
+    "kind": "FACT",
+    "evidence": "ckrs/source-manifest.json totals.cited_distinct_files；evidence/locator-validation.json；本審查重算 claims 與主要 16 檔 locator distinct；本報告 P2-02",
+    "status": "VERIFIED_SCOPE_NOTE_NEEDED"
+  },
+  {
+    "id": "V-L4-25",
+    "claim": "本審查 verdict 為 FAIL，但不是因為 AES finalization pending 本身；FAIL 來自已交付 P0：stale report-audit digest、核心總表佔位字串、N-04 欄位破損、N-08 不存在 verifier provenance。",
+    "kind": "INFERENCE",
+    "evidence": "本報告 §3 P0-01 至 P0-04 與 §6 pending 分帳；claims V-L4-12 至 V-L4-19",
+    "status": "VERDICT_FAIL_CONTENT"
+  }
+]
