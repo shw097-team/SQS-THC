@@ -1,0 +1,431 @@
+{
+  "ok": true,
+  "kind": "GITHUB_PUSH_READBACK",
+  "repo": "shw097-team/SQS-THC",
+  "branch": "published-20261015",
+  "remote_commit": "6afcaba8c8c649be23b11eab6ee66add4d468e9a",
+  "local_head_at_readback": "6afcaba8c8c649be23b11eab6ee66add4d468e9a",
+  "head_matches": true,
+  "commit_message": "research(phase4): integrate external adoption master table, canonical report, CKRS/AES receipts and manifests",
+  "commit_date": "2026-12-26T03:38:40Z",
+  "read_at": "2026-12-26T03:39:41.224877+00:00",
+  "checked_paths": [
+    {
+      "id": "report",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/research-report.md",
+      "local_sha256": "b0a8e62a7e605f30b0690ddc69cf782061059e48134331382a303df88b88e89a",
+      "remote_sha256": "b0a8e62a7e605f30b0690ddc69cf782061059e48134331382a303df88b88e89a",
+      "match": true,
+      "bytes": 218648,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "report_zh",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/外部開源整合導入裁決總表_研究報告.md",
+      "local_sha256": "b0a8e62a7e605f30b0690ddc69cf782061059e48134331382a303df88b88e89a",
+      "remote_sha256": "b0a8e62a7e605f30b0690ddc69cf782061059e48134331382a303df88b88e89a",
+      "match": true,
+      "bytes": 218648,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "master_table",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.md",
+      "local_sha256": "5579a0cbaf6714d8cbd44185add3aaf518e591d14df67f885cbe62db95ac3c7b",
+      "remote_sha256": "5579a0cbaf6714d8cbd44185add3aaf518e591d14df67f885cbe62db95ac3c7b",
+      "match": true,
+      "bytes": 52251,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "master_table_json",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.json",
+      "local_sha256": "58d55674d8139191c1550cb28dc178adaa4dba05ba7f5f435acb9e4a7836fd4b",
+      "remote_sha256": "58d55674d8139191c1550cb28dc178adaa4dba05ba7f5f435acb9e4a7836fd4b",
+      "match": true,
+      "bytes": 91366,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "master_table_zh",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/外部開源整合導入裁決總表.md",
+      "local_sha256": "5579a0cbaf6714d8cbd44185add3aaf518e591d14df67f885cbe62db95ac3c7b",
+      "remote_sha256": "5579a0cbaf6714d8cbd44185add3aaf518e591d14df67f885cbe62db95ac3c7b",
+      "match": true,
+      "bytes": 52251,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "master_table_csv",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/外部開源整合導入裁決總表.csv",
+      "local_sha256": "568aa5898bdf98f6ad8014e48c4f0063eddec599be091afc0542013fa6c2e502",
+      "remote_sha256": "568aa5898bdf98f6ad8014e48c4f0063eddec599be091afc0542013fa6c2e502",
+      "match": true,
+      "bytes": 77103,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "adoption_summary",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/adoption_summary.json",
+      "local_sha256": "4813d5eb1cdd3bb045f72b806ced16b2482aeb080ddbb9266a5dec6bd72ea272",
+      "remote_sha256": "4813d5eb1cdd3bb045f72b806ced16b2482aeb080ddbb9266a5dec6bd72ea272",
+      "match": true,
+      "bytes": 3016,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "external_candidates",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/external_candidates.tsv",
+      "local_sha256": "b4af54dfd750e8fdc694dccabfe1dee0fba50a0fbd22d580a3af2b147536e06d",
+      "remote_sha256": "b4af54dfd750e8fdc694dccabfe1dee0fba50a0fbd22d580a3af2b147536e06d",
+      "match": true,
+      "bytes": 36684,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "domain_adoption_decisions",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/domain_adoption_decisions.tsv",
+      "local_sha256": "3011f2d5de1990f94d0f96a449bd0cceef037cb95d436999036f0b6556801f15",
+      "remote_sha256": "3011f2d5de1990f94d0f96a449bd0cceef037cb95d436999036f0b6556801f15",
+      "match": true,
+      "bytes": 8489,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "technical_zone_adoption",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/technical_zone_adoption.tsv",
+      "local_sha256": "a48f64a8beaae333d4bbf6bdbbe7213a5cf1689c5bb55a48bdf30122bddcc934",
+      "remote_sha256": "a48f64a8beaae333d4bbf6bdbbe7213a5cf1689c5bb55a48bdf30122bddcc934",
+      "match": true,
+      "bytes": 3868,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "integration_blueprints",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/integration_blueprints.tsv",
+      "local_sha256": "6f42b7802a36ecc51469f72c665ed8cc1dc1267a25bea01d2e8c987c2ac218c5",
+      "remote_sha256": "6f42b7802a36ecc51469f72c665ed8cc1dc1267a25bea01d2e8c987c2ac218c5",
+      "match": true,
+      "bytes": 4455,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "minimal_self_build",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables/minimal_self_build.tsv",
+      "local_sha256": "908f6a36c3d62a8458f2e4c6245c7c288b5b1f3bef5f0fc8234630bb9b446a09",
+      "remote_sha256": "908f6a36c3d62a8458f2e4c6245c7c288b5b1f3bef5f0fc8234630bb9b446a09",
+      "match": true,
+      "bytes": 3925,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "replacement_matrix",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/replacement/sw-of-fhs-to-aes-phase4-matrix.md",
+      "local_sha256": "dc84c2e2c5a27d9eb2bee15ae40499353f4800734dfed178b90c76bd0da5c7bd",
+      "remote_sha256": "dc84c2e2c5a27d9eb2bee15ae40499353f4800734dfed178b90c76bd0da5c7bd",
+      "match": true,
+      "bytes": 15090,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "taxonomy",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/taxonomy/adoption_taxonomy.md",
+      "local_sha256": "dc39913b73cb74906600a3b11b723cc4073b47bdef6d606e79cf445d5bba0ef0",
+      "remote_sha256": "dc39913b73cb74906600a3b11b723cc4073b47bdef6d606e79cf445d5bba0ef0",
+      "match": true,
+      "bytes": 3696,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "inventory",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/evidence/corpus-inventory.json",
+      "local_sha256": "3a07d384dd00119293653e188b7bb5d5fdad80f744bee37e1a411f67a2f834cf",
+      "remote_sha256": "3a07d384dd00119293653e188b7bb5d5fdad80f744bee37e1a411f67a2f834cf",
+      "match": true,
+      "bytes": 3868020,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "generation_corrections",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/evidence/generation-corrections.md",
+      "local_sha256": "94c19febb9c0c233dc77d2981152d16c0110173729200beb9da681bb5d72dab4",
+      "remote_sha256": "94c19febb9c0c233dc77d2981152d16c0110173729200beb9da681bb5d72dab4",
+      "match": true,
+      "bytes": 1575,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "locator_validation",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/evidence/locator-validation.json",
+      "local_sha256": "7a13d002a1a7fad6824fcbf8e442444c3cd020c6ad26a885ca10043e0a52b8ad",
+      "remote_sha256": "7a13d002a1a7fad6824fcbf8e442444c3cd020c6ad26a885ca10043e0a52b8ad",
+      "match": true,
+      "bytes": 1422,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "report_audit",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/report-audit.json",
+      "local_sha256": "545cb5e02cb8de4d6db8c59913f538504b9498ff451f3aaf0495abbf1a5f60f9",
+      "remote_sha256": "545cb5e02cb8de4d6db8c59913f538504b9498ff451f3aaf0495abbf1a5f60f9",
+      "match": true,
+      "bytes": 5908,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_delivery_manifest",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/delivery-manifest.json",
+      "local_sha256": "2d8b6b6007dcd53e7794e4b5a6ffe983fe1ed57310d59d91b7b290bd28f9c352",
+      "remote_sha256": "2d8b6b6007dcd53e7794e4b5a6ffe983fe1ed57310d59d91b7b290bd28f9c352",
+      "match": true,
+      "bytes": 9391,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_source_manifest",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/source-manifest.json",
+      "local_sha256": "f42e474dde402f309e1d3f9a8de048a6b788e486fa69adce66c43bc27f78b043",
+      "remote_sha256": "f42e474dde402f309e1d3f9a8de048a6b788e486fa69adce66c43bc27f78b043",
+      "match": true,
+      "bytes": 519976,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_query_summary",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/query-summary.json",
+      "local_sha256": "68a9a66654b6bb0cae236e345c5b04ec8bf94cc9f49bc4ab0a008378ff303df2",
+      "remote_sha256": "68a9a66654b6bb0cae236e345c5b04ec8bf94cc9f49bc4ab0a008378ff303df2",
+      "match": true,
+      "bytes": 5016,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_verification_summary",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/verification/verification-summary.json",
+      "local_sha256": "e1bc2d176c6a711d4710bc034fe5c7f0b1b5b69ef74ddfcc774f536bb49e26a1",
+      "remote_sha256": "e1bc2d176c6a711d4710bc034fe5c7f0b1b5b69ef74ddfcc774f536bb49e26a1",
+      "match": true,
+      "bytes": 1638,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_evidence_ledger",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/evidence-ledger.md",
+      "local_sha256": "c07108521e709f3e5586709e3d5da02f715536739bbb86a5c8419d45458f4379",
+      "remote_sha256": "c07108521e709f3e5586709e3d5da02f715536739bbb86a5c8419d45458f4379",
+      "match": true,
+      "bytes": 4208,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_coverage_matrix",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/coverage-matrix.csv",
+      "local_sha256": "699e7c994fc44d0d27928d70d1eb749e0a1791b31fc414d14fa68c17b71b62f0",
+      "remote_sha256": "699e7c994fc44d0d27928d70d1eb749e0a1791b31fc414d14fa68c17b71b62f0",
+      "match": true,
+      "bytes": 3029,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_reverse_audit",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/reverse-audit.md",
+      "local_sha256": "619344c51cdffdcb356d6be07766a85e6e03a8a54ecc27241ed5660d45ca2742",
+      "remote_sha256": "619344c51cdffdcb356d6be07766a85e6e03a8a54ecc27241ed5660d45ca2742",
+      "match": true,
+      "bytes": 5144,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_intent_quotes",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/intent-quotes.md",
+      "local_sha256": "a47d8e4b3f0d0ef2287096cc7d3882b643a3f88517bff2986a173a9d4e8bb57e",
+      "remote_sha256": "a47d8e4b3f0d0ef2287096cc7d3882b643a3f88517bff2986a173a9d4e8bb57e",
+      "match": true,
+      "bytes": 7559,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "lane_l1_report",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l1-external-adoption/lane-report.md",
+      "local_sha256": "c3e2e544329c61a1a7b5825a18cfab7b648931f34242a95e4d1020f19692d794",
+      "remote_sha256": "c3e2e544329c61a1a7b5825a18cfab7b648931f34242a95e4d1020f19692d794",
+      "match": true,
+      "bytes": 114064,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "lane_l1_claims",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l1-external-adoption/claims.json",
+      "local_sha256": "2714807b3f0bd4cbeb30e22a0888cea44e6d3e00755cff86e93eb7e0ec7f85f6",
+      "remote_sha256": "2714807b3f0bd4cbeb30e22a0888cea44e6d3e00755cff86e93eb7e0ec7f85f6",
+      "match": true,
+      "bytes": 30461,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "lane_l2_report",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l2-minimal-core/lane-report.md",
+      "local_sha256": "1e8efce0cc2c4565162bb0ec04c262d532e9efb90b2bad93d3c8c13dc92740d9",
+      "remote_sha256": "1e8efce0cc2c4565162bb0ec04c262d532e9efb90b2bad93d3c8c13dc92740d9",
+      "match": true,
+      "bytes": 101547,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "lane_l2_claims",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l2-minimal-core/claims.json",
+      "local_sha256": "836e7daa018738156344442cdb25b6d950c1c124545d64e69f0f95662162269d",
+      "remote_sha256": "836e7daa018738156344442cdb25b6d950c1c124545d64e69f0f95662162269d",
+      "match": true,
+      "bytes": 33466,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "lane_l3_report",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l3-source-wheels/lane-report.md",
+      "local_sha256": "60da72f772f7223007bcd4710b5ff4a38dbd76d6bf2c55900b1b3452925af52d",
+      "remote_sha256": "60da72f772f7223007bcd4710b5ff4a38dbd76d6bf2c55900b1b3452925af52d",
+      "match": true,
+      "bytes": 95675,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "lane_l3_claims",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l3-source-wheels/claims.json",
+      "local_sha256": "649f636f3fda4b33dde056365b980fcf50ed05c63bfee6e15f7a0e7403ec28a7",
+      "remote_sha256": "649f636f3fda4b33dde056365b980fcf50ed05c63bfee6e15f7a0e7403ec28a7",
+      "match": true,
+      "bytes": 36471,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "verifier_report",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l4-verifier/verifier-report.md",
+      "local_sha256": "9c5d3688ca20264964fd8d3ee7eac1975314ef394334d194c120f918cedc5e17",
+      "remote_sha256": "9c5d3688ca20264964fd8d3ee7eac1975314ef394334d194c120f918cedc5e17",
+      "match": true,
+      "bytes": 36652,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "verifier_rereview",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l4-verifier/rereview.md",
+      "local_sha256": "60238cf4be8aa5c19a0ca6aa05e836f9f03e92edd0175aaf942f0cdea6ce7efa",
+      "remote_sha256": "60238cf4be8aa5c19a0ca6aa05e836f9f03e92edd0175aaf942f0cdea6ce7efa",
+      "match": true,
+      "bytes": 7199,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "tools_evidence",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/tools/external-tool-evidence-phase4.md",
+      "local_sha256": "a38f89b7377ee2880624e14cc1d7c4e4fbff71ab79c6b1325d33283f8fcfa126",
+      "remote_sha256": "a38f89b7377ee2880624e14cc1d7c4e4fbff71ab79c6b1325d33283f8fcfa126",
+      "match": true,
+      "bytes": 5730,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "web_evidence",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/tools/web-evidence-phase4.json",
+      "local_sha256": "119524b02606503972c75007cbfe29a069f48a9394373cdecbde076460db0f53",
+      "remote_sha256": "119524b02606503972c75007cbfe29a069f48a9394373cdecbde076460db0f53",
+      "match": true,
+      "bytes": 2431,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "harness_loop",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/harness-loop.md",
+      "local_sha256": "b85bc2e18037de78122d599203fb6ba99f1b67c4d9c24a8ddae58abbb5860126",
+      "remote_sha256": "b85bc2e18037de78122d599203fb6ba99f1b67c4d9c24a8ddae58abbb5860126",
+      "match": true,
+      "bytes": 3422,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "cross_source",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/cross-source-synthesis.md",
+      "local_sha256": "284068c33ac16ef0531075b1538f286ecebfe82a4fb01867c90ed885b4199411",
+      "remote_sha256": "284068c33ac16ef0531075b1538f286ecebfe82a4fb01867c90ed885b4199411",
+      "match": true,
+      "bytes": 2825,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "acceptance_cases",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv",
+      "local_sha256": "fbad584487d95108c8303ba179f7b1f6b4bc7b3db9840504d5f0211a19ef7f20",
+      "remote_sha256": "fbad584487d95108c8303ba179f7b1f6b4bc7b3db9840504d5f0211a19ef7f20",
+      "match": true,
+      "bytes": 2807,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "acceptance_summary",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control/acceptance-summary.json",
+      "local_sha256": "dbab4ed6dc8bd5259c65dca950df07e4353e020f589ca3e6882abda62000df13",
+      "remote_sha256": "dbab4ed6dc8bd5259c65dca950df07e4353e020f589ca3e6882abda62000df13",
+      "match": true,
+      "bytes": 3333,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "aes_loop_audit",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control/receipts/aes-loop-audit.json",
+      "local_sha256": "f2b2db7f2795c25d07b8ad860ad0d525578f2b7adaab4d0705b75161d552a62a",
+      "remote_sha256": "f2b2db7f2795c25d07b8ad860ad0d525578f2b7adaab4d0705b75161d552a62a",
+      "match": true,
+      "bytes": 1100,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "ckrs_v050_binding",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control/receipts/ckrs-v050-binding.json",
+      "local_sha256": "cc00866d93f3a761847aaada3ca224a5c20f6207e792e3940018f8fc3c98c3e6",
+      "remote_sha256": "cc00866d93f3a761847aaada3ca224a5c20f6207e792e3940018f8fc3c98c3e6",
+      "match": true,
+      "bytes": 2081,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "grant_verify",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control/receipts/grant-verify-T01.json",
+      "local_sha256": "7529655021ce4b567d31ab1416511bd3751e17560029363e21c3d5e32d5a36bf",
+      "remote_sha256": "7529655021ce4b567d31ab1416511bd3751e17560029363e21c3d5e32d5a36bf",
+      "match": true,
+      "bytes": 944,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "plan_import",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control/receipts/plan-import.json",
+      "local_sha256": "81f3a96a0bdfa10dc21fe0f73d13de58d845c917875fc90ea09142de24642567",
+      "remote_sha256": "81f3a96a0bdfa10dc21fe0f73d13de58d845c917875fc90ea09142de24642567",
+      "match": true,
+      "bytes": 10151,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "activation",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control/activation.json",
+      "local_sha256": "77efa41eee1113c44489a6c163832fed7221e00865e8ccb0a20dbb4dea505b3e",
+      "remote_sha256": "77efa41eee1113c44489a6c163832fed7221e00865e8ccb0a20dbb4dea505b3e",
+      "match": true,
+      "bytes": 4080,
+      "local_status": "PRESENT"
+    },
+    {
+      "id": "aes_delivery_manifest",
+      "path": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/AES-DELIVERY-MANIFEST.json",
+      "local_sha256": "df90cdc51d3e15d955bd5194cdc40bb631405fe979ba28747ba0b4fe369351c9",
+      "remote_sha256": "229ec224fe3c6768376b5416ad5ce643c76a61b415f2d954ac2c84da9e4e9c67",
+      "match": false,
+      "bytes": 19295,
+      "local_status": "PRESENT"
+    }
+  ],
+  "all_listed_files_match": false,
+  "claim_ceiling": "REMOTE_READBACK_ONLY_NOT_RELEASE_OR_HOST_ATTESTATION",
+  "limitation": "Remote readback proves GitHub branch/content presence and SHA-256 equality for listed paths at the read commit; not production/host/R16/R18 attestation."
+}

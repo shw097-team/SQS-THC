@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "kind": "AES_DELIVERY_MANIFEST",
-  "created_at": "2026-12-26T03:38:14Z",
-  "file_count": 111,
-  "total_bytes": 7936709,
+  "created_at": "2026-12-26T03:40:40Z",
+  "file_count": 112,
+  "total_bytes": 7956225,
   "files": [
     {
       "path": "PLAN.md",
@@ -272,8 +272,8 @@
     },
     {
       "path": "control/acceptance-summary.json",
-      "sha256": "dbab4ed6dc8bd5259c65dca950df07e4353e020f589ca3e6882abda62000df13",
-      "bytes": 3333
+      "sha256": "ce92ea9e7eb3a80e7f21533609f36cb3b78235e90acb305c421aa6cea1c50c21",
+      "bytes": 3424
     },
     {
       "path": "control/activation.json",
@@ -349,6 +349,11 @@
       "path": "control/receipts/execution-grant-T01.json",
       "sha256": "31dcd2126b751247787e3abd8d5556b584b0f9d84b0cb64778ec46978f283d2d",
       "bytes": 1376
+    },
+    {
+      "path": "control/receipts/github-readback.json",
+      "sha256": "f3e0e9c1df2441304f63af7f38006d372e737059104721d4a32d962bdec075af",
+      "bytes": 19425
     },
     {
       "path": "control/receipts/grant-verify-T01.json",
