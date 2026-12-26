@@ -1,10 +1,25 @@
 {
   "schema_version": 1,
   "kind": "AES_DELIVERY_MANIFEST",
-  "created_at": "2026-12-26T03:42:04Z",
-  "file_count": 112,
-  "total_bytes": 7956256,
+  "created_at": "2026-12-26T04:03:20Z",
+  "file_count": 115,
+  "total_bytes": 7982167,
   "files": [
+    {
+      "path": "CLOSEOUT.md",
+      "sha256": "d5a8926dea678ef2fd631f47e0d3c3057bd05516b7d4ff7a41a8e8082a101f0f",
+      "bytes": 6978
+    },
+    {
+      "path": "ENGINEERING_HYGIENE.md",
+      "sha256": "f4d672413d26cc403e06911f59398a8504764a145e3c60436cba7fba06605fa5",
+      "bytes": 7813
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "2569b9e2f636abed89c522f1558cd889b88ef7860358c19f8d881e5a2b650330",
+      "bytes": 10687
+    },
     {
       "path": "PLAN.md",
       "sha256": "c1527772568b473aefe6cd5613d42cda60a55a24e101070a62c0739e386223f0",
@@ -12,8 +27,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "f08ced8321d91e087c6e578059efad2a03c05c113847a8a49fc935451fd6d212",
-      "bytes": 6566
+      "sha256": "b191c61f37b8e216aafb9715ad1c03c3f25272b2493674301e7c82536d545aaf",
+      "bytes": 6892
     },
     {
       "path": "TASKS.tsv",
@@ -527,8 +542,8 @@
     },
     {
       "path": "scripts/github_readback.py",
-      "sha256": "53f1fe5b2b0a4dd3f0642447bb5205c7d79b768b114f5a477e3cbe5961cab2e5",
-      "bytes": 7255
+      "sha256": "5c9b1c8b03d56b9589cc732c69c6bf4804c53351619d54df53162e4497d6780d",
+      "bytes": 7362
     },
     {
       "path": "scripts/make_acceptance_summary.py",

@@ -25,6 +25,9 @@ RUN_REL = "research/" + RUN.name
 
 KEY_FILES = [
     ("report", "ckrs/research-report.md"),
+    ("closeout", "CLOSEOUT.md"),
+    ("handoff", "HANDOFF.md"),
+    ("hygiene", "ENGINEERING_HYGIENE.md"),
     ("report_zh", "deliverables/外部開源整合導入裁決總表_研究報告.md"),
     ("master_table", "deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.md"),
     ("master_table_json", "deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.json"),

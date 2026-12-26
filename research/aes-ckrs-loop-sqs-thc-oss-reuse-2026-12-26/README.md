@@ -61,6 +61,11 @@ python -B "$run\scripts\build_source_manifest.py"
 python -B "$run\scripts\validate_locators.py" ...  # 見 analysis/harness-loop.md
 ```
 
-CKRS report-audit / jit-advance / ledger-summary / manifest-build / manifest-verify 與 AES plan import-native、host-probe、bind-ckrs-v050、orchestrate activate/next/grant/verify-grant、loop audit、manifest-build/verify-manifest 的 receipts 位於 `ckrs/` 與 `control/receipts/`；最終 GitHub readback 見 `control/receipts/github-readback.json` 與 workspace root `FINAL_REMOTE_READBACK_PHASE4.json`。
+CKRS report-audit / jit-advance / ledger-summary / manifest-build / manifest-verify 與 AES plan import-native、host-probe、bind-ckrs-v050、orchestrate activate/next/grant/verify-grant、loop audit、manifest-build/verify-manifest 的 receipts 位於 `ckrs/` 與 `control/receipts/`；最終 GitHub readback 見 `control/receipts/github-readback.json` 與 session closeout records `research/_session_closeout_records/phase4/FINAL_REMOTE_READBACK_PHASE4.json`。
 
 所有產物在 workspace `research/` 為 canonical；repo `research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/` 為 push 鏡像。
+## 結案與移交
+
+- `CLOSEOUT.md`：Phase 4 結案狀態、交付放置稽核與最終驗證。
+- `HANDOFF.md`：新 session 接手、未完成事項、紅線與起點。
+- `ENGINEERING_HYGIENE.md`：workspace 生命週期清理與 mirror/worktree/derived-view 紀錄。
