@@ -1,0 +1,722 @@
+[
+  {
+    "id": "U1-C01",
+    "claim": "Phase 3 全域總表的 claim ceiling 僅為來源導向設計分析與本地結構性 receipts，不構成執行或主機合格證明。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L3",
+    "short_quote": "SOURCE_BASED_DESIGN_ANALYSIS_ONLY_AND_LOCAL_STRUCTURAL_RECEIPTS",
+    "generation": "PHASE3",
+    "domain": "治理/claim ceiling",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C02",
+    "claim": "Phase 3 總表明示所有來源皆為作者端設計或研究文件，不是 Owner 核准、主機實測、R16/R18 或 production/live 授權。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L4",
+    "short_quote": "不是 Owner 核准、Host 實測、R16/R18 或 production/live 授權",
+    "generation": "PHASE3",
+    "domain": "治理/claim ceiling",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C03",
+    "claim": "Phase 3 將 R5 SST 2026-11-21 視為日期最新的作者文獻，其目標 Host 為 Hermes v0.23.2。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L10",
+    "short_quote": "R5 SST 11-21 為日期最新作者文獻（Hermes v0.23.2）",
+    "generation": "PHASE3",
+    "domain": "D-10/D-11 版本治理",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C04",
+    "claim": "R3/R5 來源原文沒有 AES/CKRS/PA-ASES 字面，AES 取代屬 Phase 2/3 研究推論。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L12",
+    "short_quote": "AES 取代是 Phase2/3 推論",
+    "generation": "PHASE3",
+    "domain": "D-14 外部整合",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C05",
+    "claim": "Phase 3 技術整合順序明列 Reuse-first、原 Owner/BASE、Native、合格 OSS、thin adapter 再到新套件。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L330",
+    "short_quote": "Reuse-first → 原 Owner/ BASE → Native → Qualified OSS →",
+    "generation": "PHASE3",
+    "domain": "D-11/D-14 技術採用",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C06",
+    "claim": "440 技術身份及其他登錄表是來源登錄與設計決定，不是安裝清單或通過證明。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L349",
+    "short_quote": "不是安裝清單或 pass",
+    "generation": "PHASE3",
+    "domain": "D-11/D-14 技術採用",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C07",
+    "claim": "AES/CKRS 本地 receipts 全部僅標 TEST_ENV_ONLY，且 host_authenticity_verified=false。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L356",
+    "short_quote": "所有 local receipts `TEST_ENV_ONLY`、`host_authenticity_verified=false`",
+    "generation": "PHASE3",
+    "domain": "D-01/D-13 控制與證據",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C08",
+    "claim": "AES packaged runtime 的 loop audit 在 Phase 3 重跑仍為 FAIL_CLOSED，缺件未被補造。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L357",
+    "short_quote": "packaged runtime 在本 session 重跑仍 `FAIL_CLOSED`",
+    "generation": "PHASE3",
+    "domain": "D-13 證據/稽核",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C09",
+    "claim": "AES/CKRS 在 R3/R5 原文中的字面命中數為零，不能宣稱歷史來源已採納。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L359",
+    "short_quote": "AES/CKRS 不在 R3/R5 原文（literal 0）",
+    "generation": "PHASE3",
+    "domain": "D-14 外部整合",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C10",
+    "claim": "Phase 3 的 2026-12-26 平台 web_search 五個查詢只回傳三組摘要，覆蓋不對稱。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L364",
+    "short_quote": "5 查詢只回傳 3 組摘要",
+    "generation": "PHASE3",
+    "domain": "Web 查核限制",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C11",
+    "claim": "Phase 3 封存的 fresh web 結果觀測到 OpenSpec v2.4.2 於 2026-12-21 公開發布。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:tools/external-tool-evidence-phase3.md:L15",
+    "short_quote": "OpenSpec **v2.4.2** released **2026-12-21**",
+    "generation": "PHASE3",
+    "domain": "D-05/D-11 Spec view",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C12",
+    "claim": "Phase 3 fresh web 回到 DuckDB 官方 Parquet 文件、SQLite 官方 WAL 與 FTS5 文件主題，但僅屬公開技術支援。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:tools/external-tool-evidence-phase3.md:L16",
+    "short_quote": "DuckDB 官方 Parquet overview/tips、SQLite 官方 WAL、SQLite FTS5 官方文件",
+    "generation": "PHASE3",
+    "domain": "D-03/D-09 資料與搜尋",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C13",
+    "claim": "Phase 3 fresh web 回到 pytest 與 Hypothesis 官方文件主題，不證明安裝或合格。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:tools/external-tool-evidence-phase3.md:L17",
+    "short_quote": "pytest 官方文件、Hypothesis 官方文件",
+    "generation": "PHASE3",
+    "domain": "D-05/D-13 測試與驗證",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C14",
+    "claim": "外部工具只能作 adapter/evidence，仍須 AES TRC/SBB Fit-Gap、pin、license、probe、consumer、ProviderOFF 與 rollback。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:tools/external-tool-evidence-phase3.md:L62",
+    "short_quote": "任何工具仍須 AES TRC/SBB Fit/Gap、pin、license、probe、",
+    "generation": "PHASE3",
+    "domain": "D-11/D-14 工具准入",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C15",
+    "claim": "MLflow/Qlib 的 ECP HARD 與 DOC17 RESEARCH_ONLY 衝突不得由作者私降，維持 HARD_SOURCE_FITGAP_HOLD。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L446",
+    "short_quote": "作者不得私降 OPTIONAL，也不得未經 FitGap 安裝，`HARD_SOURCE_FITGAP_HOLD`",
+    "generation": "PHASE3",
+    "domain": "D-08 研究/實驗",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C16",
+    "claim": "SWOF/FHS 的 Ports/Seams 全部只是作者候選，沒有已證可用的共享基座。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L458",
+    "short_quote": "所有 Port/Seam 只是作者候選",
+    "generation": "PHASE3",
+    "domain": "D-07/D-14 共用能力",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C17",
+    "claim": "R4 專業方法文獻與 SWOF/FHS 沒有歷史連結，只能作 method donor/reference。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L450",
+    "short_quote": "R4 與 SWOF/FHS 無歷史連結",
+    "generation": "PHASE3",
+    "domain": "D-04/D-14 方法生態",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C18",
+    "claim": "R3 技術藍圖明言不能因 440 個來源 ID 或 DOC17 的 513 行就部署 513 個套件。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L52",
+    "short_quote": "不能因 440 個源 ID 或 DOC17 的 513 行就部署 513 個套件",
+    "generation": "G2",
+    "domain": "D-11/D-14 工具治理",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C19",
+    "claim": "R3 將 HARD 與 DOC17 初選衝突列為 HARD_SOURCE_FITGAP_HOLD，交原 ECP Writer/Owner 核查。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1107",
+    "short_quote": "列 `HARD_SOURCE_FITGAP_HOLD` 等原 ECP Writer/Owner 核查",
+    "generation": "G2",
+    "domain": "D-08/D-11 技術義務",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C20",
+    "claim": "R3 的 440 表是設計施工矩陣，不是外部元件採購表。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1109",
+    "short_quote": "下列 440 表是**設計施工矩陣**而非外部元件採購表",
+    "generation": "G2",
+    "domain": "D-11/D-14 工具治理",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C21",
+    "claim": "R3 對 Local State 採先重用既有 repo Reader，只在缺口處做 thin adapter。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L62",
+    "short_quote": "先 existing repo Reader，only missing seam ThinAdapter",
+    "generation": "G2",
+    "domain": "D-09 本地狀態",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C22",
+    "claim": "R3 要求 DuckDB 2.0 資料格式變更以 shadow dual-reader 再確認，不可預設原地升級格式。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L63",
+    "short_quote": "2.0 shadow dual-reader requalification",
+    "generation": "G2",
+    "domain": "D-03/D-08 資料格式",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C23",
+    "claim": "R3 Knowledge/Retrieval 以本地 FTS 為先，只有 Recall 證據不足才考慮向量或 GraphRAG。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L66",
+    "short_quote": "S1本地FTS；若 Recall證據不足再向量/GraphRAG",
+    "generation": "G2",
+    "domain": "D-09 知識檢索",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C24",
+    "claim": "R3 明示 Hermes CUA、pywinauto、UFO² 不能取代唯一 Fabric FDA Router。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L70",
+    "short_quote": "Hermes CUA/pywinauto/UFO²不取代唯一FDA",
+    "generation": "G2",
+    "domain": "D-07/D-12 桌面邊界",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C25",
+    "claim": "R3 不允許另建第二 telemetry canonical 或以 ACK 假冒可觀測真值。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L72",
+    "short_quote": "不能另建2 telemetry canonical或假ACK",
+    "generation": "G2",
+    "domain": "D-11/D-13 可觀測性",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C26",
+    "claim": "R3 不接受 GitHub stars 或熱門度作為導入准入或節省工時證據。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L73",
+    "short_quote": "Stars/熱門度不能成為導入准入或工時節省證據",
+    "generation": "G2",
+    "domain": "D-11/D-14 工具准入",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C27",
+    "claim": "R3 區分 release tag 與實際 Host 合格，不能把 tag 當 Host Qualified。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L74",
+    "short_quote": "不能以 Tag 當 Host Qualified",
+    "generation": "G2",
+    "domain": "D-10 Host 資格",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C28",
+    "claim": "MLflow 同時被 ECP_TECH43 TECH-14 標為 HARD，但 DOC17 初選為 RESEARCH_ONLY，形成來源義務衝突。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1126",
+    "short_quote": "`TECH-14` | MLflow | HARD | HARD_SOURCE_OBLIGATION__FITGAP_OR_OWNER_CR",
+    "generation": "G2",
+    "domain": "D-08 實驗追蹤",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C29",
+    "claim": "Temporal 在 R3 ECP_TECH43 為 SOFT/CONDITIONAL，需具名 Need 前不得安裝。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1130",
+    "short_quote": "`TECH-18` | Temporal | SOFT/CONDITIONAL | NO_INSTALL_UNTIL_NAMED_NEED",
+    "generation": "G2",
+    "domain": "D-05 工作流",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C30",
+    "claim": "OpenTelemetry 在 R3 ECP_TECH43 是 HARD 義務並採 REUSE_SELECTED，但仍非已安裝。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1131",
+    "short_quote": "`TECH-19` | OpenTelemetry | HARD | HARD_SOURCE_OBLIGATION__FITGAP_OR_OWNER_CR",
+    "generation": "G2",
+    "domain": "D-11/D-13 可觀測性",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C31",
+    "claim": "R3 TOOL54 將 OpenSpec 列為 EVAL_ONLY，只可作待 ECP Need 的視圖/方法候選。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1515",
+    "short_quote": "`TOOL54::TECH-001 ↔ REQTECH-001` | OpenSpec / OpenSpec | EVAL_ONLY",
+    "generation": "G2",
+    "domain": "D-05 Spec view",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C32",
+    "claim": "R3 TOOL54 將 GitHub Spec Kit/specify-cli 列為 EVAL_ONLY，只作條件式 spec view 候選。",
+    "kind": "FACT",
+    "locator": "R3_ROOT:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1516",
+    "short_quote": "`TOOL54::TECH-002 ↔ REQTECH-002` | GitHub Spec Kit / specify-cli / GitHub Spec Kit / specify-cli | EVAL_ONLY",
+    "generation": "G2",
+    "domain": "D-05 Spec view",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C33",
+    "claim": "R5 L1 對非必要工具採 NO_INSTALL_UNTIL_NAMED_NEED 預設。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L370",
+    "short_quote": "非必要安裝即 `NO_INSTALL_UNTIL_NAMED_NEED`",
+    "generation": "G2",
+    "domain": "D-11 工具准入",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C34",
+    "claim": "R5 L1 不得把原 Doc17/Original R17 的 HARD 義務私自降成 EVAL。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L370",
+    "short_quote": "已經由原 Doc17/Original R17 標 HARD 的項目不被本文件改成 EVAL",
+    "generation": "G2",
+    "domain": "D-11 工具義務",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C35",
+    "claim": "R5 L1 僅把 OpenSpec 2.0/Spec Kit 1.4.1 視為 Delta EVAL 工具，不是另一個編譯器。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L376",
+    "short_quote": "OpenSpec 2.0/Spec Kit 1.4.1 作 Delta EVAL，不是另一 Compiler",
+    "generation": "G2",
+    "domain": "D-05 Spec/PIPD",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C36",
+    "claim": "R5 L1 對 Local State 明禁建立第二 task DB 或 Policy DB。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L379",
+    "short_quote": "不建第二 task DB/Policy DB",
+    "generation": "G2",
+    "domain": "D-09 本地狀態",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C37",
+    "claim": "R5 L1 將 GraphRAG、pgvector、Qdrant 限定在有 Recall Need 時才考慮。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L383",
+    "short_quote": "GraphRAG/pgvector/Qdrant 僅 Recall Need",
+    "generation": "G2",
+    "domain": "D-09 知識檢索",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C38",
+    "claim": "R5 L1 對金融/風控明示 Live 永 DENY，NoTrade 與 Paper 不能被升格。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L388",
+    "short_quote": "Live 永 DENY",
+    "generation": "G2",
+    "domain": "D-06/D-07 金融邊界",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C39",
+    "claim": "R5 L1 不建第二 SRE SSOT，UNKNOWN 先由原 Reader reconcile。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L389",
+    "short_quote": "不建第二 SRE SSOT，UNKNOWN 先 reconcile",
+    "generation": "G2",
+    "domain": "D-07/D-11 可觀測性",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C40",
+    "claim": "R5 L1 將 K8s、Redis、Kafka 排除於單機預設架構之外。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L390",
+    "short_quote": "K8s/Redis/Kafka 非單機默認",
+    "generation": "G2",
+    "domain": "D-11/D-14 執行基礎設施",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C41",
+    "claim": "R5 L1 僅把 OpenSpec、SpecKit、gstack、Superpowers 當方法來源，不能另建 PI Writer 或 TQAEP Checker。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L398",
+    "short_quote": "OpenSpec/SpecKit/gstack/Superpowers 作**方法來源**",
+    "generation": "G2",
+    "domain": "D-05/D-10 方法與技能",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C42",
+    "claim": "R5 L1 將 DESIGN_DECISION_NOT_INSTALLED 設為所有具名候選的預設狀態。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L405",
+    "short_quote": "`DESIGN_DECISION_NOT_INSTALLED` 是預設狀態",
+    "generation": "G2",
+    "domain": "D-11 工具狀態",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C43",
+    "claim": "R5 L1 明示不要求 Windows MVP 下載全部元件或建立 440 個服務。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L407",
+    "short_quote": "也不要求 Windows MVP 下載全部元件",
+    "generation": "G2",
+    "domain": "D-11 工具治理",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C44",
+    "claim": "R5 SST 要求 SQS MVP/Full 在 GENIE_OFF、FHS_GENERAL_OFF、SWOF_OFF 下仍可用。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68",
+    "short_quote": "讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用",
+    "generation": "G2",
+    "domain": "D-14 共用能力邊界",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C45",
+    "claim": "R5 SST 明示不存在可授權的 broker_live_submit 正測，Live 槽永久 DENY。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L72",
+    "short_quote": "不存在可授權的 `broker_live_submit` 正測",
+    "generation": "G2",
+    "domain": "D-07 金融效果",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C46",
+    "claim": "R5 SST 的證據階梯最多到 SELECTED/WEB_VERIFIED，沒有 HOST_VERIFIED。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L422",
+    "short_quote": "本輪最多 `SELECTED`/`WEB_VERIFIED`，沒有 `HOST_VERIFIED`",
+    "generation": "G2",
+    "domain": "D-11/D-13 證據階梯",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C47",
+    "claim": "Hermes v0.23.2 目標的 Windows binary 與 LICENSE 尚未在真機重讀，不能當安裝。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L426",
+    "short_quote": "目標 Windows binary 未核、LICENSE待實機及 pinned tag 重讀",
+    "generation": "G2",
+    "domain": "D-10 Native Host",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C48",
+    "claim": "R5 SST 對知識檢索採 SQLite/FTS5，失效時 fallback 到 file-first grep，不預設安裝 Neo4j/Qdrant。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L429",
+    "short_quote": "失效→file-first grep，不裝 Neo4j/Qdrant HARD",
+    "generation": "G2",
+    "domain": "D-09 知識檢索",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C49",
+    "claim": "R5 SST 將 pytest/Hypothesis 限於既有 tests/coverage 缺口，而非替代 unittest 或原測試基線。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L431",
+    "short_quote": "pytest/Hypothesis 只缺 coverage 時 EVAL",
+    "generation": "G2",
+    "domain": "D-05/D-13 測試",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C50",
+    "claim": "R5 SST 將 OpenSpec 限定為草稿 view，ProviderOFF 後回退原 PIPD Markdown/JSON。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L434",
+    "short_quote": "只作草稿 view；OFF→原 PIPD Markdown/JSON",
+    "generation": "G2",
+    "domain": "D-05 Spec view",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C51",
+    "claim": "R5 SST 將 Spec Kit 限定為小需求模板，ProviderOFF 後回退原 PH Spec。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L435",
+    "short_quote": "只用小需求模板；OFF→原 PH Spec",
+    "generation": "G2",
+    "domain": "D-05 Spec view",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C52",
+    "claim": "R5 SST 對 MCP/typed adapter 要求 allowlist、schema、timeouts、ProviderOFF，且工具被發現不等於 Grant。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L440",
+    "short_quote": "allowlist/schema/timeouts/ProviderOFF；NEG ToolFound=Grant",
+    "generation": "G2",
+    "domain": "D-10/D-11 工具介面",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C53",
+    "claim": "R5 SST 明示 SBOM 不能當作 R18 Publisher。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L449",
+    "short_quote": "NEG SBOM 當 R18 Publisher",
+    "generation": "G2",
+    "domain": "D-11/D-13 供應鏈",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C54",
+    "claim": "R5 SST 對 PostgreSQL/Timescale/Redis/Docker/K8s 等重型基礎設施不歸零原義務，但不由作者擅自升為單機必要預設。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L450",
+    "short_quote": "不得一概歸零原義務",
+    "generation": "G2",
+    "domain": "D-11/D-14 基礎設施",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C55",
+    "claim": "R5 SST 記錄 Hermes v0.23.2 官方 release 標示 2026-11-16，屬公開候選而非本機二進位證明。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L459",
+    "short_quote": "v0.23.2 標示 2026-11-16",
+    "generation": "G2",
+    "domain": "D-10 Native Host",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C56",
+    "claim": "R5 SST 記錄 OpenSpec 官方 repo 與 releases 作為可選 spec view 來源。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L460",
+    "short_quote": "[官方 repo](https://github.com/Fission-AI/OpenSpec)、[Releases](https://github.com/Fission-AI/OpenSpec/releases)",
+    "generation": "G2",
+    "domain": "D-05 Spec view",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C57",
+    "claim": "R5 SST 記錄 GitHub Spec Kit 官方 repo 與 LICENSE 作為可選設計模板來源。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L461",
+    "short_quote": "[官方 repo](https://github.com/github/spec-kit)、[LICENSE](https://github.com/github/spec-kit/blob/main/LICENSE)",
+    "generation": "G2",
+    "domain": "D-05 Spec view",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C58",
+    "claim": "R5 SST 要求外部 License/Rights/Windows/TagSHA/InstallPath 由原 Tool Owner 逐項取得，不能以作者候選升格。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L499",
+    "short_quote": "TagSHA/InstallPath** 一律於原 Tool Owner",
+    "generation": "G2",
+    "domain": "D-11 工具准入",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C59",
+    "claim": "R5 SST 將 Microsoft AutoGenesis 限定為 GUI backend 研究候選，不能當 FDA 核准或繞過 lease。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L509",
+    "short_quote": "GUI backend research only; not FDA approval",
+    "generation": "G2",
+    "domain": "D-07/D-12 桌面邊界",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C60",
+    "claim": "Shioaji 在 R5 SST 被列為條件式權利候選，憑證、費用與權利尚未驗證。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L511",
+    "short_quote": "CONDITIONAL_RIGHTS; credentials/fee/rights UNVERIFIED",
+    "generation": "G2",
+    "domain": "D-03 資料供應商",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C61",
+    "claim": "FinMind 在 R5 SST 只被視為歷史 PIT 資料候選，不自動成為 streaming。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L512",
+    "short_quote": "historical PIT dataset candidate; not automatically streaming",
+    "generation": "G2",
+    "domain": "D-03 資料供應商",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C62",
+    "claim": "R5 SST 對 Shioaji 即使含下單能力也只允許設計讀路徑，FIN_ORDER_DENY_ALWAYS 不變。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L520",
+    "short_quote": "FIN_ORDER_DENY_ALWAYS",
+    "generation": "G2",
+    "domain": "D-03/D-07 資料邊界",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C63",
+    "claim": "R5 SST 將 440/513/378/54 的合計個數與實際要安裝的套件數分開。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L453",
+    "short_quote": "不能把其合計個數當實際要安裝的套件數",
+    "generation": "G2",
+    "domain": "D-11 工具治理",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C64",
+    "claim": "R5 SST 明示 TagCommitSHA、InstalledBinary、WindowsBuild、LicenseReceipt、FirstInvokeRaw 均未觀測。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L546",
+    "short_quote": "本次 `TagCommitSHA,InstalledBinary,WindowsBuild,LicenseReceipt,FirstInvokeRaw` 均 `NOT_OBSERVED`",
+    "generation": "G2",
+    "domain": "D-11 工具准入",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C65",
+    "claim": "R5 P0 需求文件明示 broker_live_submit 本報告不啟用，Live 需另案原 R09/R00/券商/法規/Issuer。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L307",
+    "short_quote": "**本報告不啟用**",
+    "generation": "G2",
+    "domain": "D-07 金融效果",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C66",
+    "claim": "Fabric 歷史資格記錄為 LOCAL/PAPER/NO-LIVE-WRITE，不代表 2026-11 本機任一 Windows/XQ Build 全面合格。",
+    "kind": "FACT",
+    "locator": "R5_ROOT:SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L309",
+    "short_quote": "LOCAL/PAPER/NO-LIVE-WRITE",
+    "generation": "G2",
+    "domain": "D-07/D-12 桌面邊界",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C67",
+    "claim": "Phase 2 已封存的 fresh web_search 結果包含 OpenSpec 的 AI-native spec-driven tooling 主題。",
+    "kind": "FACT",
+    "locator": "R0_PHASE2:tools/external-tool-evidence.md:L23",
+    "short_quote": "AI-native spec-driven tooling",
+    "generation": "PHASE2",
+    "domain": "D-05 Spec view",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C68",
+    "claim": "Phase 2 已封存的 fresh web_search 結果包含 Temporal 官方耐久工作流文件主題。",
+    "kind": "FACT",
+    "locator": "R0_PHASE2:tools/external-tool-evidence.md:L24",
+    "short_quote": "Durable workflow execution concept and official docs",
+    "generation": "PHASE2",
+    "domain": "D-05 工作流",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C69",
+    "claim": "Phase 2 已封存的 fresh web_search 結果包含 MLflow 實驗追蹤與模型登錄文件主題。",
+    "kind": "FACT",
+    "locator": "R0_PHASE2:tools/external-tool-evidence.md:L25",
+    "short_quote": "Experiment tracking / model registry documentation",
+    "generation": "PHASE2",
+    "domain": "D-08 實驗追蹤",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C70",
+    "claim": "Phase 2 的 R3-secondary 官方 URL 清單中，skfolio/MAPIE 只標研究用途、未被採納。",
+    "kind": "FACT",
+    "locator": "R0_PHASE2:tools/external-tool-evidence.md:L36",
+    "short_quote": "research only, not adopted",
+    "generation": "PHASE2",
+    "domain": "D-06/D-08 研究方法",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C71",
+    "claim": "Phase 2 裁決外部工具只可作 R3 提出且經 AES TRC/SBB Fit-Gap 的 adapter，不因搜尋命中升格。",
+    "kind": "FACT",
+    "locator": "R0_PHASE2:ckrs/research-report.md:L430",
+    "short_quote": "外部工具只可作 R3 提出且經 AES TRC/SBB Fit/Gap 的 adapter",
+    "generation": "PHASE2",
+    "domain": "D-11/D-14 工具准入",
+    "confidence": "high"
+  },
+  {
+    "id": "U1-C72",
+    "claim": "Phase 3 對 440 技術身份未逐項進行 web 查核，外部覆蓋仍是缺口而非全量證明。",
+    "kind": "GAP",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L468",
+    "short_quote": "440 技術未逐項 web",
+    "generation": "PHASE3",
+    "domain": "Web 查核限制",
+    "confidence": "high"
+  }
+]
