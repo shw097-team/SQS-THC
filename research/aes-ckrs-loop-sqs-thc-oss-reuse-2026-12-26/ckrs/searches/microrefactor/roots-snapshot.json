@@ -1,0 +1,821 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-26T02:37:29.824767+00:00",
+  "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+  "query": "微重構",
+  "roots": [
+    {
+      "root_id": "R4_PRO_TECH_DOC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R4",
+      "kind": "markdown_professional_technical_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "微重構",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R1",
+      "kind": "markdown_original_engineering_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "微重構",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R2",
+      "kind": "markdown_original_design_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "微重構",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R3",
+      "kind": "markdown_upgrade_planning_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "微重構",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 532,
+      "locators": [
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 15,
+          "column": 49
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 24,
+          "column": 73
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 65,
+          "column": 11
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 134,
+          "column": 152
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 139,
+          "column": 18
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 143,
+          "column": 7
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 401,
+          "column": 31
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 403,
+          "column": 4
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 715,
+          "column": 34
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 760,
+          "column": 73
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 769,
+          "column": 73
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 867,
+          "column": 3
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 923,
+          "column": 4
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 925,
+          "column": 6
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 935,
+          "column": 22
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 1500,
+          "column": 49
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 1502,
+          "column": 371
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 1504,
+          "column": 58
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 1508,
+          "column": 73
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【2】PLP_微重構升級/【2】設計原意_討論/討論/SWOF_SQS-THC_PLP_微重構升級_討論.md",
+          "line": 1521,
+          "column": 324
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 532,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R5_LEGACY_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R5",
+      "kind": "markdown_legacy_archive_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "微重構",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 67,
+      "locators": [
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md",
+          "line": 6,
+          "column": 34
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md",
+          "line": 35,
+          "column": 145
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md",
+          "line": 131,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_總藍圖_r2.md",
+          "line": 8,
+          "column": 34
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_總藍圖_r2.md",
+          "line": 51,
+          "column": 51
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_技術選型基座.md",
+          "line": 6,
+          "column": 27
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_技術選型基座.md",
+          "line": 88,
+          "column": 121
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正提問.md",
+          "line": 5,
+          "column": 40
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正提問.md",
+          "line": 73,
+          "column": 27
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正提問.md",
+          "line": 82,
+          "column": 27
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正提問.md",
+          "line": 656,
+          "column": 21
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正提問.md",
+          "line": 717,
+          "column": 17
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正提問.md",
+          "line": 773,
+          "column": 5
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正提問.md",
+          "line": 778,
+          "column": 21
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正提問.md",
+          "line": 779,
+          "column": 21
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_全階段藍圖_r2.md",
+          "line": 11,
+          "column": 34
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_全階段藍圖_r2.md",
+          "line": 47,
+          "column": 25
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正回答.md",
+          "line": 9,
+          "column": 37
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正回答.md",
+          "line": 83,
+          "column": 27
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_校正回答.md",
+          "line": 156,
+          "column": 215
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 67,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PHASE1_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "evidence_ref": "session-2026-12-25:phase1",
+      "kind": "prior_phase1_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "微重構",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R0_PHASE2_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "evidence_ref": "session-2026-12-25:phase2",
+      "kind": "prior_phase2_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "微重構",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 616,
+      "locators": [
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "query-summary.json",
+          "line": 84,
+          "column": 17
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 9,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 14,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 23,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 28,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 34,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 39,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 40,
+          "column": 206
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 45,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 47,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 49,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 24,
+          "column": 64
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 26,
+          "column": 39
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 30,
+          "column": 35
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 37,
+          "column": 35
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 38,
+          "column": 39
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 68,
+          "column": 35
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 77,
+          "column": 76
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 160,
+          "column": 237
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 164,
+          "column": 257
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 616,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PHASE3_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "evidence_ref": "session-2026-12-26:phase3",
+      "kind": "prior_phase3_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "微重構",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 410,
+      "locators": [
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 17,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 19,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 39,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 41,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-outline.md",
+          "line": 17,
+          "column": 145
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 283,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 291,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 299,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 307,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 315,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 323,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 331,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 339,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 347,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 355,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 363,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 371,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 379,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 387,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase3_ckrs_baseline",
+          "root_id": "R0_PHASE3_BASELINE",
+          "family": "knowledge",
+          "path": "searches/capability-domain/roots-snapshot.json",
+          "line": 395,
+          "column": 31
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 410,
+      "locators_truncated": true
+    }
+  ]
+}

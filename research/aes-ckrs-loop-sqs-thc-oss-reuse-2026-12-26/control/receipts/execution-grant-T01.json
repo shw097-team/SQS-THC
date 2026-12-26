@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "EXECUTION_GRANT",
+  "activation_id": "act2-60aa6eb158c188ca",
+  "activation_digest": "aa057a1c48491313e653a873511f30a1ae10071cc0ef6e154df9465849211fcb",
+  "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+  "goal_digest": "4dbb9912ae7caaf2f9633daf1266ce5fb735d01a44633bda372c8127d0101535",
+  "plan_id": "plan-sqs-thc-oss-reuse-loop",
+  "plan_revision": 1,
+  "plan_digest": "4c688940038960370a51360f52fb42042bf0bb6acc6817e9a27972a71d93a24b",
+  "task_id": "T01",
+  "lane_id": "l1-external-adoption",
+  "role": "researcher",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/evidence"
+  ],
+  "profile": "aes-joint",
+  "mode": "M2",
+  "ticket_id": "tkt-7ee670a99985b916",
+  "attempt_id": "fde243ecaf9c23afc649e8dfdd0ae31dad1c574f8ba814a05e0d7574be4b847d",
+  "issuer": "main",
+  "lease_id": "lease-fb2f04cf6e47a868",
+  "fencing_token": "65891ff598dd2e9f03f351961e9f8bc8",
+  "aes_state_db": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26\\control\\state.db",
+  "issued_at": "2026-12-26T03:37:02Z",
+  "expires_at": 1798256522.015917,
+  "state": "ACTIVE",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "grant_id": "grant-2e72c6c747d60c44",
+  "digest": "81521d800b864dbb675e1250dd0d78f9242c74c3440b7cd813c495b8efa52a7b"
+}

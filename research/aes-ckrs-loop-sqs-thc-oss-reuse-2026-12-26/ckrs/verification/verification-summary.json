@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "cases": [
+    {
+      "case": "p4-author-design-only",
+      "claim_id": "C-P4-01-author-design-only-across-generations",
+      "challenge_receipt": "challenge-query-fbf72339bf05ee7e.json",
+      "verify_receipt": {
+        "ok": true,
+        "kind": "EvidenceVerifyReceipt",
+        "result_ref": "evidence-result.json",
+        "result_sha256": "ac400856a39366551e1ee874670aaea2dd8264c5bc60fec35635a36fed1ec139",
+        "research_status": "BLOCKED",
+        "claim_count": 1,
+        "claim_status_counts": {
+          "VERIFIED": 1
+        },
+        "source_records": 3,
+        "independent_origins": 3
+      },
+      "claim_status": "VERIFIED",
+      "claim_reason": "TWO_INDEPENDENT_SUPPORTS",
+      "independent_origins": 3,
+      "research_status": "BLOCKED",
+      "challenge_outcome": "RESISTED"
+    },
+    {
+      "case": "p4-hermes-version-drift",
+      "claim_id": "C-P4-02-hermes-target-version-drift",
+      "challenge_receipt": "challenge-query-04371b931a6e0272.json",
+      "verify_receipt": {
+        "ok": true,
+        "kind": "EvidenceVerifyReceipt",
+        "result_ref": "evidence-result.json",
+        "result_sha256": "96acaef754b33cd034c6bb43896154da9d74b9b2c7258445b9f10bed8fb2c92c",
+        "research_status": "BLOCKED",
+        "claim_count": 1,
+        "claim_status_counts": {
+          "VERIFIED": 1
+        },
+        "source_records": 3,
+        "independent_origins": 3
+      },
+      "claim_status": "VERIFIED",
+      "claim_reason": "TWO_INDEPENDENT_SUPPORTS",
+      "independent_origins": 3,
+      "research_status": "BLOCKED",
+      "challenge_outcome": "RESISTED"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "kind": "AES_ACTIVATION_RECEIPT_V2",
+  "ok": true,
+  "status": "LOCAL_TEST_ENV_ONLY",
+  "activation_id": "act2-60aa6eb158c188ca",
+  "profile": "aes-joint",
+  "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+  "mode": "M2",
+  "goal_binding_digest": "39831cd68c6d38209f6b6922ebb77200794a615a3d2b2e50529904f29803cc6a",
+  "goal_digest": "4dbb9912ae7caaf2f9633daf1266ce5fb735d01a44633bda372c8127d0101535",
+  "plan_id": "plan-sqs-thc-oss-reuse-loop",
+  "plan_revision": 1,
+  "plan_digest": "4c688940038960370a51360f52fb42042bf0bb6acc6817e9a27972a71d93a24b",
+  "lane_matrix_digest": "96528bd5915b0604f3dbe23db305a57efc61fe5d947b5ec7a9dda9af411052d7",
+  "host_capability_digest": "ef603e1b1f4e9588ca7447c5631a20d10b512b19babdda2c973141b4d1be010c",
+  "ckrs_binding_digest": "ec8214cdfee911f1242886c5ea7659729a06e6f30e8f0aa48895fac8f02aed39",
+  "lanes": [
+    {
+      "lane_id": "l1-external-adoption",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l1-external-adoption",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/evidence",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/replacement",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/tools",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/taxonomy",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/PLAN.md",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/TASKS.tsv"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-p4-u1",
+      "branch": "phase4/l1-external-adoption",
+      "base_commit": "8c8c4484eae422df8b3ec2ff42645b60c693bd30",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l2-minimal-core",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l2-minimal-core",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/minimal-core"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-p4-u2",
+      "branch": "phase4/l2-minimal-core",
+      "base_commit": "8c8c4484eae422df8b3ec2ff42645b60c693bd30",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l3-source-wheels",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l3-source-wheels",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/source-wheels"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-p4-u3",
+      "branch": "phase4/l3-source-wheels",
+      "base_commit": "8c8c4484eae422df8b3ec2ff42645b60c693bd30",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l4-verifier",
+      "role": "verifier_readonly",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l4-verifier",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control",
+        "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/README.md"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-p4-u4",
+      "branch": "phase4/l4-verifier",
+      "base_commit": "8c8c4484eae422df8b3ec2ff42645b60c693bd30",
+      "single_lane_reason": null
+    }
+  ],
+  "lane_waves": [
+    3,
+    1
+  ],
+  "authorized_by": "main",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "created_at": "2026-12-26T03:36:52Z",
+  "digest": "aa057a1c48491313e653a873511f30a1ae10071cc0ef6e154df9465849211fcb"
+}

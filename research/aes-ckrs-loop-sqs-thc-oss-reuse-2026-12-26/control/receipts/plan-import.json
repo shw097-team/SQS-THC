@@ -1,0 +1,210 @@
+{
+  "ok": true,
+  "goal_binding": {
+    "ok": true,
+    "schema_version": 1,
+    "kind": "GOAL_BINDING",
+    "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+    "goal_key": "4dbb9912ae7caaf2f9633daf1266ce5fb735d01a44633bda372c8127d0101535",
+    "goal_id": "goal-sqs-thc-oss-reuse-loop",
+    "goal_digest": "4dbb9912ae7caaf2f9633daf1266ce5fb735d01a44633bda372c8127d0101535",
+    "objective_digest": "ccab55ccb7a170d2547838a2b268cc082050ab21a9a94b9c7caad86ae91646d8",
+    "native_goal_ref": null,
+    "source": "PORTABLE_GOAL",
+    "bound_at": "2026-12-26T03:18:10Z",
+    "host_receipt_id": null,
+    "host_authenticity_verified": false,
+    "digest": "39831cd68c6d38209f6b6922ebb77200794a615a3d2b2e50529904f29803cc6a",
+    "reused": false
+  },
+  "plan_revision": {
+    "schema_version": 1,
+    "kind": "PLAN_REVISION",
+    "plan_id": "plan-sqs-thc-oss-reuse-loop",
+    "revision": 1,
+    "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "goal_id": "goal-sqs-thc-oss-reuse-loop",
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "task_id": "T01",
+        "depends_on": [],
+        "lane_id": "l1-external-adoption",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/evidence"
+        ],
+        "expected": "驗證 680 檔 corpus inventory、世代校正與 Phase1–3 baseline lineage",
+        "input_digest": "b8492e1333aed363d046429c072bebddf4130d87e4e44ed2a907ad8aa27d4404",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T01",
+        "rollback_ref": "git revert <commit-for-T01>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T02",
+        "depends_on": [],
+        "lane_id": "l1-external-adoption",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs"
+        ],
+        "expected": "建立 CKRS brief/OutcomeContract、scope/registry、12 query ledgers 與 O0–O8 JIT dynamic DAG",
+        "input_digest": "da89a44e9ee7e779cf7b19e84dd6542169073465f972c4dd56251d70cb550587",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T02",
+        "rollback_ref": "git revert <commit-for-T02>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T03",
+        "depends_on": [
+          "T01"
+        ],
+        "lane_id": "l1-external-adoption",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l1-external-adoption"
+        ],
+        "expected": "外部開源/插件/工具/套件與實際整合方案調研：逐域找成熟 native capability/evidence/architecture，含 web 查核、整合模式與退場",
+        "input_digest": "26a5a92cb747446466baae68e149b4f90cb6fd88e7c33e4581f0aba452184aac",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T03",
+        "rollback_ref": "git revert <commit-for-T03>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T04",
+        "depends_on": [
+          "T01"
+        ],
+        "lane_id": "l2-minimal-core",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l2-minimal-core"
+        ],
+        "expected": "導出 SQS-THC 不可外包的最小金融/治理/證據核心與最薄自建清單，以及可刪/可薄化/可外包邊界",
+        "input_digest": "5c44e6a408292c93a450e4515f3c46d18265db80dfa4b160623e8a031ea3dc78",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T04",
+        "rollback_ref": "git revert <commit-for-T04>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T05",
+        "depends_on": [
+          "T01"
+        ],
+        "lane_id": "l3-source-wheels",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l3-source-wheels"
+        ],
+        "expected": "讀 R3/R4/R5/R1/R2 與 Phase2/3 的具名輪子/工具/插件/整合方案與 440 registry，交叉比對實際可導入清單與衝突",
+        "input_digest": "c8eef0705d6aa1fc036b5d8a08219031f756fdbb359425ad214a3c2f08f11dad",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T05",
+        "rollback_ref": "git revert <commit-for-T05>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T06",
+        "depends_on": [
+          "T03",
+          "T04",
+          "T05"
+        ],
+        "lane_id": "l1-external-adoption",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/taxonomy"
+        ],
+        "expected": "建立七模式外部導入決策 taxonomy（REUSE_EXISTING_NATIVE/DIRECT_ADOPT_NATIVE/ADOPT_THIN_ADAPTER/CONDITIONAL_PILOT/REFERENCE_ONLY/DO_NOT_BUILD/MUST_SELF_KEEP）與逐域對映",
+        "input_digest": "e7080eb40fc52f3c68d65ec143d597eca6f1c836187e3163900eccb79deccd9e",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T06",
+        "rollback_ref": "git revert <commit-for-T06>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T07",
+        "depends_on": [
+          "T06"
+        ],
+        "lane_id": "l1-external-adoption",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables",
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/replacement",
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/tools"
+        ],
+        "expected": "產出完整外部導入裁決總表、最小自建清單、SWOF/FHS→AES/外部工具矩陣、外部方案整合證據",
+        "input_digest": "e95e314b4b5a0433b371269275d3a1ed200f3684c9a8b54473b8b67f5b38e0ea",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T07",
+        "rollback_ref": "git revert <commit-for-T07>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T08",
+        "depends_on": [
+          "T02",
+          "T07"
+        ],
+        "lane_id": "l1-external-adoption",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs/research-report.md",
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/deliverables"
+        ],
+        "expected": "撰寫 canonical 研究報告（13 dims、逐域裁決、實際整合藍圖、最小自建、證據/限制）及中文檔名交付",
+        "input_digest": "9b34727bbd645a72dc05807effb2b6970cbe6a3c5a967291180be5186048b80c",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T08",
+        "rollback_ref": "git revert <commit-for-T08>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T09",
+        "depends_on": [
+          "T07",
+          "T08"
+        ],
+        "lane_id": "l4-verifier",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/lanes/l4-verifier"
+        ],
+        "expected": "fresh l4-verifier 審查報告/總表/locators/claim ceiling/外部 tool 證據/最小自建邊界/母數",
+        "input_digest": "921970279f6bba1f423b7b2757791a84b38e7f2575a8646bde9230d4e9913d42",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T09",
+        "rollback_ref": "git revert <commit-for-T09>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T10",
+        "depends_on": [
+          "T08",
+          "T09"
+        ],
+        "lane_id": "l1-external-adoption",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/ckrs"
+        ],
+        "expected": "CKRS evidence-verify/challenge、strict report-audit、evidence ledger/coverage/reverse audit/intent quotes/source manifest/delivery manifest",
+        "input_digest": "096cb8d28818be90361a950825f7fb1051612f77536cfb1f43695f2ca1c56784",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T10",
+        "rollback_ref": "git revert <commit-for-T10>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T11",
+        "depends_on": [
+          "T10"
+        ],
+        "lane_id": "l4-verifier",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control"
+        ],
+        "expected": "AES plan import/binding/activation/grant/verify、loop audit 保留、AES root manifest、acceptance summary",
+        "input_digest": "e722aa6d0bf92ab1ffb66d4acdb2466c7ec0f217ccedfea6a78c6037bf1b695b",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T11",
+        "rollback_ref": "git revert <commit-for-T11>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T12",
+        "depends_on": [
+          "T11"
+        ],
+        "lane_id": "l4-verifier",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/control",
+          "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/readme.md"
+        ],
+        "expected": "sync repo mirror、commit、push GitHub 並讀回最終 remote HEAD 與關鍵檔 SHA-256",
+        "input_digest": "0c3a523c127538efd25051d8a9289fc01d799f24a079747803e3324efa3c15c0",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv#T12",
+        "rollback_ref": "git revert <commit-for-T12>; regenerate from control/state.db and scripts/"
+      }
+    ],
+    "change_reason": "Initial Phase-4 external OSS/tool adoption and minimal self-build research plan",
+    "actor": "main",
+    "created_at": "2026-12-26T03:18:11Z",
+    "digest": "4c688940038960370a51360f52fb42042bf0bb6acc6817e9a27972a71d93a24b"
+  },
+  "reused": false
+}

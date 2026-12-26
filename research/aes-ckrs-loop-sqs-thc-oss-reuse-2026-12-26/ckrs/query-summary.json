@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "kind": "QuerySummary",
+  "computed_from_ledgers": true,
+  "generated_at": "2026-12-26T03:36:05.042405+00:00",
+  "state_dir_ref": ".",
+  "ledger_count": 12,
+  "total_hits": 47500,
+  "by_operation_status": {
+    "SUCCESS": 12
+  },
+  "by_retrieval_mode": {
+    "exact_lexical_ripgrep": 12
+  },
+  "queries": [
+    {
+      "ledger_ref": "searches/openspec/query-ledger.json",
+      "query": "OpenSpec",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:36:43.960834+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 6139,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/hermes/query-ledger.json",
+      "query": "Hermes",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:36:50.432785+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 8086,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/sqlite/query-ledger.json",
+      "query": "SQLite",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:36:53.868139+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 2249,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/duckdb/query-ledger.json",
+      "query": "DuckDB",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:36:57.383541+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 2736,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/mlflow/query-ledger.json",
+      "query": "MLflow",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:37:00.075753+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1147,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/pytest/query-ledger.json",
+      "query": "pytest",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:37:03.683798+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 2689,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/hypothesis/query-ledger.json",
+      "query": "Hypothesis",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:37:13.130944+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 13964,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/temporal/query-ledger.json",
+      "query": "Temporal",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:37:16.599988+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 2709,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/mcp/query-ledger.json",
+      "query": "MCP",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:37:21.284718+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 4780,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/external-wheels/query-ledger.json",
+      "query": "外部輪子",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:37:24.727234+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1219,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/ai-to-ai/query-ledger.json",
+      "query": "AI-to-AI",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:37:26.902793+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 157,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/microrefactor/query-ledger.json",
+      "query": "微重構",
+      "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "created_at": "2026-12-26T02:37:29.824767+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1625,
+      "findings_truncated": true,
+      "findings_ref": null
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

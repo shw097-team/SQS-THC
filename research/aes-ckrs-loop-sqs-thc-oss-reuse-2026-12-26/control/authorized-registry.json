@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+  "allowed_base": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace",
+  "roots": [
+    {
+      "root_id": "R4_PRO_TECH_DOC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-26:global-domain:R4",
+      "path": "source/歷史資料庫/【4】專業技術文檔",
+      "kind": "markdown_professional_technical_corpus"
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-26:global-domain:R1",
+      "path": "source/歷史資料庫/【1】SQS-THC",
+      "kind": "markdown_original_engineering_corpus"
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-26:global-domain:R2",
+      "path": "source/歷史資料庫/【2】設計原意",
+      "kind": "markdown_original_design_corpus"
+    },
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-26:global-domain:R3",
+      "path": "source/歷史資料庫/【3】升級規劃",
+      "kind": "markdown_upgrade_planning_corpus"
+    },
+    {
+      "root_id": "R5_LEGACY_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-task-2026-12-26:global-domain:R5",
+      "path": "source/歷史資料庫/【5】舊版封存",
+      "kind": "markdown_legacy_archive_corpus"
+    },
+    {
+      "root_id": "R0_PHASE1_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "session-2026-12-25:phase1",
+      "path": "research/aes-ckrs-loop-sqs-thc-2026-12-25/ckrs",
+      "kind": "prior_phase1_ckrs_baseline"
+    },
+    {
+      "root_id": "R0_PHASE2_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "session-2026-12-25:phase2",
+      "path": "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/ckrs",
+      "kind": "prior_phase2_ckrs_baseline"
+    },
+    {
+      "root_id": "R0_PHASE3_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-oss-reuse-2026-12-26",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "session-2026-12-26:phase3",
+      "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs",
+      "kind": "prior_phase3_ckrs_baseline"
+    }
+  ]
+}

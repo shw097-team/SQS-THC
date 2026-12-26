@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "DISPATCH_TICKET",
+  "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+  "plan_id": "plan-sqs-thc-oss-reuse-loop",
+  "plan_revision": 1,
+  "plan_digest": "4c688940038960370a51360f52fb42042bf0bb6acc6817e9a27972a71d93a24b",
+  "activation_id": "act2-60aa6eb158c188ca",
+  "task_id": "T01",
+  "lane_id": "l1-external-adoption",
+  "role": "researcher",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/evidence"
+  ],
+  "base_commit": "8c8c4484eae422df8b3ec2ff42645b60c693bd30",
+  "expected_output_schema": "AES_TASK_RESULT_V1",
+  "single_use_nonce": "cd3503fb85314da2683df4e9052d1139",
+  "issued_by": "main",
+  "issued_at": "2026-12-26T03:37:02Z",
+  "expires_at": 1798256522.015917,
+  "state": "ISSUED",
+  "host_authenticity_verified": false,
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "ticket_id": "tkt-7ee670a99985b916",
+  "digest": "7f5dee5d34c829ce63f12aa636170e6b06f1012f673b73f5271f324f6df34f55"
+}

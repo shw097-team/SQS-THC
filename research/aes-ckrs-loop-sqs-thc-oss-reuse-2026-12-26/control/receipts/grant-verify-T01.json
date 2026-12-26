@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "GRANT_VERIFICATION_RECEIPT",
+  "verification_id": "gv-a56b39a76bdc5c8b",
+  "grant_id": "grant-2e72c6c747d60c44",
+  "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+  "lease_id": "lease-fb2f04cf6e47a868",
+  "attempt_id": "fde243ecaf9c23afc649e8dfdd0ae31dad1c574f8ba814a05e0d7574be4b847d",
+  "fencing_token": "65891ff598dd2e9f03f351961e9f8bc8",
+  "role": "researcher",
+  "verified_at": "2026-12-26T03:37:02Z",
+  "state_revision": 5,
+  "inputs_digest": "31d33ffaeb4638bbb3562eb5f2d04f44bdd614cbb51d6b2ba1ca9705c10e04fc",
+  "decision": "ALLOW",
+  "reasons": [],
+  "task_id": "T01",
+  "lane_id": "l1-external-adoption",
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/evidence"
+  ],
+  "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
+  "host_authenticity_verified": false,
+  "digest": "9d5042045bdb41e1d8665ac8320b3c829b7e897d8d8a3a1023562c0d19038b0f",
+  "ok": true,
+  "exit_code": 0
+}

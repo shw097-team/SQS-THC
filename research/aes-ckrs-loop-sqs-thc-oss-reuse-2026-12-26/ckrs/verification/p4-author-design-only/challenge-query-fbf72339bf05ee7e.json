@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "ChallengeQueryReceipt",
+  "query": "release: GRANTED",
+  "query_sha256": "fbf72339bf05ee7e041d72373f2752d8567ef86e12399390b58fdd41595f1b83",
+  "executed_at": "2026-12-26T03:11:18.443631+00:00",
+  "query_exit": 0,
+  "execution_basis": "LOCAL_SOURCE_SCAN",
+  "claim_id": "C-P4-01-author-design-only-across-generations",
+  "claim_digest": null,
+  "tested_candidates": 3,
+  "searched_source_hashes": [
+    "cb90d882563e1d0f719c0fcd94543cb68164eb69fb7a3286e8a76026c259b5fb",
+    "cb90d882563e1d0f719c0fcd94543cb68164eb69fb7a3286e8a76026c259b5fb",
+    "cb90d882563e1d0f719c0fcd94543cb68164eb69fb7a3286e8a76026c259b5fb"
+  ],
+  "matched_source_ids": [],
+  "matched_locators": [],
+  "counterexamples": []
+}

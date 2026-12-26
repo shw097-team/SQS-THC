@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "kind": "PHASE4_RESEARCH_ACCEPTANCE_SUMMARY",
+  "created_at": "2026-12-26T03:38:14.167636+00:00",
+  "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+  "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_AND_LOCAL_STRUCTURAL_RECEIPTS_ONLY",
+  "host_authenticity_verified": false,
+  "checks": {
+    "T01": true,
+    "T02": true,
+    "T03": true,
+    "T04": true,
+    "T05": true,
+    "T06": true,
+    "T07": true,
+    "T08": true,
+    "T09": true,
+    "T10": true,
+    "T11": true,
+    "T12": false
+  },
+  "passed": 11,
+  "total": 12,
+  "ok": false,
+  "artifact_facts": {
+    "corpus_files": 680,
+    "candidate_rows": 61,
+    "domain_count": 14,
+    "zone_count": 17,
+    "blueprint_count": 10,
+    "minimal_self_build_count": 8,
+    "decision_counts": {
+      "ADOPT_THIN_ADAPTER": 12,
+      "CONDITIONAL_PILOT": 16,
+      "DIRECT_ADOPT_NATIVE": 14,
+      "DO_NOT_BUILD": 5,
+      "REFERENCE_ONLY": 12,
+      "REUSE_EXISTING_NATIVE": 2
+    },
+    "jit_status": "COMPLETE",
+    "ckrs_overall_research_status": "BLOCKED"
+  },
+  "receipt_hashes": {
+    "aes_version": "7d047bfffa797b1addf7f0d942ce271616a9ceee917f4e8b948cbab7766a1534",
+    "aes_doctor": "3c3db9cc5bcc364f65b63e3a9b9e39582fbb72b0fcc0aef394815c5ac4e4f6df",
+    "ckrs_version": "4b8fddb36709a3be2bda3b039e153bd84514529a0f79c71e0ab1a1a8ba6a8afd",
+    "ckrs_report_audit": "545cb5e02cb8de4d6db8c59913f538504b9498ff451f3aaf0495abbf1a5f60f9",
+    "ckrs_source_manifest": "f42e474dde402f309e1d3f9a8de048a6b788e486fa69adce66c43bc27f78b043",
+    "ckrs_verification_summary": "e1bc2d176c6a711d4710bc034fe5c7f0b1b5b69ef74ddfcc774f536bb49e26a1",
+    "ckrs_delivery_manifest": "2d8b6b6007dcd53e7794e4b5a6ffe983fe1ed57310d59d91b7b290bd28f9c352",
+    "ckrs_manifest_verify": "7b9dcde107cb085daa54ec2f11ddfb9433ab2bb474e4f3a0548a2e6737a708d7",
+    "ckrs_binding": "cc00866d93f3a761847aaada3ca224a5c20f6207e792e3940018f8fc3c98c3e6",
+    "aes_plan_import": "81f3a96a0bdfa10dc21fe0f73d13de58d845c917875fc90ea09142de24642567",
+    "aes_activation": "77efa41eee1113c44489a6c163832fed7221e00865e8ccb0a20dbb4dea505b3e",
+    "aes_grant_verify": "7529655021ce4b567d31ab1416511bd3751e17560029363e21c3d5e32d5a36bf",
+    "aes_loop_audit": "f2b2db7f2795c25d07b8ad860ad0d525578f2b7adaab4d0705b75161d552a62a",
+    "locator_validation": "7a13d002a1a7fad6824fcbf8e442444c3cd020c6ad26a885ca10043e0a52b8ad",
+    "verifier_report": "9c5d3688ca20264964fd8d3ee7eac1975314ef394334d194c120f918cedc5e17",
+    "verifier_rereview": "60238cf4be8aa5c19a0ca6aa05e836f9f03e92edd0175aaf942f0cdea6ce7efa"
+  },
+  "limitations": [
+    "Checks are local structural/file checks only; not semantic truth, runtime or production acceptance.",
+    "AES packaged loop audit FAIL_CLOSED is preserved separately and not hidden by this summary.",
+    "Internal verifier lane is same-model, not external R16/R18 or host attestation.",
+    "CKRS overall research_status=BLOCKED because coverage channels are empty; only 2 material claims are claim-level VERIFIED.",
+    "GitHub readback proves remote path presence and SHA-256 equality only, not release or host attestation.",
+    "All source corpus files are author-side design/research documents; R3/R5 contain AES/CKRS literal 0.",
+    "External tools are adoption candidates only: not installed, not license-cleared, not Windows-probed, not qualified."
+  ]
+}

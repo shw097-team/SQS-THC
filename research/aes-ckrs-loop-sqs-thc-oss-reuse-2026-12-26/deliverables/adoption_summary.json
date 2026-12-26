@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "PHASE4_ADOPTION_SUMMARY",
+  "generated_on": "2026-12-26",
+  "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_AND_LOCAL_STRUCTURAL_RECEIPTS_ONLY",
+  "decision_legend": {
+    "REUSE_EXISTING_NATIVE": "優先重用已存在之原 SQS/Fabric/SBL/HGK/Hermes/Codex/Windows 資產與原 Writer；不新增第二控制/真相",
+    "DIRECT_ADOPT_NATIVE": "成熟外部 OSS/標準/工具可直接採用其 native 能力，配合 pin/license/probe/consumer 後可節省自建",
+    "ADOPT_THIN_ADAPTER": "外部能力成熟但必須以薄 adapter/typed port 接我方 domain contract；不得把外部模型當我方 canonical",
+    "CONDITIONAL_PILOT": "只在具名 Need/量測瓶頸/原 Owner 核准後隔離試點；不預設安裝、不可成 critical path",
+    "REFERENCE_ONLY": "只作方法/設計/規格/benchmark 參考，不可直接運行或作為 requirement/admission",
+    "DO_NOT_BUILD": "不建議自建，也不預設導入（多為第二 DB/Queue/Scheduler/AgentOS/平台）；無 Need 不碰",
+    "MUST_SELF_KEEP": "不可外包之金融/風控/治理/證據/核心契約；只能自建最小 invariant 與端口"
+  },
+  "candidate_count": 61,
+  "decision_counts": {
+    "ADOPT_THIN_ADAPTER": 12,
+    "CONDITIONAL_PILOT": 16,
+    "DIRECT_ADOPT_NATIVE": 14,
+    "DO_NOT_BUILD": 5,
+    "REFERENCE_ONLY": 12,
+    "REUSE_EXISTING_NATIVE": 2
+  },
+  "all_candidates_status": "HOLD_NOT_INSTALLED_NEED_FITGAP",
+  "domain_count": 14,
+  "zone_count": 17,
+  "blueprint_count": 10,
+  "minimal_self_build_count": 8,
+  "source_refs": "R3/R5/R4/R1/R2 + Phase1–3 baseline + fresh Phase4 web evidence (W4-01..03; 3 query groups returned, MLflow/Hermes not returned this run)",
+  "candidate_count_reconciliation": {
+    "lane_l1_survey_rows": 63,
+    "main_master_candidate_rows": 61,
+    "explanation": "l1 U1-01..U1-63 is a survey of 63 observations (including merged/duplicated items and the internal SWNDF source concept). Main synthesizes 61 adoption rows A-01..A-61 by splitting AES/CKRS into A-01/A-02, merging co-adopted same-boundary tools (e.g. Git/GitHub, SQLite WAL/FTS5, vector/graph DB family, cloud protocol/infra variants), excluding the non-installable internal SWNDF concept from the external-candidate table (kept in MUST_SELF_KEEP/domain boundary), and adding Phase2/3-registry candidates such as MCP, Ruff, Superpowers/gstack/GSD, Prometheus/Grafana and UI/backup/reference tools. The two tables are different units and must not be added; neither number is an installed/qualified count.",
+    "retained_internal_concept": "U1-34 SWNDF retained as source-concept / MUST_SELF_KEEP boundary, not counted as external installable candidate",
+    "important": "Not an installation or procurement list; every row remains research/HOLD_NOT_INSTALLED."
+  },
+  "not_claimed": [
+    "no installed/qualified/license-cleared",
+    "no production/live/broker write",
+    "no R16/R18/host attestation",
+    "no Owner approval",
+    "no SWOF/FHS implementation/availability"
+  ]
+}

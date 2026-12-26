@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "PHASE4_WEB_EVIDENCE",
+  "search_date": "2026-12-26",
+  "evidence_policy": "PUBLIC_WEB_SEARCH_SUPPORT_ONLY_NOT_ADMISSION",
+  "queries_attempted": [
+    "OpenSpec official releases v2.4 GitHub Fission-AI documentation",
+    "DuckDB Parquet official documentation SQLite FTS5 WAL official",
+    "pytest Hypothesis official documentation property based testing",
+    "MLflow official tracking model registry documentation",
+    "Hermes agent v0.23.2 official release documentation NousResearch"
+  ],
+  "topics_returned": [
+    {"id": "W4-01", "tool": "OpenSpec", "evidence": "WEB_SEARCH_PUBLIC_SUPPORT", "observed": "v2.4.0 (2026-12-11) and latest v2.4.2 (2026-12-21); official release/changelog/.agents/skills/supported coding tools summary", "cannot_support": ["installed", "qualified", "PIPD canonical", "license cleared"]},
+    {"id": "W4-02", "tool": "DuckDB / SQLite", "evidence": "WEB_SEARCH_PUBLIC_SUPPORT", "observed": "official DuckDB Parquet read/write docs; SQLite FTS5 docs; SQLite WAL locking/checkpoint/VFS caveats", "cannot_support": ["installed", "format upgrade", "financial truth", "Rights/PIT bypass"]},
+    {"id": "W4-03", "tool": "pytest / Hypothesis", "evidence": "WEB_SEARCH_PUBLIC_SUPPORT", "observed": "pytest official docs (fixtures/parametrisation/plugins/scope/raises/warnings); Hypothesis official docs latest page 6.179.2, quickstart code sample 6.179.0; design notes plugin not native but integrates with pytest", "cannot_support": ["independent R16", "domain oracle", "Owner approval"]}
+  ],
+  "queries_not_returned_this_run": ["MLflow", "Hermes v0.23.2"],
+  "not_returned_policy": "Treat as unverified this run; Phase2/Phase3 baseline evidence may be cited only as baseline, not fresh.",
+  "baseline_refs": [
+    "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/tools/external-tool-evidence.md",
+    "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/tools/external-tool-evidence-phase3.md"
+  ],
+  "limitations": [
+    "Public search summaries only; no runtime/license/SBOM/CVE/Windows qualification.",
+    "Only first three query groups returned in this call.",
+    "440 source technology identities were not individually web-checked.",
+    "Replay limitation: W4-01..03 are recorded session search-summary observations; raw per-call payload is not replayable in the compacted/replayed environment and is supplementary public-document support only."
+  ]
+}

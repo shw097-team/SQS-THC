@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "EvidenceChallengeResult",
+  "created_at": "2026-12-26T03:11:19.529529+00:00",
+  "status": "COMPLETED",
+  "challenge_query": "HOST_INSTALLED: YES",
+  "challenge_outcome": "RESISTED",
+  "challenge_executed": true,
+  "tested_candidates": 3,
+  "claim_id": "C-P4-02-hermes-target-version-drift",
+  "claim_digest": null,
+  "vacuous": false,
+  "challenge_execution_basis": "LOCAL_SOURCE_SCAN_EXECUTED_BY_COMMAND",
+  "prior_conclusion": "Hermes 目標版本在作者文件中由 v0.22.5、v0.23.1 漂移至 v0.23.2，全屬作者設計 pin，非本機安裝證明。",
+  "revised_conclusion": "Hermes 目標版本在作者文件中由 v0.22.5、v0.23.1 漂移至 v0.23.2，全屬作者設計 pin，非本機安裝證明。",
+  "counterexamples": [],
+  "revision_basis": "NO_COUNTEREXAMPLE_KEEP_PRIOR",
+  "raw_query": {
+    "query": "HOST_INSTALLED: YES",
+    "matched": 0,
+    "matched_source_ids": [],
+    "matched_locators": [],
+    "receipt_ref": "challenge-query-04371b931a6e0272.json",
+    "receipt_sha256": "b5abe8d81d5843771a6853a608674ad0ba3b412c3633570f06900cb77e1efd1a",
+    "query_exit": 0
+  },
+  "challenge_query_receipt": {
+    "kind": "ChallengeQueryExecution",
+    "query": "HOST_INSTALLED: YES",
+    "query_sha256": "04371b931a6e027279b9616ee1422b56fe6e2879450d688d1da93ee9a3de92ae",
+    "executed_at": "2026-12-26T03:11:19.529529+00:00",
+    "execution_basis": "LOCAL_SOURCE_SCAN",
+    "matched_source_ids": [],
+    "matched_locators": [],
+    "source_text_hashes": {},
+    "receipt_ref": "challenge-query-04371b931a6e0272.json",
+    "receipt_sha256": "b5abe8d81d5843771a6853a608674ad0ba3b412c3633570f06900cb77e1efd1a"
+  },
+  "experiment": {
+    "status": "NOT_RUN",
+    "claim_passed": false
+  },
+  "worker_dispute": {
+    "status": "NO_DISPUTE",
+    "resolved_by_vote": false,
+    "values": [],
+    "winner": null
+  }
+}

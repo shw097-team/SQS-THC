@@ -1,0 +1,67 @@
+{
+  "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+  "status": "RESOLVED",
+  "authorization_basis": "USER_EXPLICIT_PHASE4_EXTERNAL_ADOPTION_MINIMAL_BUILD_RESEARCH_2026_12_26",
+  "authorized_sources": [
+    {
+      "id": "R1_SQS_THC",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【1】SQS-THC",
+      "read_only": true,
+      "role": "original_engineering_docs"
+    },
+    {
+      "id": "R2_DESIGN_INTENT",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【2】設計原意",
+      "read_only": true,
+      "role": "original_design_intent"
+    },
+    {
+      "id": "R3_UPGRADE_PLAN",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【3】升級規劃",
+      "read_only": true,
+      "role": "upgrade_planning"
+    },
+    {
+      "id": "R4_PRO_TECH_DOC",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【4】專業技術文檔",
+      "read_only": true,
+      "role": "professional_technical_corpora"
+    },
+    {
+      "id": "R5_LEGACY_ARCHIVE",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【5】舊版封存",
+      "read_only": true,
+      "role": "legacy_archive"
+    },
+    {
+      "id": "R0_PHASE1",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-2026-12-25",
+      "read_only": true,
+      "role": "phase1_prior_research"
+    },
+    {
+      "id": "R0_PHASE2",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-upgrade-2026-12-25",
+      "read_only": true,
+      "role": "phase2_upgrade_research"
+    },
+    {
+      "id": "R0_PHASE3",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-global-domain-2026-12-26",
+      "read_only": true,
+      "role": "phase3_global_domain_research"
+    }
+  ],
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26"
+  ],
+  "public_web": "ALLOWED_SUPPLEMENTARY_FOR_EXTERNAL_TOOL_AND_INTEGRATION_SOLUTION_EVIDENCE_ONLY",
+  "constraints": [
+    "only authorized roots and public web search/fetch for external adoption evidence",
+    "no credentials/secrets in artifacts/logs/git",
+    "SWOF/FHS remain unimplemented and unverified as base; replace their requirements by AES full-stack/full-inner-chain or verified external tools",
+    "preserve financial authority: src/kernel/fsdt, R02/R09/R00/R13/R16/R18, HG-KSEOS; FIN_ORDER=DENY",
+    "no author-side design/local receipt/hash/CI/web-hit promoted to runtime/production/host attestation/R16/R18",
+    "every external adoption claim separates license/version/Windows/probe/consumer/ProviderOFF/exit; none installed by research"
+  ]
+}

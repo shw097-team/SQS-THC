@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "EvidenceChallengeResult",
+  "created_at": "2026-12-26T03:11:18.457595+00:00",
+  "status": "COMPLETED",
+  "challenge_query": "release: GRANTED",
+  "challenge_outcome": "RESISTED",
+  "challenge_executed": true,
+  "tested_candidates": 3,
+  "claim_id": "C-P4-01-author-design-only-across-generations",
+  "claim_digest": null,
+  "vacuous": false,
+  "challenge_execution_basis": "LOCAL_SOURCE_SCAN_EXECUTED_BY_COMMAND",
+  "prior_conclusion": "R3/R5 這三份主要世代文件仍為作者端 AUTHOR_DESIGN_ONLY 設計，非 Owner/Reader 核准或 Host 實測。",
+  "revised_conclusion": "R3/R5 這三份主要世代文件仍為作者端 AUTHOR_DESIGN_ONLY 設計，非 Owner/Reader 核准或 Host 實測。",
+  "counterexamples": [],
+  "revision_basis": "NO_COUNTEREXAMPLE_KEEP_PRIOR",
+  "raw_query": {
+    "query": "release: GRANTED",
+    "matched": 0,
+    "matched_source_ids": [],
+    "matched_locators": [],
+    "receipt_ref": "challenge-query-fbf72339bf05ee7e.json",
+    "receipt_sha256": "4d739e695779e50ce4fe31d2e706ffd26dbd7e3c56245af1f82c690292fec499",
+    "query_exit": 0
+  },
+  "challenge_query_receipt": {
+    "kind": "ChallengeQueryExecution",
+    "query": "release: GRANTED",
+    "query_sha256": "fbf72339bf05ee7e041d72373f2752d8567ef86e12399390b58fdd41595f1b83",
+    "executed_at": "2026-12-26T03:11:18.457595+00:00",
+    "execution_basis": "LOCAL_SOURCE_SCAN",
+    "matched_source_ids": [],
+    "matched_locators": [],
+    "source_text_hashes": {},
+    "receipt_ref": "challenge-query-fbf72339bf05ee7e.json",
+    "receipt_sha256": "4d739e695779e50ce4fe31d2e706ffd26dbd7e3c56245af1f82c690292fec499"
+  },
+  "experiment": {
+    "status": "NOT_RUN",
+    "claim_passed": false
+  },
+  "worker_dispute": {
+    "status": "NO_DISPUTE",
+    "resolved_by_vote": false,
+    "values": [],
+    "winner": null
+  }
+}

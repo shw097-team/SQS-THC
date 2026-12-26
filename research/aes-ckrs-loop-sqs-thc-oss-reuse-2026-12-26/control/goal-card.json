@@ -1,0 +1,35 @@
+{
+  "goal_id": "goal-sqs-thc-oss-reuse-loop",
+  "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+  "objective": "以本 session SQS-THC Phase1–3 研究結果（意圖/原意/需求總表與全域研究鑑定；全域產品、技術、功能、能力域及外部技術整合總表與研究報告）為主角度，重新對 source/歷史資料庫 680 檔做研究分析、交叉比對、鑑定評估；整理 SQS-THC 哪些設計/基礎設施/產品/技術/功能/能力域可大幅整合導入外部開源、插件、工具、套件與實際整合方案的原生能力、證據、設計架構，避免重造輪子，讓我方自建僅最小、最簡、最薄、最快；產出逐域導入裁決總表與完整研究報告；SWOF/FHS 未證需求以 AES 全棧/全內鏈或已查核外部工具取代；完成 Goal/PLAN/TASKS、JIT+HARNESS+LOOP+動態 DAG、多子代理並行、AES/CKRS receipts、manifest，全部置於 workspace research，push GitHub shw097-team/SQS-THC 並讀回驗證。",
+  "constraints": [
+    "Phase1–3 研究結果為主角度；source/歷史資料庫 680 檔為授權基礎 corpus；不得改寫來源",
+    "不得把 SWOF/FHS 當已實作基座；未證需求一律以 AES 全棧/全內鏈或已查核外部工具取代",
+    "外部 OSS/工具/插件/整合方案必須列版本/官方來源/授權/整合模式/負例/退場；研究不等於安裝或 Qualified",
+    "Main 是唯一 canonical writer；子代理只寫自己 disjoint lane 目錄",
+    "不得把作者設計、local receipts、CI、hash、web hit 升格 runtime/production/host attestation/R16/R18",
+    "所有本地 receipts TEST_ENV_ONLY、host_authenticity_verified=false；credential 不入檔"
+  ],
+  "verification": [
+    "AES 1.0.0/AMBP r14 + CKRS 0.7.0 doctor VERIFIED_READBACK",
+    "680 檔 corpus inventory 沿用並驗證（R1–R5 totals/世代校正）",
+    "CKRS brief/O0–O8 JIT COMPLETE；O4 report-audit；O6 verifier challenge",
+    "3 條研究 lane + 1 fresh verifier lane 並行、精確 locators/claims/commit",
+    "逐域導入裁決總表（採用/薄adapter/條件試點/參考/不可取代）＋最小自建邊界表",
+    "SWOF/FHS→AES/外部工具取代矩陣；外部方案實際整合架構（native capability/evidence/design pattern）",
+    "canonical report 覆蓋 13 dimensions + 680 檔附錄；strict report-audit ok",
+    "CKRS verify/challenge/report-audit/manifests + AES activation/grant/verify + acceptance summary",
+    "GitHub push 成功且最終 remote HEAD 與 key files SHA-256 readback 一致"
+  ],
+  "stop_conditions": [
+    "授權來源不可讀或超 scope",
+    "CKRS/AES gate fail 無誠實處理",
+    "衝突無 Owner 裁決時保留 HOLD",
+    "GitHub readback 失敗",
+    "使用者取消"
+  ],
+  "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26/analysis/acceptance-cases.tsv",
+  "scope_ref": "scope:sqs-thc-oss-reuse-2026-12-26",
+  "source": "PORTABLE_GOAL",
+  "native_goal_ref": "goals__create_goal:01a2ad4c-fc0f-7c12-a5b5-ef4586750678"
+}

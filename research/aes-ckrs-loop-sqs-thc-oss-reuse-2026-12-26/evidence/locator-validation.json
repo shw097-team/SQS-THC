@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "PHASE4_LOCATOR_VALIDATION",
+  "checked_files": [
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26\\ckrs\\research-report.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26\\replacement\\sw-of-fhs-to-aes-phase4-matrix.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26\\deliverables\\EXTERNAL_ADOPTION_MASTER_TABLE.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26\\lanes\\l1-external-adoption\\lane-report.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26\\lanes\\l2-minimal-core\\lane-report.md",
+    "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26\\lanes\\l3-source-wheels\\lane-report.md"
+  ],
+  "locator_occurrences": 60,
+  "editorial_ellipsis_skipped": 0,
+  "valid_locator_occurrences": 60,
+  "distinct_cited_source_files": 23,
+  "by_root": {
+    "R1_SQS_THC": 8,
+    "R2_DESIGN_INTENT": 7,
+    "R3_UPGRADE_PLAN": 20,
+    "R4_PRO_TECH_DOC": 6,
+    "R5_LEGACY_ARCHIVE": 19
+  },
+  "invalid_count": 0,
+  "invalid_sample": [],
+  "limitations": "Membership and line bounds only; not semantic entailment."
+}

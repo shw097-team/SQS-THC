@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "kind": "OutcomeJitDag",
+  "created_at": "2026-12-26T02:36:27.517533+00:00",
+  "status": "COMPLETE",
+  "brief_sha256": "5ad501a82e3a67b4331ee07736d669fa03d1229380256b8ef0f7770c586a374b",
+  "brief_kind": "ResearchBrief",
+  "research_mode": "adaptive",
+  "outcome_contract": {
+    "schema_version": 1,
+    "kind": "OutcomeContract",
+    "objective": "以本 session SQS-THC Phase1–3 研究結果為主角度，整合意圖／原意／需求總表與全域研究鑑定報告、全域產品／技術／功能／能力域及外部技術整合總表與研究報告，對 source/歷史資料庫 680 檔重新研究分析、交叉比對、鑑定評估；以用戶原始意圖、設計原意、需求、痛點、功能、定位、目標為基礎，比較並整理 SQS-THC 哪些設計、基礎設施、產品、技術、功能、能力域可大幅整合導入外部開源／插件／工具／套件與實際整合方案的原生能力、證據、設計架構，避免重造外界輪子，讓我方僅須最小、最簡、最薄、最快的自建與自設計；保留反證、取捨、建議、證據與限制，並以 AES 全棧取代 SWOF/FHS 未證基座。",
+    "language": "zh-Hant",
+    "research_mode": "adaptive",
+    "requested_dimensions": [
+      "original_intent",
+      "design_intent",
+      "requirements",
+      "pain_points",
+      "functions",
+      "positioning",
+      "goals",
+      "comparison",
+      "counterevidence",
+      "tradeoffs",
+      "recommendation",
+      "evidence",
+      "limitations"
+    ],
+    "minimum_depth": "multi_lane",
+    "evidence_policy": {
+      "citations": "exact_readable_locator_and_excerpt",
+      "min_independent_origins_for_verified": 2,
+      "semantic_alignment_required_for_material_verified": true,
+      "semantic_alignment_if_absent": "NOT_PERFORMED",
+      "challenge_policy": "trigger_only",
+      "preserve_contrary_evidence": true,
+      "missing_source_is_not_zero_results": true
+    },
+    "budget_profile": {
+      "reference_baseline": "native",
+      "soft_multipliers": {
+        "wall": 1.5,
+        "total_tokens": 2.0
+      },
+      "hard_stop_policy": "stop_or_degrade_before_overrun; never invent telemetry",
+      "token_allocation_targets": {
+        "core_reading_reasoning_report": 0.6,
+        "evidence_and_citations": 0.15,
+        "triggered_verification": 0.1,
+        "orchestration_and_artifacts_max": 0.1
+      },
+      "enforcement": "ADVISORY_UNLESS_HOST_BUDGET_LEDGER_ENFORCED"
+    },
+    "canonical_report": "research-report.md",
+    "required_sections": [
+      "summary",
+      "findings",
+      "evidence",
+      "limitations"
+    ],
+    "lazy_artifacts": [
+      "evidence-ledger.md",
+      "coverage-matrix.csv",
+      "source-manifest.json",
+      "reverse-audit.md",
+      "intent-quotes.md"
+    ],
+    "artifact_policy": "materialize_only_when_requested_or_gap_requires",
+    "coverage_obligations": {
+      "requested_dimensions": [
+        "original_intent",
+        "design_intent",
+        "requirements",
+        "pain_points",
+        "functions",
+        "positioning",
+        "goals",
+        "comparison",
+        "counterevidence",
+        "tradeoffs",
+        "recommendation",
+        "evidence",
+        "limitations"
+      ],
+      "source_inventory_required": true,
+      "later_or_contrary_sources_required": true,
+      "minimum_depth": "multi_lane",
+      "audit_thresholds": {
+        "min_locators": 12,
+        "min_distinct_source_files": 3,
+        "min_source_coverage_ratio": 0.25,
+        "strict_coverage_recommended": true,
+        "min_source_coverage_note": "ratio of referenced filenames to authorized source inventory; advisory heuristic, not proof of reading"
+      }
+    },
+    "dynamic_dag": {
+      "controller": "ckrs jit-init / jit-advance / jit-status",
+      "executable": true,
+      "static_bundle_is_dag": false,
+      "nodes": [
+        {
+          "id": "O0",
+          "purpose": "corpus map and prompt obligations",
+          "trigger": "always"
+        },
+        {
+          "id": "O1",
+          "purpose": "parallel targeted retrieval",
+          "trigger": "always"
+        },
+        {
+          "id": "O2",
+          "purpose": "coverage outline across requested dimensions",
+          "trigger": "always"
+        },
+        {
+          "id": "O3",
+          "purpose": "deep read and cross-document synthesis",
+          "trigger": "always"
+        },
+        {
+          "id": "O4",
+          "purpose": "coverage gap check",
+          "trigger": "always"
+        },
+        {
+          "id": "O1b",
+          "purpose": "JIT targeted re-read on coverage gap",
+          "trigger": "gap_detected",
+          "optional": true
+        },
+        {
+          "id": "O3b",
+          "purpose": "JIT gap synthesis then O4 recheck",
+          "trigger": "gap_detected",
+          "optional": true
+        },
+        {
+          "id": "O5",
+          "purpose": "material-claim provenance and evidence axes",
+          "trigger": "when_material_claims"
+        },
+        {
+          "id": "O6",
+          "purpose": "triggered challenge or independent check",
+          "trigger": "contrary_or_high_risk_or_decision_flip",
+          "optional": true
+        },
+        {
+          "id": "O7",
+          "purpose": "single canonical report finalization",
+          "trigger": "always"
+        },
+        {
+          "id": "O8",
+          "purpose": "coverage, citations, manifest, budget and consistency check",
+          "trigger": "always"
+        }
+      ]
+    },
+    "completion_criteria": [
+      "canonical report covers every requested dimension or records an explicit gap",
+      "run report-audit and resolve missing dimensions / coverage gaps before finalization",
+      "material findings bind to readable original locators and exact excerpts",
+      "material claims keep provenance, independence, semantic alignment and challenge distinct",
+      "coverage records HIT/NO_MATCH/unavailable/skipped honestly",
+      "limits, alternatives and contrary evidence are preserved",
+      "single canonical report is self-sufficient; lazy artifacts are materialized only when required",
+      "challenge runs only on trigger; semantic alignment is never claimed when NOT_PERFORMED"
+    ]
+  },
+  "requested_dimensions": [
+    "original_intent",
+    "design_intent",
+    "requirements",
+    "pain_points",
+    "functions",
+    "positioning",
+    "goals",
+    "comparison",
+    "counterevidence",
+    "tradeoffs",
+    "recommendation",
+    "evidence",
+    "limitations"
+  ],
+  "canonical_report": "research-report.md",
+  "lazy_artifacts": [
+    "evidence-ledger.md",
+    "coverage-matrix.csv",
+    "source-manifest.json",
+    "reverse-audit.md",
+    "intent-quotes.md"
+  ],
+  "artifact_policy": "materialize_only_when_requested_or_gap_requires",
+  "budget_profile": {
+    "reference_baseline": "native",
+    "soft_multipliers": {
+      "wall": 1.5,
+      "total_tokens": 2.0
+    },
+    "hard_stop_policy": "stop_or_degrade_before_overrun; never invent telemetry",
+    "token_allocation_targets": {
+      "core_reading_reasoning_report": 0.6,
+      "evidence_and_citations": 0.15,
+      "triggered_verification": 0.1,
+      "orchestration_and_artifacts_max": 0.1
+    },
+    "enforcement": "ADVISORY_UNLESS_HOST_BUDGET_LEDGER_ENFORCED"
+  },
+  "budget_file_ref": null,
+  "nodes": {
+    "O0": {
+      "id": "O0",
+      "depends_on": [],
+      "purpose": "corpus map and prompt obligations",
+      "trigger": "always",
+      "budget_role": "orchestration",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../evidence/corpus-map.md"
+      ],
+      "note": "680 files R1-R5 inventory re-verified; Phase1-3 baselines linked"
+    },
+    "O1": {
+      "id": "O1",
+      "depends_on": [
+        "O0"
+      ],
+      "purpose": "parallel targeted retrieval",
+      "trigger": "always",
+      "budget_role": "core_reading",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "searches/openspec/query-ledger.json",
+        "searches/hermes/query-ledger.json",
+        "searches/sqlite/query-ledger.json",
+        "searches/duckdb/query-ledger.json",
+        "searches/mlflow/query-ledger.json",
+        "searches/pytest/query-ledger.json",
+        "searches/hypothesis/query-ledger.json",
+        "searches/temporal/query-ledger.json",
+        "searches/mcp/query-ledger.json",
+        "searches/external-wheels/query-ledger.json",
+        "searches/ai-to-ai/query-ledger.json",
+        "searches/microrefactor/query-ledger.json"
+      ],
+      "note": "12 scoped exact-lexical ledgers over 680-file corpus + Phase1-3 baseline"
+    },
+    "O2": {
+      "id": "O2",
+      "depends_on": [
+        "O1"
+      ],
+      "purpose": "coverage outline across requested dimensions",
+      "trigger": "always",
+      "budget_role": "core_reading",
+      "status": "DONE",
+      "attempts": 2,
+      "evidence_refs": [
+        "coverage-outline.md",
+        "coverage-outline.md"
+      ],
+      "note": "13 dimensions and seven-mode adoption taxonomy planned (REUSE_EXISTING_NATIVE/DIRECT_ADOPT_NATIVE/ADOPT_THIN_ADAPTER/CONDITIONAL_PILOT/REFERENCE_ONLY/DO_NOT_BUILD/MUST_SELF_KEEP); 63-vs-61 reconciliation noted"
+    },
+    "O3": {
+      "id": "O3",
+      "depends_on": [
+        "O2"
+      ],
+      "purpose": "deep read and cross-document synthesis",
+      "trigger": "always",
+      "budget_role": "core_reading",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "lanes/l1-external-adoption/lane-report.md",
+        "lanes/l2-minimal-core/lane-report.md",
+        "lanes/l3-source-wheels/lane-report.md",
+        "deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.md"
+      ],
+      "note": "Three research lanes completed; Main synthesized 61-candidate adoption master table, 14 domains, 17 zones, 10 blueprints, 8 minimal invariants, and canonical report draft"
+    },
+    "O4": {
+      "id": "O4",
+      "depends_on": [
+        "O3"
+      ],
+      "purpose": "coverage gap check",
+      "trigger": "always",
+      "budget_role": "orchestration",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "ckrs/report-audit.json"
+      ],
+      "note": "13/13 requested dimensions covered; strict source-root coverage 1.0; 0 missing dimensions; heuristic coverage not semantic proof"
+    },
+    "O5": {
+      "id": "O5",
+      "depends_on": [
+        "O3"
+      ],
+      "purpose": "material-claim provenance and evidence axes",
+      "trigger": "when_material_claims",
+      "budget_role": "evidence",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "ckrs/verification/verification-summary.json",
+        "ckrs/evidence-ledger.md"
+      ],
+      "note": "2 material claims claim-level VERIFIED via provenance/independence/semantic/challenge axes; overall research_status BLOCKED; local TEST_ENV_ONLY"
+    },
+    "O6": {
+      "id": "O6",
+      "depends_on": [
+        "O4",
+        "O5"
+      ],
+      "purpose": "triggered challenge or independent check",
+      "trigger": "contrary_or_high_risk_or_decision_flip",
+      "budget_role": "triggered_verification",
+      "optional": true,
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "lanes/l4-verifier/verifier-report.md",
+        "lanes/l4-verifier/rereview.md",
+        "lanes/l4-verifier/claims.json"
+      ],
+      "note": "triggered challenge/independent verifier lane completed; PASS_WITH_FINDINGS; P0=0; P1/P2 fixed and re-reviewed"
+    },
+    "O7": {
+      "id": "O7",
+      "depends_on": [
+        "O4",
+        "O5",
+        "O6"
+      ],
+      "purpose": "single canonical report finalization",
+      "trigger": "always",
+      "budget_role": "core_reading",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "ckrs/research-report.md",
+        "deliverables/外部開源整合導入裁決總表_研究報告.md"
+      ],
+      "note": "Canonical report finalized after verifier rereview; 13 dimensions; 61-candidate master table; 63-vs-61 reconciliation; legal locators"
+    },
+    "O8": {
+      "id": "O8",
+      "depends_on": [
+        "O7"
+      ],
+      "purpose": "coverage, citations, manifest, budget and consistency check",
+      "trigger": "always",
+      "budget_role": "orchestration",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "ckrs/report-audit.json",
+        "ckrs/source-manifest.json",
+        "ckrs/query-summary.json",
+        "ckrs/coverage-matrix.csv",
+        "ckrs/verification/verification-summary.json"
+      ],
+      "note": "Coverage/citations/source manifest/query summary/consistency checked; delivery manifest to be built and verified next; CKRS overall research_status remains BLOCKED"
+    }
+  },
+  "triggered": true,
+  "gaps": [],
+  "gap_rounds": 0,
+  "artifacts": [],
+  "events": [
+    {
+      "at": "2026-12-26T02:39:07.829727+00:00",
+      "node": "O0",
+      "status": "DONE",
+      "note": "680 files R1-R5 inventory re-verified; Phase1-3 baselines linked",
+      "evidence_refs": [
+        "../evidence/corpus-map.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T02:39:08.263312+00:00",
+      "node": "O1",
+      "status": "DONE",
+      "note": "12 scoped exact-lexical ledgers over 680-file corpus + Phase1-3 baseline",
+      "evidence_refs": [
+        "searches/openspec/query-ledger.json",
+        "searches/hermes/query-ledger.json",
+        "searches/sqlite/query-ledger.json",
+        "searches/duckdb/query-ledger.json",
+        "searches/mlflow/query-ledger.json",
+        "searches/pytest/query-ledger.json",
+        "searches/hypothesis/query-ledger.json",
+        "searches/temporal/query-ledger.json",
+        "searches/mcp/query-ledger.json",
+        "searches/external-wheels/query-ledger.json",
+        "searches/ai-to-ai/query-ledger.json",
+        "searches/microrefactor/query-ledger.json"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T02:39:08.786260+00:00",
+      "node": "O2",
+      "status": "DONE",
+      "note": "13 dimensions and six-mode adoption taxonomy planned",
+      "evidence_refs": [
+        "coverage-outline.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T03:19:07.740245+00:00",
+      "node": "O3",
+      "status": "DONE",
+      "note": "Three research lanes completed; Main synthesized 61-candidate adoption master table, 14 domains, 17 zones, 10 blueprints, 8 minimal invariants, and canonical report draft",
+      "evidence_refs": [
+        "lanes/l1-external-adoption/lane-report.md",
+        "lanes/l2-minimal-core/lane-report.md",
+        "lanes/l3-source-wheels/lane-report.md",
+        "deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T03:19:08.119487+00:00",
+      "node": "O4",
+      "status": "DONE",
+      "note": "13/13 requested dimensions covered; strict source-root coverage 1.0; 0 missing dimensions; heuristic coverage not semantic proof",
+      "evidence_refs": [
+        "ckrs/report-audit.json"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T03:19:08.485093+00:00",
+      "node": "O5",
+      "status": "DONE",
+      "note": "2 material claims claim-level VERIFIED via provenance/independence/semantic/challenge axes; overall research_status BLOCKED; local TEST_ENV_ONLY",
+      "evidence_refs": [
+        "ckrs/verification/verification-summary.json",
+        "ckrs/evidence-ledger.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T03:20:33.960403+00:00",
+      "node": "O2",
+      "status": "DONE",
+      "note": "13 dimensions and seven-mode adoption taxonomy planned (REUSE_EXISTING_NATIVE/DIRECT_ADOPT_NATIVE/ADOPT_THIN_ADAPTER/CONDITIONAL_PILOT/REFERENCE_ONLY/DO_NOT_BUILD/MUST_SELF_KEEP); 63-vs-61 reconciliation noted",
+      "evidence_refs": [
+        "coverage-outline.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T03:36:05.407559+00:00",
+      "node": "O6",
+      "status": "DONE",
+      "note": "triggered challenge/independent verifier lane completed; PASS_WITH_FINDINGS; P0=0; P1/P2 fixed and re-reviewed",
+      "evidence_refs": [
+        "lanes/l4-verifier/verifier-report.md",
+        "lanes/l4-verifier/rereview.md",
+        "lanes/l4-verifier/claims.json"
+      ],
+      "gaps": [],
+      "triggered": true
+    },
+    {
+      "at": "2026-12-26T03:36:05.794644+00:00",
+      "node": "O7",
+      "status": "DONE",
+      "note": "Canonical report finalized after verifier rereview; 13 dimensions; 61-candidate master table; 63-vs-61 reconciliation; legal locators",
+      "evidence_refs": [
+        "ckrs/research-report.md",
+        "deliverables/外部開源整合導入裁決總表_研究報告.md"
+      ],
+      "gaps": [],
+      "triggered": true
+    },
+    {
+      "at": "2026-12-26T03:36:06.169237+00:00",
+      "node": "O8",
+      "status": "DONE",
+      "note": "Coverage/citations/source manifest/query summary/consistency checked; delivery manifest to be built and verified next; CKRS overall research_status remains BLOCKED",
+      "evidence_refs": [
+        "ckrs/report-audit.json",
+        "ckrs/source-manifest.json",
+        "ckrs/query-summary.json",
+        "ckrs/coverage-matrix.csv",
+        "ckrs/verification/verification-summary.json"
+      ],
+      "gaps": [],
+      "triggered": true
+    }
+  ],
+  "updated_at": "2026-12-26T03:36:06.169237+00:00",
+  "budget_snapshot": null,
+  "budget_blocked": false,
+  "next_actions": [],
+  "required_missing": [],
+  "pending_gap_closure": false
+}

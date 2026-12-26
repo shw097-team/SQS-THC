@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "AES_CKRS_V050_BINDING_RECEIPT",
+  "created_at": "2026-12-26T03:36:44Z",
+  "ok": true,
+  "contract_family": "ckrs-v0.5.0",
+  "plugin_binding": {
+    "id": "ckrs",
+    "version": "0.7.0",
+    "plugin_tree_sha256": "25df2984125a6f44b1acd0c569fd29b9d84ce276bb901ff2dc119f47c79e8a7a",
+    "identity_basis": "AES_PROFILE_AND_V050_CONTRACT_SHAPE_NOT_RUN_ATTESTATION"
+  },
+  "mission_id": "SQS-THC-AES-OSSREUSE-20261226",
+  "parent": {
+    "goal_digest": "4dbb9912ae7caaf2f9633daf1266ce5fb735d01a44633bda372c8127d0101535",
+    "plan_digest": "4c688940038960370a51360f52fb42042bf0bb6acc6817e9a27972a71d93a24b"
+  },
+  "child_ckrs_run": {
+    "run_ref": "ckrs",
+    "brief_sha256": "5ad501a82e3a67b4331ee07736d669fa03d1229380256b8ef0f7770c586a374b",
+    "jit_state_sha256": "6ccf65d964c6867d23a91a6cb666aced47188e73356f23442cd7669fed24fd11",
+    "report_audit_sha256": "545cb5e02cb8de4d6db8c59913f538504b9498ff451f3aaf0495abbf1a5f60f9",
+    "query_summary_sha256": "68a9a66654b6bb0cae236e345c5b04ec8bf94cc9f49bc4ab0a008378ff303df2",
+    "delivery_manifest_sha256": "2d8b6b6007dcd53e7794e4b5a6ffe983fe1ed57310d59d91b7b290bd28f9c352",
+    "canonical_report": "research-report.md",
+    "canonical_report_sha256": "b0a8e62a7e605f30b0690ddc69cf782061059e48134331382a303df88b88e89a",
+    "files_manifest_verified": 46,
+    "jit_status": "COMPLETE"
+  },
+  "checks": {
+    "brief_jit_bound": true,
+    "jit_complete": true,
+    "triggered_challenge_complete": true,
+    "query_summary_computed": true,
+    "report_audit_ok": true,
+    "report_hash_bound": true,
+    "manifest_verified": true,
+    "run_binding_verified": true
+  },
+  "host_authenticity_verified": false,
+  "acceptance_scope": "LOCAL_TEST_ENV_ONLY_STRUCTURAL",
+  "limitations": [
+    "File/hash consistency only; does not prove semantic truth or research quality.",
+    "Plugin identity is bound by AES profile and v0.5 contract shape, not a cryptographic run attestation.",
+    "Parent digests are caller-declared mission identifiers; AES activation rechecks them against GoalCard/ExecPlan."
+  ]
+}

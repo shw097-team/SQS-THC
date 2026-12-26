@@ -1,0 +1,463 @@
+{
+  "schema_version": 1,
+  "kind": "ResearchBrief",
+  "created_at": "2026-12-26T02:36:27.112303+00:00",
+  "question": "以本 session SQS-THC Phase1–3 研究結果為主角度，整合意圖／原意／需求總表與全域研究鑑定報告、全域產品／技術／功能／能力域及外部技術整合總表與研究報告，對 source/歷史資料庫 680 檔重新研究分析、交叉比對、鑑定評估；以用戶原始意圖、設計原意、需求、痛點、功能、定位、目標為基礎，比較並整理 SQS-THC 哪些設計、基礎設施、產品、技術、功能、能力域可大幅整合導入外部開源／插件／工具／套件與實際整合方案的原生能力、證據、設計架構，避免重造外界輪子，讓我方僅須最小、最簡、最薄、最快的自建與自設計；保留反證、取捨、建議、證據與限制，並以 AES 全棧取代 SWOF/FHS 未證基座。",
+  "language": "zh-Hant",
+  "scope": {
+    "scope_id": "scope:sqs-thc-oss-reuse-2026-12-26",
+    "status": "RESOLVED",
+    "authorization_basis": "USER_EXPLICIT_PHASE4_EXTERNAL_ADOPTION_MINIMAL_BUILD_RESEARCH_2026_12_26",
+    "authorized_sources": [
+      {
+        "id": "R1_SQS_THC",
+        "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【1】SQS-THC",
+        "read_only": true,
+        "role": "original_engineering_docs"
+      },
+      {
+        "id": "R2_DESIGN_INTENT",
+        "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【2】設計原意",
+        "read_only": true,
+        "role": "original_design_intent"
+      },
+      {
+        "id": "R3_UPGRADE_PLAN",
+        "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【3】升級規劃",
+        "read_only": true,
+        "role": "upgrade_planning"
+      },
+      {
+        "id": "R4_PRO_TECH_DOC",
+        "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【4】專業技術文檔",
+        "read_only": true,
+        "role": "professional_technical_corpora"
+      },
+      {
+        "id": "R5_LEGACY_ARCHIVE",
+        "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【5】舊版封存",
+        "read_only": true,
+        "role": "legacy_archive"
+      },
+      {
+        "id": "R0_PHASE1",
+        "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-2026-12-25",
+        "read_only": true,
+        "role": "phase1_prior_research"
+      },
+      {
+        "id": "R0_PHASE2",
+        "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-upgrade-2026-12-25",
+        "read_only": true,
+        "role": "phase2_upgrade_research"
+      },
+      {
+        "id": "R0_PHASE3",
+        "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-global-domain-2026-12-26",
+        "read_only": true,
+        "role": "phase3_global_domain_research"
+      }
+    ],
+    "write_scope": [
+      "research/aes-ckrs-loop-sqs-thc-oss-reuse-2026-12-26"
+    ],
+    "public_web": "ALLOWED_SUPPLEMENTARY_FOR_EXTERNAL_TOOL_AND_INTEGRATION_SOLUTION_EVIDENCE_ONLY",
+    "constraints": [
+      "only authorized roots and public web search/fetch for external adoption evidence",
+      "no credentials/secrets in artifacts/logs/git",
+      "SWOF/FHS remain unimplemented and unverified as base; replace their requirements by AES full-stack/full-inner-chain or verified external tools",
+      "preserve financial authority: src/kernel/fsdt, R02/R09/R00/R13/R16/R18, HG-KSEOS; FIN_ORDER=DENY",
+      "no author-side design/local receipt/hash/CI/web-hit promoted to runtime/production/host attestation/R16/R18",
+      "every external adoption claim separates license/version/Windows/probe/consumer/ProviderOFF/exit; none installed by research"
+    ]
+  },
+  "status": "READY_FOR_RESEARCH",
+  "time_window": {
+    "status": "UNSPECIFIED",
+    "kind": null,
+    "start": null,
+    "end": null,
+    "source_text": null
+  },
+  "research_mode": "adaptive",
+  "default_mode": "adaptive",
+  "deliverable_manifest": {
+    "research_mode": "adaptive",
+    "canonical_report": "research-report.md",
+    "required_files": [
+      "research-report.md"
+    ],
+    "required_sections": [
+      "summary",
+      "findings",
+      "evidence",
+      "limitations"
+    ],
+    "evidence_ledger": false,
+    "source_manifest": false,
+    "coverage_matrix": false,
+    "reverse_audit": false,
+    "native_subagents": "when_needed",
+    "lazy_artifacts": [
+      "evidence-ledger.md",
+      "coverage-matrix.csv",
+      "source-manifest.json",
+      "reverse-audit.md",
+      "intent-quotes.md"
+    ],
+    "artifact_policy": "materialize_only_when_requested_or_gap_requires",
+    "cost_policy": "outcome-driven: reserve >=60% core reading/synthesis/report; lazy artifacts; triggered verification"
+  },
+  "outcome_contract": {
+    "schema_version": 1,
+    "kind": "OutcomeContract",
+    "objective": "以本 session SQS-THC Phase1–3 研究結果為主角度，整合意圖／原意／需求總表與全域研究鑑定報告、全域產品／技術／功能／能力域及外部技術整合總表與研究報告，對 source/歷史資料庫 680 檔重新研究分析、交叉比對、鑑定評估；以用戶原始意圖、設計原意、需求、痛點、功能、定位、目標為基礎，比較並整理 SQS-THC 哪些設計、基礎設施、產品、技術、功能、能力域可大幅整合導入外部開源／插件／工具／套件與實際整合方案的原生能力、證據、設計架構，避免重造外界輪子，讓我方僅須最小、最簡、最薄、最快的自建與自設計；保留反證、取捨、建議、證據與限制，並以 AES 全棧取代 SWOF/FHS 未證基座。",
+    "language": "zh-Hant",
+    "research_mode": "adaptive",
+    "requested_dimensions": [
+      "original_intent",
+      "design_intent",
+      "requirements",
+      "pain_points",
+      "functions",
+      "positioning",
+      "goals",
+      "comparison",
+      "counterevidence",
+      "tradeoffs",
+      "recommendation",
+      "evidence",
+      "limitations"
+    ],
+    "minimum_depth": "multi_lane",
+    "evidence_policy": {
+      "citations": "exact_readable_locator_and_excerpt",
+      "min_independent_origins_for_verified": 2,
+      "semantic_alignment_required_for_material_verified": true,
+      "semantic_alignment_if_absent": "NOT_PERFORMED",
+      "challenge_policy": "trigger_only",
+      "preserve_contrary_evidence": true,
+      "missing_source_is_not_zero_results": true
+    },
+    "budget_profile": {
+      "reference_baseline": "native",
+      "soft_multipliers": {
+        "wall": 1.5,
+        "total_tokens": 2.0
+      },
+      "hard_stop_policy": "stop_or_degrade_before_overrun; never invent telemetry",
+      "token_allocation_targets": {
+        "core_reading_reasoning_report": 0.6,
+        "evidence_and_citations": 0.15,
+        "triggered_verification": 0.1,
+        "orchestration_and_artifacts_max": 0.1
+      },
+      "enforcement": "ADVISORY_UNLESS_HOST_BUDGET_LEDGER_ENFORCED"
+    },
+    "canonical_report": "research-report.md",
+    "required_sections": [
+      "summary",
+      "findings",
+      "evidence",
+      "limitations"
+    ],
+    "lazy_artifacts": [
+      "evidence-ledger.md",
+      "coverage-matrix.csv",
+      "source-manifest.json",
+      "reverse-audit.md",
+      "intent-quotes.md"
+    ],
+    "artifact_policy": "materialize_only_when_requested_or_gap_requires",
+    "coverage_obligations": {
+      "requested_dimensions": [
+        "original_intent",
+        "design_intent",
+        "requirements",
+        "pain_points",
+        "functions",
+        "positioning",
+        "goals",
+        "comparison",
+        "counterevidence",
+        "tradeoffs",
+        "recommendation",
+        "evidence",
+        "limitations"
+      ],
+      "source_inventory_required": true,
+      "later_or_contrary_sources_required": true,
+      "minimum_depth": "multi_lane",
+      "audit_thresholds": {
+        "min_locators": 12,
+        "min_distinct_source_files": 3,
+        "min_source_coverage_ratio": 0.25,
+        "strict_coverage_recommended": true,
+        "min_source_coverage_note": "ratio of referenced filenames to authorized source inventory; advisory heuristic, not proof of reading"
+      }
+    },
+    "dynamic_dag": {
+      "controller": "ckrs jit-init / jit-advance / jit-status",
+      "executable": true,
+      "static_bundle_is_dag": false,
+      "nodes": [
+        {
+          "id": "O0",
+          "purpose": "corpus map and prompt obligations",
+          "trigger": "always"
+        },
+        {
+          "id": "O1",
+          "purpose": "parallel targeted retrieval",
+          "trigger": "always"
+        },
+        {
+          "id": "O2",
+          "purpose": "coverage outline across requested dimensions",
+          "trigger": "always"
+        },
+        {
+          "id": "O3",
+          "purpose": "deep read and cross-document synthesis",
+          "trigger": "always"
+        },
+        {
+          "id": "O4",
+          "purpose": "coverage gap check",
+          "trigger": "always"
+        },
+        {
+          "id": "O1b",
+          "purpose": "JIT targeted re-read on coverage gap",
+          "trigger": "gap_detected",
+          "optional": true
+        },
+        {
+          "id": "O3b",
+          "purpose": "JIT gap synthesis then O4 recheck",
+          "trigger": "gap_detected",
+          "optional": true
+        },
+        {
+          "id": "O5",
+          "purpose": "material-claim provenance and evidence axes",
+          "trigger": "when_material_claims"
+        },
+        {
+          "id": "O6",
+          "purpose": "triggered challenge or independent check",
+          "trigger": "contrary_or_high_risk_or_decision_flip",
+          "optional": true
+        },
+        {
+          "id": "O7",
+          "purpose": "single canonical report finalization",
+          "trigger": "always"
+        },
+        {
+          "id": "O8",
+          "purpose": "coverage, citations, manifest, budget and consistency check",
+          "trigger": "always"
+        }
+      ]
+    },
+    "completion_criteria": [
+      "canonical report covers every requested dimension or records an explicit gap",
+      "run report-audit and resolve missing dimensions / coverage gaps before finalization",
+      "material findings bind to readable original locators and exact excerpts",
+      "material claims keep provenance, independence, semantic alignment and challenge distinct",
+      "coverage records HIT/NO_MATCH/unavailable/skipped honestly",
+      "limits, alternatives and contrary evidence are preserved",
+      "single canonical report is self-sufficient; lazy artifacts are materialized only when required",
+      "challenge runs only on trigger; semantic alignment is never claimed when NOT_PERFORMED"
+    ]
+  },
+  "dag_profile": {
+    "controller": "ckrs jit-init / jit-advance / jit-status",
+    "executable": true,
+    "static_bundle_is_dag": false,
+    "nodes": [
+      {
+        "id": "O0",
+        "purpose": "corpus map and prompt obligations",
+        "trigger": "always"
+      },
+      {
+        "id": "O1",
+        "purpose": "parallel targeted retrieval",
+        "trigger": "always"
+      },
+      {
+        "id": "O2",
+        "purpose": "coverage outline across requested dimensions",
+        "trigger": "always"
+      },
+      {
+        "id": "O3",
+        "purpose": "deep read and cross-document synthesis",
+        "trigger": "always"
+      },
+      {
+        "id": "O4",
+        "purpose": "coverage gap check",
+        "trigger": "always"
+      },
+      {
+        "id": "O1b",
+        "purpose": "JIT targeted re-read on coverage gap",
+        "trigger": "gap_detected",
+        "optional": true
+      },
+      {
+        "id": "O3b",
+        "purpose": "JIT gap synthesis then O4 recheck",
+        "trigger": "gap_detected",
+        "optional": true
+      },
+      {
+        "id": "O5",
+        "purpose": "material-claim provenance and evidence axes",
+        "trigger": "when_material_claims"
+      },
+      {
+        "id": "O6",
+        "purpose": "triggered challenge or independent check",
+        "trigger": "contrary_or_high_risk_or_decision_flip",
+        "optional": true
+      },
+      {
+        "id": "O7",
+        "purpose": "single canonical report finalization",
+        "trigger": "always"
+      },
+      {
+        "id": "O8",
+        "purpose": "coverage, citations, manifest, budget and consistency check",
+        "trigger": "always"
+      }
+    ]
+  },
+  "budget": {
+    "categories": {
+      "wall": {
+        "limit": 3600,
+        "used": null,
+        "unit": "seconds",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "token": {
+        "limit": 100000,
+        "used": null,
+        "unit": "tokens",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "cost": {
+        "limit": 10.0,
+        "used": null,
+        "unit": "usd",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "retry": {
+        "limit": 3,
+        "used": null,
+        "unit": "count",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "subagent": {
+        "limit": 4,
+        "used": null,
+        "unit": "count",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "experiment": {
+        "limit": 4,
+        "used": null,
+        "unit": "count",
+        "state": "PROJECTED_NOT_ENFORCED"
+      }
+    },
+    "enforcement": "ADVISORY",
+    "is_enforced": false,
+    "projection_only": true,
+    "paid_effects_allowed": false
+  },
+  "budget_projection": {
+    "categories": {
+      "wall": {
+        "limit": 3600,
+        "used": null,
+        "unit": "seconds",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "token": {
+        "limit": 100000,
+        "used": null,
+        "unit": "tokens",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "cost": {
+        "limit": 10.0,
+        "used": null,
+        "unit": "usd",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "retry": {
+        "limit": 3,
+        "used": null,
+        "unit": "count",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "subagent": {
+        "limit": 4,
+        "used": null,
+        "unit": "count",
+        "state": "PROJECTED_NOT_ENFORCED"
+      },
+      "experiment": {
+        "limit": 4,
+        "used": null,
+        "unit": "count",
+        "state": "PROJECTED_NOT_ENFORCED"
+      }
+    },
+    "is_advisory": true,
+    "is_enforced": false
+  },
+  "budget_enforcement": "ADVISORY",
+  "budget_is_enforced": false,
+  "depth": "multi_lane",
+  "complexity_markers": [
+    "比較",
+    "評估",
+    "反證",
+    "架構",
+    "交叉",
+    "取捨"
+  ],
+  "subquestions": [
+    "以本 session SQS-THC Phase1–3 研究結果為主角度",
+    "整合意圖／原意／需求總表與全域研究鑑定報告、全域產品／技術／功能／能力域及外部技術整合總表與研究報告",
+    "對 source/歷史資料庫 680 檔重新研究分析、交叉比對、鑑定評估",
+    "以用戶原始意圖、設計原意、需求、痛點、功能、定位、目標為基礎",
+    "比較並整理 SQS-THC 哪些設計、基礎設施、產品、技術、功能、能力域可大幅整合導入外部開源／插件／工具／套件與實際整合方案的原生能力、證據、設計架構",
+    "避免重造外界輪子",
+    "讓我方僅須最小、最簡、最薄、最快的自建與自設計",
+    "保留反證、取捨、建議、證據與限制"
+  ],
+  "output": [
+    "report",
+    "evidence",
+    "counterevidence",
+    "limitations"
+  ],
+  "completion_criteria": [
+    "canonical report covers every requested dimension or records an explicit gap",
+    "run report-audit and resolve missing dimensions / coverage gaps before finalization",
+    "material findings bind to readable original locators and exact excerpts",
+    "material claims keep provenance, independence, semantic alignment and challenge distinct",
+    "coverage records HIT/NO_MATCH/unavailable/skipped honestly",
+    "limits, alternatives and contrary evidence are preserved",
+    "single canonical report is self-sufficient; lazy artifacts are materialized only when required",
+    "challenge runs only on trigger; semantic alignment is never claimed when NOT_PERFORMED"
+  ]
+}

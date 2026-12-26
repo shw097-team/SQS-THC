@@ -1,0 +1,18 @@
+zone_id	zone_name	preferred_external_stack	decision_summary	do_not_build_and_boundary
+Z-01	Native Agent Host	AES 1.0.0 + Native Codex; Hermes v0.23.2 optional UI	ADOPT_THIN_ADAPTER + CONDITIONAL_PILOT	不自建 AgentOS/Profiles/Kanban/Swarm；不把 Hermes tag 當 installed
+Z-02	Coding Executor	Codex CLI/SDK bounded; Git worktree	REUSE_EXISTING_NATIVE + ADOPT_THIN_ADAPTER	不自建 code model/IDE/agent runner；無 Grant/WriteSet 不寫 repo
+Z-03	Spec / PIPD / Blueprint	OpenSpec v2.4.2 view (fresh); GitHub Spec Kit v1.4.3 conditional; 原 SBL/PIPD Writer 保留	ADOPT_THIN_ADAPTER + CONDITIONAL_PILOT	不自建第二 spec compiler/PIPD writer；view 不可 canonical
+Z-04	Test / TDD / Skills	pytest; Hypothesis 6.179.2 docs latest (6.179.0 quickstart); Python unittest; Ruff; Superpowers/gstack/GSD reference	DIRECT_ADOPT_NATIVE + REFERENCE_ONLY	不自建 test runner/property engine；Maker test ≠ R16/Oracle
+Z-05	Language / Schema / Deps	Python 3.11, Pydantic, JSON Schema 2020-12, uv/lockfile	DIRECT_ADOPT_NATIVE	不自建 schema validator/dependency resolver/package manager
+Z-06	Local State / Search	SQLite WAL/FTS5/BM25; filesystem; AES state.db; Hermes Kanban DB	DIRECT_ADOPT_NATIVE + REUSE_EXISTING_NATIVE	不自建 DB/queue/搜索引擎；不當金融真相；不建第二 canonical queue
+Z-07	PIT Analytics / Columnar	DuckDB, Parquet, Apache Arrow/PyArrow; Polars/pandas conditional	ADOPT_THIN_ADAPTER + DIRECT_ADOPT_NATIVE	不自建 SQL/OLAP/columnar engine；PIT/Rights 外層保留；不默升格式
+Z-08	Numeric / ETL	NumPy, SciPy, pandas, Polars, scikit-learn, TA-Lib (conditional)	DIRECT_ADOPT_NATIVE + CONDITIONAL_PILOT	不自建 numeric/ML libs; 輸出須符合 MethodVariant/Oracle/units
+Z-09	Quant / Experiment / Research	pytest/Hypothesis + MLflow/Qlib HOLD; DVC/vectorbt/NautilusTrader/skfolio/MAPIE/PyOD/pyextremes reference	CONDITIONAL_PILOT + REFERENCE_ONLY	不自建第二 experiment/trial platform/MLOps；不自造回測引擎；MLflow/Qlib HARD 衝突保留
+Z-10	Knowledge / RAG / Graph / Memory	SQLite FTS5/BM25; QMD optional; pgvector/Qdrant/Neo4j/GraphRAG deferred; W3C PROV	ADOPT_THIN_ADAPTER + CONDITIONAL_PILOT	不自建 RAG/VectorDB/GraphDB 平台；不預設 graph db；retrieval 不升 truth
+Z-11	UX / Chart / WorkSurface	Hermes optional UI; Streamlit/Lightweight Charts/Plotly conditional; XQ/XS view; 原 12 WorkSurface	CONDITIONAL_PILOT + ADOPT_THIN_ADAPTER	不自建 complete terminal/chart framework；UI 是 projection；可先 Markdown/TSV/JSON
+Z-12	Repo / CI	GitHub, Actions, CODEOWNERS, lockfiles, Dependabot, SBOM/Syft, Cosign/Sigstore, SLSA/OpenSSF	DIRECT_ADOPT_NATIVE + ADOPT_THIN_ADAPTER	不自建 CI/SCM/artifact registry；CI green≠R16/R18
+Z-13	Agentic CI	gh-aw read-only triage/review (reference)	REFERENCE_ONLY	不讓 agent merge/grant/release；不成 critical path
+Z-14	XQ/XS Desktop / FDA	Fabric FDA Router/Lease/Capability Matrix; XQ/XScript; pywinauto/UIA conditional; Microsoft AutoGenesis reference	REUSE_EXISTING_NATIVE + CONDITIONAL_PILOT	不自建第二 FDA/桌面控制器；7 slots 逐 Build/SKU/Lease；Live submit DENY
+Z-15	Finance / Risk Core	src/kernel/fsdt, temporal, R00/R02/R09/R13/R16/R18; TWSE/TPEx official; AQT/Taleb/ICT&SMC method refs	MUST_SELF_KEEP + REFERENCE_ONLY	不可外包金融 Writer/Veto/BoR/Val; 外部方法不得升 RiskAuthorization
+Z-16	SRE / Telemetry	原 Journal/Incident/LastGood; OpenTelemetry; Prometheus/Grafana//Langfuse/Arize Phoenix conditional	REUSE_EXISTING_NATIVE + ADOPT_THIN_ADAPTER + CONDITIONAL_PILOT	不自建第二 SRE/trace platform；OTel/log 不取代 Evidence/Checker；UNKNOWN 先 reconcile
+Z-17	Supply / Scale	SBOM/SLSA/Sigstore/OpenSSF; Docker/OCI ref; K8s/Kafka/Redis/Postgres/Temporal/Restate/Velero deferred	DO_NOT_BUILD + CONDITIONAL_PILOT	單機 Windows 不預設分散式平台；需量測瓶頸+Owner 才 pilot；有 fallback/exit

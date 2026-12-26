@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "AES_LOOP_AUDIT_RECEIPT",
+  "revision": "2026.12.23-r14",
+  "version": "1.0.0",
+  "ok": false,
+  "status": "FAIL_CLOSED",
+  "authority": "STRUCTURAL_ONLY",
+  "can_accept_mission": false,
+  "checks": {
+    "dop": {
+      "ok": false,
+      "error": "PROFILE_MISSING"
+    },
+    "rcc": {
+      "ok": false,
+      "error": "CLOSURE_SOURCE_MISSING"
+    },
+    "trc": {
+      "ok": false,
+      "error": "TRC_REGISTRY_MISSING"
+    },
+    "jit": {
+      "ok": false,
+      "error": "JIT_DECISIONS_MISSING"
+    },
+    "edl": {
+      "ok": false,
+      "error": "EDL_REPORT_MISSING"
+    },
+    "fsoc": {
+      "ok": false,
+      "error": "FSOC_SCOPE_MISSING"
+    }
+  },
+  "errors": [
+    "DOP_PROFILE_INVALID:PROFILE_MISSING",
+    "EDL_ERROR:EDL_REPORT_MISSING",
+    "FSOC_ERROR:FSOC_SCOPE_MISSING",
+    "JIT_ERROR:JIT_DECISIONS_MISSING",
+    "RCC_ERROR:CLOSURE_SOURCE_MISSING",
+    "TRC_ERROR:TRC_REGISTRY_MISSING"
+  ],
+  "purpose": "PERSONAL_PRIVATE_COMMUNITY",
+  "owner_decision_required": [],
+  "claim_ceiling": "TEST_ENV_ONLY",
+  "host_authenticity_verified": false
+}
