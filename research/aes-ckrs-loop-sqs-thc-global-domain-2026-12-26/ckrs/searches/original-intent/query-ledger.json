@@ -1,0 +1,1316 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-26T01:08:24.329979+00:00",
+  "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+  "registry_ref": "authorized-registry.json",
+  "registry_basis": "caller_authorized_external_basename_only",
+  "query": "原始意圖",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "R4_PRO_TECH_DOC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R4",
+      "kind": "markdown_professional_technical_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "原始意圖",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R1",
+      "kind": "markdown_original_engineering_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "原始意圖",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R2",
+      "kind": "markdown_original_design_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "原始意圖",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 24,
+      "locators": [
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 74,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 199,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 285,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 337,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 390,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 444,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 528,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 925,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 1047,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 1202,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 1833,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 1863,
+          "column": 311
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 2360,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 2416,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_痛點目標功能目的定位_v2026.08.06-r1.md",
+          "line": 442,
+          "column": 164
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_不可降級_不可壓平成小節或附錄的一級章節_v2026.08.06-r1.md",
+          "line": 446,
+          "column": 29
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_專家角色職位與專精領域總表_v2026.08.06-r1.md",
+          "line": 533,
+          "column": 105
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md",
+          "line": 5223,
+          "column": 19
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md",
+          "line": 5242,
+          "column": 26
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_草案_v2026.08.06-draft-r2.md",
+          "line": 1400,
+          "column": 71
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 24,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R3",
+      "kind": "markdown_upgrade_planning_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "原始意圖",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R5_LEGACY_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R5",
+      "kind": "markdown_legacy_archive_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "原始意圖",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 1,
+      "locators": [
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md",
+          "line": 4085,
+          "column": 276
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 1,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R0_PHASE1_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "session-2026-12-25:phase1",
+      "kind": "prior_phase1_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "原始意圖",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 34,
+      "locators": [
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 5,
+          "column": 193
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 81,
+          "column": 196
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 404,
+          "column": 30
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 68,
+          "column": 24
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 84,
+          "column": 7
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 143,
+          "column": 102
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 172,
+          "column": 7
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 174,
+          "column": 27
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "query-summary.json",
+          "line": 51,
+          "column": 30
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "query-summary.json",
+          "line": 62,
+          "column": 17
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "jit-state.json",
+          "line": 12,
+          "column": 196
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/raw-intent/query-ledger.json",
+          "line": 8,
+          "column": 13
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/raw-intent/query-ledger.json",
+          "line": 20,
+          "column": 17
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/raw-intent/query-ledger.json",
+          "line": 50,
+          "column": 17
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/raw-intent/query-ledger.json",
+          "line": 71,
+          "column": 17
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/raw-intent/query-ledger.json",
+          "line": 423,
+          "column": 21
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/raw-intent/query-ledger.json",
+          "line": 453,
+          "column": 21
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/raw-intent/query-ledger.json",
+          "line": 474,
+          "column": 21
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "intent-quotes.md",
+          "line": 5,
+          "column": 7
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/o1-l2-intent/roots-snapshot.json",
+          "line": 6,
+          "column": 26
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 34,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PHASE2_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "session-2026-12-25:phase2",
+      "kind": "prior_phase2_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "原始意圖",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 8,
+      "locators": [
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 147,
+          "column": 13
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 149,
+          "column": 30
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "jit-state.json",
+          "line": 12,
+          "column": 212
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-matrix.csv",
+          "line": 2,
+          "column": 30
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 5,
+          "column": 209
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 94,
+          "column": 212
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 418,
+          "column": 54
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "source-manifest.json",
+          "line": 1852,
+          "column": 58
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 8,
+      "locators_truncated": false
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 67,
+      "locators": [
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 74,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 199,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 285,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 337,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 390,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 444,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 528,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 925,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 1047,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 1202,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 1833,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 1863,
+          "column": 311
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 2360,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+          "line": 2416,
+          "column": 244
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_痛點目標功能目的定位_v2026.08.06-r1.md",
+          "line": 442,
+          "column": 164
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_不可降級_不可壓平成小節或附錄的一級章節_v2026.08.06-r1.md",
+          "line": 446,
+          "column": 29
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_專家角色職位與專精領域總表_v2026.08.06-r1.md",
+          "line": 533,
+          "column": 105
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md",
+          "line": 5223,
+          "column": 19
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md",
+          "line": 5242,
+          "column": 26
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_草案_v2026.08.06-draft-r2.md",
+          "line": 1400,
+          "column": 71
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+          "scope": "scope:sqs-thc-all-history-2026-12-26",
+          "evidence_ref": "user-task-2026-12-26:global-domain:R4",
+          "kind": "markdown_professional_technical_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "原始意圖",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+          "scope": "scope:sqs-thc-all-history-2026-12-26",
+          "evidence_ref": "user-task-2026-12-26:global-domain:R1",
+          "kind": "markdown_original_engineering_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "原始意圖",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+          "scope": "scope:sqs-thc-all-history-2026-12-26",
+          "evidence_ref": "user-task-2026-12-26:global-domain:R2",
+          "kind": "markdown_original_design_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "原始意圖",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 24,
+          "locators": [
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 74,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 199,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 285,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 337,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 390,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 444,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 528,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 925,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 1047,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 1202,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 1833,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 1863,
+              "column": 311
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 2360,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【2】Spartoi-AgentOS _總系統級&7-child-PRW/Spartoi_總系統級_SP-TS/Spartoi_總系統級_SP-TS-01.md",
+              "line": 2416,
+              "column": 244
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_痛點目標功能目的定位_v2026.08.06-r1.md",
+              "line": 442,
+              "column": 164
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_不可降級_不可壓平成小節或附錄的一級章節_v2026.08.06-r1.md",
+              "line": 446,
+              "column": 29
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_專家角色職位與專精領域總表_v2026.08.06-r1.md",
+              "line": 533,
+              "column": 105
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md",
+              "line": 5223,
+              "column": 19
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_總藍圖_v2026.08.06-r2.md",
+              "line": 5242,
+              "column": 26
+            },
+            {
+              "kind": "markdown_original_design_corpus",
+              "root_id": "R2_DESIGN_INTENT",
+              "family": "knowledge",
+              "path": "SSOT/P0-CIP/P0/TW-ICT_FSDT-Stack_P0-CIP-PACK_草案_v2026.08.06-draft-r2.md",
+              "line": 1400,
+              "column": 71
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 24,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+          "scope": "scope:sqs-thc-all-history-2026-12-26",
+          "evidence_ref": "user-task-2026-12-26:global-domain:R3",
+          "kind": "markdown_upgrade_planning_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "原始意圖",
+          "attempted": true,
+          "outcome": "NO_MATCH",
+          "result_count": 0,
+          "locators": [],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 0,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+          "scope": "scope:sqs-thc-all-history-2026-12-26",
+          "evidence_ref": "user-task-2026-12-26:global-domain:R5",
+          "kind": "markdown_legacy_archive_corpus",
+          "enabled": true,
+          "authorized": true,
+          "query": "原始意圖",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 1,
+          "locators": [
+            {
+              "kind": "markdown_legacy_archive_corpus",
+              "root_id": "R5_LEGACY_ARCHIVE",
+              "family": "knowledge",
+              "path": "SWOF_SQS-THC_PIPD-LS-PKG/P0/SWOF_SQS-THC_PIPD-LS-PKG_相關要求驗收標準檢測交付_SPEC_LEDGER_DELIVER_r2.md",
+              "line": 4085,
+              "column": 276
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 1,
+          "locators_truncated": false
+        },
+        {
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "owner": "SESSION_PRIOR_RESEARCH",
+          "scope": "scope:sqs-thc-all-history-2026-12-26",
+          "evidence_ref": "session-2026-12-25:phase1",
+          "kind": "prior_phase1_ckrs_baseline",
+          "enabled": true,
+          "authorized": true,
+          "query": "原始意圖",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 34,
+          "locators": [
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 5,
+              "column": 193
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 81,
+              "column": 196
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 404,
+              "column": 30
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "research-report.md",
+              "line": 68,
+              "column": 24
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "research-report.md",
+              "line": 84,
+              "column": 7
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "research-report.md",
+              "line": 143,
+              "column": 102
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "research-report.md",
+              "line": 172,
+              "column": 7
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "research-report.md",
+              "line": 174,
+              "column": 27
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "query-summary.json",
+              "line": 51,
+              "column": 30
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "query-summary.json",
+              "line": 62,
+              "column": 17
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "jit-state.json",
+              "line": 12,
+              "column": 196
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "searches/raw-intent/query-ledger.json",
+              "line": 8,
+              "column": 13
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "searches/raw-intent/query-ledger.json",
+              "line": 20,
+              "column": 17
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "searches/raw-intent/query-ledger.json",
+              "line": 50,
+              "column": 17
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "searches/raw-intent/query-ledger.json",
+              "line": 71,
+              "column": 17
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "searches/raw-intent/query-ledger.json",
+              "line": 423,
+              "column": 21
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "searches/raw-intent/query-ledger.json",
+              "line": 453,
+              "column": 21
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "searches/raw-intent/query-ledger.json",
+              "line": 474,
+              "column": 21
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "intent-quotes.md",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "kind": "prior_phase1_ckrs_baseline",
+              "root_id": "R0_PHASE1_BASELINE",
+              "family": "knowledge",
+              "path": "searches/o1-l2-intent/roots-snapshot.json",
+              "line": 6,
+              "column": 26
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 34,
+          "locators_truncated": true
+        },
+        {
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "owner": "SESSION_PRIOR_RESEARCH",
+          "scope": "scope:sqs-thc-all-history-2026-12-26",
+          "evidence_ref": "session-2026-12-25:phase2",
+          "kind": "prior_phase2_ckrs_baseline",
+          "enabled": true,
+          "authorized": true,
+          "query": "原始意圖",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 8,
+          "locators": [
+            {
+              "kind": "prior_phase2_ckrs_baseline",
+              "root_id": "R0_PHASE2_BASELINE",
+              "family": "knowledge",
+              "path": "research-report.md",
+              "line": 147,
+              "column": 13
+            },
+            {
+              "kind": "prior_phase2_ckrs_baseline",
+              "root_id": "R0_PHASE2_BASELINE",
+              "family": "knowledge",
+              "path": "research-report.md",
+              "line": 149,
+              "column": 30
+            },
+            {
+              "kind": "prior_phase2_ckrs_baseline",
+              "root_id": "R0_PHASE2_BASELINE",
+              "family": "knowledge",
+              "path": "jit-state.json",
+              "line": 12,
+              "column": 212
+            },
+            {
+              "kind": "prior_phase2_ckrs_baseline",
+              "root_id": "R0_PHASE2_BASELINE",
+              "family": "knowledge",
+              "path": "coverage-matrix.csv",
+              "line": 2,
+              "column": 30
+            },
+            {
+              "kind": "prior_phase2_ckrs_baseline",
+              "root_id": "R0_PHASE2_BASELINE",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 5,
+              "column": 209
+            },
+            {
+              "kind": "prior_phase2_ckrs_baseline",
+              "root_id": "R0_PHASE2_BASELINE",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 94,
+              "column": 212
+            },
+            {
+              "kind": "prior_phase2_ckrs_baseline",
+              "root_id": "R0_PHASE2_BASELINE",
+              "family": "knowledge",
+              "path": "brief.json",
+              "line": 418,
+              "column": 54
+            },
+            {
+              "kind": "prior_phase2_ckrs_baseline",
+              "root_id": "R0_PHASE2_BASELINE",
+              "family": "knowledge",
+              "path": "source-manifest.json",
+              "line": 1852,
+              "column": 58
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": [],
+          "blocked_reparse_total": 0,
+          "engine_errors": [],
+          "locators_total": 8,
+          "locators_truncated": false
+        }
+      ],
+      "locators_total": 67,
+      "locators_truncated": true
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    }
+  ],
+  "session_attachments": [],
+  "findings": [],
+  "findings_total": 67,
+  "findings_returned": 0,
+  "findings_truncated": true,
+  "findings_ref": null,
+  "drilldown": {
+    "required": true,
+    "materialized": false,
+    "mode": "rerun_search_with_--drilldown",
+    "artifact_ref": null
+  },
+  "conflicts": [],
+  "operation_status": "SUCCESS",
+  "retrieval_mode": "exact_lexical_ripgrep",
+  "scope_limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 67 findings; full findings deferred until explicit --drilldown"
+  ],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact lexical query only; evidence verification and synthesis are C07",
+    "summary-only: returned 0 of 67 findings; full findings deferred until explicit --drilldown"
+  ]
+}

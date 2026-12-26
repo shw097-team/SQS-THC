@@ -1,0 +1,62 @@
+{
+  "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+  "sources": [
+    {
+      "id": "S-R3-R4-L11",
+      "source_id": "S-R3-R4-L11",
+      "locator": "file:【3】升級規劃/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:11",
+      "digest": "d4f6fadf075e0cb5766cc2eef6e66661fb2188f898726198f7d07988a68cb2a5",
+      "excerpt": "claim_ceiling: AUTHOR_DESIGN_ONLY",
+      "authority": "author_design_blueprint",
+      "freshness": "dated_2026-11-15"
+    },
+    {
+      "id": "S-R5-L1-L16",
+      "source_id": "S-R5-L1-L16",
+      "locator": "file:【5】舊版封存/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:16",
+      "digest": "afae9f500d95611a225d8a1a184b29e3dd4502e8c0d693f796975d7aab68b71a",
+      "excerpt": "claim_ceiling: AUTHOR_DESIGN_ONLY",
+      "authority": "author_design_blueprint",
+      "freshness": "dated_2026-11-17"
+    },
+    {
+      "id": "S-R5-SST-L20",
+      "source_id": "S-R5-SST-L20",
+      "locator": "file:【5】舊版封存/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:20",
+      "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+      "excerpt": "claim_ceiling: AUTHOR_DESIGN_ONLY",
+      "authority": "author_design_blueprint",
+      "freshness": "dated_2026-11-21"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C-P3-01-author-design-only-across-generations",
+      "text": "R3 r4、R5 L1 PLP r2 與 R5 SST 11-21 r2 都僅為作者端 AUTHOR_DESIGN_ONLY 設計，未取得 Owner/Reader 簽核或 Host 實測。",
+      "material": true,
+      "support_refs": [
+        "S-R3-R4-L11",
+        "S-R5-L1-L16",
+        "S-R5-SST-L20"
+      ],
+      "semantic_alignment": {
+        "status": "PASS",
+        "aligned": true,
+        "source_id": "S-R3-R4-L11",
+        "quote": "claim_ceiling: AUTHOR_DESIGN_ONLY"
+      },
+      "challenge": {
+        "query": "release: GRANTED",
+        "required": true,
+        "receipt_path": "challenge-query-fbf72339bf05ee7e.json",
+        "candidate_source_ids": [
+          "S-R3-R4-L11",
+          "S-R5-L1-L16",
+          "S-R5-SST-L20"
+        ]
+      }
+    }
+  ],
+  "coverage": [],
+  "findings": []
+}

@@ -1,0 +1,21 @@
+R ID	原角色	Effect	Artifact	Hard ban	Control	source_locator
+R00	Human Trading Authority	live intent / approval	HumanApproval	不可覆寫 ruin/security veto	GRP-01/06	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L388
+R01	Mission Director	PhaseGraph / session / WorkOrder	MissionPlan	不可自我批准交易	GRP-01/02/03	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L389
+R02	Rule/Data Steward	rule / PIT / data admission	RuleSnapshot / DataReceipt	不可產生 alpha	GRP-01/06	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L390
+R03	Regime Analyst	macro / regime / context	RegimeContext	不可下單	GRP-03 + domain owner routes	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L391
+R04	Universe Engineer	eligibility / universe / candidate	Universe / Candidate	不可核准 risk	GRP-03 + DOC-04 owner route	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L392
+R05	Evidence Analyst	fundamentals / chip / event / news	EvidenceStack	不可作 final setup approval	GRP-03/07	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L393
+R06	ICT/SMC Analyst	structure / liquidity / delivery	StructureMap	不可 broker action	GRP-03 + ICT owner route	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L394
+R07	Setup Qualifier	setup criteria / predicate	SetupQualification	不可作 RiskAuthorization	GRP-03 + ICT owner route	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L395
+R08	Hypothesis Compiler	scenario / trigger / invalidation	TradeHypothesis	不可 execution	GRP-02/03	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L396
+R09	Independent Risk Officer	risk / cost / capacity	RiskAuthorization / Veto	不可建立自己要審的 hypothesis	GRP-03/06	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L397
+R10	Execution Planner	order semantics	OrderIntent	不可取代 HumanApproval	GRP-02/03	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L398
+R11	Execution Worker	deterministic broker/sim adapter	ExecutionReceipt	不可 discretionary reasoning	GRP-03/05	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L399
+R12	Position/Incident Controller	monitor / kill / exit	PositionState / Incident	不可 strategy mutation	GRP-03/06/08	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L400
+R13	Reconciliation Agent	fill / order / book reconciliation	ReconciliationRecord	不可竄改 execution history	GRP-03/06	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L401
+R14	Replay Auditor	deterministic replay	ReplayPack	不可自我核准 promotion	GRP-03/06/07	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L402
+R15	Quant Researcher	experiments / factor / model / backtest	ResearchPackage	不可自簽 validation	GRP-03/06/07	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L403
+R16	Independent Validator	OOS / NRTV / stress / parity	ValidationRecord	不可 strategy authoring	GRP-06	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L404
+R17	Tool/Skill Qualifier	provider / skill / tool lifecycle	QualificationRecord	不可 financial approval	GRP-05/06	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L405
+R18	Release/Promotion Owner	active pointer / promotion / rollback	PromotionDecision	不可 maker/checker 身兼	GRP-06/09	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L406
+R19	Knowledge Curator	RAG / memory / freshness / knowledge lifecycle	KnowledgeSnapshot	不可把 retrieval 當 Authority	GRP-03/07/09	R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L407

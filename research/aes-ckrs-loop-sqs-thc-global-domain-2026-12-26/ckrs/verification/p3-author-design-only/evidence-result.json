@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "kind": "EvidenceVerificationResult",
+  "created_at": "2026-12-26T01:47:07.120855+00:00",
+  "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+  "status": "BLOCKED",
+  "research_status": "BLOCKED",
+  "status_reason": "NO_BOOKABLE_EVIDENCE",
+  "source_denominator": {
+    "schema_version": 1,
+    "kind": "SourceDenominator",
+    "source_records": 3,
+    "locator_count": 3,
+    "source_file_count": 3,
+    "independent_origin_count": 3,
+    "same_origin_collapsed_record_count": 0,
+    "merged_duplicate_count": 0,
+    "cardinality_note": "source_records are entries; same-origin collapse is not duplicate-content count",
+    "origins": [
+      {
+        "independence_group": "S-R3-R4-L11",
+        "member_source_ids": [
+          "S-R3-R4-L11"
+        ],
+        "locators": [
+          "file:【3】升級規劃/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:11"
+        ],
+        "record_count": 1,
+        "same_origin_collapsed_records": 0,
+        "duplicate_or_mirror": false
+      },
+      {
+        "independence_group": "S-R5-L1-L16",
+        "member_source_ids": [
+          "S-R5-L1-L16"
+        ],
+        "locators": [
+          "file:【5】舊版封存/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:16"
+        ],
+        "record_count": 1,
+        "same_origin_collapsed_records": 0,
+        "duplicate_or_mirror": false
+      },
+      {
+        "independence_group": "S-R5-SST-L20",
+        "member_source_ids": [
+          "S-R5-SST-L20"
+        ],
+        "locators": [
+          "file:【5】舊版封存/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:20"
+        ],
+        "record_count": 1,
+        "same_origin_collapsed_records": 0,
+        "duplicate_or_mirror": false
+      }
+    ]
+  },
+  "query_ledger": {
+    "schema_version": 1,
+    "kind": "QueryLedger",
+    "queries": []
+  },
+  "snapshot_ledger": {
+    "schema_version": 1,
+    "kind": "SnapshotLedger",
+    "snapshots": [
+      {
+        "source_id": "S-R3-R4-L11",
+        "origin_key": "S-R3-R4-L11",
+        "digest": "d4f6fadf075e0cb5766cc2eef6e66661fb2188f898726198f7d07988a68cb2a5",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:【3】升級規劃/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:11",
+        "truncated": false,
+        "freshness": "dated_2026-11-15",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      },
+      {
+        "source_id": "S-R5-L1-L16",
+        "origin_key": "S-R5-L1-L16",
+        "digest": "afae9f500d95611a225d8a1a184b29e3dd4502e8c0d693f796975d7aab68b71a",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:【5】舊版封存/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:16",
+        "truncated": false,
+        "freshness": "dated_2026-11-17",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      },
+      {
+        "source_id": "S-R5-SST-L20",
+        "origin_key": "S-R5-SST-L20",
+        "digest": "db3fe55e6336a9c5beb57a8cfa6e462e990d1be9a20b9e50b13cb42f5211970c",
+        "version": null,
+        "retrieved_at": null,
+        "published_at": null,
+        "locator": "file:【5】舊版封存/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:20",
+        "truncated": false,
+        "freshness": "dated_2026-11-21",
+        "provenance_complete": true,
+        "provenance_reason": "FILE_SHA256_AND_LOCATOR_LINE",
+        "provenance_basis": "REAL_FILE_SHA256_AND_LINE"
+      }
+    ]
+  },
+  "disposition_ledger": {
+    "schema_version": 1,
+    "kind": "DispositionLedger",
+    "entries": [
+      {
+        "claim_id": "C-P3-01-author-design-only-across-generations",
+        "status": "VERIFIED",
+        "reason": "TWO_INDEPENDENT_SUPPORTS"
+      }
+    ]
+  },
+  "cross_reference_ledger": [
+    {
+      "claim_id": "C-P3-01-author-design-only-across-generations",
+      "status": "VERIFIED",
+      "reason": "TWO_INDEPENDENT_SUPPORTS",
+      "agreement": {
+        "independent_support_origins": [
+          "S-R3-R4-L11",
+          "S-R5-L1-L16",
+          "S-R5-SST-L20"
+        ],
+        "independent_support_count": 3
+      },
+      "disagreement": {
+        "unresolved_contrary": false,
+        "contrary_origins": [],
+        "challenge_outcome": "RESISTED"
+      },
+      "overlap": {
+        "same_origin_records": 0,
+        "mirror_collapsed": 0
+      },
+      "authority": 0.2,
+      "freshness": 0.4,
+      "provenance": {
+        "valid": true,
+        "score": 0.5333
+      },
+      "evidence_refs": [
+        {
+          "source_id": "S-R3-R4-L11",
+          "locator": "file:【3】升級規劃/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:11",
+          "independence_group": "S-R3-R4-L11"
+        },
+        {
+          "source_id": "S-R5-L1-L16",
+          "locator": "file:【5】舊版封存/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:16",
+          "independence_group": "S-R5-L1-L16"
+        },
+        {
+          "source_id": "S-R5-SST-L20",
+          "locator": "file:【5】舊版封存/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:20",
+          "independence_group": "S-R5-SST-L20"
+        }
+      ]
+    }
+  ],
+  "tri_source_coverage_receipt": {
+    "schema_version": 1,
+    "kind": "TriSourceCoverageReceipt",
+    "channels": [],
+    "families": {
+      "knowledge": {
+        "family": "knowledge",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      },
+      "memory": {
+        "family": "memory",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      },
+      "web": {
+        "family": "web",
+        "outcome": "NOT_CONFIGURED",
+        "attempted": false,
+        "channels": []
+      }
+    },
+    "outcomes_seen": [],
+    "all_required_families_hit": false,
+    "zero_substitution_for_errors": false,
+    "coverage_validation_required": true
+  },
+  "claims": [
+    {
+      "claim_id": "C-P3-01-author-design-only-across-generations",
+      "text": "R3 r4、R5 L1 PLP r2 與 R5 SST 11-21 r2 都僅為作者端 AUTHOR_DESIGN_ONLY 設計，未取得 Owner/Reader 簽核或 Host 實測。",
+      "material": true,
+      "status": "VERIFIED",
+      "reason": "TWO_INDEPENDENT_SUPPORTS",
+      "substantive_status": "SEMANTIC_ALIGNMENT_DECLARED_QUOTE_BOUND",
+      "revised_conclusion": null,
+      "selected_value": null,
+      "reasons": [],
+      "axes": {
+        "provenance": {
+          "status": "VERIFIED_FILE_SHA256_AND_LOCATOR",
+          "valid_records": 3,
+          "invalid_records": 0,
+          "basis": "PROVENANCE_ONLY_NOT_SEMANTIC_ALIGNMENT"
+        },
+        "independence": {
+          "status": "TWO_OR_MORE_ORIGINS",
+          "independent_support_count": 3,
+          "same_origin_collapsed_records": 0
+        },
+        "semantic_alignment": {
+          "independent_check": false,
+          "not_deterministic_entailment": true,
+          "source_id": "S-R3-R4-L11",
+          "quote_sha256": "cb90d882563e1d0f719c0fcd94543cb68164eb69fb7a3286e8a76026c259b5fb",
+          "status": "DECLARED_QUOTE_BOUND",
+          "basis": "CALLER_DECLARED_ALIGNMENT_BOUND_TO_VERBATIM_QUOTE",
+          "claim_quote_overlap_terms": 1
+        },
+        "challenge": {
+          "status": "RESISTED",
+          "triggered": true,
+          "required": true,
+          "ran": true,
+          "tested_candidates": 3,
+          "scanned_candidates": 3,
+          "vacuous": false,
+          "vacuous_reason": null,
+          "execution_basis": "RECEIPT_VERIFIED_LOCAL_QUERY_SCAN"
+        }
+      },
+      "support_refs": [
+        {
+          "source_id": "S-R3-R4-L11",
+          "origin": "S-R3-R4-L11",
+          "locator": "file:【3】升級規劃/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:11",
+          "freshness": "dated_2026-11-15",
+          "authority": "author_design_blueprint",
+          "truncated": false
+        },
+        {
+          "source_id": "S-R5-L1-L16",
+          "origin": "S-R5-L1-L16",
+          "locator": "file:【5】舊版封存/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:16",
+          "freshness": "dated_2026-11-17",
+          "authority": "author_design_blueprint",
+          "truncated": false
+        },
+        {
+          "source_id": "S-R5-SST-L20",
+          "origin": "S-R5-SST-L20",
+          "locator": "file:【5】舊版封存/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:20",
+          "freshness": "dated_2026-11-21",
+          "authority": "author_design_blueprint",
+          "truncated": false
+        }
+      ],
+      "contrary_refs": [],
+      "independent_support_count": 3,
+      "duplicate_support_records": 0,
+      "challenge": {
+        "ran": true,
+        "outcome": "RESISTED",
+        "triggered": true,
+        "execution_basis": "RECEIPT_VERIFIED_LOCAL_QUERY_SCAN",
+        "query": "release: GRANTED",
+        "tested_candidates": 3,
+        "vacuous": false,
+        "vacuous_reason": null,
+        "matched_source_ids": [],
+        "receipt_ref": "challenge-query-fbf72339bf05ee7e.json",
+        "receipt_sha256": null
+      }
+    }
+  ],
+  "legal_results_preserved": [],
+  "limitations": [
+    "Local deterministic evidence projection only; not formal qualification"
+  ]
+}

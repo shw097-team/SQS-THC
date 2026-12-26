@@ -1,0 +1,1283 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-26T01:07:44.763421+00:00",
+  "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+  "query": "Taleb",
+  "roots": [
+    {
+      "root_id": "R4_PRO_TECH_DOC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R4",
+      "kind": "markdown_professional_technical_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "Taleb",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 33,
+      "locators": [
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-00_2026-07-28_r2.md",
+          "line": 9,
+          "column": 19
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-08_2026-07-28_r2.md",
+          "line": 1898,
+          "column": 13
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 66,
+          "column": 10
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 278,
+          "column": 28
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 279,
+          "column": 33
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 280,
+          "column": 32
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 281,
+          "column": 32
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 282,
+          "column": 19
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 283,
+          "column": 31
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 284,
+          "column": 24
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 285,
+          "column": 32
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 286,
+          "column": 22
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 287,
+          "column": 20
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 296,
+          "column": 18
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 300,
+          "column": 7
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 632,
+          "column": 23
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 853,
+          "column": 15
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 1423,
+          "column": 23
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-12_2026-07-28_r2.md",
+          "line": 8215,
+          "column": 49
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-04_2026-07-28_r2.md",
+          "line": 11,
+          "column": 22
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 33,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R1",
+      "kind": "markdown_original_engineering_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "Taleb",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 711,
+      "locators": [
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md",
+          "line": 90,
+          "column": 274
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md",
+          "line": 237,
+          "column": 64
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md",
+          "line": 252,
+          "column": 359
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md",
+          "line": 1097,
+          "column": 68
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 228,
+          "column": 17
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 238,
+          "column": 17
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 248,
+          "column": 17
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 623,
+          "column": 33
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 625,
+          "column": 61
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8007,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8008,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8009,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8010,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8011,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8012,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8013,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8014,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8015,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8016,
+          "column": 12
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md",
+          "line": 8057,
+          "column": 55
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 711,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R2",
+      "kind": "markdown_original_design_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "Taleb",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 438,
+      "locators": [
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/Spartoi_to_SQS-THC_整合收斂藍圖_2026-08-02_r2.md",
+          "line": 2812,
+          "column": 41
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 37,
+          "column": 129
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 175,
+          "column": 14
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 180,
+          "column": 84
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 192,
+          "column": 22
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 466,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 467,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 468,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 469,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 470,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 471,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 472,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 473,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 474,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 475,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 476,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 477,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 478,
+          "column": 3
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 1132,
+          "column": 25
+        },
+        {
+          "kind": "markdown_original_design_corpus",
+          "root_id": "R2_DESIGN_INTENT",
+          "family": "knowledge",
+          "path": "SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md",
+          "line": 1186,
+          "column": 41
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 438,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R3",
+      "kind": "markdown_upgrade_planning_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "Taleb",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 405,
+      "locators": [
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 21,
+          "column": 12
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 60,
+          "column": 22
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 167,
+          "column": 67
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 174,
+          "column": 91
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 183,
+          "column": 208
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 250,
+          "column": 108
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 399,
+          "column": 40
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 632,
+          "column": 41
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 636,
+          "column": 55
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 897,
+          "column": 22
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SWOF_SQS-THC_跨藍圖整合工程方案.md",
+          "line": 984,
+          "column": 3
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 19,
+          "column": 574
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 177,
+          "column": 26
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 202,
+          "column": 14
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 427,
+          "column": 39
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 550,
+          "column": 8
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 573,
+          "column": 123
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 605,
+          "column": 633
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 721,
+          "column": 115
+        },
+        {
+          "kind": "markdown_upgrade_planning_corpus",
+          "root_id": "R3_UPGRADE_PLAN",
+          "family": "knowledge",
+          "path": "【1】SQS-THC→SWOF_升級/【1】SQS-THC 跨藍圖整合/討論/SQS-THC 跨藍圖整合_討論.md",
+          "line": 755,
+          "column": 7
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 405,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R5_LEGACY_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R5",
+      "kind": "markdown_legacy_archive_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "Taleb",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 1305,
+      "locators": [
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-09.md",
+          "line": 734,
+          "column": 36
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-06.md",
+          "line": 2411,
+          "column": 22
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-06.md",
+          "line": 2456,
+          "column": 22
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-06.md",
+          "line": 2700,
+          "column": 22
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 92,
+          "column": 3
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 655,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 657,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 659,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 661,
+          "column": 69
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 663,
+          "column": 77
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 665,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 667,
+          "column": 69
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 669,
+          "column": 69
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 671,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 673,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 675,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 677,
+          "column": 69
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 679,
+          "column": 80
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 1112,
+          "column": 83
+        },
+        {
+          "kind": "markdown_legacy_archive_corpus",
+          "root_id": "R5_LEGACY_ARCHIVE",
+          "family": "knowledge",
+          "path": "SWOF_SQS-THC_PIPD-LS-PKG/DOC/SWOF_SQS-THC_PIPD-LS-PKG_DOC-07.md",
+          "line": 1114,
+          "column": 83
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 1305,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PHASE1_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "session-2026-12-25:phase1",
+      "kind": "prior_phase1_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "Taleb",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 26,
+      "locators": [
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 465,
+          "column": 80
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/design-intent/query-ledger.json",
+          "line": 1181,
+          "column": 84
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 280,
+          "column": 10
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 966,
+          "column": 104
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 975,
+          "column": 103
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 976,
+          "column": 103
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 977,
+          "column": 103
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 978,
+          "column": 103
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 979,
+          "column": 103
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/financial-contract-kernel/roots-snapshot.json",
+          "line": 526,
+          "column": 80
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/financial-contract-kernel/query-ledger.json",
+          "line": 529,
+          "column": 80
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/financial-contract-kernel/query-ledger.json",
+          "line": 1245,
+          "column": 84
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/design-intent/roots-snapshot.json",
+          "line": 462,
+          "column": 80
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "source-manifest.json",
+          "line": 2099,
+          "column": 99
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "source-manifest.json",
+          "line": 2101,
+          "column": 81
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "source-manifest.json",
+          "line": 2106,
+          "column": 42
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "source-manifest.json",
+          "line": 2198,
+          "column": 98
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "source-manifest.json",
+          "line": 2200,
+          "column": 80
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "source-manifest.json",
+          "line": 2209,
+          "column": 98
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "source-manifest.json",
+          "line": 2211,
+          "column": 80
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 26,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PHASE2_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "session-2026-12-25:phase2",
+      "kind": "prior_phase2_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "Taleb",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 107,
+      "locators": [
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "report-audit.json",
+          "line": 92,
+          "column": 45
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "report-audit.json",
+          "line": 93,
+          "column": 45
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "report-audit.json",
+          "line": 105,
+          "column": 75
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 697,
+          "column": 41
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 698,
+          "column": 41
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 710,
+          "column": 71
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/roots-snapshot.json",
+          "line": 90,
+          "column": 57
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/roots-snapshot.json",
+          "line": 98,
+          "column": 57
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/roots-snapshot.json",
+          "line": 114,
+          "column": 87
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/roots-snapshot.json",
+          "line": 122,
+          "column": 87
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 93,
+          "column": 57
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 101,
+          "column": 57
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 117,
+          "column": 87
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 125,
+          "column": 87
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 451,
+          "column": 57
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 459,
+          "column": 57
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 475,
+          "column": 87
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 483,
+          "column": 87
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 627,
+          "column": 61
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "searches/openspec/query-ledger.json",
+          "line": 635,
+          "column": 61
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 107,
+      "locators_truncated": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "source": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md",
+  "counts_by_namespace": {
+    "ECP_TECH43": 43,
+    "NOBJ24": 24,
+    "DCCF62": 62,
+    "GLOBAL_TECH257": 257,
+    "TOOL_R2_TECH54": 54
+  },
+  "total_rows": 440,
+  "requiredness_top": [
+    [
+      "OPTIONAL",
+      209
+    ],
+    [
+      "CONDITIONAL",
+      109
+    ],
+    [
+      "SOFT/CONDITIONAL",
+      25
+    ],
+    [
+      "HARD",
+      18
+    ],
+    [
+      "EVAL_ONLY",
+      17
+    ],
+    [
+      "SOFT",
+      16
+    ],
+    [
+      "N_A",
+      9
+    ],
+    [
+      "REFERENCE/EVAL_ONLY",
+      3
+    ],
+    [
+      "EVAL_ONLY_COMPARATOR",
+      3
+    ],
+    [
+      "BASE_REQUIRED_AS_ADAPTER",
+      2
+    ],
+    [
+      "REUSE_INTERNAL_FIRST",
+      2
+    ],
+    [
+      "REUSE_NATIVE_FIRST",
+      2
+    ],
+    [
+      "EVAL_ONLY_RESEARCH",
+      2
+    ],
+    [
+      "REFERENCE_ONLY",
+      1
+    ],
+    [
+      "EVAL_ONLY_FOR_PROVIDER",
+      1
+    ]
+  ],
+  "action_top": [
+    [
+      "NO_INSTALL_UNTIL_NAMED_NEED",
+      237
+    ],
+    [
+      "EVAL_ONLY_PENDING_ECP_NEED",
+      142
+    ],
+    [
+      "REUSE_EXISTING_FIRST__PROBE",
+      40
+    ],
+    [
+      "HARD_SOURCE_OBLIGATION__FITGAP_OR_OWNER_CR",
+      18
+    ],
+    [
+      "BASE_REQUIRED__PROBE",
+      3
+    ]
+  ],
+  "warnings": []
+}

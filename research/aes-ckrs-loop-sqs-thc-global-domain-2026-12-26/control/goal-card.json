@@ -1,0 +1,36 @@
+{
+  "goal_id": "goal-sqs-thc-global-domain-loop",
+  "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
+  "objective": "以本 session SQS-THC Phase 1/2 研究結果為主角度，對 source/歷史資料庫【1】～【5】全部授權資料做深度研究分析、交叉比對、鑑定評估；以用戶原始意圖、設計原意、需求、痛點、功能、定位、要求為基礎，區分「最初原始→中期升級→目前最新」並劃分適當區塊，產出完整《SQS-THC 全域產品、技術、功能、能力域及外部技術整合_總表 & 研究報告》；以 AES 全棧/全內鏈或已查核外部工具取代 SWOF/FHS 未證基座需求；完成 Goal/PLAN/TASKS、JIT+HARNESS+LOOP+動態 DAG、多子代理並行、證據/manifest/receipts，全部置於 workspace research，上傳 GitHub shw097-team/SQS-THC 並讀回驗證。",
+  "constraints": [
+    "指定分析範圍為 source/歷史資料庫【1】～【5】全部檔案；Phase1/Phase2 研究作為主角度與 baseline",
+    "不得把 SWOF/FHS 當已實作基座；需求一律映射 AES 全棧/全內鏈或經查核外部工具",
+    "Main 是唯一 canonical writer；lane 子代理只在自己 disjoint scope/worktree 寫 lanes/<lane> 輸出",
+    "SWOF/FHS、作者端設計、local receipts、hash/CI/manifest 不得升格為 runtime/production/host attestation/R16/R18",
+    "外部 web 查核須保存 URL/日期/限制；fresh 與 R3-secondary 分開；不得造證或升格",
+    "所有本次產物放在 workspace research；push 時於 repo research 同步鏡像；憑證不入檔"
+  ],
+  "verification": [
+    "AES 1.0.0 + AMBP r14 doctor 與 CKRS 0.7.0 tree pin VERIFIED_READBACK",
+    "680 份來源（R1-R5）inventory：hash/lines/CJK/dates/generations/keyword map",
+    "CKRS brief + O0-O8 dynamic DAG COMPLETE；O4 gap check 無遺漏；O6 triggered 完成",
+    "3 條來源/技術 lane + 1 條 fresh verifier lane 並行、各有精確 locator/short quote/claim kind/commit",
+    "Global master table（產品/技術/功能/能力域/外部技術整合）與 generation timeline 完整、可追溯",
+    "SWOF/FHS→AES/外部工具 replacement matrix 完整，金融主權/FAIL-CLOSED 邊界保留",
+    "canonical report 覆蓋全部 requested dimensions + strict report-audit；68? 全 680 檔附錄索引",
+    "CKRS evidence ledger/coverage matrix/source manifest/reverse audit/intent quotes + verification receipts",
+    "AES plan import/binding/activation/grant/verify receipts + CKRS manifest verify + AES root manifest verify",
+    "GitHub push 成功且最終 remote HEAD 與 18+ 關鍵檔 SHA-256 readback 一致"
+  ],
+  "stop_conditions": [
+    "授權來源不可讀或超出 scope",
+    "CKRS/AES 必要 gate fail 且無誠實處理方式",
+    "來源衝突無 Owner 裁決時保留 HOLD/CONFLICT，不捏造 closure",
+    "GitHub push/readback 失敗時明示 BLOCKED_PUSH",
+    "使用者取消"
+  ],
+  "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv",
+  "scope_ref": "scope:sqs-thc-all-history-2026-12-26",
+  "source": "PORTABLE_GOAL",
+  "native_goal_ref": "goals__create_goal:01a2ad4c-fc0f-7c12-a5b5-ef4586750678"
+}

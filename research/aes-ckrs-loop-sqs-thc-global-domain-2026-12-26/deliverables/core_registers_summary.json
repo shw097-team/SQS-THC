@@ -1,0 +1,52 @@
+{
+  "product_feature_registry_16.tsv": {
+    "rows": 16,
+    "fields": [
+      "ID",
+      "工作／最低基線",
+      "Surface",
+      "輸入",
+      "Reader/Producer",
+      "Output",
+      "Negative"
+    ],
+    "source": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md"
+  },
+  "capability_registry_39.tsv": {
+    "rows": 39,
+    "fields": [
+      "ID",
+      "能力名稱（來源原字串）",
+      "Requiredness",
+      "來源處置",
+      "責任 Writer",
+      "Consumer"
+    ],
+    "source": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md"
+  },
+  "role_registry_20.tsv": {
+    "rows": 20,
+    "fields": [
+      "R ID",
+      "原角色",
+      "Effect",
+      "Artifact",
+      "Hard ban",
+      "Control"
+    ],
+    "source": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md"
+  },
+  "base_asset_registry_18.tsv": {
+    "rows": 18,
+    "fields": [
+      "BASE ID",
+      "Domain",
+      "Original Asset",
+      "原 Path Hint",
+      "Original Reuse/Audit",
+      "POS",
+      "NEG"
+    ],
+    "source": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md"
+  }
+}

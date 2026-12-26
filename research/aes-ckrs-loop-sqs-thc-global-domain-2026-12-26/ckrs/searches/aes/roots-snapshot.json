@@ -1,0 +1,800 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-26T01:08:42.197110+00:00",
+  "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+  "query": "AES",
+  "roots": [
+    {
+      "root_id": "R4_PRO_TECH_DOC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R4",
+      "kind": "markdown_professional_technical_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 34,
+      "locators": [
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-04_2026-07-25_r1.md",
+          "line": 3636,
+          "column": 195
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-03_2026-07-25_r1.md",
+          "line": 1790,
+          "column": 240
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-03_2026-07-25_r1.md",
+          "line": 3329,
+          "column": 130
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-03_2026-07-25_r1.md",
+          "line": 5580,
+          "column": 210
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-06_2026-07-25_r1.md",
+          "line": 2443,
+          "column": 113
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-06_2026-07-25_r1.md",
+          "line": 4065,
+          "column": 101
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-00_2026-07-27_r1.md",
+          "line": 46,
+          "column": 34
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-02_2026-07-27_r1.md",
+          "line": 1427,
+          "column": 283
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-02_2026-07-25_r1.md",
+          "line": 2936,
+          "column": 530
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-02_2026-07-25_r1.md",
+          "line": 4558,
+          "column": 521
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-15_2026-07-25_r1.md",
+          "line": 1645,
+          "column": 96
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-15_2026-07-25_r1.md",
+          "line": 2659,
+          "column": 329
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-15_2026-07-25_r1.md",
+          "line": 2739,
+          "column": 453
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-05_2026-07-25_r1.md",
+          "line": 2181,
+          "column": 68
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-09_2026-07-25_r1.md",
+          "line": 5176,
+          "column": 141
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-10_2026-07-28_r2.md",
+          "line": 974,
+          "column": 3
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-10_2026-07-28_r2.md",
+          "line": 4315,
+          "column": 19
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-08_2026-07-25_r1.md",
+          "line": 4452,
+          "column": 172
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-08_2026-07-25_r1.md",
+          "line": 7525,
+          "column": 137
+        },
+        {
+          "kind": "markdown_professional_technical_corpus",
+          "root_id": "R4_PRO_TECH_DOC",
+          "family": "knowledge",
+          "path": "TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-01_2026-07-25_r1.md",
+          "line": 2105,
+          "column": 267
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 34,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R1_SQS_THC",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R1",
+      "kind": "markdown_original_engineering_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 29,
+      "locators": [
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-00_2026-08-26_r2.md",
+          "line": 988,
+          "column": 101
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-36.md",
+          "line": 1714,
+          "column": 105
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-36.md",
+          "line": 3253,
+          "column": 192
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 4478,
+          "column": 172
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 7551,
+          "column": 137
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-34.md",
+          "line": 17460,
+          "column": 141
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 1500,
+          "column": 233
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 3122,
+          "column": 134
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-28.md",
+          "line": 6140,
+          "column": 267
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-38.md",
+          "line": 1820,
+          "column": 185
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-38.md",
+          "line": 3359,
+          "column": 172
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-35.md",
+          "line": 3255,
+          "column": 86
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-31.md",
+          "line": 3662,
+          "column": 195
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-31.md",
+          "line": 8494,
+          "column": 68
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-37.md",
+          "line": 5282,
+          "column": 260
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 1670,
+          "column": 96
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 2684,
+          "column": 329
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-40.md",
+          "line": 2764,
+          "column": 453
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-33.md",
+          "line": 2210,
+          "column": 65
+        },
+        {
+          "kind": "markdown_original_engineering_corpus",
+          "root_id": "R1_SQS_THC",
+          "family": "knowledge",
+          "path": "【4】TW-ICT專業技術文檔包/TW-ICT專業技術文檔包_vol-33.md",
+          "line": 3749,
+          "column": 100
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 29,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R2_DESIGN_INTENT",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R2",
+      "kind": "markdown_original_design_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R3_UPGRADE_PLAN",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R3",
+      "kind": "markdown_upgrade_planning_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R5_LEGACY_ARCHIVE",
+      "family": "knowledge",
+      "owner": "USER_AUTHORIZED_FULL_HISTORY_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "user-task-2026-12-26:global-domain:R5",
+      "kind": "markdown_legacy_archive_corpus",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 0,
+      "locators_truncated": false
+    },
+    {
+      "root_id": "R0_PHASE1_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "session-2026-12-25:phase1",
+      "kind": "prior_phase1_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 165,
+      "locators": [
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-outline.md",
+          "line": 12,
+          "column": 55
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-outline.md",
+          "line": 32,
+          "column": 53
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-outline.md",
+          "line": 34,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-outline.md",
+          "line": 35,
+          "column": 17
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "delivery-manifest.json",
+          "line": 71,
+          "column": 25
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "delivery-manifest.json",
+          "line": 77,
+          "column": 25
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "delivery-manifest.json",
+          "line": 179,
+          "column": 28
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "delivery-manifest.json",
+          "line": 185,
+          "column": 28
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-matrix.csv",
+          "line": 2,
+          "column": 201
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-matrix.csv",
+          "line": 7,
+          "column": 17
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-matrix.csv",
+          "line": 8,
+          "column": 48
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-matrix.csv",
+          "line": 9,
+          "column": 140
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-matrix.csv",
+          "line": 10,
+          "column": 41
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-matrix.csv",
+          "line": 11,
+          "column": 48
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "coverage-matrix.csv",
+          "line": 13,
+          "column": 83
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 5,
+          "column": 392
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 32,
+          "column": 17
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 81,
+          "column": 395
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "brief.json",
+          "line": 406,
+          "column": 31
+        },
+        {
+          "kind": "prior_phase1_ckrs_baseline",
+          "root_id": "R0_PHASE1_BASELINE",
+          "family": "knowledge",
+          "path": "searches/aes/query-ledger.json",
+          "line": 8,
+          "column": 13
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 165,
+      "locators_truncated": true
+    },
+    {
+      "root_id": "R0_PHASE2_BASELINE",
+      "family": "knowledge",
+      "owner": "SESSION_PRIOR_RESEARCH",
+      "scope": "scope:sqs-thc-all-history-2026-12-26",
+      "evidence_ref": "session-2026-12-25:phase2",
+      "kind": "prior_phase2_ckrs_baseline",
+      "enabled": true,
+      "authorized": true,
+      "query": "AES",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 160,
+      "locators": [
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 7,
+          "column": 314
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 8,
+          "column": 6
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 11,
+          "column": 6
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 14,
+          "column": 6
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 15,
+          "column": 6
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 16,
+          "column": 110
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 17,
+          "column": 179
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 37,
+          "column": 76
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "reverse-audit.md",
+          "line": 47,
+          "column": 4
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "jit-state.json",
+          "line": 12,
+          "column": 91
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "jit-state.json",
+          "line": 270,
+          "column": 38
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "jit-state.json",
+          "line": 357,
+          "column": 111
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "jit-state.json",
+          "line": 417,
+          "column": 38
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "jit-state.json",
+          "line": 483,
+          "column": 111
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 3,
+          "column": 16
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 6,
+          "column": 25
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 7,
+          "column": 29
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 9,
+          "column": 19
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 11,
+          "column": 10
+        },
+        {
+          "kind": "prior_phase2_ckrs_baseline",
+          "root_id": "R0_PHASE2_BASELINE",
+          "family": "knowledge",
+          "path": "research-report.md",
+          "line": 14,
+          "column": 19
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": [],
+      "blocked_reparse_total": 0,
+      "engine_errors": [],
+      "locators_total": 160,
+      "locators_truncated": true
+    }
+  ]
+}

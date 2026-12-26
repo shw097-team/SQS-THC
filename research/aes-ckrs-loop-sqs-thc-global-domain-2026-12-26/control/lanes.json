@@ -1,0 +1,56 @@
+{
+  "lanes": [
+    {
+      "lane_id": "l1-professional-domain",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l1-professional-domain"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-u1",
+      "branch": "phase3/l1-professional-domain",
+      "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l2-original-design",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l2-original-design"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-u2",
+      "branch": "phase3/l2-original-design",
+      "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l3-upgrade-evolution",
+      "role": "researcher",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l3-upgrade-evolution"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-u3",
+      "branch": "phase3/l3-upgrade-evolution",
+      "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+      "single_lane_reason": null
+    },
+    {
+      "lane_id": "l4-verifier",
+      "role": "verifier_readonly",
+      "write_scope": [
+        "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l4-verifier"
+      ],
+      "read_only": true,
+      "canonical_writer": false,
+      "worktree": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\_worktrees\\wt-u4",
+      "branch": "phase3/l4-verifier",
+      "base_commit": "82d610f721cda6b138bfeec83235193406257e49",
+      "single_lane_reason": null
+    }
+  ]
+}

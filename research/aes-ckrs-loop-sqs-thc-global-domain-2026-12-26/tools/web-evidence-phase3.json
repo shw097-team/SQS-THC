@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "PHASE3_WEB_EVIDENCE",
+  "search_date": "2026-12-26",
+  "evidence_policy": "PUBLIC_WEB_SEARCH_SUPPORT_ONLY_NOT_ADMISSION",
+  "platform_call": {
+    "tool": "web_search",
+    "queries_attempted": [
+      "OpenSpec AI spec-driven development official GitHub releases documentation",
+      "DuckDB Parquet SQLite WAL FTS5 official documentation",
+      "pytest Hypothesis property-based testing official documentation",
+      "MLflow tracking model registry official documentation",
+      "Temporal durable execution workflows official docs"
+    ],
+    "topics_returned": [
+      "OpenSpec v2.4.2 (released 2026-12-21; Fission-AI/OpenSpec public release/changelog)",
+      "DuckDB official docs Parquet overview/tips; SQLite official docs WAL and FTS5",
+      "pytest official documentation; Hypothesis official documentation"
+    ],
+    "topics_not_returned_this_run": [
+      "MLflow (R0 Phase2 fresh baseline 2026-12-25 available; not fresh this run)",
+      "Temporal (R0 Phase2 fresh baseline 2026-12-25 available; not fresh this run)"
+    ],
+    "allowance_note": "Platform returned the first three query groups and did not return MLflow/Temporal in this Phase-3 call; no claim of exhaustive search."
+  },
+  "fresh_items": [
+    {"id": "W3-01", "tool": "OpenSpec", "evidence": "WEB_SEARCH_PUBLIC_SUPPORT", "observed": "v2.4.2 released 2026-12-21; public changelog/releases summary; newer than R3/R5 v2.0/v2.4 references", "cannot_support": ["installed", "qualified", "PIPD canonical", "license cleared"]},
+    {"id": "W3-02", "tool": "DuckDB / Parquet / SQLite WAL / SQLite FTS5", "evidence": "WEB_SEARCH_PUBLIC_SUPPORT", "observed": "official documentation pages exist and confirm stated capabilities", "cannot_support": ["installed", "format upgrade", "financial truth", "Rights/PIT bypass"]},
+    {"id": "W3-03", "tool": "pytest / Hypothesis", "evidence": "WEB_SEARCH_PUBLIC_SUPPORT", "observed": "official documentation pages exist for pytest and property-based testing", "cannot_support": ["independent R16", "domain oracle", "Owner approval"]}
+  ],
+  "not_returned_fresh_this_run": ["MLflow", "Temporal"],
+  "baseline_refs": [
+    "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/tools/external-tool-evidence.md",
+    "research/aes-ckrs-loop-sqs-thc-upgrade-2026-12-25/lanes/l2-tech-selection/web-evidence.json"
+  ],
+  "limitations": [
+    "Search result is supplementary public evidence only; not runtime/license/SBOM/CVE/Windows qualification.",
+    "R3/R5 440 technology identities were not individually web-checked; registry is source-document extraction, not web admission."
+  ]
+}

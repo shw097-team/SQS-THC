@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "kind": "ChallengeQueryReceipt",
+  "query": "HOST_INSTALLED: YES",
+  "query_sha256": "04371b931a6e027279b9616ee1422b56fe6e2879450d688d1da93ee9a3de92ae",
+  "executed_at": "2026-12-26T01:47:07.573315+00:00",
+  "query_exit": 0,
+  "execution_basis": "LOCAL_SOURCE_SCAN",
+  "claim_id": "C-P3-02-hermes-target-version-drift",
+  "claim_digest": null,
+  "tested_candidates": 3,
+  "searched_source_hashes": [
+    "5c1961c47a55ea4f31121df34e1193f5c6200c302cc1fd6d2c4aa6bc7c69760e",
+    "ad70270f8757a76beb1c0e7c29a04559991594c9e6588649cc35478090763e29",
+    "aebb4b4bec86c8062124ec3005f93f4b5588e66339bd2d668c014834fcdc6ffc"
+  ],
+  "matched_source_ids": [],
+  "matched_locators": [],
+  "counterexamples": []
+}

@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "kind": "OutcomeJitDag",
+  "created_at": "2026-12-26T01:06:50.756727+00:00",
+  "status": "IN_PROGRESS",
+  "brief_sha256": "df6ed12834c3d4add75d50fe0327a9874762c35ee3675f77e3a1b35c03f3a120",
+  "brief_kind": "ResearchBrief",
+  "research_mode": "adaptive",
+  "outcome_contract": {
+    "schema_version": 1,
+    "kind": "OutcomeContract",
+    "objective": "以本 session SQS-THC Phase 1/2 研究結果為主角度，對 source/歷史資料庫【1】～【5】全部授權資料進行深度研究分析、交叉比對與鑑定評估；以用戶原始意圖、設計原意、需求、痛點、功能、定位、目標為基礎，整理 SQS-THC 的產品、技術、功能、能力域及預計整合的外部技術選型／現有輪子／開源工具，區分「最初原始→中期升級→目前最新」並適當劃分區塊；比較三代差異，保留反證、取捨與建議，記錄證據與限制，產出完整《全域產品、技術、功能、能力域及外部技術整合_總表 & 研究報告》。",
+    "language": "zh-Hant",
+    "research_mode": "adaptive",
+    "requested_dimensions": [
+      "original_intent",
+      "design_intent",
+      "requirements",
+      "pain_points",
+      "functions",
+      "positioning",
+      "goals",
+      "comparison",
+      "counterevidence",
+      "tradeoffs",
+      "recommendation",
+      "evidence",
+      "limitations"
+    ],
+    "minimum_depth": "multi_lane",
+    "evidence_policy": {
+      "citations": "exact_readable_locator_and_excerpt",
+      "min_independent_origins_for_verified": 2,
+      "semantic_alignment_required_for_material_verified": true,
+      "semantic_alignment_if_absent": "NOT_PERFORMED",
+      "challenge_policy": "trigger_only",
+      "preserve_contrary_evidence": true,
+      "missing_source_is_not_zero_results": true
+    },
+    "budget_profile": {
+      "reference_baseline": "native",
+      "soft_multipliers": {
+        "wall": 1.5,
+        "total_tokens": 2.0
+      },
+      "hard_stop_policy": "stop_or_degrade_before_overrun; never invent telemetry",
+      "token_allocation_targets": {
+        "core_reading_reasoning_report": 0.6,
+        "evidence_and_citations": 0.15,
+        "triggered_verification": 0.1,
+        "orchestration_and_artifacts_max": 0.1
+      },
+      "enforcement": "ADVISORY_UNLESS_HOST_BUDGET_LEDGER_ENFORCED"
+    },
+    "canonical_report": "research-report.md",
+    "required_sections": [
+      "summary",
+      "findings",
+      "evidence",
+      "limitations"
+    ],
+    "lazy_artifacts": [
+      "evidence-ledger.md",
+      "coverage-matrix.csv",
+      "source-manifest.json",
+      "reverse-audit.md",
+      "intent-quotes.md"
+    ],
+    "artifact_policy": "materialize_only_when_requested_or_gap_requires",
+    "coverage_obligations": {
+      "requested_dimensions": [
+        "original_intent",
+        "design_intent",
+        "requirements",
+        "pain_points",
+        "functions",
+        "positioning",
+        "goals",
+        "comparison",
+        "counterevidence",
+        "tradeoffs",
+        "recommendation",
+        "evidence",
+        "limitations"
+      ],
+      "source_inventory_required": true,
+      "later_or_contrary_sources_required": true,
+      "minimum_depth": "multi_lane",
+      "audit_thresholds": {
+        "min_locators": 12,
+        "min_distinct_source_files": 3,
+        "min_source_coverage_ratio": 0.25,
+        "strict_coverage_recommended": true,
+        "min_source_coverage_note": "ratio of referenced filenames to authorized source inventory; advisory heuristic, not proof of reading"
+      }
+    },
+    "dynamic_dag": {
+      "controller": "ckrs jit-init / jit-advance / jit-status",
+      "executable": true,
+      "static_bundle_is_dag": false,
+      "nodes": [
+        {
+          "id": "O0",
+          "purpose": "corpus map and prompt obligations",
+          "trigger": "always"
+        },
+        {
+          "id": "O1",
+          "purpose": "parallel targeted retrieval",
+          "trigger": "always"
+        },
+        {
+          "id": "O2",
+          "purpose": "coverage outline across requested dimensions",
+          "trigger": "always"
+        },
+        {
+          "id": "O3",
+          "purpose": "deep read and cross-document synthesis",
+          "trigger": "always"
+        },
+        {
+          "id": "O4",
+          "purpose": "coverage gap check",
+          "trigger": "always"
+        },
+        {
+          "id": "O1b",
+          "purpose": "JIT targeted re-read on coverage gap",
+          "trigger": "gap_detected",
+          "optional": true
+        },
+        {
+          "id": "O3b",
+          "purpose": "JIT gap synthesis then O4 recheck",
+          "trigger": "gap_detected",
+          "optional": true
+        },
+        {
+          "id": "O5",
+          "purpose": "material-claim provenance and evidence axes",
+          "trigger": "when_material_claims"
+        },
+        {
+          "id": "O6",
+          "purpose": "triggered challenge or independent check",
+          "trigger": "contrary_or_high_risk_or_decision_flip",
+          "optional": true
+        },
+        {
+          "id": "O7",
+          "purpose": "single canonical report finalization",
+          "trigger": "always"
+        },
+        {
+          "id": "O8",
+          "purpose": "coverage, citations, manifest, budget and consistency check",
+          "trigger": "always"
+        }
+      ]
+    },
+    "completion_criteria": [
+      "canonical report covers every requested dimension or records an explicit gap",
+      "run report-audit and resolve missing dimensions / coverage gaps before finalization",
+      "material findings bind to readable original locators and exact excerpts",
+      "material claims keep provenance, independence, semantic alignment and challenge distinct",
+      "coverage records HIT/NO_MATCH/unavailable/skipped honestly",
+      "limits, alternatives and contrary evidence are preserved",
+      "single canonical report is self-sufficient; lazy artifacts are materialized only when required",
+      "challenge runs only on trigger; semantic alignment is never claimed when NOT_PERFORMED"
+    ]
+  },
+  "requested_dimensions": [
+    "original_intent",
+    "design_intent",
+    "requirements",
+    "pain_points",
+    "functions",
+    "positioning",
+    "goals",
+    "comparison",
+    "counterevidence",
+    "tradeoffs",
+    "recommendation",
+    "evidence",
+    "limitations"
+  ],
+  "canonical_report": "research-report.md",
+  "lazy_artifacts": [
+    "evidence-ledger.md",
+    "coverage-matrix.csv",
+    "source-manifest.json",
+    "reverse-audit.md",
+    "intent-quotes.md"
+  ],
+  "artifact_policy": "materialize_only_when_requested_or_gap_requires",
+  "budget_profile": {
+    "reference_baseline": "native",
+    "soft_multipliers": {
+      "wall": 1.5,
+      "total_tokens": 2.0
+    },
+    "hard_stop_policy": "stop_or_degrade_before_overrun; never invent telemetry",
+    "token_allocation_targets": {
+      "core_reading_reasoning_report": 0.6,
+      "evidence_and_citations": 0.15,
+      "triggered_verification": 0.1,
+      "orchestration_and_artifacts_max": 0.1
+    },
+    "enforcement": "ADVISORY_UNLESS_HOST_BUDGET_LEDGER_ENFORCED"
+  },
+  "budget_file_ref": null,
+  "nodes": {
+    "O0": {
+      "id": "O0",
+      "depends_on": [],
+      "purpose": "corpus map and prompt obligations",
+      "trigger": "always",
+      "budget_role": "orchestration",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../evidence/corpus-map.md"
+      ],
+      "note": "680 files across R1-R5 inventoried: 381159982 bytes, 2476689 lines, 24174972 CJK; generation buckets G0=547 G1=110 G2=23; R0 prior baselines in workspace research"
+    },
+    "O1": {
+      "id": "O1",
+      "depends_on": [
+        "O0"
+      ],
+      "purpose": "parallel targeted retrieval",
+      "trigger": "always",
+      "budget_role": "core_reading",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "searches/taleb/query-ledger.json",
+        "searches/aqt/query-ledger.json",
+        "searches/ict-smc/query-ledger.json",
+        "searches/xq-xs/query-ledger.json",
+        "searches/capability-domain/query-ledger.json",
+        "searches/master-table/query-ledger.json",
+        "searches/original-intent/query-ledger.json",
+        "searches/pain-points/query-ledger.json",
+        "searches/microrefactor/query-ledger.json",
+        "searches/plp/query-ledger.json",
+        "searches/external-wheels/query-ledger.json",
+        "searches/openspec/query-ledger.json",
+        "searches/aes/query-ledger.json",
+        "searches/swof/query-ledger.json",
+        "searches/fhs/query-ledger.json",
+        "searches/hermes/query-ledger.json"
+      ],
+      "note": "16 scoped exact-lexical ledgers over 680-file corpus + R0 baselines"
+    },
+    "O2": {
+      "id": "O2",
+      "depends_on": [
+        "O1"
+      ],
+      "purpose": "coverage outline across requested dimensions",
+      "trigger": "always",
+      "budget_role": "core_reading",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "coverage-outline.md"
+      ],
+      "note": "13 requested dimensions and 12 domain blocks planned"
+    },
+    "O3": {
+      "id": "O3",
+      "depends_on": [
+        "O2"
+      ],
+      "purpose": "deep read and cross-document synthesis",
+      "trigger": "always",
+      "budget_role": "core_reading",
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "../lanes/l1-professional-domain/lane-report.md",
+        "../lanes/l2-original-design/lane-report.md",
+        "../lanes/l3-upgrade-evolution/lane-report.md",
+        "../evidence/generation-corrections.md"
+      ],
+      "note": "3 lanes completed (l1 117 R4; l2 416 R1/R2; l3 147 R3/R5) with 206 claims total and generation corrections"
+    },
+    "O4": {
+      "id": "O4",
+      "depends_on": [
+        "O3"
+      ],
+      "purpose": "coverage gap check",
+      "trigger": "always",
+      "budget_role": "orchestration",
+      "status": "READY",
+      "attempts": 0,
+      "evidence_refs": [],
+      "note": ""
+    },
+    "O5": {
+      "id": "O5",
+      "depends_on": [
+        "O3"
+      ],
+      "purpose": "material-claim provenance and evidence axes",
+      "trigger": "when_material_claims",
+      "budget_role": "evidence",
+      "status": "READY",
+      "attempts": 0,
+      "evidence_refs": [],
+      "note": ""
+    },
+    "O6": {
+      "id": "O6",
+      "depends_on": [
+        "O4",
+        "O5"
+      ],
+      "purpose": "triggered challenge or independent check",
+      "trigger": "contrary_or_high_risk_or_decision_flip",
+      "budget_role": "triggered_verification",
+      "optional": true,
+      "status": "PENDING",
+      "attempts": 0,
+      "evidence_refs": [],
+      "note": ""
+    },
+    "O7": {
+      "id": "O7",
+      "depends_on": [
+        "O4",
+        "O5",
+        "O6"
+      ],
+      "purpose": "single canonical report finalization",
+      "trigger": "always",
+      "budget_role": "core_reading",
+      "status": "PENDING",
+      "attempts": 0,
+      "evidence_refs": [],
+      "note": ""
+    },
+    "O8": {
+      "id": "O8",
+      "depends_on": [
+        "O7"
+      ],
+      "purpose": "coverage, citations, manifest, budget and consistency check",
+      "trigger": "always",
+      "budget_role": "orchestration",
+      "status": "PENDING",
+      "attempts": 0,
+      "evidence_refs": [],
+      "note": ""
+    }
+  },
+  "triggered": false,
+  "gaps": [],
+  "gap_rounds": 0,
+  "artifacts": [],
+  "events": [
+    {
+      "at": "2026-12-26T01:10:55.663044+00:00",
+      "node": "O0",
+      "status": "DONE",
+      "note": "680 files across R1-R5 inventoried: 381159982 bytes, 2476689 lines, 24174972 CJK; generation buckets G0=547 G1=110 G2=23; R0 prior baselines in workspace research",
+      "evidence_refs": [
+        "../evidence/corpus-map.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T01:10:56.103402+00:00",
+      "node": "O1",
+      "status": "DONE",
+      "note": "16 scoped exact-lexical ledgers over 680-file corpus + R0 baselines",
+      "evidence_refs": [
+        "searches/taleb/query-ledger.json",
+        "searches/aqt/query-ledger.json",
+        "searches/ict-smc/query-ledger.json",
+        "searches/xq-xs/query-ledger.json",
+        "searches/capability-domain/query-ledger.json",
+        "searches/master-table/query-ledger.json",
+        "searches/original-intent/query-ledger.json",
+        "searches/pain-points/query-ledger.json",
+        "searches/microrefactor/query-ledger.json",
+        "searches/plp/query-ledger.json",
+        "searches/external-wheels/query-ledger.json",
+        "searches/openspec/query-ledger.json",
+        "searches/aes/query-ledger.json",
+        "searches/swof/query-ledger.json",
+        "searches/fhs/query-ledger.json",
+        "searches/hermes/query-ledger.json"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T01:10:56.467261+00:00",
+      "node": "O2",
+      "status": "DONE",
+      "note": "13 requested dimensions and 12 domain blocks planned",
+      "evidence_refs": [
+        "coverage-outline.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T01:34:46.833168+00:00",
+      "node": "O3",
+      "status": "DONE",
+      "note": "3 lanes completed (l1 117 R4; l2 416 R1/R2; l3 147 R3/R5) with 206 claims total and generation corrections",
+      "evidence_refs": [
+        "../lanes/l1-professional-domain/lane-report.md",
+        "../lanes/l2-original-design/lane-report.md",
+        "../lanes/l3-upgrade-evolution/lane-report.md",
+        "../evidence/generation-corrections.md"
+      ],
+      "gaps": [],
+      "triggered": false
+    }
+  ],
+  "updated_at": "2026-12-26T01:34:46.833168+00:00",
+  "budget_snapshot": null,
+  "budget_blocked": false,
+  "next_actions": [
+    "O4",
+    "O5"
+  ],
+  "required_missing": [
+    "O4",
+    "O5",
+    "O7",
+    "O8"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+  "status": "RESOLVED",
+  "authorization_basis": "USER_EXPLICIT_PHASE3_GLOBAL_DOMAIN_TABLE_RESEARCH_2026_12_26",
+  "authorized_sources": [
+    {
+      "id": "R1_SQS_THC",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【1】SQS-THC",
+      "read_only": true,
+      "role": "original_engineering_and_technical_docs"
+    },
+    {
+      "id": "R2_DESIGN_INTENT",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【2】設計原意",
+      "read_only": true,
+      "role": "original_design_intent_ssot_and_legacy_origins"
+    },
+    {
+      "id": "R3_UPGRADE_PLAN",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【3】升級規劃",
+      "read_only": true,
+      "role": "mid_to_late_upgrade_planning_and_discussions"
+    },
+    {
+      "id": "R4_PRO_TECH_DOC",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【4】專業技術文檔",
+      "read_only": true,
+      "role": "professional_domain_technical_corpora_taleb_aqt_twict_xqxs"
+    },
+    {
+      "id": "R5_LEGACY_ARCHIVE",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\source\\歷史資料庫\\【5】舊版封存",
+      "read_only": true,
+      "role": "archived_design_generations_swOF_pipd_ls_and_plp"
+    },
+    {
+      "id": "R0_PHASE1_BASELINE",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-2026-12-25",
+      "read_only": true,
+      "role": "session_phase1_prior_research_angle"
+    },
+    {
+      "id": "R0_PHASE2_BASELINE",
+      "path": "C:\\Projects\\Agent_Workspace\\SQS-THC_Workspace\\research\\aes-ckrs-loop-sqs-thc-upgrade-2026-12-25",
+      "read_only": true,
+      "role": "session_phase2_upgrade_research_angle"
+    }
+  ],
+  "write_scope": [
+    "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26",
+    "research/_worktrees"
+  ],
+  "public_web": "ALLOWED_SUPPLEMENTARY_FOR_EXTERNAL_TOOL_SELECTION_ONLY",
+  "constraints": [
+    "only authorized roots and public web search/fetch for external tool selection",
+    "no credentials/secrets in artifacts, logs or git",
+    "SWOF/FHS remain unimplemented and unverified as a base; their requirements must be substituted by AES full-stack/full-inner-chain or verified external tools",
+    "do not promote author-side design, hashes, CI, manifests or local receipts into runtime/production/host attestation/R16/R18",
+    "keep original canonical financial authority: src/kernel/fsdt, R02/R09/R00/R13/R16/R18, FIN_ORDER=DENY"
+  ]
+}

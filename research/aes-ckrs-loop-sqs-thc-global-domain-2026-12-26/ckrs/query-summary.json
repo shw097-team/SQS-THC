@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "kind": "QuerySummary",
+  "computed_from_ledgers": true,
+  "generated_at": "2026-12-26T01:48:28.656885+00:00",
+  "state_dir_ref": ".",
+  "ledger_count": 16,
+  "total_hits": 164299,
+  "by_operation_status": {
+    "SUCCESS": 16
+  },
+  "by_retrieval_mode": {
+    "exact_lexical_ripgrep": 16
+  },
+  "queries": [
+    {
+      "ledger_ref": "searches/taleb/query-ledger.json",
+      "query": "Taleb",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:07:44.763421+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 3025,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/aqt/query-ledger.json",
+      "query": "AQT",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:00.683184+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 27061,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/ict-smc/query-ledger.json",
+      "query": "ICT&SMC",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:05.386540+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 5183,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/xq-xs/query-ledger.json",
+      "query": "XQ&XS",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:14.682484+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 14248,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/capability-domain/query-ledger.json",
+      "query": "能力域",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:18.817839+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 4335,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/master-table/query-ledger.json",
+      "query": "總表",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:22.349715+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 2838,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/original-intent/query-ledger.json",
+      "query": "原始意圖",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:24.329979+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 67,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/pain-points/query-ledger.json",
+      "query": "痛點",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:27.148182+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1541,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/microrefactor/query-ledger.json",
+      "query": "微重構",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:29.747521+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1215,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/plp/query-ledger.json",
+      "query": "PLP",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:32.722311+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 2205,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/external-wheels/query-ledger.json",
+      "query": "外部輪子",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:35.099537+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 964,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/openspec/query-ledger.json",
+      "query": "OpenSpec",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:40.113259+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 6010,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/aes/query-ledger.json",
+      "query": "AES",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:08:42.197110+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 388,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/swof/query-ledger.json",
+      "query": "SWOF",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:09:29.742615+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 86094,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/fhs/query-ledger.json",
+      "query": "FHS",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:09:32.388046+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 1155,
+      "findings_truncated": true,
+      "findings_ref": null
+    },
+    {
+      "ledger_ref": "searches/hermes/query-ledger.json",
+      "query": "Hermes",
+      "scope_id": "scope:sqs-thc-all-history-2026-12-26",
+      "created_at": "2026-12-26T01:09:39.240779+00:00",
+      "operation_status": "SUCCESS",
+      "retrieval_mode": "exact_lexical_ripgrep",
+      "findings_total": 7970,
+      "findings_truncated": true,
+      "findings_ref": null
+    }
+  ],
+  "errors": [],
+  "ok": true
+}

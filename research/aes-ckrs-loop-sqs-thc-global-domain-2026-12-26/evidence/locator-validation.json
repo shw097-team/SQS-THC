@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "PHASE3_LOCATOR_VALIDATION",
+  "checked_files": [
+    "ckrs\\research-report.md",
+    "ckrs\\evidence-ledger.md",
+    "ckrs\\reverse-audit.md",
+    "ckrs\\intent-quotes.md",
+    "deliverables\\GLOBAL_MASTER_TABLE.md",
+    "replacement\\sw-of-fhs-to-aes-phase3-matrix.md",
+    "taxonomy\\domain_taxonomy.md",
+    "lanes\\l1-professional-domain\\lane-report.md",
+    "lanes\\l2-original-design\\lane-report.md",
+    "lanes\\l3-upgrade-evolution\\lane-report.md"
+  ],
+  "locator_occurrences": 441,
+  "editorial_ellipsis_skipped": 0,
+  "valid_locator_occurrences": 441,
+  "distinct_cited_source_files": 107,
+  "by_root": {
+    "R1_SQS_THC": 19,
+    "R2_DESIGN_INTENT": 13,
+    "R3_UPGRADE_PLAN": 120,
+    "R4_PRO_TECH_DOC": 150,
+    "R5_LEGACY_ARCHIVE": 139
+  },
+  "invalid_count": 0,
+  "invalid_sample": [],
+  "limitations": "Membership and line bounds only; not semantic entailment."
+}

@@ -1,0 +1,228 @@
+{
+  "ok": true,
+  "goal_binding": {
+    "ok": true,
+    "schema_version": 1,
+    "kind": "GOAL_BINDING",
+    "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
+    "goal_key": "dac4cb00872b9fd82b2979b3a8689ff36ad850890f1ec611e465ab83ad049965",
+    "goal_id": "goal-sqs-thc-global-domain-loop",
+    "goal_digest": "dac4cb00872b9fd82b2979b3a8689ff36ad850890f1ec611e465ab83ad049965",
+    "objective_digest": "01b6a18a7428a37577fc8c414dbe14f8c8b2550a7035e279a9684b0d7b66c1e3",
+    "native_goal_ref": null,
+    "source": "PORTABLE_GOAL",
+    "bound_at": "2026-12-26T01:11:22Z",
+    "host_receipt_id": null,
+    "host_authenticity_verified": false,
+    "digest": "68ae4a01152e9a0a3de0009816b104d97fd4b2b00bfb6377a54e4be51d2efc20",
+    "reused": false
+  },
+  "plan_revision": {
+    "schema_version": 1,
+    "kind": "PLAN_REVISION",
+    "plan_id": "plan-sqs-thc-global-domain-loop",
+    "revision": 1,
+    "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
+    "base_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "goal_id": "goal-sqs-thc-global-domain-loop",
+    "status": "ACTIVE",
+    "tasks": [
+      {
+        "task_id": "T01",
+        "depends_on": [],
+        "lane_id": "l1-professional-domain",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
+        ],
+        "expected": "建立 source/歷史資料庫 5 roots 全部檔案 inventory（hash/lines/CJK/date/generation/keyword/duplicate）",
+        "input_digest": "80482976c5d4f4a4c31fa452dfbbf655371b876c3bcd8086d442de0f17c4b2df",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T01",
+        "rollback_ref": "git revert <commit-for-T01>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T02",
+        "depends_on": [],
+        "lane_id": "l2-original-design",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs"
+        ],
+        "expected": "建立 CKRS brief/OutcomeContract、scope/registry 與 O0-O8 JIT dynamic DAG",
+        "input_digest": "a23e777f5268548e0fe6df49987f15cc0781c6263bd7469a7820f288ab51b258",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T02",
+        "rollback_ref": "git revert <commit-for-T02>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T03",
+        "depends_on": [
+          "T01"
+        ],
+        "lane_id": "l1-professional-domain",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l1-professional-domain"
+        ],
+        "expected": "深讀 R4 專業技術文檔（Taleb、AQT v3.0、TW-ICT、ICT&SMC v3/v6、XQ&XS）建構專業域/能力/外部技術原始清冊",
+        "input_digest": "2c72a9d77ca7f0d3cf2d409cd2a440eb9b40bbb1d820c758d3298624a5c8cc28",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T03",
+        "rollback_ref": "git revert <commit-for-T03>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T04",
+        "depends_on": [
+          "T01"
+        ],
+        "lane_id": "l2-original-design",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l2-original-design"
+        ],
+        "expected": "深讀 R1/R2 原始工程與設計原意（SSOT、Spartoi/SEM8 遺產、SQS-THC/TW-ICT FSDT 流程）重建最初原始意圖/需求/痛點/產品域",
+        "input_digest": "a64fd95382916fe11cbee3c5bbdd4fe27f549b2db30baab2527e87fa3a68d1f4",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T04",
+        "rollback_ref": "git revert <commit-for-T04>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T05",
+        "depends_on": [
+          "T01"
+        ],
+        "lane_id": "l3-upgrade-evolution",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l3-upgrade-evolution"
+        ],
+        "expected": "深讀 R3 + R5 升級規劃/舊版封存與 Phase1/2 baseline，建立原始→中期→最新 generation timeline 與 SWOF/FHS→AES 取代證據",
+        "input_digest": "3096928058a2e7a8fe876644c25cb34b1b490668c5595eb529f3fa50b04f1383",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T05",
+        "rollback_ref": "git revert <commit-for-T05>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T06",
+        "depends_on": [
+          "T03",
+          "T04",
+          "T05"
+        ],
+        "lane_id": "l3-upgrade-evolution",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/taxonomy"
+        ],
+        "expected": "整合產品、技術、功能、能力域分類與 three-generation crosswalk（Main canonical synthesis）",
+        "input_digest": "89fd0d21fdfbb726dd82707ffbab3f993d3aea540b24297648c4c89e3664c3bf",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T06",
+        "rollback_ref": "git revert <commit-for-T06>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T07",
+        "depends_on": [
+          "T03",
+          "T04",
+          "T05"
+        ],
+        "lane_id": "l2-original-design",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/tools",
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/replacement"
+        ],
+        "expected": "外部技術選型/現有輪子/開源工具清冊與 fresh web 查核；SWOF/FHS 未證需求以 AES 全棧/外部工具取代矩陣",
+        "input_digest": "076d824e2e7100c84d1e061ff7ba41ee4eb6e2f39684a6ebc44fcca328ce8849",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T07",
+        "rollback_ref": "git revert <commit-for-T07>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T08",
+        "depends_on": [
+          "T06",
+          "T07"
+        ],
+        "lane_id": "l3-upgrade-evolution",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/master-table",
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables"
+        ],
+        "expected": "產生全域產品、技術、功能、能力域及外部技術整合總表（CSV/JSON/MD）與 generation/traceability matrix",
+        "input_digest": "b89de3c8cc5538269e56022e4337361e6c5d1cef2f9225d735104999a023b19d",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T08",
+        "rollback_ref": "git revert <commit-for-T08>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T09",
+        "depends_on": [
+          "T02",
+          "T08"
+        ],
+        "lane_id": "l3-upgrade-evolution",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/research-report.md",
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables"
+        ],
+        "expected": "撰寫 canonical 完整研究報告（覆蓋所有 dimensions、三代演進、域劃分、總表、證據與限制）",
+        "input_digest": "cae666aad6c1171e1ef1162a8f3dd821656372839837a8e2c76646ffa19b6b1b",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T09",
+        "rollback_ref": "git revert <commit-for-T09>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T10",
+        "depends_on": [
+          "T08",
+          "T09"
+        ],
+        "lane_id": "l4-verifier",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l4-verifier"
+        ],
+        "expected": "fresh independent verifier 審查總表/報告/locator/claim ceiling/母數/世代與取代矩陣",
+        "input_digest": "c9325ba55960df232a2e40ba1da686ba9b02ae2adf2c789fb3f41480904283d1",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T10",
+        "rollback_ref": "git revert <commit-for-T10>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T11",
+        "depends_on": [
+          "T09",
+          "T10"
+        ],
+        "lane_id": "l1-professional-domain",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs",
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence"
+        ],
+        "expected": "CKRS evidence verify/challenge、report-audit、ledger/coverage/source manifest/reverse audit/intent quotes、修正 verifier findings",
+        "input_digest": "83db16b65034d1a4f1ba5369875a3dade1657928867fabfe387b510bf51898ba",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T11",
+        "rollback_ref": "git revert <commit-for-T11>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T12",
+        "depends_on": [
+          "T11"
+        ],
+        "lane_id": "l4-verifier",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/control"
+        ],
+        "expected": "AES plan import/binding/activation/grant/verify、CKRS/AES manifest verify、acceptance summary",
+        "input_digest": "caa81d1deb4802dbae963e6d3be87bea685a2ac1c915440079f28b8e1703e679",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T12",
+        "rollback_ref": "git revert <commit-for-T12>; regenerate from control/state.db and scripts/"
+      },
+      {
+        "task_id": "T13",
+        "depends_on": [
+          "T12"
+        ],
+        "lane_id": "l4-verifier",
+        "write_scope": [
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/control",
+          "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/readme.md"
+        ],
+        "expected": "同步 repo 鏡像、commit、push GitHub 並讀回最終遠端 HEAD 與關鍵檔 SHA-256",
+        "input_digest": "a171465968fe007064cf2391d8b0eca13f184d2d1a5e9a5ca5af3ed3d3f5c957",
+        "acceptance_ref": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/analysis/acceptance-cases.tsv#T13",
+        "rollback_ref": "git revert <commit-for-T13>; regenerate from control/state.db and scripts/"
+      }
+    ],
+    "change_reason": "Initial Phase-3 global product/tech/function/capability domain and external integration total-table research plan",
+    "actor": "main",
+    "created_at": "2026-12-26T01:11:22Z",
+    "digest": "6888020ae149ad52885f4765198a7a96fcd443a4ce314174b9e2dd4db0f97122"
+  },
+  "reused": false
+}

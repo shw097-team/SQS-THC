@@ -1,0 +1,932 @@
+{
+  "schema_version": 1,
+  "kind": "PHASE3_GLOBAL_MASTER_TABLE",
+  "generated_on": "2026-12-26",
+  "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_AND_LOCAL_STRUCTURAL_ONLY",
+  "columns": {
+    "product": [
+      "id",
+      "name",
+      "group",
+      "intent_positioning",
+      "origin_g0",
+      "mid_g1",
+      "latest_g2",
+      "boundaries_negatives",
+      "evidence"
+    ],
+    "capability": [
+      "id",
+      "name",
+      "group",
+      "g0_origin",
+      "g1_mid",
+      "g2_latest",
+      "functions_capabilities",
+      "evidence",
+      "boundaries_negatives"
+    ],
+    "technical": [
+      "id",
+      "name",
+      "function_architecture",
+      "origin_g0",
+      "mid_g1",
+      "latest_g2",
+      "evidence",
+      "boundaries_negatives"
+    ],
+    "external": [
+      "id",
+      "category",
+      "candidates",
+      "role_and_decision",
+      "evidence",
+      "status_claim_ceiling",
+      "boundaries_negatives"
+    ],
+    "evolution": [
+      "id",
+      "axis",
+      "g0_initial_origin",
+      "g1_mid_upgrade",
+      "g2_current_latest",
+      "net_change_and_invariants",
+      "evidence"
+    ],
+    "denominator": [
+      "id",
+      "denominator",
+      "formula_or_meaning",
+      "intended_use",
+      "anti_additivity_guard",
+      "evidence"
+    ]
+  },
+  "product_domains": [
+    {
+      "id": "P-01",
+      "name": "產品主根與身份",
+      "group": "Product core",
+      "intent_positioning": "SQS-THC 為單一金融產品主根；TW-ICT FSDT-Stack 為唯一金融語義核心，不另立第二金融產品",
+      "origin_g0": "SQS-THC 為單一金融產品主根；TW-ICT FSDT-Stack 為唯一金融語義核心，不另立第二金融產品",
+      "mid_g1": "單一 SQS-THC 金融產品；TW-ICT v3.0 與 ECP 作為方法/契約來源；三產品線為候選",
+      "latest_g2": "BL-01 / BL-01S-PROPOSED / BL-02 / BL-03；PH00 Foundation 非 Edition；Parent+Delta",
+      "boundaries_negatives": "不得新增第二 Product Root／第二 Financial Kernel；BL-01S 未核只 Proposed；Full≠Live",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L39-L49；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L193-L204"
+    },
+    {
+      "id": "P-02",
+      "name": "使用者、Persona 與 JTBD",
+      "group": "需求對象",
+      "intent_positioning": "唯一 Windows 單人 Human Owner；研究與工程兩條 JTBD；首發 RADAR_ONLY、broker write 關閉、HITL 強制",
+      "origin_g0": "唯一 Windows 單人 Human Owner；研究與工程兩條 JTBD；首發 RADAR_ONLY、broker write 關閉、HITL 強制",
+      "mid_g1": "JTBD-F 盤前/盤中/事後研究、NoTrade/Paper/Replay；JTBD-E 真 Repo 有界 Patch/Test/Readback/Undo；JTBD-UX ColdStart→Result/Error→Stop/Resume",
+      "latest_g2": "FUO-F 與 FUO-E 獨立；單人不等於同一 principal 取代 R09/R16/R18；NoTrade 是合法成功",
+      "boundaries_negatives": "不得以多 Agent 模擬組織獨立；不得以 Paper/GUI ACK 冒 Broker Fill；不得替 Owner 下單",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L75-L81；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L141-L145；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L50-L65"
+    },
+    {
+      "id": "P-03",
+      "name": "交付基線、階段與版本",
+      "group": "產品交付",
+      "intent_positioning": "原 13-DOC SQS 工程、30-DOC FSDT、19-DOC ECP 以版本迭代；三基線是後期設計候選",
+      "origin_g0": "原 13-DOC SQS 工程、30-DOC FSDT、19-DOC ECP 以版本迭代；三基線是後期設計候選",
+      "mid_g1": "4stage 三正式候選 BL + BL-01S-Proposed；能力報告列 4 PH 提案",
+      "latest_g2": "PH00→PH01→PH02→PH03→PH04；PH00 Foundation Fit（非 Edition）；PH02 BL-01S-PROPOSED；24 WnM、可變 B；S2 三門分離",
+      "boundaries_negatives": "不得把 PH00 當第五產品版；不得把 BL-01S 當正式第四 Baseline；不得把 24 WnM 當已核准 Frozen DAG",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md:L145-L158；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L170-L204,L1848-L1886"
+    },
+    {
+      "id": "P-04",
+      "name": "產品功能 F01–F16",
+      "group": "功能契約",
+      "intent_positioning": "原功能意圖分散在 SQS/TW-ICT/ECP/P0-CIP；以會計/授權/風控/研究/工程為主",
+      "origin_g0": "原功能意圖分散在 SQS/TW-ICT/ECP/P0-CIP；以會計/授權/風控/研究/工程為主",
+      "mid_g1": "4stage/能力鑑定首次完整列 F01–F16；r4/方案承接到 PH/W",
+      "latest_g2": "F01 啟用安全、F02 Rights、F03 FiveClocks/PIT、F04 市場規則/日曆、F05 Context/Universe、F06 ICT/SMC、F07 Scenario、F08 R09/NoTrade、F09 Paper/Replay、F10 可重開報告、F11 真 Repo E2E、F12 SWOF Shared ABI、F13 MS-CEP、F14 Durable/Provider-off、F15 XQ/XS、F16 SRE/Release/Exit",
+      "boundaries_negatives": "F 是行為契約不是 16 個服務；每項須有 POS/NEG/Reader；CI/Paper/GUI 不得互相抵銷",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L51-L70；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L170-L191"
+    },
+    {
+      "id": "P-05",
+      "name": "產品定位與非目標",
+      "group": "定位邊界",
+      "intent_positioning": "不是 AI 作業系統、不是單一策略、不是自動交易；是單人可控的金融研究與受控工程產品",
+      "origin_g0": "不是 AI 作業系統、不是單一策略、不是自動交易；是單人可控的金融研究與受控工程產品",
+      "mid_g1": "不是第二 HGK/PIPD/Hermes/FDA 控制平面；不建第二金融 Kernel/Risk Governor/Queue/Scheduler",
+      "latest_g2": "不是全 AI 無限制自治；不是以 LLM 自評取代原 R16/R18；不是把 440/513 當安裝清單",
+      "boundaries_negatives": "禁止 live broker write、production 假宣稱、未證 SWOF/FHS 基座；禁止以文件/hash/CI 升格 runtime",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L140；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L172-L174；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_主體_主軸_核心_角度.md:L32-L38"
+    },
+    {
+      "id": "P-06",
+      "name": "成果形式與輸出",
+      "group": "交付/輸出",
+      "intent_positioning": "AI-to-AI machine-native first；人類可讀報告 on-demand；canonical packets/specs 才是輸出",
+      "origin_g0": "AI-to-AI machine-native first；人類可讀報告 on-demand；canonical packets/specs 才是輸出",
+      "mid_g1": "新增 AIKD/工程正文、WnM/B、PLP 多層文件；可重開報告、Evidence Report、Replay",
+      "latest_g2": "研究報告/評鑑/總表/研究報告 + machine-readable TSV/JSON + 可重驗 receipts；報告是 AIKD on-demand，不是 runtime 輸入",
+      "boundaries_negatives": "報告/UI/dashboard/cockpit 是 projection，不是 SSOT；不得以報告存在推論能力已實作",
+      "evidence": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-4_分析鏈全程 AI-to-AI.md:L5-L23；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1250-L1258"
+    },
+    {
+      "id": "P-07",
+      "name": "跨產品與外部介面",
+      "group": "邊界/整合",
+      "intent_positioning": "XQ/XS 為外部桌面觀察/人工終端，非 Broker truth；FHS/SWOF 在最初只是外部共享/治理/能力供體",
+      "origin_g0": "XQ/XS 為外部桌面觀察/人工終端，非 Broker truth；FHS/SWOF 在最初只是外部共享/治理/能力供體",
+      "mid_g1": "RBWI/ECP 分層；FDA 7 slots；SWOF 8 Shared Ports；FHS 5 Seams；GENIE read-only consumer",
+      "latest_g2": "FDA Router/Lease/7 slots 保留；SWOF SW-01..08 只 read-only；FHS 五 Seam 與七根正交；GENIE Consumer；微重構後 FHS 通用工程硬依賴逐根退出，三 OFF 仍可用",
+      "boundaries_negatives": "任何外部 Port/Seam 不得成為第二金融/風險授權；SWOF_OFF/GENIE_OFF/FHS_GENERAL_OFF 必須保留 SQS 核心",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L297-L316；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L334-L367；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68"
+    },
+    {
+      "id": "P-08",
+      "name": "成熟度、法位與發行",
+      "group": "治理/聲稱",
+      "intent_positioning": "R1/R2 自標 runtime/paper/shadow NOT_RUN、live BLOCKED、production NOT_CLAIMED；owner ratification pending",
+      "origin_g0": "R1/R2 自標 runtime/paper/shadow NOT_RUN、live BLOCKED、production NOT_CLAIMED；owner ratification pending",
+      "mid_g1": "R3/R5 G1/G2 皆 AUTHOR_DESIGN_ONLY 或 DESIGN_ANALYSIS_ONLY；無 Original Reader/Owner 簽核",
+      "latest_g2": "Phase1/2/3：AES/CKRS 僅 local TEST_ENV_ONLY；AES loop audit packaged 仍 FAIL_CLOSED；原始 corpus 無 AES/CKRS/PA-ASES 字面",
+      "boundaries_negatives": "AUTHOR_DESIGN_ONLY ≠ Owner approval ≠ Host installed ≠ R16/R18 ≠ Release；不得宣 production/live",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L11-L18；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1338-L1342"
+    }
+  ],
+  "capability_domains": [
+    {
+      "id": "D-01",
+      "name": "Product／Identity／Authority／Control Plane",
+      "group": "產品與權威控制",
+      "g0_origin": "單一產品身份、OwnerMap、Phase/Gate、route-back、claim ceiling、active pointer；產品權威不得被 Host/工具覆寫",
+      "g1_mid": "7K Projection 固定 ProductRoot/199；SST_PLP 引入 PH00/PH/24 W；r4/方案統一 single product root",
+      "g2_latest": "PH00 Foundation Fit → PH01 BL-01 → PH02 BL-01S-PROPOSED → PH03 BL-02 → PH04 BL-03；24 WnM、可變 B；Parent+Delta",
+      "functions_capabilities": "產品憲章、OwnerMap、ReferenceDistribution、ActiveContractPointer、NonGoal、ClaimCeiling、GateRegistry",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L140；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L39-L49；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L193-L204",
+      "boundaries_negatives": "禁止第二產品 Root、第二 Owner、alias/tool-name 改寫 mission；不得由作者自簽 Owner/Reader"
+    },
+    {
+      "id": "D-02",
+      "name": "FSDT Financial Contract Kernel",
+      "group": "金融契約核心",
+      "g0_origin": "FSDT 是唯一金融語義 Kernel；typed objects/units/state/clock/error/handoff；不得由 Host/Agent/UI schema 反向定義",
+      "g1_mid": "被 SWOF 共享與外部方法包圍，但金融真相主權保留；FSDT 欄位/契約硬化",
+      "g2_latest": "`src/kernel/fsdt` 唯一 Writer；R3/R5 保留五 Kernel、五窄腰、18 BASE；AES/USER 不可取代",
+      "functions_capabilities": "FinancialContract / Canonical Objects / ErrorAlgebra / FiveClocks / RiskAuthorization / OrderIntent / ExecutionEvent / Handoff",
+      "evidence": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_本次設計原意的主軸_主要整合出發角度_v2026.08.06-r1.md:L38-L46；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L436-L442",
+      "boundaries_negatives": "第二金融 Kernel/Writer、vendor schema 反向定義、UI/RAG/Agent 改寫 veto/fill、缺 schema 不使用 fail-closed"
+    },
+    {
+      "id": "D-03",
+      "name": "Time／PIT／FiveClocks／Market／Rights",
+      "group": "時間、權利、市場規則",
+      "g0_origin": "FiveClocks/PIT、revision lineage、Rights/Retention、effective-dated 台灣市場規則、look-ahead/unknown/rights fail-closed",
+      "g1_mid": "SWNDF/五時鐘/四 Storage/三 Memory 候選；R3 能力報告以 R02 補 PIT/市場規則",
+      "g2_latest": "R5 L1/L2 保留 ClockVector/RuleSnapshot/RightsEpoch；SST 11-21 保留原 4 Storage/3 Memory；R3 r4 L5739 列 alias（待原 Owner 對齊）",
+      "functions_capabilities": "5 Clocks、RuleSnapshot、Calendar、DatasetVersion、RightsRecord、Retention、RightsEpoch、MarketEvent、EligibilityDecision",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md:L99-L156；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5739",
+      "boundaries_negatives": "future data/未閉棒/撤權不明/rule stale/revision 未傳播→HS/LOOKAHEAD_REJECT/RIGHTS_DENY；不得用單一 timestamp 取代五時鐘"
+    },
+    {
+      "id": "D-04",
+      "name": "Context／Evidence／Universe／Candidate／ICT-SMC／Scenario",
+      "group": "研究與方法域",
+      "g0_origin": "Regime→EvidenceStack→Universe/Candidate（含空候選）→Bias/Scenario→TradeHypothesis→Structure/Liquidity/Setup；ICT canonical、SMC auxiliary",
+      "g1_mid": "TW-ICT v3/ICT&SMC/ICT v6 專業方法與 35/28/19/19=101、42 觀測成為 donor；AQT/Taleb 方法域輸入",
+      "g2_latest": "R3/R5 固定 101 ICT、42 MS-CEP；34 upstream + 1 Owner pending；F06/F07 + CAPA010–012；R4 方法只作參考，不自動成為 SQS 方法 Truth",
+      "functions_capabilities": "RegimeContext、EvidenceStack、CounterEvidence、UniverseSnapshot、CandidateSet、BiasHypothesis、ScenarioTree、TradeHypothesis、Trigger、Invalidation、Expiry、StructureMap、LiquidityMap、SetupQualification",
+      "evidence": "R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-01_2026-08-27_r2.md:L224-L246；R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-05_2026-07-29_r2.md:L55；R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-04_2026-07-24_r1.md:L144",
+      "boundaries_negatives": "OHLCV 不足證明 order flow；pivot repaint；BOS/MSS 混名；無 invalidation/期限→NO_SETUP；Setup ≠ RiskAuthorization；34/35 不得虛構"
+    },
+    {
+      "id": "D-05",
+      "name": "RBWI／Finance Workflow／HITL／PhaseGraph",
+      "group": "流程與人工閘",
+      "g0_origin": "6 WF + 18 金融相位（週 W0–W8、日 D0–D8）；T0/T1、JobCards、HITL、自助 Stop/Incident/Recovery",
+      "g1_mid": "RBWI 從 operation contract 被 ECP 吸收，最終只有 ECP 操作控制面；SWOF/GENIE 新增共享 workflow 候選",
+      "g2_latest": "R5 L1/L2 保留 6 WF/18 Phase 與 24 WnM 正交；PH/WnM/B 不取代金融 WF；SST 11-21 保留 92 DOC / 81 H1 追蹤",
+      "functions_capabilities": "WF-01..06、W0-W8/D0-D8、RBWI Pack、PhaseGraph、JobCard、HumanApproval、Replay/Recovery",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L350-L359；R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-6_TW-ICT RBWI 重構升級為ECP.md:L8-L24；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L1855-L1886",
+      "boundaries_negatives": "盤中不得修改已核准 Method/Risk/Tool；signal≠order、approval≠submit；所有批准 scope/expiry/revocation；不得把 W0 與 PH/WnM 混用"
+    },
+    {
+      "id": "D-06",
+      "name": "Independent Validation／Portfolio Risk／Survival",
+      "group": "獨立驗證與生存風控",
+      "g0_origin": "Maker≠Validator≠Risk Owner≠Human Approver≠Survival Veto；R09 hard veto；生存/ruin/unknown 不可由分數/E[ROI]/股價補償",
+      "g1_mid": "Taleb 六 Hard Gates、AQT 獨立驗證與隨機/統計反證加入作為與 R09/R16 對齊的約束候選",
+      "g2_latest": "R3/R5 明列 R00–R19（20 角色）、R09 veto、生存先於報酬；Taleb/AQT 方法只作 reference，不改 R09/R16 authority",
+      "functions_capabilities": "ValidationReport、RiskAuthorization、RiskBudget、SizingEnvelope、CostModel、CapacityReport、RuinDecision、FragilityMap、VetoReceipt、KillPlan、RecoveryReceipt",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L381-L407；R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-01_2026-07-28_r2.md:L94；R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-13_2026-07-24_r1.md:L38",
+      "boundaries_negatives": "Maker 自簽、Agent/Swarm 投票覆寫 veto、未核 live monetary limits、unknown 當零、以平均績效補生存否決；validation 未過不得進 execution"
+    },
+    {
+      "id": "D-07",
+      "name": "Decision Compiler／Execution／BoR／Reconciliation",
+      "group": "決策/執行/對帳",
+      "g0_origin": "研究/決策產物≠HumanApproval≠OrderIntent；OrderIntent≠SubmitAttempt≠BrokerAck≠Fill；UI/log 非 execution truth；UNKNOWN query-before-retry",
+      "g1_mid": "4stage 保留 FDA Router/Lease、SW-01..08 read-only、XQ/XS 七 effect slots；Broker 世界事實仍 R13",
+      "g2_latest": "R5 L1/L2 保留 FDA 7 slots/8 ports/BoR 邊界；SST 11-21 `GENIE_OFF+FHS_GENERAL_OFF+SWOF_OFF` 仍 core；Live submit 永不自動授權",
+      "functions_capabilities": "DecisionArtifact、HumanApproval、OrderIntent、ExecutionPlan、SubmitAttempt、BrokerAck、Fill、Position、Cash、BookOfRecord、ReconciliationDecision、RecoveryReceipt",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-10_2026-08-04_r2.md:L65-L72；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L297-L316；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1253-L1258",
+      "boundaries_negatives": "GUI ACK/Paper Fill/模擬回傳冒充 BrokerFill；UNKNOWN 盲重試；缺 reverse/reconcile；未授權 live order"
+    },
+    {
+      "id": "D-08",
+      "name": "Research／Backtest／Experiment／Validation／Paper-Shadow",
+      "group": "研究實驗域",
+      "g0_origin": "ResearchQuestion→preregister→frozen dataset→factor/model→OOS/walk-forward→cost/capacity/TCA→independent validation→Paper/Shadow→Promote/Rollback",
+      "g1_mid": "AQT factor/strategy factory、statistical counterevidence、Taleb fragility/toe；MS-CEP 42格；FAR/AMSE/TrialRegistry；skfolio/MAPIE EVAL",
+      "g2_latest": "R4 AQT 方程、R5 研究域/工具選型並列；MLflow/Qlib HARD vs DOC17 RESEARCH_ONLY 留在 HARD_SOURCE_FITGAP_HOLD；Paper/Shadow/Live 分離不變",
+      "functions_capabilities": "ResearchCharter、FrozenDataset、SplitPlan、FactorSpec、ModelCard、BacktestProfile、TCA/CapacityReport、ValidationDecision、LearningCandidate、ChangePackage、PromotionDecision、RollbackPlan",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-09_2026-08-04_r2.md:L125-L134；R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-12_2026-07-24_r1.md:L549；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390",
+      "boundaries_negatives": "in-sample/單一 Sharpe/LLM 自評 promotion；忽略 cost/capacity；Paper 直升 Live；Shadow 無 negative probe；工具/研究輸出反寫 Active Strategy"
+    },
+    {
+      "id": "D-09",
+      "name": "Knowledge／RAG／Memory／Replay／AIKD／NRTV",
+      "group": "知識與證據記憶",
+      "g0_origin": "approved prose/contracts 才是 knowledge SSOT；retrieval/memory/KG/index 是 derived projection；anchor-first、citation、撤權傳播",
+      "g1_mid": "SWNDF Data Brain/四平面/五型別/三 Memory；Replay/NRTV/AIKD 接受；CKRS/研究證據是工具層，不是 canonical knowledge",
+      "g2_latest": "R5 L1/L2 保留原 4 Storage/3 Memory、Knowledge/Provenance；R5 SST 仍保留 92 DOC/81 H1；Phase 3 以 CKRS exact-lexical + locator/evidence 作研究證據平面",
+      "functions_capabilities": "SourceCapsule、AnchorMap、ApprovedProse、Chunks/Index/Graph projection、GroundingBundle、ContextPacket、ReplayPacket、Journal、EvidenceEnvelope、NRTVPlan/Result",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L78；R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-11_2026-07-24_r1.md:L37；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1250-L1258",
+      "boundaries_negatives": "raw stuffing、broad locator、citation 無 span、撤權後仍讀、memory/KG 不經 promotion 當 truth、RAG/Graph 反成金融真相"
+    },
+    {
+      "id": "D-10",
+      "name": "AgentOS／Harness／Roles／Skills／Prompts",
+      "group": "控制與執行基座",
+      "g0_origin": "Control Truth 與 Financial Truth 分離；Hermes 居中規劃、Codex 有界執行；Role≠Profile≠Worker；20 Roles/21 Skills 是邏輯責任",
+      "g1_mid": "FHS 七根/五 Seam、SWOF 八 ports、GENIE 接入；Hermes v0.22.5/0.23.1 作者選型；RBWI 流程候選",
+      "g2_latest": "R5 L1/L2 Hermes v0.23.1；SST 11-21 v0.23.2；Phase 2/3 AES Native-Codex-first 作主控制，Hermes 只在真 Host probe 後 optional UI；AES 只 local receipts",
+      "functions_capabilities": "EventJournal、RunState、Gate、Permission、WorkOrder、TaskSpec、WorkerResult、Receipt、Incident/Recovery、RoleSkillPromptBinding、SkillContract、PromptContract",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-05_2026-08-04_r2.md:L69-L73；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31",
+      "boundaries_negatives": "第二 AgentOS/Queue/Scheduler/WorkOrder；角色切換假裝組織獨立；Profile=Risk Principal；未 probe Host 當已安裝；AES 取代 R16/R18/HGK"
+    },
+    {
+      "id": "D-11",
+      "name": "CFSES／Tools／Providers／Repository Delivery／Supply",
+      "group": "工具准入與工程底座",
+      "g0_origin": "原始技術基底 B0 Product/FSDT、B1 CFSES(OpenSpec/GStack/Matt Skills)、B2 Spartoi AgentOS、B3 Hermes+Codex、B4 local data/quant；工具須 Need→Pin→License→Probe→Exit",
+      "g1_mid": "17 技術區塊 + 440 技術身份 + 513 Admission + 54 Golden + 378 Tool×Kind；OpenSpec/Qlib/MLflow/Temporal 等逐項 Fit/Gap",
+      "g2_latest": "R5 L1/L2 17 區/440/513/54/378 retained；SST 11-21 列 OpenSpec v2.1.1、Spec Kit v1.4.3、Superpowers v7.0.2、gstack v1.102.1.0；Phase3 fresh web 見 OpenSpec v2.4.2；全部 NOT_INSTALLED/UNVERIFIED",
+      "functions_capabilities": "CapabilityManifest、ProviderBinding、ToolDecisionCard、QualificationReceipt、ExitPlan、RepoContext、ChangePackage、SBOM、Checksum、RollbackPlan",
+      "evidence": "R2_DESIGN_INTENT/SSOT/實作前開發文檔/P0/SQS-THC_TW-ICT_FSDT-Stack_實作前開發文檔包_指定整合當基座導入壓製使用的內外部工具開源項目方法論工作流架構PROMPT_SKILLS角色設計_r2_2026-08-08.md:L55-L81；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451",
+      "boundaries_negatives": "列名即採用/安裝；第二 package manager/runtime/writer；未 pin/license/security/probe/ProviderOFF 即使用；HARD 私降 OPTIONAL 或 EVAL 冒 acceptance"
+    },
+    {
+      "id": "D-12",
+      "name": "Reporting／Operator Surface／UI",
+      "group": "工作面與呈現",
+      "g0_origin": "AI-to-AI machine-native first；人類可讀 on-demand；12 WorkSurface、週報/研究報告/Dashboard/StoryCard 為 derived projection",
+      "g1_mid": "XQ/XS read-only 7 slots；SWOF/GENIE WorkSurface；Hermes Desktop/Chat；FDA Router/Lease",
+      "g2_latest": "R5 L1 12 WorkSurface/UX V01–V12 實質規範；R5 SST 11-21 保留；Phase3 以研究報告/總表/read-only TSV/JSON 作 on-demand 交付，非 runtime 輸入",
+      "functions_capabilities": "OperatorCockpit、WatchArtifact、Report/Dashboard projection、HumanTranslation、XQ FieldContract/observation、Receipt/Manifest/Readback",
+      "evidence": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-4_分析鏈全程 AI-to-AI.md:L5-L23；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1250-L1258",
+      "boundaries_negatives": "UI/dashboard 當 SSOT 或 runtime 輸入；GUI ACK 當成交；以報告存在宣功能通過；Notebook/瀏覽器未證即預設"
+    },
+    {
+      "id": "D-13",
+      "name": "Governance／Evidence／Claim Ceiling／Owner Checker",
+      "group": "治理與證據域",
+      "g0_origin": "Owner Truth Matrix、四 Truth/Evidence Plane、Maker/Checker/Approver/Veto/Release 分權；claim ceiling；HITL finite token",
+      "g1_mid": "AUTHOR_DESIGN_ONLY 成為 R3/R5 主結構；CR/TT/Q/H/Decision 全開啟；AES/CKRS local receipts 只 TEST_ENV_ONLY",
+      "g2_latest": "R5 SST 11-21 自身 claim ceiling=AUTHOR_DESIGN_ONLY、original_reader UNBOUND、host_state HOST_PENDING、repo_binding REPO_UNBOUND、FIN_ORDER=DENY；Phase3 仍延續",
+      "functions_capabilities": "EvidenceEnvelope、ClaimCeiling、OwnerMap、RiskAuthorization、HumanApproval、ValidationDecision、ReleaseDecision、NRTV、Decision/CR/TT",
+      "evidence": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L648-L664；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1250-L1258；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31",
+      "boundaries_negatives": "作者文件自我批准；hash/pass/CI green 冒 Owner/Reader；Maker=Checker；R16/R18 被 AES 取代；作者端 PASS 升 production"
+    },
+    {
+      "id": "D-14",
+      "name": "External Integration／Method Ecosystem／AES-CKRS",
+      "group": "外部整合與方法",
+      "g0_origin": "外部成熟方法/輪子（Taleb、AQT、TW-ICT、ICT/SMC、XQ/XS）只作 donor/reference；SQS 唯一金融主權",
+      "g1_mid": "SWOF-F/GENIE/FHS 共享能力抽取；外部輪子最大化重用；440 技術身份；WnM/B；MS-CEP/AQT/Taleb donor",
+      "g2_latest": "R5 SST 11-21 把 FHS 通用工程硬依賴退出圖、三 OFF 仍可用；Phase 2/3 以 AES 1.0.0 全棧/全內鏈或已查核外部工具取代 SWOF/FHS 工程需求；R3/R5 對 AES/CKRS literal=0",
+      "functions_capabilities": "SWOF SW-01..08 read-only、FHS S1–S5 Typed Seam、GENIE Read-only Consumer、FDA 7 slots、AES Goal/Plan/Lane/Grant/Effect、CKRS O0–O8/evidence/challenge",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1250-L1258；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L334-L367；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68",
+      "boundaries_negatives": "AES 當第二金融 Writer/HGK/R16/R18；SWOF/FHS 未證當基座；外部方法輸出直接升 Active；外部 web 命中升 License/Qualified"
+    }
+  ],
+  "technical_domains": [
+    {
+      "id": "T-01",
+      "name": "Architecture Style / Brownfield",
+      "function_architecture": "Modular Monolith + typed ports + thin adapters + local-first state；以 Strangler 演進，不以微服務為預設",
+      "origin_g0": "原始採 Modular Monolith／typed contracts／Spartoi AgentOS 薄控制；五 Kernel/18 BASE 為 Brownfield 核心",
+      "mid_g1": "4stage ADR-01 Modular Monolith/typed port/Strangler；17 技術區塊先重用 18 BASE",
+      "latest_g2": "R5 L1/L2 保留 Brownfield 五 Kernel；SST 11-21 仍以最小單機 Windows 路徑為主",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L63-L65；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390",
+      "boundaries_negatives": "沒有 measured Need/SLO 不新增 Kubernetes/Kafka/Redis/第二 DB/第二 scheduler；新版工具不得改金融 writer"
+    },
+    {
+      "id": "T-02",
+      "name": "Five Kernels",
+      "function_architecture": "fsdt、temporal、knowledge、harness、capability 五個邏輯責任，不是五個微服務",
+      "origin_g0": "R1/R2 以 FSDT 唯一金融 Kernel、FiveClocks、Knowledge/Provenance、Harness、Capability 分責",
+      "mid_g1": "R3 4stage/能力報告固定五 Kernel；R5 L1/L2 保留",
+      "latest_g2": "R5 L1/L2 與 SST 11-21 保留五 Kernel；AES 不取代；Phase2/3 只對應工程控制",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L436-L442；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L234-L246",
+      "boundaries_negatives": "五 Kernel ≠ 五個服務；AES/LLM/RAG/Tool 不得成為第二金融 Kernel"
+    },
+    {
+      "id": "T-03",
+      "name": "Five Financial Semantic Waists",
+      "function_architecture": "Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation",
+      "origin_g0": "R1/R2 概念上分散（無五窄腰字面）；G0 以金融程序/契約為主",
+      "mid_g1": "R3 2026-11-15 r4 L126 明列五窄腰；4stage L63 同列",
+      "latest_g2": "R5 L1 §06.2 保留；Phase3 沿用；與五 Kernel 是正交抽象不是 1:1 映射",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L126；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L246-L253",
+      "boundaries_negatives": "不要把五窄腰做成五個新服務；缺任一 waist 之 schema/owner/oracle → HOLD；原 Owner 未簽"
+    },
+    {
+      "id": "T-04",
+      "name": "Source Authority / OriginalID / Claim Ceiling",
+      "function_architecture": "所有規範／需求／證據保留 OriginalNamespace::OriginalID/SourceSHA/Span/Parent/Child/NEG/Requiredness/Owner/Reader；作者端只到 AUTHOR_DESIGN_ONLY",
+      "origin_g0": "R1/R2 引 Owner Truth Matrix、SourceProvenance、claim ceiling、stage status",
+      "mid_g1": "R3/R5 引入 199/231/440/513/54/378 逐 ID 表、CR/TT/H/Q、Source Manifest",
+      "latest_g2": "R5 SST 11-21 保留 92 DOC/81 H1/24 W、Q01–Q03 pending、H01–H12 hold；Phase3 保留 claim ceiling 與全 680 檔證據索引",
+      "evidence": "R2_DESIGN_INTENT/SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_本次設計原意的主軸_主要整合出發角度_v2026.08.06-r1.md:L38-L46；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31",
+      "boundaries_negatives": "不得用摘要/表格/hash 取代原文；不得把作者 candidate 当 Owner approved；缺 SourceSHA/owner → GAP/HOLD"
+    },
+    {
+      "id": "T-05",
+      "name": "Roles / SoD / Human Authority",
+      "function_architecture": "R00–R19 20 責任 slot、21 Skills、PR 邏輯視角、Maker≠Checker≠Veto≠Approver≠Publisher；Human Owner=1",
+      "origin_g0": "R1 SQS DOC-08 與 ECP DOC-00 命名曾不同（R09/R13/R16/R18 兩套語義）；R00 Human Trading Authority",
+      "mid_g1": "R3 鑑定報告列 20 Roles R00–R19 與 SK/EC；R5 以 Q/H 管理 Owner 決策",
+      "latest_g2": "R5 L1/L2 保留 20 Roles/21 Skills/12 WorkSurface；SST 11-21 仍 20 Roles/21 Skills；Phase3 只把角色作責任映射",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L381-L432；R1_SQS_THC/【3】SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP/SQS-THC_TW-ICT_FSDT-Stack_台股當沖ECP_DOC-00_2026-08-26_r2.md:L2783-L2810",
+      "boundaries_negatives": "同模型多角色不等於獨立；R09/R16/R18 不得兼職；命名空間兩套不可混讀；Profile=Role=Worker 不得互代"
+    },
+    {
+      "id": "T-06",
+      "name": "Local State / Data Store",
+      "function_architecture": "本地檔案 + SQLite WAL/FTS5 + DuckDB/Parquet/Arrow 候選；4 Storage Plane / 3 Memory；AES state.db 只作控制 ledger",
+      "origin_g0": "R1 SQS AGENTS / 技術包：SQLite、DuckDB、Parquet、JSON Schema、Pydantic、pytest local-first",
+      "mid_g1": "R3/R5 技術選型：SQLite/FTS5/WAL、DuckDB/Parquet/Arrow；不預設 GraphDB/second DB",
+      "latest_g2": "R5 L1 §03.R2-B 定四 Storage；SST 11-21 保留 SQLite/FTS5 與 DuckDB daily；PostgreSQL/Timescale/Redis 等非預設",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1110-L1119",
+      "boundaries_negatives": "SQLite/FTS5/DuckDB 不自動成金融 SSOT；不得未經 trial 升 data format；DuckDB daily≠合法 intraday；第二 queue/DB 需 Need"
+    },
+    {
+      "id": "T-07",
+      "name": "PIT / Time / Market Rule / Rights",
+      "function_architecture": "FiveClocks、event/available/known/decision、ClosedBar、TWSE/TPEx RuleSnapshot/Calendar、RightsEpoch/Retention/Revocation、revision lineage",
+      "origin_g0": "R1 DOC-03/DOC-10 等定義 PIT/Rights/effective-dated rules；AQT TW-ICT 方法資料亦以 PIT 為前提",
+      "mid_g1": "R3/R5 把 FiveClocks/Alia3、四時點、市場規則、資料權利放進 F02–F04、T-07、FS SEAM；R4 外部來源權利未綁",
+      "latest_g2": "R5 SST 11-21 仍保留原 4 Storage/3 Memory、TWSE/TPEx/FinMind/Shioaji 各自 rights；R3 r4 L5739 與 canonical FSDT alias 仍待 Owner 對齊",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-03_2026-08-04_r2.md:L99-L156；R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-02_2026-07-29_r2.md:L55；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5739",
+      "boundaries_negatives": "future/unclosed/known_at>decision_asof/撤權/rights unknown/rule stale→REJECT/HOLD；不把日資料宣盤中分鐘；不以 current rule 改過去"
+    },
+    {
+      "id": "T-08",
+      "name": "Security / Privacy / Rights / Supply Chain",
+      "function_architecture": "fail-closed、deny-by-default、least privilege、secret/taint/egress/TTL、Source withdrawal propagation、SBOM/SLSA/Sigstore/OpenSSF",
+      "origin_g0": "R1/R2 安全/隱私/Rights/Supply-chain 原則；P0-CIP 必拒未授權副作用",
+      "mid_g1": "R3/R5 加入 SBOM/Attestation/SLSA/Sigstore/OpenSSF 等 HARD source obligation；Agent Runtime 需 scope/lease/permission",
+      "latest_g2": "R5 L1/L2 保留安全/隱私/Supply-chain 與 Evidence Plane；SST 11-21 仍以 license/rights/OS 未驗前不安裝；Phase3 local receipts 無 secrets，仍 TEST_ENV_ONLY",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L140；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451",
+      "boundaries_negatives": "Secrets/Broker creds/個資入 prompt/LOG→DENY；SBOM/CI 合格≠R18；unknown rights→HOLD"
+    },
+    {
+      "id": "T-09",
+      "name": "ICT/SMC Method / Semantic Objects",
+      "function_architecture": "35 Objects（34 已列+1 Owner pending）、28 Modules、19 Workflows、19 Grammars = 101；ICT canonical/SMC auxiliary；MethodVariant/typed IO/PIT/fixtures",
+      "origin_g0": "R1 TW-ICT FSDT-Stack 與 ECP 以 ICT-first/SMC 輔助為核心方法；R4 ICT&SMC v3/v6、台股當沖 v3 提供方法語料",
+      "mid_g1": "R3 7K/4stage 固定 101（曾有 35/35 宣稱）；G1 10-05 Projection 以 7K 與 101 方法",
+      "latest_g2": "R5 L1/L2 定 34 Upstream + 1 Owner Pending；SST 11-21 保留 101 分母、34/35 CR 與方法 oracle；R4 TW-ICT v3.0 係 S4 藍圖非決議",
+      "evidence": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-05_2026-07-29_r2.md:L55；R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【4】ICT_專業技術文檔_v6.0/ICT_專業技術文檔_v6.0_DOC-00_r2.md:L1；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L3042-L3182",
+      "boundaries_negatives": "不得虛構第 35 Object；SMC 不是 ICT 替代；MethodVariant/ClosedBar/Invalidation 缺→ABSTAIN；方法資料 source 未證不安裝/不升 Method Truth"
+    },
+    {
+      "id": "T-10",
+      "name": "Risk / Survival / Veto",
+      "function_architecture": "R09 Independent Risk Officer、R00 Human Trading Authority、生存/ruin/unknown/irreversible hard gate、三層 budget、Kill/Degrade/Recovery",
+      "origin_g0": "R1 ECP R09 hard veto、R00 human authority、Taleb Survival 概念；R2 P0-CIP Survival Owner",
+      "mid_g1": "R3/R5 能力域/Roles 固定 R09；Taleb 六 Hard Gates 作外部 method reference；AQT 風險分離",
+      "latest_g2": "R5 L1/L2 保留原 R09/R00/R13/R16/R18；SST 11-21 原 R09 veto 不可被 Agent/Swarm 覆寫；Phase3 保留 FIN_ORDER=DENY",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L75-L81；R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-01_2026-07-28_r2.md:L94；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L381-L407",
+      "boundaries_negatives": "AI/GUI/Agent/Model majority 不可覆寫 R09/R00 veto；NoTrade 是合法成功；未有原 R09/R16/R18 不宣 production/release"
+    },
+    {
+      "id": "T-11",
+      "name": "Execution / Provider / World Fact / Reconcile",
+      "function_architecture": "FDA Router/Lease、7 XQ/XS 效果槽、BoR/External Fact、Paper/Replay/Shadow 分離、UNKNOWN query-before-retry",
+      "origin_g0": "R1 ECP/XQ read-only、Paper/Replay；R2 Broker BoR、R13 Role、Trade Facts 分層",
+      "mid_g1": "R3 4stage 7 XQ slots、8 SWOF ports、R13/R16/R18、F09/F15；R4 XQ/XS 語料提供平台但不代表 runtime",
+      "latest_g2": "R5 L1/L2 保留 FDA 7 slots/8 ports/BoR/Reconcile；SST 11-21 明 `broker_live_submit` 永 DENY；SWOF_OFF/GENIE_OFF/FHS_OFF 下 SQS core 仍可運作",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L297-L316；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1253-L1258；R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-04_2026-07-27_r1.md:L319-L360",
+      "boundaries_negatives": "GUI ACK/Paper/XQ 顯示不等於 BrokerFill；UNKNOWN 盲重試 DENY；缺 build/SKU/lease/rights→該槽 HOLD；Live submit DENY"
+    },
+    {
+      "id": "T-12",
+      "name": "PIPD / SBL / ECP / HGK Governance",
+      "function_architecture": "原 SBL integrations/pipd 為 PIPD Writer/Reader；HGK Issuer/WorkOrder；ECP 控制/流程；AES 只研究/工程控制手冊；CKRS 證據 view",
+      "origin_g0": "R1/R2：SQS 工程正文 + SSOT + 最終 RBWI Pack；SBL 在 G0 多指證券借貸而非工程基座（語義碰撞）",
+      "mid_g1": "R3/R5 把 SBL/PIPD/HGK/Hermes/FDA 等寫成受權威基座；r4 稱 SBL `integrations/pipd/` current writer；capacity/R5 保持 author-side",
+      "latest_g2": "R5 L1/L2 保留 PIPD canonical writer、HGK Issuer、Federal/WorkOrder、Q/H 待 Owner；Phase3 以 AES/CKRS 為研究／工程控制/證據平面，不取代 HGK/SBL/R16/R18",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L147；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L402",
+      "boundaries_negatives": "不可自稱 PIPD/SBL/HGK Writer 或 Issuer；AES 不取代 HGK；SBL 名稱在 G0 有多義，需原名空間；未綁 repo/owner 不宣綁定"
+    },
+    {
+      "id": "T-13",
+      "name": "17 Technical Zones / External Tool Admission",
+      "function_architecture": "17 技術區塊；440 具名技術身份（43+24+62+257+54）；513 admission（440+73 routes）；54 Golden；378 Tool×Kind",
+      "origin_g0": "R1/R2 早期 local-first 技術基底（SQLite/Parquet/DuckDB/pytest 等）與外部方法/工具候選；尚無 440",
+      "mid_g1": "R3 G1/R5 10 月建立 7K/199、231、43/24/62/257/73、G2 11 月建立 440/513/54/378",
+      "latest_g2": "R5 L1 §12/§13、SST 11-21 §06 保留 440/513/54/378；新增 fresh 2026-12-26 OpenSpec v2.4.2 觀測、DuckDB/SQLite/pytest/Hypothesis 文件確認；全部仍 NOT_INSTALLED/UNVERIFIED",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119,L1512-L1515；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390",
+      "boundaries_negatives": "不作 440 個安裝任務；HARD 不可私降；EVAL/OPTIONAL 不可冒已准入；未證 license/pin/Windows/probe/ProviderOFF/exit 不可用"
+    },
+    {
+      "id": "T-14",
+      "name": "Native Host / Coding Executor / AgentOS",
+      "function_architecture": "Hermes Native-first 設計候選（v0.22.5→v0.23.1→v0.23.2）；Codex bounded Worker；本地 Windows 單機",
+      "origin_g0": "R2 原意：Spartoi AgentOS Thin Control + Hermes Manager + Codex bounded Worker；HG-KSEOS 為工程基座",
+      "mid_g1": "G1/G2：R3 11-06 v0.22.5；r4 11-15/方案 v0.23.1；R5 11-17 v0.23.1；R5 SST 11-21 v0.23.2",
+      "latest_g2": "Phase1/2/3 升級：AES 1.0.0 + Native Codex 為研究/工程控制面；Hermes 僅真 Host probe 合格後可選 UI；均無 host 實測",
+      "evidence": "R2_DESIGN_INTENT/SSOT/實作RBWI/P0/SQS-THC_TW-ICT_FSDT-Stack_實作RBWI_WP_控制工件_PACK_實作RBWI_WP_控制工件_方案_2026-08-09_r1.md:L108-L150；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31,L420-L451",
+      "boundaries_negatives": "版本 tag/Pin≠Installed≠Loaded≠ActualInvoked；Host pending 不得障合法 READ/DRAFT；不得以 AES local receipt 假 Host attested；不建第二 AgentOS/scheduler"
+    },
+    {
+      "id": "T-15",
+      "name": "Program / PH / WnM / B / DAG",
+      "function_architecture": "PH00-04、24 WnM、可變 B、ReadySet/Hard/Soft/Conditional DAG、Stop/Resume、Batch Registry、Integration Oracle",
+      "origin_g0": "R1/R2 工程 WP/CTL/SPEC/TST/DEL 與 37 WP；R3 G1 三基線候選；尚未有 24 W",
+      "mid_g1": "G2 11-15 r4/方案引入 WnM/B、PH00；R5 11-17 L0/L1/L2 編成 24 Canonical WaveID、Q/H/H12；R5 SST 11-21 保留 24 W 並 80/83 B CR",
+      "latest_g2": "Phase3 對應：AES PlanRevision/Task/Grant/Effect 承接工程 W/B；CKRS O0–O8 DAG 承接研究 JIT；Native Codex 唯一 scheduler",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L275-L295；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L1853-L1937",
+      "boundaries_negatives": "WnM 不取代金融 WF/18 phase；B 不可空、不可散 atom；all_batches_done != W accepted；PH/WnM/B 不與 W0 混用；80/83 未決"
+    },
+    {
+      "id": "T-16",
+      "name": "Evidence / Test / Validation / NRTV",
+      "function_architecture": "Evidence axes（來源/獨立/語義/挑戰）、POS/NEG/EDGE/SEC Fixture、54 Golden、378 Tool×Kind、NRTV、AIKD、Structured Claim Ceiling",
+      "origin_g0": "R1/R2 要求 frozen dataset/case/OOS/NRTV、test-first、independent validation、claim ceiling",
+      "mid_g1": "R3/R5 54 Golden 全 EXPECTED_NOT_OBSERVED（50 DESIGN_ONLY/NOT_QUALIFIED + 4 FINANCIAL_EFFECT_DENY/NO_TRADE）、378 Kind applicability；無 execution",
+      "latest_g2": "R5 L1/L2 保留 54 Golden/378/TQAEP/獨立驗收；Phase3 CKRS report-audit 是 heuristic coverage 非 semantic truth；AES receipts TEST_ENV_ONLY",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1512-L1515；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L1853-L1886",
+      "boundaries_negatives": "54 Golden/378 不是 54 工具/378 服務；EXPECTED_NOT_OBSERVED 不是 pass；local test/hash/manifest 非獨立 R16/R18；報告 coverage 1.0 非全文語義簽核"
+    },
+    {
+      "id": "T-17",
+      "name": "AES 1.0.0 + CKRS 0.7.0 Full Stack / Inner Chain",
+      "function_architecture": "Phase1/2/3 的工程控制與研究證據平面：Goal/Plan/TASKS、LaneMatrix/worktree、HostReceipt、Grant/Lease/EffectAttempt、TRC、CKRS brief/O0–O8/evidence/challenge/report-audit/DeliveryManifest",
+      "origin_g0": "來源 corpus 無 AES/CKRS/PA-ASES 字面（R3 65、R5 82 均 0）；不是 G0/G1/G2 來源決議",
+      "mid_g1": "Phase1 2026-12-25：AES 1.0.0 + CKRS 0.7.0 doctor VERIFIED_READBACK；FHS 七根→AES 映射；local receipts TEST_ENV_ONLY",
+      "latest_g2": "Phase2 2026-12-25：12 維度、SWOF/FHS→AES 矩陣、CKRS verification 2 claims VERIFIED、AES grant/verify；Phase3 2026-12-26 本報告：680 檔、13 維度、master table、new fresh web、loop audit 保留 FAIL_CLOSED",
+      "evidence": "control/receipts/aes-doctor.json + ckrs/jit-state.json + ckrs/report-audit.json（本 run）＋ R0_PHASE1_BASELINE/R0_PHASE2_BASELINE",
+      "boundaries_negatives": "AES/CKRS 不取代金融真相/HGK/R16/R18；全部 local receipts TEST_ENV_ONLY；host_authenticity_verified=false；loop audit FAIL_CLOSED 不造假補；不宣 production/live"
+    }
+  ],
+  "external_technology_integration": [
+    {
+      "id": "X-01",
+      "category": "Native Agent Host",
+      "candidates": "Hermes v0.22.5→v0.23.1→v0.23.2（作者 target 漂移）；Phase 2/3 AES 1.0.0 + Native Codex",
+      "role_and_decision": "Hermes 只可 optional UI adapter，需真 Windows Host binary/SHA/Profile/first API/Stop probe；0.23.1/0.23.2 均非已安裝；AES 為本研究控制面",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31,L420-L451；control/receipts/aes-doctor.json",
+      "status_claim_ceiling": "NOT_INSTALLED / HOST_PENDING；AES receipts TEST_ENV_ONLY",
+      "boundaries_negatives": "不得自建第二 AgentOS/queue/scheduler；tag/Pin≠installed/loaded；不用 Hermes 取代 R09/HGK"
+    },
+    {
+      "id": "X-02",
+      "category": "Coding Executor",
+      "candidates": "Codex CLI/SDK bounded worker; Git worktree",
+      "role_and_decision": "保留為有界工程 executor；AES Grant/WriteSet/Lease/LaneMatrix 約束；無授權不寫 repo",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390；R2_DESIGN_INTENT/SSOT/實作RBWI/P0/SQS-THC_TW-ICT_FSDT-Stack_實作RBWI_WP_控制工件_PACK_實作RBWI_WP_控制工件_方案_2026-08-09_r1.md:L108-L150",
+      "status_claim_ceiling": "DESIGN_CANDIDATE / no host runtime",
+      "boundaries_negatives": "模型 provider≠executor；不越 scope；不吃未授權 external action；AES local receipts 非 host attestation"
+    },
+    {
+      "id": "X-03",
+      "category": "Spec/PIPD/Blueprint",
+      "candidates": "SBL integrations/pipd（R3 claim；本地 repo 未綁）；sbl-tpm-sp planning view；OpenSpec v2.0→v2.1.1（candidate）→fresh 2026-12-26 v2.4.2；GitHub Spec Kit v1.4.3",
+      "role_and_decision": "SBL/PIPD 原 Writer 保留；OpenSpec/Spec Kit 只可 lossless author view/adapter；AES Blueprint Compiler/CKRS 只 view/evidence；不算第二 canonical",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1512-L1515；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L501-L519；tools/external-tool-evidence-phase3.md",
+      "status_claim_ceiling": "OPTIONAL_EVAL / NOT_INSTALLED；fresh web sees v2.4.2 public release only",
+      "boundaries_negatives": "不得作第二 PI/PD/requirements SSOT；不得未 round-trip 原 OriginalID/SHA/Owner；BETA 版本非 license/probe 證明"
+    },
+    {
+      "id": "X-04",
+      "category": "Testing / TDD / Skills",
+      "candidates": "Python unittest、pytest、Hypothesis、Ruff；Superpowers v7.0.2；GSD Core v1.22.0；mattpocock skills；gstack v1.102.1.0",
+      "role_and_decision": "pytest/Hypothesis 作測試/fixture；Superpowers/gstack 只 method/reviewer candidate；Maker test 不等於 R16/Oracle",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L501-L519；tools/external-tool-evidence-phase3.md",
+      "status_claim_ceiling": "HARD source obligation for some / EVAL_ONLY for others；未 pin/未 install",
+      "boundaries_negatives": "CI green/單元測試/LLM self review≠獨立 R16；不得以測試框架取代 domain Oracle；不得自建第二 runner factory"
+    },
+    {
+      "id": "X-05",
+      "category": "Language / Schema / Dependencies",
+      "candidates": "Python 3.11（AGENTS 已寫）、Pydantic、JSON Schema 2020-12、uv/lockfile、YAML",
+      "role_and_decision": "保留 pin；AES scripts 以 Python stdlib 優先；JSON Schema/Pydantic 作 contract validation only",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451；R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L61-L70",
+      "status_claim_ceiling": "HARD source obligation on ECP TECH01–03；actual install/OS pending",
+      "boundaries_negatives": "不得未經 license/version/probe 升 production；不得破壞 Windows/XQ ABI；套件版本不得漂移無 pin"
+    },
+    {
+      "id": "X-06",
+      "category": "Local State / Search",
+      "candidates": "SQLite WAL、SQLite FTS5、BM25、檔案系統；Hermes Kanban DB；AES state.db | CKRS ledgers",
+      "role_and_decision": "SQLite/FTS5 保留；AES state.db 只控制 ledger，CKRS ledger 只研究證據；不建第二 canonical queue/DB",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451",
+      "status_claim_ceiling": "SQLite/FTS5 source reuse；AES local receipts TEST_ENV_ONLY",
+      "boundaries_negatives": "SQLite/AES DB 不是金融/Knowledge SSOT；WAL concurrency 需 Windows實測；不做第二 queue/control DB"
+    },
+    {
+      "id": "X-07",
+      "category": "PIT Analytics / Columnar Store",
+      "candidates": "DuckDB、Parquet、Apache Arrow、PyArrow、Polars、pandas",
+      "role_and_decision": "DuckDB/Parquet/Arrow 保留重用；不預設升 DuckDB 新格式；原始 Rights/PIT 不被工具繞過；daily OHLCV 不能冒合法 intraday",
+      "evidence": "tools/external-tool-evidence-phase3.md；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119",
+      "status_claim_ceiling": "DuckDB/Parquet/Arrow = HARD sources/reuse-first; Polars/pandas conditional; fresh docs only",
+      "boundaries_negatives": "不作 financial truth/Data Rights; no default format upgrade; 不可把 Parquet/DuckDB 當唯一資料正典"
+    },
+    {
+      "id": "X-08",
+      "category": "Numeric / ETL",
+      "candidates": "NumPy、SciPy、pandas、Polars、TA-Lib、scikit-learn",
+      "role_and_decision": "條件式重用；研究/ETL only；輸出須符合 MethodVariant/Oracle/unit/tick/lot",
+      "evidence": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-11_2026-07-24_r1.md:L37；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451",
+      "status_claim_ceiling": "CONDITIONAL / no install proof",
+      "boundaries_negatives": "研究數值輸出不得自動成 canonical ICT Oracle 或交易訊號；TA-Lib/研究 libs 未 license/Windows test → 不預設"
+    },
+    {
+      "id": "X-09",
+      "category": "Quant / Experiment / Research",
+      "candidates": "FAR/AMSE/TrialRegistry（原概念）；MLflow、Qlib（ECP HARD 衝突）；DVC、vectorbt、NautilusTrader、skfolio、MAPIE、PyOD、pyextremes；AQT factor/strategy; MS-CEP 42",
+      "role_and_decision": "保留原 Trial/實驗真相與 Requiredness；MLflow/Qlib HARD vs DOC17 RESEARCH_ONLY=HARD_SOURCE_FITGAP_HOLD；skfolio/MAPIE/pyextremes/PyOD 只 RESEARCH_ONLY/EVAL；Research 輸出只 Candidate",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451；R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-12_2026-07-24_r1.md:L549",
+      "status_claim_ceiling": "HARD source obligation / HOLD conflict / NOT_INSTALLED；fresh web only MLflow baseline",
+      "boundaries_negatives": "不得未經 Original Owner 將 HARD 降 OPTIONAL；不得把研究實驗當 RiskAuthorization/Active strategy；不得重建第二 Trial SSOT"
+    },
+    {
+      "id": "X-10",
+      "category": "Knowledge / RAG / Graph / Memory",
+      "candidates": "SWNDF、SQLite FTS5/BM25、QMD optional、pgvector、Qdrant、Neo4j/GraphRAG、WeKnora、Zotero、W3C PROV",
+      "role_and_decision": "保留 SWNDF/Knowledge Kernel 原概念；以 SQLite/FTS5/BM25/CKRS exact-lexical + locator/evidence 為先；向量/Graph/Neo4j 僅有 Recall Need 時單獨試點；CKRS 只研究證據平面",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119",
+      "status_claim_ceiling": "SWNDF/Knowledge = source concept; vector/graph = OPTIONAL/EVAL; CKRS local structural receipts",
+      "boundaries_negatives": "不建第二 RAG/Graph DB 為預設；retrieval/inference 不等於 truth/references；拿不到 source rights 即 HOLD；CKRS coverage 非語義 truth"
+    },
+    {
+      "id": "X-11",
+      "category": "UX / Chart / WorkSurface",
+      "candidates": "Hermes Desktop/Chat/Profiles/Kanban/Delegation；12 WorkSurface；Lightweight Charts/Streamlit/Plotly conditional；XQ/XS read-only",
+      "role_and_decision": "12 WorkSurface/UX V01–V12 依 R5 L1/L2；Hermes 只 optional UI adapter；圖表/Notebook 為研究/呈現；Phase3 以 Markdown/TSV/JSON 為 on-demand deliverables",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L249-L271,L368-L390",
+      "status_claim_ceiling": "DESIGN_CANDIDATE / no UI host probe",
+      "boundaries_negatives": "UI/dashboard/report 不是 SSOT/runtime 輸入；GUI ACK≠Fill；不以 chart 替代金融資料驗證；Hermes/Charts 未 probe"
+    },
+    {
+      "id": "X-12",
+      "category": "Repo / CI / Supply Chain",
+      "candidates": "GitHub、GitHub Actions、CODEOWNERS、lockfiles、Dependabot、Syft、Cosign、SBOM、SLSA、OpenSSF、Sigstore",
+      "role_and_decision": "保留 repo/CI evidence；pin/least privilege；AES/CKRS manifests + GitHub readback 用於本研究交付；CI green 不等於 R16/R18",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119",
+      "status_claim_ceiling": "HARD source obligations; not release",
+      "boundaries_negatives": "SBOM/CI/SLSA attestation 不取代 R16/R18/Owner；不得把 hash/SHA 當 runtime；未 pin 不安裝"
+    },
+    {
+      "id": "X-13",
+      "category": "Agentic CI",
+      "candidates": "gh-aw、GitHub agentic workflows、read-only triage/review agents",
+      "role_and_decision": "可選 read-only triage/review；不 merge/issue grant/release；不成 critical path",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390",
+      "status_claim_ceiling": "OPTIONAL_EVAL / no install",
+      "boundaries_negatives": "禁止 agent 自行 merge/grant/release/修改 repo；不取得金融或治理權限"
+    },
+    {
+      "id": "X-14",
+      "category": "XQ/XS/FDA/Desktop Effects",
+      "candidates": "Fabric FDA Router/Lease/Capability Matrix、XQ/XS、7 slots: watch_ui, radar_signal, xs_compile, xs_backtest, at_simulated_order, broker_external_event_read, broker_live_submit；pywinauto/UIA、Microsoft AutoGenesis（研究候選）",
+      "role_and_decision": "唯一 FDA Router/Lease；7 slots 逐 Build/SKU/Session/Lease 分型；Live submit 永久 DENY；pywinauto 只限 FDA message-level，不作新桌面主權",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L297-L316；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451；R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-04_2026-07-27_r1.md:L319-L360",
+      "status_claim_ceiling": "CONDITIONAL_XQ_SLOT; Live DENY; Local host not probed",
+      "boundaries_negatives": "GUI/截圖/Paper 不得成 Broker Fact；無 exact Build/lease/rights 該槽 HOLD；不得第二桌面控制/書寫系統；R4 XQ&XS 平台手冊非 runtime"
+    },
+    {
+      "id": "X-15",
+      "category": "Finance / Risk Core（不可外包）",
+      "candidates": "src/kernel/fsdt、temporal kernel、R00/R02/R09/R13/R16/R18、TWSE/TPEx RuleSnapshot；AQT/Taleb/ICT&SMC 作 method donors",
+      "role_and_decision": "唯一金融主權與風險/世界事實在原 Owner；AES/外部工具只讀 evidence；Paper/NoTrade 合法；FIN_ORDER=DENY",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L436-L442；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31",
+      "status_claim_ceiling": "Not replaceable; design only; no live permission",
+      "boundaries_negatives": "任何新工具/模型/資料均不得寫 FSDT/R09/R13/R16/R18/BoR；不得直連 live；不得 Finance truth 移轉"
+    },
+    {
+      "id": "X-16",
+      "category": "SRE / Observability / Incident",
+      "candidates": "原 Journal/Incident/LastGood；OpenTelemetry、Prometheus、Grafana、Langfuse、Arize Phoenix；AES EffectAttempt/Delegation receipts",
+      "role_and_decision": "本地 journal/incident 先；OTel 等只在跨 consumer 可觀測 Need 下 optional；AES/CKRS receipt 作研究/工程軌跡不是 SRE SSOT",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119",
+      "status_claim_ceiling": "OTel HARD source/conditional; not installed; CKRS receipts local",
+      "boundaries_negatives": "不建第二 SRE SSOT；metrics/log 不等於 validated Evidence/Checker；UNKNOWN 先 reconcile；不得盲重試"
+    },
+    {
+      "id": "X-17",
+      "category": "Supply / Scale / Infra",
+      "candidates": "SBOM/Attestation/SLSA/Sigstore/OpenSSF；Docker/OCI；Kubernetes；Temporal、Restate、Kafka、Redis、PostgreSQL、TimescaleDB、Velero、Neo4j/GraphRAG",
+      "role_and_decision": "單機 Windows 不預設 K8s/Kafka/Redis/Neo4j/Postgres/Temporal/Restate；只在真量測瓶頸與原 Owner Need 下單獨試點，需 fallback/exit",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119",
+      "status_claim_ceiling": "DEFER_NOFIT / OPTIONAL / not installed",
+      "boundaries_negatives": "Temporal/Restate 不建第二 durable scheduler/queue；K8s/Redis/Kafka 不作單機預設；license/cost/support/exit 未證不得升 HARD install"
+    },
+    {
+      "id": "X-18",
+      "category": "Taiwan Market Data / Brokers",
+      "candidates": "TWSE/TPEx official rules；TAIFEX route-out；FinMind（歷史資料候選）；Shioaji（券商/即時資料候選）；XQ 全球贏家",
+      "role_and_decision": "官方交易規則/日曆/RuleSnapshot 可引用；FinMind 只 historical candidate；Shioaji rights/contract/streaming 未驗；皆需 rights/license/entitlement",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L501-L519；R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-02_2026-07-29_r2.md:L55",
+      "status_claim_ceiling": "official rule + rights required; provider rights UNVERIFIED",
+      "boundaries_negatives": "不得把歷史資料標盤中/即時；不得未取得資料權利/券商合約使用；不連 live 下單；不把 FinMind/Shioaji 當 canonical Truth"
+    },
+    {
+      "id": "X-19",
+      "category": "External Method / Benchmark Tools",
+      "candidates": "XQ/XScript、Pine/TradingView、AQT v3.0、Taleb、ICT/SMC、TW-ICT v3.0、台股當沖 v3.0、skfolio/MAPIE/PyOD/pyextremes、NautilusTrader/vectorbt",
+      "role_and_decision": "只作專業技術參考/方法 donors 或研究候選；不得直連實盤/改金融主權；R4 無 SWOF/FHS/SQS-THC 歷史連結",
+      "evidence": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-00_r2_2026-07-29.md:L63；lanes/l1-professional-domain/lane-report.md §4.2–4.3",
+      "status_claim_ceiling": "REFERENCE / METHOD ONLY; no runtime parity claimed",
+      "boundaries_negatives": "compile/backtest/golden 不等於 strategy 有效或 RiskApproval；不得以 Pine/XQ 平台替代 SQS 方法/Truth；不得把 R4 method 直設 Active"
+    },
+    {
+      "id": "X-20",
+      "category": "AES 1.0.0 / CKRS 0.7.0 Research-Control Full Stack",
+      "candidates": "AES GoalCard/PlanRevision/LaneMatrix/HostReceipt/ExecutionGrant/LaneLease/EffectAttempt/TRC/acceptance；CKRS brief/O0–O8 JIT/search/evidence-verify/challenge/report-audit/DeliveryManifest",
+      "role_and_decision": "Phase 2/3 mapping：AES 成為研究/工程控制與證據 plane；CKRS 為研究來源/反證/交付證據；不取代 HGK/SBL/R16/R18/金融；local receipts TEST_ENV_ONLY",
+      "evidence": "control/receipts/aes-version.json；control/receipts/aes-doctor.json；control/goal-card.json；control/execplan.json；ckrs/brief.json；ckrs/jit-state.json",
+      "status_claim_ceiling": "LOCAL_STRUCTURAL_ONLY; host_authenticity_verified=false; loop audit FAIL_CLOSED preserved",
+      "boundaries_negatives": "不得把 AES/CKRS 當 R16/R18/HGK/Financial Writer；不得把 local manifest/audit/coverage 升 production；不假造 TRC/EDL/FSOC"
+    },
+    {
+      "id": "X-21",
+      "category": "SWOF Shared Ports / FHS Typed Seams（未證）",
+      "candidates": "SWOF SW-01..08 read-only ports（官方候選表 vs §09.4 候選命名衝突）；FHS S1–S5 Typed Seam；FHS 七根影響域；GENIE read-only consumer",
+      "role_and_decision": "全部視為未實作、無證可行基座；保留原需求/負例，改由 AES 全棧/全內鏈或已查核外部 read-only 介面承接；SWOF_OFF/GENIE_OFF/FHS_GENERAL_OFF 仍 core",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1250-L1258；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68；replacement/sw-of-fhs-to-aes-phase3-matrix.md",
+      "status_claim_ceiling": "UNIMPLEMENTED / UNVERIFIED_BASE; not qualified",
+      "boundaries_negatives": "不得把 SWOF/FHS 當已可用基座；SW-01..08 不得成為新金融權限；五 Seam 與七根正交；無 ABI/owner 不啟用；不造第二 Seam/port runtime"
+    },
+    {
+      "id": "X-22",
+      "category": "Brownfield Bases / Legacy Migration",
+      "candidates": "18 BASE（SQS Kernel/Agents、Fabric FDA、SBL/IPD/HGK/Hermes 等）、34 Legacy PI/PD（18 PI+16 PD）、37/43 WP、50 Decisions、32/34/50 legacy archives",
+      "role_and_decision": "保留重用的 Brownfield base 與原 Writer；Legacy 需 Shadow/Parity/Owner Adoption/Regression/Rollback；不得提前 Archive/Dual-write；source-writer cutover 不等於 34 legacy 已遷",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L444-L466；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451",
+      "status_claim_ceiling": "CONDITIONAL_QUARANTINE / Legacy remains",
+      "boundaries_negatives": "不得提前 archive 仍被消費舊入口；不得把 18 BASE/34 Legacy 當 52 新服務；無 Owner Adoption 不可 supersede 原 Writer"
+    }
+  ],
+  "generation_evolution": [
+    {
+      "id": "E-01",
+      "axis": "整體文檔譜系與世代",
+      "g0_initial_origin": "R4 專業文獻（2026-07-24～29）+ R1 工程/FSDT/ECP 原文（2026-07-29～08-27）+ R2 設計原意/SSOT/RBWI/legacy（2018-2026-08）",
+      "g1_mid_upgrade": "R3/R5 9-17～10-21：SWOF-F→7K/199→AQT/Taleb→MS-CEP42→PIPD-LS 30DOC 71檔",
+      "g2_current_latest": "R3/R5 11-04～11-21：4stage→能力鑑定→技術選型→PLP r4/方案→L0/L1/L2→SST_PLP r2（Hermes v0.23.2）",
+      "net_change_and_invariants": "G0 533（R4+R1+R2）→G1 124（R3+R5）→G2 23（R3+R5）；14 檔被日期污染修正；212+? — 所有仍 author-side/design",
+      "evidence": "evidence/corpus-inventory.json；evidence/generation-corrections.md；lanes/l3-upgrade-evolution/lane-report.md §2"
+    },
+    {
+      "id": "E-02",
+      "axis": "產品身份與版本",
+      "g0_initial_origin": "單一 SQS-THC／TW-ICT FSDT 金融產品；不新增第二金融 Kernel；首發 RADAR_ONLY",
+      "g1_mid_upgrade": "三正式候選 BL + BL-01S-PROPOSED（10月）；能力鑑定提出 4 PH 提案",
+      "g2_current_latest": "PH00（非 Edition）+PH01–04；Parent+Delta；24 WnM+可變 B；R5 SST 11-21 保留 92 DOC/81 H1",
+      "net_change_and_invariants": "由多冊文件→三候選 BL→PH00/PH/B 分層；PH00/Proposed 是新增；單一產品主根不變",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_PLP_微重構升級_方案_2026-11-15_r1.md:L145-L158；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L193-L204"
+    },
+    {
+      "id": "E-03",
+      "axis": "用戶/JTBD/UX",
+      "g0_initial_origin": "單人 Windows Owner；JTBD-F/E/UX；AI-to-AI machine-native first；人讀 on-demand",
+      "g1_mid_upgrade": "加入 AIKD 工程正文、W/B 小包；FIN_ORDER=DENY；HITL 分級",
+      "g2_current_latest": "R5 L1/L2 保留 12 WorkSurface/UX V01–V12；SST 11-21 保留 6 個具名 Receiver；Phase3 以報告/TSV 作 on-demand output",
+      "net_change_and_invariants": "JTBD 不變；工作入口/文件結構日益工程化；AI 輔助方法增多；Owner 仍單一且未簽",
+      "evidence": "R2_DESIGN_INTENT/TW-ICT_ECP_討論&原意/TW-ICT_ECP_討論-4_分析鏈全程 AI-to-AI.md:L5-L23；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L249-L271"
+    },
+    {
+      "id": "E-04",
+      "axis": "需求/痛點/目標族",
+      "g0_initial_origin": "R1/R2 I/P/G/F 起源；D-P01–05（時鐘／ICT語義／GUI-Fill／缺風控／重工）；Owner Truth Matrix",
+      "g1_mid_upgrade": "R3 能力鑑定、R5 需求報告形成 I01–I08/P01–P12/G01–G12/F01–F16/REQ-U01–25；WnM/B 需求",
+      "g2_current_latest": "R5 L1 REQ-01..18、R4/R5 Q01–Q10、H01–H12、CR01–18；SST 11-21 保留並加 92 DOC/81 H1/24 W",
+      "net_change_and_invariants": "意圖守恆；從概念痛點→可追蹤原子/正反例/CR；沒有 Owner closure；Phase2 REQ-U01–25 是升级映射非來源原文",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L71-L96,L130-L177；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L206-L231"
+    },
+    {
+      "id": "E-05",
+      "axis": "功能 F01–F16",
+      "g0_initial_origin": "原以流程/角色/資料契約描述；無完整 F01–F16 表",
+      "g1_mid_upgrade": "R3 11-05 能力鑑定首次給 F01–F16 全表；4stage/r4 承接",
+      "g2_current_latest": "R5 L1/L2 與 SST 11-21 保留 F01–F16 並加每項獨立 POS/NEG/Reader/PH",
+      "net_change_and_invariants": "功能集合穩定，閘門/Reader/負例被細化；G2 新增方法 F13/durable F14 等具體要求",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L51-L70；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L170-L191"
+    },
+    {
+      "id": "E-06",
+      "axis": "能力/Kernel/窄腰/199/231",
+      "g0_initial_origin": "R1/R2 五 Kernel 與 FSDT 唯一金融 Kernel；未見五窄腰字面與完整 39 capability 明細",
+      "g1_mid_upgrade": "G1 10-05 7K Projection=199/231；G2 11-05 鑑定列 5 Kernel+5 窄腰+39 Capability；3/4 stage 一致",
+      "g2_current_latest": "R5 L1/L2 保留 199/39/五窄腰；SST 11-21 保留原 199/39/231；ZERO AES literal",
+      "net_change_and_invariants": "五窄腰為 G1/G2 新增明文（G0 無 literal）；199/39/231 逐項保留；仍非 runtime；AES/CKRS 是人為取代非來源決議",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L126；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L74-L86,L436-L442"
+    },
+    {
+      "id": "E-07",
+      "axis": "ICT/SMC 方法與 101",
+      "g0_initial_origin": "TW-ICT v3/ICT&SMC/ICT v6/台股當沖/TW-ICT 專業文獻提供 ICT canonical/SMC auxiliary、物件/模組/工作流/文法與 strategy；無 SWOF/FHS 連結",
+      "g1_mid_upgrade": "G1 7K Projection 宣 35/35、4stage/能力鑑定改列 34; MS-CEP 42 格；AQT v3 方法；R4 2026-07 提供方法基礎",
+      "g2_current_latest": "G2 R5 L1/L2 定 34 Upstream+1 Owner Pending，保留 101/42；SST 11-21 保留；34/35 CR 未關",
+      "net_change_and_invariants": "G0 方法語料→G1 35/35 宣稱→G2 34/35 CR；MethodVariant/Oracle/負例/版本/Province 更明；方法不升 Active",
+      "evidence": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-05_2026-07-29_r2.md:L55；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L350-L359；lanes/l3-upgrade-evolution/lane-report.md §7.2"
+    },
+    {
+      "id": "E-08",
+      "axis": "技術選型/外部輪子/440",
+      "g0_initial_origin": "R4 AQT/TW-ICT/XQ/Taleb 的領域工具；R1/R2 local-first 技術基底（SQLite/Parquet/DuckDB/pytest/Qlib optional 等）；尚無 440",
+      "g1_mid_upgrade": "G1 43/24/62/257+73=513 成形；技術討論 v0.22.5；OpenSpec/gstack/Skills/Temporal/MLflow 等 donor",
+      "g2_current_latest": "G2 17 區+440/513/54/378 固定；技術選型 11-06 v0.22.5；r4 11-15 v0.23.1；R5 11-17 v0.23.1；R5 SST 11-21 v0.23.2 + OpenSpec v2.1.1；Phase3 fresh web 見 OpenSpec v2.4.2、DuckDB/SQLite/pytest/Hypothesis",
+      "net_change_and_invariants": "版本漂移 (0.22.5→0.23.1→0.23.2) 不是安裝；名錄→Requiredness/Need/FitGap/Exit；Temporal/Restate/K8s等降為 defer；HARD/EVAL衝突保留",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L420-L451,L501-L519；tools/external-tool-evidence-phase3.md"
+    },
+    {
+      "id": "E-09",
+      "axis": "SWOF/FHS 共享與退出",
+      "g0_initial_origin": "G0 前不存在正式 SWOF/FHS；R1/R2 為 SQS/TW-ICT 方法與工程文檔",
+      "g1_mid_upgrade": "G1/10月以 SWOF-F/Shared/FHS/GENIE 為共享願景；R5 PIPD-LS 30 DOC 71 檔",
+      "g2_current_latest": "G2 11-15 r4/11-17 L1-L2 仍保留 SWOF 8 ports（候選）與 FHS 5 Seam；R5 SST 11-21 推「FHS 七根退出、GENIE_OFF+FHS_GENERAL_OFF+SWOF_OFF 仍可用」；Phase2/3 用 AES/CKRS 取代其工程需求",
+      "net_change_and_invariants": "由共享前列→條件式 read-only port/exit→三 OFF 可運作；未取得原 ABI/owner；AES/CKRS 不在來源文件明文",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1250-L1258"
+    },
+    {
+      "id": "E-10",
+      "axis": "AES/CKRS/研究控制面",
+      "g0_initial_origin": "G0 無 AES/CKRS/PA-ASES 字面；R1/R2 以人工 Owner+文檔治理",
+      "g1_mid_upgrade": "G1 無 AES/CKRS 字面；G2 R3/R5 65+82 檔字面=0",
+      "g2_current_latest": "Phase1/2/3 2026-12-25/26 由用戶授權研究映射 AES 1.0.0+CKRS 0.7.0；AES doctor VERIFIED_READBACK；CKRS DAG/verify/manifest local TEST_ENV_ONLY；loop audit FAIL_CLOSED 保留",
+      "net_change_and_invariants": "新研究層/控制面，非來源歷史決議；需 Owner 採納與 HGK/Repo late binding 才成正式工程控制",
+      "evidence": "control/receipts/aes-doctor.json；ckrs/jit-state.json；ckrs/verification/verification-summary.json；R0_PHASE1_BASELINE/R0_PHASE2_BASELINE"
+    },
+    {
+      "id": "E-11",
+      "axis": "Research/Knowledge/Replay/AIKD",
+      "g0_initial_origin": "R1/R2 AI-to-AI、machine-native first、huge prose/AIKD、Evidence/NRTV/RAG 概念；R4 AQT knowledge graph/AI",
+      "g1_mid_upgrade": "G1/G2 SWNDF、D-Wave? four storage/memory/Provenance、Replay/NRTV；G2 50/54 Golden/378 Tool×Kind",
+      "g2_current_latest": "Phase3 CKRS exact-lexical + evidence ledger + report-audit + manifest；R5 SST 保留 92 DOC/81 H1；研究、知識、報告仍都是 derived projection",
+      "net_change_and_invariants": "G0 人工文檔→G1/G2 structured knowledge candidates→Phase3 research evidence pipeline；無 canonical knowledge runtime 或 RAG 品質證明",
+      "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L78；R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-11_2026-07-24_r1.md:L37；ckrs/report-audit.json"
+    },
+    {
+      "id": "E-12",
+      "axis": "工程治理/交付與版本",
+      "g0_initial_origin": "R1/R2 SSOT、PRW、P0-CIP、RBWI Final PACK；不是單一 PLP；Owner 未簽",
+      "g1_mid_upgrade": "G1 R5 PIPD-LS 30 DOC/71 檔、CR/TT；G2 R3/R5 PLP r4/方案、24 WnM、Q/H、CR01–18、80/83 B CR",
+      "g2_current_latest": "Phase3 workspace research canonical + repo mirror + AES/CKRS manifests + GitHub readback；仍需 Owner CR、真 Repo/Host late binding",
+      "net_change_and_invariants": "由多冊規劃→PLP 分層+WnM/B+DAG→研究交付；與產品分層/版本命名的衝突仍 OPEN；不會因文件多而自動成為執行",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L1848-L1937；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L31"
+    }
+  ],
+  "denominator_registry": [
+    {
+      "id": "N-01",
+      "denominator": "199 Primary Kinds",
+      "formula_or_meaning": "7K = PRODUCT 1 + CAPABILITY 39 + ARTIFACT 94 + COMPOSITION 16 + LIFECYCLE 18 + PLATFORM 12 + RUNTIME_UNIT 19",
+      "intended_use": "原 role/能力/平台登錄分母；不是 199 服務",
+      "anti_additivity_guard": "不可與 101/42/440/513 相加；不得拆成 199 microservices or 新 Product roots",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L74-L86"
+    },
+    {
+      "id": "N-02",
+      "denominator": "231 SWOF→SQS Crosswalk",
+      "formula_or_meaning": "999? 231 條上下游 donor→SQS 對應；R5 L1 CH-07 原文 231/231",
+      "intended_use": "追溯 SWOF/上游→SQS 身份/角色/需求映射",
+      "anti_additivity_guard": "非 231 服務/需求已接受；逐 identity，不可與 199 加總",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L2754-L3012"
+    },
+    {
+      "id": "N-03",
+      "denominator": "101 ICT/SMC",
+      "formula_or_meaning": "35 Objects + 28 Modules + 19 Workflows + 19 Grammars = 101",
+      "intended_use": "方法/物件/模組/工作流/文法分母；34 upstream+1 Owner pending",
+      "anti_additivity_guard": "不得把屬性或 row gap 補為 35；方法沒有 runtime/approved strategy",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1047-L1169；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1568-L1598"
+    },
+    {
+      "id": "N-04",
+      "denominator": "42 MS-CEP",
+      "formula_or_meaning": "7 relations × 6 fitness = 42 觀測格",
+      "intended_use": "方法間的交叉 fitness/evidence 座標",
+      "anti_additivity_guard": "42 格不是 42 個策略/風險決策；每格需 own MethodVersion/Oracle/POS-NEG",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L912-L913；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L554"
+    },
+    {
+      "id": "N-05",
+      "denominator": "6 Finance WF / 18 Phase",
+      "formula_or_meaning": "6 WF；週 W0–W8 9 phase + 日 D0–D8 9 phase = 18",
+      "intended_use": "金融週期／每日程序；不是工程 PH/WnM/W/B",
+      "anti_additivity_guard": "不可與 PLP WnM/Phase 混名；不得把 W0 當 PLP W0",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L350-L359；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L3042-L3105"
+    },
+    {
+      "id": "N-06",
+      "denominator": "440 Tech Identities",
+      "formula_or_meaning": "ECP_TECH43=43 + NOBJ24=24 + DCCF62=62 + GLOBAL_TECH257=257 + TOOL54=54 = 440",
+      "intended_use": "原技術身份唯一鍵為 namespace::ID；非 440 安裝",
+      "anti_additivity_guard": "不可當 440 依賴/服務；同名跨 namespace 不合併；HARD/EVAL 不改",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119,L1157-L1184,L1185-L1250,L1251-L1511,L1512-L1568；deliverables/external_technology_registry_440.tsv"
+    },
+    {
+      "id": "N-07",
+      "denominator": "513 DOC17 Admission",
+      "formula_or_meaning": "440 tools + 73 SWOF workflow routes = 513",
+      "intended_use": "文書程序/route 准入分母",
+      "anti_additivity_guard": "73 routes 不是 73 服務；513 與 199 正交不可相加；route 全 ADAPT/routebook 未批",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1170-L1251；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1570-L1578,L1975-L2050"
+    },
+    {
+      "id": "N-08",
+      "denominator": "54 Golden",
+      "formula_or_meaning": "54 個 TOOL54 Golden fixture 群組；狀態全部 EXPECTED_NOT_OBSERVED（50 DESIGN_ONLY/NOT_QUALIFIED + 4 FINANCIAL_EFFECT_DENY/NO_TRADE）",
+      "intended_use": "工具驗收 fixture 分母；不是 54 已過工具",
+      "anti_additivity_guard": "不得當 54 安裝/通過；PLP L2 修復後繼續保留 54 名",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2110-L2113；lanes/l4-verifier 之 P2-03 校準"
+    },
+    {
+      "id": "N-09",
+      "denominator": "378 Tool×Kind",
+      "formula_or_meaning": "54 tools × 7 PrimaryKinds = 378 適用性格",
+      "intended_use": "工具×Kind 的差異化適用性，不是 378 服務",
+      "anti_additivity_guard": "不可把 DESIGN_APPLICABLE/CONDITIONAL 混成已通用；不能以 378 作安裝數",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2167-L2170,L2544-L2547"
+    },
+    {
+      "id": "N-10",
+      "denominator": "18 BASE",
+      "formula_or_meaning": "18 Brownfield 基座資產（SQS Kernel/Agents + Fabric FDA + SBL/HGK/Hermes/Receiver 等）",
+      "intended_use": "重用/保留的原資產清單；不是新 18 服務",
+      "anti_additivity_guard": "不可把 BASE 當可任意取代；需原 Owner/Reader/RepoContext late bind",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L444-L466；deliverables/base_asset_registry_18.tsv"
+    },
+    {
+      "id": "N-11",
+      "denominator": "34 Legacy / 50 Decisions",
+      "formula_or_meaning": "34 Legacy PI/PD（18 PI +16 PD）；50 Decision Atom；37/43 WP",
+      "intended_use": "歷史/衰退/決策分母",
+      "anti_additivity_guard": "不得把 Legacy 當現行 writer；50 Decision 未研議前不得自 archive 或 supersede；WP 不對應 24 WnM 固定數",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1414-L1424；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L440-L440"
+    },
+    {
+      "id": "N-12",
+      "denominator": "20 Roles / 21 Skills / 12 WorkSurface",
+      "formula_or_meaning": "R00–R19、SK-T01..15+EC-T01..06、12 WorkSurface；另有 77 EX 顧問覆層",
+      "intended_use": "責任/技能/工作面登錄分母；非 20/21/12 AI agents",
+      "anti_additivity_guard": "角色/技能提示模擬不等於組織獨立；12 WorkSurface 不是 12 UI 已實作",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L381-L432；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L3111-L3182"
+    },
+    {
+      "id": "N-13",
+      "denominator": "17 Tech Zones",
+      "formula_or_meaning": "17 技術區塊（Agent/Coding/Spec/Test/Schema/Local/PIT/Numeric/Quant/Knowledge/UX/CI/AgenticCI/XQ/Risk/SRE/Supply）",
+      "intended_use": "技術選型邊界，非 17 服務",
+      "anti_additivity_guard": "不可把 17 區當 17 platform services；每區先 reuse/native/fit-gap",
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L54-L74；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L368-L390"
+    },
+    {
+      "id": "N-14",
+      "denominator": "24 WnM / 80–83 B",
+      "formula_or_meaning": "PH00 3 + PH01 5 + PH02 6 + PH03 5 + PH04 5 = 24 Warp/Wave Master；B 候選 80/83 CR",
+      "intended_use": "工程 Program 分包管理分母；可變 B",
+      "anti_additivity_guard": "不是金融週期 W0/D0；未經 Owner 核准的 Frozen DAG；B 為動態 bounded 執行包不可硬數",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L1848-L1937；lanes/l3-upgrade-evolution/lane-report.md §7.2 (80/83 CR)"
+    },
+    {
+      "id": "N-15",
+      "denominator": "92 DOC / 81 H1 / 6 Receivers",
+      "formula_or_meaning": "R5 SST 11-21 保留 92 DOC（PIPD 30+ENG 13+TW-ICT 30+ECP 19）、81 受保護主章 H1、6 個原 Receiver",
+      "intended_use": "覆蓋/主章保留/接收介面分母",
+      "anti_additivity_guard": "不得以 30/13/19/30 摘要取代 92 原文；81 H1 不等於已核准內容；6 Receiver 非自動接受憑據",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L1057-L1209,L1425-L2029"
+    },
+    {
+      "id": "N-16",
+      "denominator": "4 Storage / 3 Memory / 7 XQ Slots / 5 Seams / 8 Ports",
+      "formula_or_meaning": "4 Storage Plane、3 Memory、XQ/FDA 7 effect slots、FHS 5 Typed Seams、SWOF 8 Shared Ports",
+      "intended_use": "架構/介面/類型分母",
+      "anti_additivity_guard": "不可合併成一套服務或計兩個 effect；SWOF/FHS 未實作；XQ GUI≠Broker；Live submit 永 DENY",
+      "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/P0/SWOF_SQS-THC_設計升級原意_需求.md:L284-L316；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L234-L367"
+    },
+    {
+      "id": "N-17",
+      "denominator": "Phase1/2/3 AES/CKRS research loop",
+      "formula_or_meaning": "AES 1.0.0 (AMBP 2026.12.23-r14)、CKRS 0.7.0、13 dims、680 files、本輪 3 source lanes+1 verifier",
+      "intended_use": "本 session 研究/控制/證據分母；非來源產品/服務數",
+      "anti_additivity_guard": "不得把 CKRS coverage 1.0/verification claim CERT 當語義真理；local receipts TEST_ENV_ONLY；loop audit FAIL_CLOSED 必須保留",
+      "evidence": "control/receipts/aes-doctor.json；ckrs/jit-state.json；ckrs/report-audit.json；evidence/corpus-inventory.json"
+    }
+  ]
+}
