@@ -49,7 +49,8 @@ def main() -> int:
         "source_id": r["canonical_locator"], "root_id": r["source_root_id"],
         "rel_path": r["rel_path"], "sha256": r["sha256"], "bytes": r["bytes"],
         "lines": r["lines"], "encoding_detected": r.get("encoding_detected"),
-        "effective_date": r.get("effective_date"), "generation_bucket": r.get("generation_bucket"),
+        "effective_date": r.get("effective_date"),
+        "generation_bucket_inventory_heuristic": r.get("generation_bucket"),
         "first_h1": r.get("first_h1"), "cited_in_canonical_deliverable": r["canonical_locator"] in cited,
     } for r in files]
     manifest = {
@@ -69,6 +70,8 @@ def main() -> int:
             "Citation flag is derived from portable locator text in main deliverables; not a semantic coverage metric.",
             "Duplicate SHA-256 groups are not independent origins.",
             "Inventory effective_date/generation_bucket is heuristic; 14 date-tainted files corrected in evidence/generation-corrections.md.",
+            "Per-file sources[].generation_bucket_inventory_heuristic is raw heuristic; use top-level generation_buckets_corrected for the manually corrected generation totals.",
+            "cited_distinct_files counts citations in main deliverables only; not the union of all lane claims or every file mentioned in appendices.",
         ],
     }
     OUT.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

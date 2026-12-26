@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "PHASE3_GLOBAL_MASTER_TABLE",
   "generated_on": "2026-12-26",
-  "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_AND_LOCAL_STRUCTURAL_ONLY",
+  "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_ONLY_AND_LOCAL_STRUCTURAL_RECEIPTS",
   "columns": {
     "product": [
       "id",
@@ -397,7 +397,7 @@
       "origin_g0": "R1 TW-ICT FSDT-Stack 與 ECP 以 ICT-first/SMC 輔助為核心方法；R4 ICT&SMC v3/v6、台股當沖 v3 提供方法語料",
       "mid_g1": "R3 7K/4stage 固定 101（曾有 35/35 宣稱）；G1 10-05 Projection 以 7K 與 101 方法",
       "latest_g2": "R5 L1/L2 定 34 Upstream + 1 Owner Pending；SST 11-21 保留 101 分母、34/35 CR 與方法 oracle；R4 TW-ICT v3.0 係 S4 藍圖非決議",
-      "evidence": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-05_2026-07-29_r2.md:L55；R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【4】ICT_專業技術文檔_v6.0/ICT_專業技術文檔_v6.0_DOC-00_r2.md:L1；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L3042-L3182",
+      "evidence": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-05_2026-07-29_r2.md:L55；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1047-L1169；R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L3042-L3182；lanes/l1-professional-domain/lane-report.md §3.3",
       "boundaries_negatives": "不得虛構第 35 Object；SMC 不是 ICT 替代；MethodVariant/ClosedBar/Invalidation 缺→ABSTAIN；方法資料 source 未證不安裝/不升 Method Truth"
     },
     {
@@ -688,7 +688,7 @@
       "g0_initial_origin": "R4 專業文獻（2026-07-24～29）+ R1 工程/FSDT/ECP 原文（2026-07-29～08-27）+ R2 設計原意/SSOT/RBWI/legacy（2018-2026-08）",
       "g1_mid_upgrade": "R3/R5 9-17～10-21：SWOF-F→7K/199→AQT/Taleb→MS-CEP42→PIPD-LS 30DOC 71檔",
       "g2_current_latest": "R3/R5 11-04～11-21：4stage→能力鑑定→技術選型→PLP r4/方案→L0/L1/L2→SST_PLP r2（Hermes v0.23.2）",
-      "net_change_and_invariants": "G0 533（R4+R1+R2）→G1 124（R3+R5）→G2 23（R3+R5）；14 檔被日期污染修正；212+? — 所有仍 author-side/design",
+      "net_change_and_invariants": "G0 533（R4+R1+R2）→G1 124（R3+R5）→G2 23（R3+R5）；14 檔被日期污染修正；全部仍 author-side/design",
       "evidence": "evidence/corpus-inventory.json；evidence/generation-corrections.md；lanes/l3-upgrade-evolution/lane-report.md §2"
     },
     {
@@ -776,7 +776,7 @@
       "id": "E-11",
       "axis": "Research/Knowledge/Replay/AIKD",
       "g0_initial_origin": "R1/R2 AI-to-AI、machine-native first、huge prose/AIKD、Evidence/NRTV/RAG 概念；R4 AQT knowledge graph/AI",
-      "g1_mid_upgrade": "G1/G2 SWNDF、D-Wave? four storage/memory/Provenance、Replay/NRTV；G2 50/54 Golden/378 Tool×Kind",
+      "g1_mid_upgrade": "G1/G2 SWNDF、4 Storage/3 Memory/Provenance、Replay/NRTV；G2 54 Golden/378 Tool×Kind",
       "g2_current_latest": "Phase3 CKRS exact-lexical + evidence ledger + report-audit + manifest；R5 SST 保留 92 DOC/81 H1；研究、知識、報告仍都是 derived projection",
       "net_change_and_invariants": "G0 人工文檔→G1/G2 structured knowledge candidates→Phase3 research evidence pipeline；無 canonical knowledge runtime 或 RAG 品質證明",
       "evidence": "R1_SQS_THC/【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-04_2026-08-04_r2.md:L78；R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-11_2026-07-24_r1.md:L37；ckrs/report-audit.json"
@@ -803,7 +803,7 @@
     {
       "id": "N-02",
       "denominator": "231 SWOF→SQS Crosswalk",
-      "formula_or_meaning": "999? 231 條上下游 donor→SQS 對應；R5 L1 CH-07 原文 231/231",
+      "formula_or_meaning": "231 條上下游 donor→SQS 對應；R5 L1 CH-07 原文 231/231",
       "intended_use": "追溯 SWOF/上游→SQS 身份/角色/需求映射",
       "anti_additivity_guard": "非 231 服務/需求已接受；逐 identity，不可與 199 加總",
       "evidence": "R5_LEGACY_ARCHIVE/SWOF_SQS-THC_PLP/藍圖/SWOF_SQS-THC_PLP_藍圖_r2.md:L2754-L3012"
@@ -822,7 +822,7 @@
       "formula_or_meaning": "7 relations × 6 fitness = 42 觀測格",
       "intended_use": "方法間的交叉 fitness/evidence 座標",
       "anti_additivity_guard": "42 格不是 42 個策略/風險決策；每格需 own MethodVersion/Oracle/POS-NEG",
-      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L912-L913；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L554"
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_4階段版本_全域整合工程藍圖.md:L912-L913；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L554；Phase3 未以獨立 assertion 驗證 42 每列，保留來源分母"
     },
     {
       "id": "N-05",
@@ -854,7 +854,7 @@
       "formula_or_meaning": "54 個 TOOL54 Golden fixture 群組；狀態全部 EXPECTED_NOT_OBSERVED（50 DESIGN_ONLY/NOT_QUALIFIED + 4 FINANCIAL_EFFECT_DENY/NO_TRADE）",
       "intended_use": "工具驗收 fixture 分母；不是 54 已過工具",
       "anti_additivity_guard": "不得當 54 安裝/通過；PLP L2 修復後繼續保留 54 名",
-      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2110-L2113；lanes/l4-verifier 之 P2-03 校準"
+      "evidence": "R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2110-L2156；R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2150,L2152,L2153,L2156；本 run 440 registry 不需依賴 verifier 校準"
     },
     {
       "id": "N-09",

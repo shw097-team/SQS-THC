@@ -104,11 +104,11 @@
 
 | Root ID | 檔案數 | Bytes | Lines | CJK chars | 角色 |
 |---|---:|---:|---:|---:|---|
-| `R4_PRO_TECH_DOC` | 117 | 100,406,615 | — | — | 2026-07 專業技術文獻：Taleb 13、AQT v3.0 22、TW-ICT 68、XQ&XS 14 |
-| `R1_SQS_THC` | 102 | 127,592,641 | — | — | SQS 工程 DOC-00..12、TW-ICT FSDT、ECP、TW-ICT 專業技術包 |
-| `R2_DESIGN_INTENT` | 314 | 55,830,316 | — | — | 意圖討論、SSOT/實作前、RBWI、Legacy Spartoi/TISAQ/SEM8 |
-| `R3_UPGRADE_PLAN` | 65 | 23,260,953 | — | — | SWOF 升級整合、Taleb/AQT/MS-CEP、4stage、PLP 微重構 r4/方案 |
-| `R5_LEGACY_ARCHIVE` | 82 | 74,069,457 | — | — | SWOF PIPD-LS 71 檔（10/15–10/21）＋SWOF_PLP 11 檔（11/13–11/21） |
+| `R4_PRO_TECH_DOC` | 117 | 100,406,615 | 570,959 | 8,806,132 | 2026-07 專業技術文獻：Taleb 13、AQT v3.0 22、TW-ICT 68、XQ&XS 14 |
+| `R1_SQS_THC` | 102 | 127,592,641 | 845,324 | 8,161,442 | SQS 工程 DOC-00..12、TW-ICT FSDT、ECP、TW-ICT 專業技術包 |
+| `R2_DESIGN_INTENT` | 314 | 55,830,316 | 445,018 | 2,253,114 | 意圖討論、SSOT/實作前、RBWI、Legacy Spartoi/TISAQ/SEM8 |
+| `R3_UPGRADE_PLAN` | 65 | 23,260,953 | 212,468 | 1,514,240 | SWOF 升級整合、Taleb/AQT/MS-CEP、4stage、PLP 微重構 r4/方案 |
+| `R5_LEGACY_ARCHIVE` | 82 | 74,069,457 | 402,920 | 3,440,044 | SWOF PIPD-LS 71 檔（10/15–10/21）＋SWOF_PLP 11 檔（11/13–11/21） |
 | **合計** | **680** | **381,159,982** | **2,476,689** | **24,174,972** | unique SHA 635；duplicate SHA groups 41 |
 
 （逐檔 lines/CJK 詳 `evidence/corpus-inventory.json`。**世代校正**：`effective_date` 是 heuristic；
@@ -341,6 +341,9 @@ Hypothesis/Parquet/DuckDB/MLflow/Qlib/OTel/GitHub Actions/CODEOWNERS/SBOM/Attest
 SLSA/Sigstore/OpenSSF/XQ-XS）、OPTIONAL 209、CONDITIONAL 109 等；action：NO_INSTALL 237、
 EVAL_ONLY 142、REUSE_EXISTING_FIRST 40、HARD_SOURCE_OBLIGATION 18、BASE_REQUIRED 3
 （`R3_UPGRADE_PLAN/【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1105-L1119,L1512-L1515`）。
+（摘要短名對應完整 enum：NO_INSTALL_UNTIL_NAMED_NEED、EVAL_ONLY_PENDING_ECP_NEED、
+`REUSE_EXISTING_FIRST__PROBE`、`HARD_SOURCE_OBLIGATION__FITGAP_OR_OWNER_CR`、
+BASE_REQUIRED__PROBE；完整欄位與逐列值見 registry TSV。）
 513 = 440 + 73 SWOF workflow routes；54 Golden 全部 `EXPECTED_NOT_OBSERVED`（50
 DESIGN_ONLY/NOT_QUALIFIED + 4 FINANCIAL_EFFECT_DENY/NO_TRADE）；378 = 54×7 Tool×Kind。
 這些全部是來源登錄與設計決定，**不是安裝清單或 pass**。

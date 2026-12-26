@@ -295,10 +295,13 @@
       "purpose": "coverage gap check",
       "trigger": "always",
       "budget_role": "orchestration",
-      "status": "READY",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "report-audit.json",
+        "../evidence/locator-validation.json"
+      ],
+      "note": "strict report-audit ok=true; 13 dims; 680-file source coverage 1.0 heuristic; locator validation 441 valid 0 invalid"
     },
     "O5": {
       "id": "O5",
@@ -308,10 +311,14 @@
       "purpose": "material-claim provenance and evidence axes",
       "trigger": "when_material_claims",
       "budget_role": "evidence",
-      "status": "READY",
-      "attempts": 0,
-      "evidence_refs": [],
-      "note": ""
+      "status": "DONE",
+      "attempts": 1,
+      "evidence_refs": [
+        "verification/verification-summary.json",
+        "verification/p3-author-design-only/evidence-result.json",
+        "verification/p3-hermes-version-drift/evidence-result.json"
+      ],
+      "note": "2 material claims VERIFIED claim-level; overall research_status BLOCKED due coverage channels empty"
     },
     "O6": {
       "id": "O6",
@@ -323,10 +330,10 @@
       "trigger": "contrary_or_high_risk_or_decision_flip",
       "budget_role": "triggered_verification",
       "optional": true,
-      "status": "PENDING",
+      "status": "READY",
       "attempts": 0,
       "evidence_refs": [],
-      "note": ""
+      "note": "triggered by author-design-only / Hermes version / SWOF-FHS replacement risk; awaiting l4-verifier and challenge receipts"
     },
     "O7": {
       "id": "O7",
@@ -357,7 +364,7 @@
       "note": ""
     }
   },
-  "triggered": false,
+  "triggered": true,
   "gaps": [],
   "gap_rounds": 0,
   "artifacts": [],
@@ -423,19 +430,52 @@
       ],
       "gaps": [],
       "triggered": false
+    },
+    {
+      "at": "2026-12-26T01:57:00.504092+00:00",
+      "node": "O4",
+      "status": "DONE",
+      "note": "strict report-audit ok=true; 13 dims; 680-file source coverage 1.0 heuristic; locator validation 441 valid 0 invalid",
+      "evidence_refs": [
+        "report-audit.json",
+        "../evidence/locator-validation.json"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T01:57:00.921541+00:00",
+      "node": "O5",
+      "status": "DONE",
+      "note": "2 material claims VERIFIED claim-level; overall research_status BLOCKED due coverage channels empty",
+      "evidence_refs": [
+        "verification/verification-summary.json",
+        "verification/p3-author-design-only/evidence-result.json",
+        "verification/p3-hermes-version-drift/evidence-result.json"
+      ],
+      "gaps": [],
+      "triggered": false
+    },
+    {
+      "at": "2026-12-26T01:57:01.326853+00:00",
+      "node": "O6",
+      "status": "READY",
+      "note": "triggered by author-design-only / Hermes version / SWOF-FHS replacement risk; awaiting l4-verifier and challenge receipts",
+      "evidence_refs": [],
+      "gaps": [],
+      "triggered": true
     }
   ],
-  "updated_at": "2026-12-26T01:34:46.833168+00:00",
+  "updated_at": "2026-12-26T01:57:01.326853+00:00",
   "budget_snapshot": null,
   "budget_blocked": false,
   "next_actions": [
-    "O4",
-    "O5"
+    "O6"
   ],
   "required_missing": [
-    "O4",
-    "O5",
+    "O6",
     "O7",
     "O8"
-  ]
+  ],
+  "pending_gap_closure": false
 }
