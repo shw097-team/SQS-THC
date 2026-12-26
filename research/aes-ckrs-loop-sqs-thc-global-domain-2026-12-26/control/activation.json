@@ -3,18 +3,18 @@
   "kind": "AES_ACTIVATION_RECEIPT_V2",
   "ok": true,
   "status": "LOCAL_TEST_ENV_ONLY",
-  "activation_id": "act2-9aeffa1ca5428752",
+  "activation_id": "act2-5ab22ccb6ddd9d1a",
   "profile": "aes-joint",
   "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
   "mode": "M2",
-  "goal_binding_digest": "7ecd1207c695446a52a7596c3eda049836fb7fa81e91dbae3e0a826852e1fec8",
+  "goal_binding_digest": "4d054a7cb4d8c8e25de5747d95e36d815a5878a2da113421a44e8d38dbd097e6",
   "goal_digest": "dac4cb00872b9fd82b2979b3a8689ff36ad850890f1ec611e465ab83ad049965",
   "plan_id": "plan-sqs-thc-global-domain-loop",
   "plan_revision": 1,
-  "plan_digest": "20935ebc659e9b733db1dc4ab81bbeb31ee9ec1e0e2fb4a8e815abb8a5c86837",
+  "plan_digest": "44f157e56aab8823c07043da8150d6d6e14342fc16721e31049eff28904a8464",
   "lane_matrix_digest": "9209fe1db89e14a4535ce3896527fcfc195f5a0e7bfc757a37acd0f1840bf023",
   "host_capability_digest": "f9b4517cb4f458b003ee842a0bf7f2e3ead7f2ca883cd3716b24fb3a378a5d61",
-  "ckrs_binding_digest": "f107fa102186d47cb5aaec400449ed9b03a6a2288ed8d44e3983995300e0fa51",
+  "ckrs_binding_digest": "02dbc07441060c4623dd467d5e6132c1dc703d53e8e0bf74252f4ddfbfe109d0",
   "lanes": [
     {
       "lane_id": "l1-professional-domain",
@@ -84,6 +84,6 @@
   "authorized_by": "main",
   "host_authenticity_verified": false,
   "claim_ceiling": "TEST_ENV_ONLY_NOT_ATTESTATION",
-  "created_at": "2026-12-26T02:17:25Z",
-  "digest": "4d21f9648185b37c034d84a5b93f5cb6716b07abf3b421c74f5c79089fb90250"
+  "created_at": "2026-12-26T02:24:22Z",
+  "digest": "39ad20a9857fe96b9edff2da5047591455a996cbabe8a3033aa817afef282c74"
 }

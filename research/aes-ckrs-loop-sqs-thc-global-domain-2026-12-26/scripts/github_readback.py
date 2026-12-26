@@ -18,7 +18,7 @@ from urllib.parse import quote
 
 
 RUN = Path(__file__).resolve().parents[1]
-REPO_ROOT = RUN.parents[1]
+REPO_ROOT = RUN.parents[1] / "repo" / "SQS-THC"
 REPO = "shw097-team/SQS-THC"
 BRANCH = "published-20261015"
 RUN_REL = "research/" + RUN.name
@@ -95,7 +95,12 @@ def main() -> int:
     for cid, rel in KEY_FILES:
         local_path = RUN / rel
         payload = gh_api(f"repos/{REPO}/contents/{quote(RUN_REL + '/' + rel)}?ref={remote_commit}")
-        remote_bytes = base64.b64decode(payload["content"])
+        if payload.get("content"):
+            remote_bytes = base64.b64decode(payload["content"])
+        else:
+            # GitHub Contents API returns empty content for files > 1 MB; use git blob API.
+            blob = gh_api(f"repos/{REPO}/git/blobs/{payload['sha']}")
+            remote_bytes = base64.b64decode(blob["content"])
         remote_sha = sha256_bytes(remote_bytes)
         if local_path.is_file():
             local_bytes = local_path.read_bytes()
@@ -124,7 +129,7 @@ def main() -> int:
         "limitation": "Remote readback proves GitHub branch/content presence and SHA-256 equality for listed paths at the read commit; not production/host/R16/R18 attestation.",
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out_path.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({
         "ok": True, "remote_commit": remote_commit, "local_head": local_commit,
         "head_matches": receipt["head_matches"], "checked": len(checks),

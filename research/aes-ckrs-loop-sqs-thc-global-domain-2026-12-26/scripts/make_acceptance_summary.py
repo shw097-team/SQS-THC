@@ -93,7 +93,7 @@ def main() -> int:
             "All source corpus files are author-side design/research documents; R3/R5 contain AES/CKRS literal 0.",
         ],
     }
-    (RUN / "control" / "acceptance-summary.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (RUN / "control" / "acceptance-summary.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps({"ok": out["ok"], "passed": out["passed"], "total": out["total"], "failed": [k for k, v in checks.items() if not v]}, ensure_ascii=False))
     return 0
 

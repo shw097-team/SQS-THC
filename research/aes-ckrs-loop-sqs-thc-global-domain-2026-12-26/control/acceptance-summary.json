@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "RESEARCH_ACCEPTANCE_SUMMARY",
-  "created_at": "2026-12-26T02:18:52.026895+00:00",
+  "created_at": "2026-12-26T02:24:47.490120+00:00",
   "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
   "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_ONLY_AND_LOCAL_STRUCTURAL_RECEIPTS",
   "host_authenticity_verified": false,
@@ -25,15 +25,16 @@
   "ok": false,
   "receipt_hashes": {
     "aes_doctor": "3c3db9cc5bcc364f65b63e3a9b9e39582fbb72b0fcc0aef394815c5ac4e4f6df",
-    "ckrs_report_audit": "0a7cd4655aacfee752327ae6fdd4496e928b34ed72f176df836714d22b67095d",
-    "ckrs_verification_summary": "6f26da9c8feec03c3a137c59d37c24b7bbf5724919cc4d4bde61ae65c1137c87",
-    "ckrs_manifest_verify": "537e1b5ee8cca9eb623075ad3abfcab01b27d73e19967d9448f3464f6003bb27",
-    "ckrs_binding": "d42091cf2459e883210b46c8f22ccb0fa14e910144fc1f3e2ce21334a14be883",
-    "aes_activation": "534bf638c22ea6cb059f62e718a4494bdf1d59c0b705312baf46d854dffbc1be",
-    "aes_grant_verify": "62b89d326c997a0f8ea6a9ad1d9cd1c85fc88d7846990b3ffd6c252b50c8855d",
-    "aes_loop_audit": "0e634e37fcf90383606173030793accaba42e2d5014ebdb1261dcefc8eab7fe5",
-    "locator_validation": "04e97241ea6d89e7fc5331d82aa0b62c8f850572ee39e2e246c9c1f223dcc833",
-    "verifier_rereview": "1f5c3ef91b257da96e3b324249ef966e2105455d6296a08acc0dd31248849f81"
+    "ckrs_report_audit": "dd9065c8846260c528a6b61eb55570163c2918f0f83d9c41fa779922eeb76036",
+    "ckrs_verification_summary": "b885319f3bdcd69926a2dc947fd2184f287660c880fc3c368946a12bb3713756",
+    "ckrs_manifest_verify": "a52a9f7bc51b57664379bca2446a794a6c12335914979b8eff3b738a179acf25",
+    "ckrs_binding": "393cc1f8e6014f05f07bbc85cd3f61b0ce5d896f47cd6cddaaaad22dcecde441",
+    "aes_activation": "899e6417ba826b3a83a683c5bf655942bd811af73137635e1ee77d30c4f31e07",
+    "aes_grant_verify": "e8a200bc36bc14e230430ff2da0a4b53b38682d47dab15c9cd642e0398117067",
+    "aes_loop_audit": "f2b2db7f2795c25d07b8ad860ad0d525578f2b7adaab4d0705b75161d552a62a",
+    "github_readback": "d877526d5c281f02d7b95db298eb7493eb504712b04cf599f6e5496d706731d7",
+    "locator_validation": "01079300d64e1a64f51bfe725cd3f167960eae994aaa98142df1ae8ad4eeb08b",
+    "verifier_rereview": "aab31de0a94a1ed2d165e1500fbf512938a532d310fd23c0cecd0a3ac9d7703b"
   },
   "limitations": [
     "Checks are local structural/file checks only; not semantic truth, runtime or production acceptance.",

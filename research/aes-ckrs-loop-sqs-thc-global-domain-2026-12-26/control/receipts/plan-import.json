@@ -11,10 +11,10 @@
     "objective_digest": "01b6a18a7428a37577fc8c414dbe14f8c8b2550a7035e279a9684b0d7b66c1e3",
     "native_goal_ref": null,
     "source": "PORTABLE_GOAL",
-    "bound_at": "2026-12-26T02:17:24Z",
+    "bound_at": "2026-12-26T02:24:20Z",
     "host_receipt_id": null,
     "host_authenticity_verified": false,
-    "digest": "7ecd1207c695446a52a7596c3eda049836fb7fa81e91dbae3e0a826852e1fec8",
+    "digest": "4d054a7cb4d8c8e25de5747d95e36d815a5878a2da113421a44e8d38dbd097e6",
     "reused": false
   },
   "plan_revision": {
@@ -218,8 +218,8 @@
     ],
     "change_reason": "Align Phase-3 task write scopes to four disjoint lanes after activation scope check",
     "actor": "main",
-    "created_at": "2026-12-26T02:17:24Z",
-    "digest": "20935ebc659e9b733db1dc4ab81bbeb31ee9ec1e0e2fb4a8e815abb8a5c86837"
+    "created_at": "2026-12-26T02:24:21Z",
+    "digest": "44f157e56aab8823c07043da8150d6d6e14342fc16721e31049eff28904a8464"
   },
   "reused": false
 }
