@@ -1,0 +1,732 @@
+[
+  {
+    "id": "U1-C01",
+    "claim": "全冊唯一主軸為「生存優先的非對稱暴露工程」，且文件明示此名稱是本輪 AIKD 整合標籤，不是塔勒布原書逐字提出的正式理論名稱。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-00_2026-07-28_r2.md:L53-L53",
+    "short_quote": "全冊唯一主軸仍為**生存優先的非對稱暴露工程**：在不可知、厚尾、非遍歷且有代理衝突的環境中，先保存不被一次錯誤永久消滅的資格，再重塑損益曲率、限制負面尾部、保留正面開放性，並用可逆試錯、責任對齊與時間篩選驗證改善。此名稱是本輪AIKD整合標籤，不是塔勒布原書逐字提出的正式理論名稱。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C02",
+    "claim": "DOC-00 的 S5 正文閉合只適用於該冊；文件明示不等於 S6 Masterbook、production、Builder Preview、獨立 NRTV 或原書替代。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-00_2026-07-28_r2.md:L57-L57",
+    "short_quote": "本版聲明的`PASS_BODY_CLOSED_FOR_S5_DOC00_WITH_TT`只指DOC-00的S5正文：CH-00與CH-01、12個Source Capsule、14個SPEC、4個模組、WF-00-ROOT、13條typed handoff、工具選型與正文級回歸測試均已落地。它不等於S6 Masterbook、production、Builder Preview",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C03",
+    "claim": "DOC-01 將 UNKNOWN 視為正式輸出，要求先阻止錯誤確定性授權不可逆暴露，再允許下游估計、設計或行動。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-01_2026-07-28_r2.md:L54-L54",
+    "short_quote": "全冊唯一主軸「生存優先的非對稱暴露工程」在本冊的含義是：**先阻止錯誤確定性授權不可逆暴露，再允許下游估計、設計或行動。** 這不是否定資料、模型與預測，而是要求它們可反駁、可限縮、可刷新、可回滾，且錯誤成本不能由無知情、無選擇、無補償能力的人承擔。UNKNOWN是正式輸出，不是待填0值；STOP與HITL是風險控制，不是修辭上的悲觀。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C04",
+    "claim": "六項 Hard Gate 採非補償順序：G1/G4/G5 硬否決、G2 受理順序、G3 上下行分離、G6 跨期驗證；任何綜合分數只能在硬否決通過後使用。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-01_2026-07-28_r2.md:L94-L94",
+    "short_quote": "六Gate形成非補償順序：`G1/G4/G5硬否決 → G2受理順序 → G3上下行分離 → G6跨期驗證`。任何綜合分數只能在硬否決全部通過後使用。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C05",
+    "claim": "四冊演進不可壓成三個標籤：黑天鵝是問題定義器、隨機生存的智慧是反框架校正器、反脆弱是暴露重設器、非對稱風險是生存與責任閉合器。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-02_2026-07-28_r2.md:L72-L77",
+    "short_quote": "1. **《黑天鵝》—問題定義器**：揭露歸納、極端斯坦、鐘形曲線錯置與事件不可預測；它要求先辨識錯誤模型與暴露，而不是保證可準確估計遠端機率。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C06",
+    "claim": "DOC-03 把暴露工程編譯為域限定三元分類、Jensen 差距、跳點、Via Negativa、可選擇性、動態槓鈴、冗餘與恢復邊界；遇 ruin、外部化或不可逆傷害時，Veto 與 rollback 優先。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-03_r2.md:L60-L60",
+    "short_quote": "本冊處理的是一條完整暴露工程鏈：在不可知、厚尾與非遍歷環境中，先用域限定三元分類辨識脆弱性，再以暴露曲線、Jensen差距、跳點與規模反轉重建非線性；其後先用Via Negativa移除無界義務與不可逆耦合，再以可選擇性、動態槓鈴、冗餘與生存資本保留正面尾部；最後以dose、frequency、baseline、recovery、harm與heterogeneity建立適應邊界",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C07",
+    "claim": "DOC-05 對實驗與選擇權組合採不可抵銷的字典型硬門檻：NoRuin、LossBounded、可逆或安全隔離、正當授權、共同原因控制與法倫理 Gate 先於任何加總分數。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-05_2026-07-28_r2.md:L135-L144",
+    "short_quote": "試驗不能由一條加總分數直接授權。先執行不可抵銷的字典序硬門檻：",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C08",
+    "claim": "DOC-08 將金融投資的既有部位與創業研發的未承諾選項分開：前者先問衝擊時是否被迫永久退出，後者先問不確定何種假說成功時是否仍保有足夠試驗資格。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-08_2026-07-28_r2.md:L53-L53",
+    "short_quote": "DOC-08處理兩種不能被「高期望值」統一的問題。金融投資面對的是**既有部位**：合約損益已經存在，價格跳躍可能與保證金、融資、流動性、容量及對手方同時惡化；創業與研發面對的是**尚未承諾的選項**：未知上行無法可靠預測，但可以把單次承諾做小、把資訊門檻前置、保留放棄／延後／切換／擴張權。前者的首要問題是「衝擊來臨時是否被迫永久退出」，後者的首要問題是「在不知道哪個假說成功時",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C09",
+    "claim": "AQT v3.0 DOC-00 是 AQT-EGALOS 的根憲章與語義核心；它不直接研究 Alpha、不批准資本、不連接券商，也不宣稱任何模型、策略或平台可用。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-00_2026-07-24_r1.md:L35-L40",
+    "short_quote": "DOC-00 是 AQT-EGALOS 的根憲章與語義核心。它不直接研究 Alpha、不批准資本、不連接券商，也不宣稱任何模型、策略或平台可用；它建立所有下游 DOC 必須共同遵守的",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C10",
+    "claim": "AQT DOC-01 把因子工廠與策略工廠設計成受控流水線，以 ExperimentLineage 與 CandidateStrategy 約束批量研究，把批量能力限制在可稽核 lineage、預註冊驗證與 selection bias 控制內。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-01_2026-07-24_r1.md:L517-L521",
+    "short_quote": "本章的核心物件為 **ExperimentLineage、CandidateStrategy**。其目的不是增加名詞，而是把「設計從 ResearchQuestion 到 candidate factor/strategy 的標準化流水線，但把批量能力限制在可稽核 lineage、預註冊驗證與 selection bias 控制內。」轉成可識別、可版本化、可審查、可否決與可退役",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "product",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C11",
+    "claim": "AQT DOC-02 分離資料治理與資料庫查詢責任：資料可查到不代表有權利、當時可得、品質可接受或可重播；反之權利與 PIT 正確也不代表 schema、join、partition 或 migration 正確。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-02_2026-07-24_r1.md:L37-L37",
+    "short_quote": "DOC-02 同時承載 CH-02 與 CH-03，但兩章不合併責任。CH-02 由資料治理與 PIT owner 負責「哪些資料在何時、以何種權利和品質可被使用」；CH-03 由資料庫與查詢 owner 負責「如何以可版本化、可遷移、可驗證的模型儲存與查詢」。資料能被查到，不代表它有權利、當時可得、品質可接受或可重播；反過來，權利與 PIT 正確也不代表 schema、joi",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C12",
+    "claim": "AQT DOC-03 將 RawFeedMessage、MarketEvent、BookDelta/Snapshot、Feature/Estimate 分層，並為每層標示 observed、provider-reported、derived、inferred、estimated 等 epistemic status。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-03_2026-07-24_r1.md:L173-L173",
+    "short_quote": "市場微結構研究描述交易意圖如何透過 venue rules、order flow、liquidity 與 matching 形成可觀測價格。`RawFeedMessage` 是 provider payload；`MarketEvent` 是正規化事件；`BookDelta/Snapshot` 是重建狀態；`Feature/Estimate` 是衍生物。 每個物件同時帶 `ep",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C13",
+    "claim": "AQT DOC-04 將 SMC/ICT 高衝突術語採 definition-profile 而非唯一真理，BOS、CHOCH、Order Block、FVG 等各自需要可觀測條件與版本。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-04_2026-07-24_r1.md:L144-L144",
+    "short_quote": "SMC／ICT 是高衝突術語集，必須採 definition-profile 而非唯一真理。BOS、CHOCH/MSS、Order Block、FVG、liquidity sweep、mitigation 各自需要可觀測條件。來源 SRC-00244～SRC-00253、SRC-00917～SRC-00922、SRC-01578、SRC-01585 提供多種執行敘事；它們彼此重",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C14",
+    "claim": "AQT DOC-05 將加密資產、永續合約、AMM、鏈上證據、finality、oracle、bridge、MEV 與 custody 拆成可觀測且可撤銷的風險物件，並禁止私鑰、簽名、轉帳、下單或 bridge 寫入。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-05_2026-07-24_r1.md:L881-L881",
+    "short_quote": "CH-07 由 D21／ROLE-061～063 負責。它將加密資產、venue、永續合約、AMM、鏈上證據、finality、oracle、bridge、MEV、custody 與 counterparty 風險拆成可觀測且可撤銷的狀態物件；任何私鑰、簽名、提款、轉帳、下單或 Bridge 寫入都在本冊禁止。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C15",
+    "claim": "AQT DOC-06 同時治理替代資料、社群/KOL、OSINT 資料採購，以及影像、影片、衛星或文件視覺資料的權利、標註、切分、模型、校準、OOD 與多模態 lineage。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-06_2026-07-24_r1.md:L48-L48",
+    "short_quote": "DOC-06 回答兩組不可互相取代的問題。第一組是：如何發現、採購、取得、時點化、驗證、監控並撤回替代資料、社群／KOL 與 OSINT；第二組是：如何把影像、影片、衛星或文件視覺資料建成具權利、標註、切分、模型、校準、OOD 與多模態 lineage 的研究資料。DOC-02 擁有資料底座與 PIT contract，DOC-08／09 擁有模型方法，DOC-10 擁有 NL",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C16",
+    "claim": "AQT DOC-07 的 Alpha Factory 以物件分離為核心，並要求 FactorDefinition、FactorEvidence、AdmissionDecision、Signal、PositionIntent、RiskDecision、Order、Fill 之間保持不可互換不等式。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-07_2026-07-24_r1.md:L74-L74",
+    "short_quote": "Alpha Factory 的核心不是公式庫，而是物件分離。Dataset 與 UniverseSnapshot 描述可用研究世界；FeatureDefinition 說明單一變數如何計算，FeatureSet 綁定實際版本與資料快照；FactorDefinition 說明概念，FactorSpec 凍結公式、時間、universe、處理鏈和失效條件；FactorEvidenc",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C17",
+    "claim": "AQT DOC-07 以市場假設與失效機制而非品牌分類策略族，區分趨勢、動能、突破、均值回歸、配對/價差、受限 grid/range、選股、輪動與規則集成。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-07_2026-07-24_r1.md:L172-L172",
+    "short_quote": "規則型策略以市場假設與失效機制分類，不以品牌、影片名稱或 backtest framework 分類。Directional family 包含 trend、time-series momentum、breakout；relative-value family 包含 pairs、spread、cross-sectional mean reversion；inventory fa",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C18",
+    "claim": "AQT DOC-08 的金融 ML 合法路徑包含 PIT lineage、purged/embargoed split、簡單基線、預算化候選搜索、fold-local 轉換、outer walk-forward、多 run、校準與 OOD/drift 報告；洩漏、未勝基線或漂移均可停止 promotion。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-08_2026-07-24_r1.md:L496-L496",
+    "short_quote": "合法路徑：PIT Feature/Label lineage→MLDatasetCard→purged/embargoed DatasetSplitSpec→simple baseline→budgeted tree/deep candidates→fold-local transforms→outer walk-forward evidence→multi-run repro",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C19",
+    "claim": "AQT DOC-09 明確規定 PolicyIntent 不能直接成為 Order；PortfolioIntent 與 RiskDecision 由 DOC-13 產生，DOC-14 才能把批准意圖轉為 OrderIntent。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-09_2026-07-24_r1.md:L307-L309",
+    "short_quote": "Action Space 決定 Policy 能表達什麼，不決定系統允許做什麼。離散動作可表示 hold/buy/sell 或有限策略切換；連續動作可表示目標權重、participation rate 或 limit offset。所有輸出必須封裝為 `PolicyIntent`，含有效期、信心、資產集合、預期暴露、風險假設與 abstain。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C20",
+    "claim": "AQT DOC-10 要求金融 NLP 保留原文片段、來源主張、模型抽取、模型評估、研究假說、FeatureCandidate、SignalCandidate、ValidationResult、RiskDecision/OrderIntent 的九層不可互換語義。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-10_2026-07-24_r1.md:L337-L337",
+    "short_quote": "DOC-10 的語義層必須保留九個不可互換的層級：原文片段是可觀測證據；來源主張是某一來源的陳述；模型抽取是可重跑推定；模型評估是帶校準與版本的判斷；研究假說是待反證命題；FeatureCandidate 是數值化候選；SignalCandidate 是經策略語義包裝但尚未批准的候選；ValidationResult 是 DOC-12 的獨立輸出；RiskDecision 與 ",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C21",
+    "claim": "AQT DOC-11 是 Knowledge & Agent Architecture 專責冊：把受權利、時間與衝突約束的金融知識編譯成 KnowledgeGraph、RetrievalResult 與逐 claim 綁定證據的 GroundedAnswer，再交由受 charter、預算、stop 與 veto 管制的 Agent Harness。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-11_2026-07-24_r1.md:L37-L37",
+    "short_quote": "DOC-11 是 AQT-EGALOS 的 **Knowledge & Agent Architecture** 專責冊。它把受來源、時間、權利與衝突約束的金融知識，編譯成可查詢的 `KnowledgeGraph`、可稽核的 `RetrievalResult` 與逐 claim 綁定證據的 `GroundedAnswer`；再把這些只讀研究證據交給具 `AgentCharter",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C22",
+    "claim": "AQT DOC-12 將 trial count、search space、metric switching 與 discarded runs 納入統計反證；以 bootstrap、FDR、PBO、deflated Sharpe 等評估 selection bias，effect size 與不確定性須與 p 值並列。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-12_2026-07-24_r1.md:L549-L549",
+    "short_quote": "**機制。** Challenge Lab 記錄 trial count、search space、metric switching 與 discarded runs；以 bootstrap/interval、false-discovery control、PBO 與 deflated Sharpe（來源不足部分標 MODEL_KNOWLEDGE_EXTENSION）評估選擇偏",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C23",
+    "claim": "AQT DOC-13 將投組建構與獨立風險否決分離：CH-20 可提出配置方案但不能自批風險，CH-21 可拒絕、減碼或暫停，卻不能把自身風險偏好冒充 Alpha 研究。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-13_2026-07-24_r1.md:L38-L38",
+    "short_quote": "這種分離不是形式上的 RACI。CH-20 可以提出最佳化與配置方案，卻不能自行批准其風險；CH-21 可以拒絕、要求減碼或暫停，卻不能把自己的風險偏好偽裝成 Alpha 研究。若同一角色同時產生候選權重、選擇估計期間、調整限額、解釋壓力結果並批准 override，系統即失去獨立性。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C24",
+    "claim": "AQT DOC-14 的執行協定分五層：Admission Control、OMS、EMS、Adapter Boundary 與 Evidence & Reliability，並要求事件流單向、可回放、callback 去重與對帳。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-14_2026-07-24_r1.md:L159-L159",
+    "short_quote": "DOC-14 採五層協定架構。第一層是 **Admission Control**：驗證 PortfolioIntent、RiskDecision、權限、時效與 schema，輸出已准入的 OrderIntent。第二層是 **OMS**：維護 Order aggregate、event store、idempotency、callback inbox 與 lifecycle ",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C25",
+    "claim": "AQT DOC-15 以 Control Plane、Evidence Plane、Adapter Plane 分層研究平台，透過 adapter 接 Jupyter、Qlib、MLflow、Airflow、Dagster 或物件儲存，但工具可替換而 canonical schema 與 owner boundary 不變。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-15_2026-07-24_r1.md:L236-L236",
+    "short_quote": "參考架構以「Control Plane／Evidence Plane／Adapter Plane」分層。Control Plane 管理身份、狀態、policy、budget、approval 與 Veto；Evidence Plane 管理 snapshot、manifest、artifact graph、reproduction、event log 與 retention；",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C26",
+    "claim": "AQT DOC-16 的 Reliability Control Plane 以 Telemetry→SLI/SLO→Alert→Incident→Containment→Recovery→驗證為主線，並以 append-only Fill→BookOfRecord→Position/Cash/PnL→Reconciliation 建立帳務閉環。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-16_2026-07-24_r1.md:L42-L42",
+    "short_quote": "DOC-16 是 AQT-EGALOS 的 Reliability Control Plane。它不生產 Alpha、不批准資本、不定義 OMS/EMS 訂單語義，也不負責 MLOps 平台；它把已批准的資料、服務、Order/Fill、風險與變更轉成可觀測、可對帳、可限制、可復原、可追責且可交接的運行系統。核心主線是：**Telemetry → SLI/SLO → Alert",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C27",
+    "claim": "AQT DOC-17 把「可看見」與「可採取行動」分成兩個 gate：前者要求可追溯與可理解，後者再要求 owner、review、rights、freshness、evidence 與 ACK。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-17_2026-07-24_r1.md:L126-L126",
+    "short_quote": "Dashboard 如何從資訊展示升級為受控決策介面？ 若缺乏本章控制，最常見結果是語義分叉、時間洩漏、漂亮圖表掩蓋不確定性、工具權限膨脹或責任人不明。DOC-17 因而把「可看見」與「可採取行動」分成兩個 gate：前者要求可追溯與可理解，後者再要求 owner、review、rights、freshness、evidence 與 ACK。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "ux",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C28",
+    "claim": "AQT DOC-18 將測試分為 unit、integration、contract、property、regression 與 destructive fixture，分別驗證局部 invariant、協作、邊界、輸入空間、故障復發與拒絕/回滾。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-18_2026-07-24_r1.md:L536-L536",
+    "short_quote": "測試不是單一 pytest command，而是對不同風險層級建立可重現的反證：unit 驗證局部 invariant，integration 驗證元件協作，contract 驗證邊界，property 驗證輸入空間，regression 防止已知故障復發，destructive fixture 驗證拒絕與回滾。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C29",
+    "claim": "AQT DOC-19 的安全憲章要求工具使用 deny-by-default：identity、descriptor hash、verbs、resources、egress、TTL、cost、approval 與 revoke hook 缺一即不准入。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-19_2026-07-24_r1.md:L46-L46",
+    "short_quote": "4. **工具使用採 deny-by-default。** identity、descriptor hash、verbs、resources、egress、TTL、cost、approval 與 revoke hook 缺一即不准入。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C30",
+    "claim": "AQT DOC-20 是 Compliance Records Standard，將研究、資料、模型、Agent、供應商、交易監控、例外、事件與退役活動轉為具法域、責任、版本、生效日、證據、到期日且可撤銷的治理物件。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-20_2026-07-24_r1.md:L52-L52",
+    "short_quote": "DOC-20 是 AQT-EGALOS 的 **Compliance Records Standard**。它將研究、資料、模型、Agent、供應商、交易監控、例外、事件與退役活動轉成有法域範圍、有責任邊界、有版本、有生效日、有證據、有到期日且可撤銷的治理物件。它不回答「某行為在某法域是否合法」；它回答的是：在法域、產品、帳戶、用途與權威來源尚未確定時，系統如何停止確定性結論、",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C31",
+    "claim": "AQT DOC-21 使用多維狀態卡區分輸入讀取、來源解析、正文閉合、證據、runtime、production、NRTV、replacement 與 package；較低層成功不得推導較高層成功。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-21_2026-07-24_r1.md:L69-L69",
+    "short_quote": "封面不是裝飾，而是所有後續 claim 的不可逆上限。DOC-21 使用多維狀態卡分開描述輸入讀取、來源解析、正文閉合、證據、runtime、production、NRTV、replacement 與 package；較低層的成功不得推導較高層成功。讀者路徑分成編譯者、Domain Owner、獨立審查者、平台工程師與知識消費者，避免同一段文字同時承擔施工、批准與證明。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C32",
+    "claim": "TW-ICT v3.0 DOC-00 r2 的最高合法宣稱僅為 S4 藍圖正文完成與 target-only internal dry-run ready；不表示 S5 正文、正式 NRTV 或 replacement，且公開重分發權利未建立。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-00_r2_2026-07-29.md:L63-L63",
+    "short_quote": "本檔的合法最高宣稱是 `PASS_S4_DOC00_BLUEPRINT_BODY_COMPLETE_WITH_TT` 與 `PASS_TARGET_ONLY_INTERNAL_DRY_RUN_READY_WITH_TT`。這表示 S5 writer 只持本藍圖即可得到章節義務、資料契約、狀態轉移、工具命令、案例輸入與 cross-DOC payload；不表示 S5 正文已生成",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C33",
+    "claim": "TW-ICT DOC-01 的 ontology 禁止把名稱相似推為同義、圖形相似推為同 predicate、較新來源推為自動 supersede、價格幾何推為可見訂單或 model label 推為交易授權。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-01_r2.md:L94-L94",
+    "short_quote": "禁止轉換包括：名稱相似→同義、圖形相似→同 predicate、較新來源→自動 supersession、較多來源→較高 Authority、外國時段→台北時間直譯、價格幾何→可見訂單、model label→交易授權。這些禁止轉換由 `ForbiddenEquivalence` 發布，並由 RAG citation validator 與 consumer conforman",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C34",
+    "claim": "TW-ICT DOC-02 是 Taiwan Capability Plane：在特定 as_of 與 decision_time 判斷台股制度與資料前提是否合法、可觀測、可重播；輸出為帶版本、期限、權利、品質與 ACK/NACK 的 typed receipts，不決定方向或授權下單。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-02_2026-07-29_r2.md:L55-L55",
+    "short_quote": "DOC-02 是 TW-ICT v3.0 的 **Taiwan Capability Plane**。它不決定市場方向、不建立交易 Setup，也不授權下單；它只回答下游在某一 `as_of` 與 `decision_time` 下，是否具備合法、正確、可觀測、可重播及有權使用的台股制度與資料前提。輸出不是單一布林值，而是一組帶版本、有效區間、理由碼、權利、品質、能力層級、AC",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C35",
+    "claim": "TW-ICT DOC-03 採兩段編譯：先建立 GlobalRiskContext 與 CrossMarketPacket，再以台灣本地規則、session、期現貨、廣度、集中度、風格與波動確認，發布 TaiwanMarketRegimeCard。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-03_2026-07-29_r2.md:L72-L72",
+    "short_quote": "DOC-03 的產品不是「看多或看空世界」，而是把外部世界轉成一個**可被下游驗證、拒絕、撤銷與過期**的 Context。全球景氣、政策、匯率、商品與跨市場價格彼此沒有永久穩定的單一路徑；台灣市場也不能被加權指數或單一權值股代表。因此本冊採用兩段編譯：CH-06 先建立版本化 `GlobalRiskContext` 與 `CrossMarketPacket`，CH-07 再以",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C36",
+    "claim": "TW-ICT DOC-04 將 EvidenceStack 分成產業/曝險、基本面/事件、籌碼/敘事三個不可壓平 facet；不做多數決或神秘總分，而是保留 SUPPORTED、PARTIAL、UNKNOWN、CONFLICTED、STALE、RIGHTS_BLOCKED、WITHDRAWN。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-04_2026-07-29_r2.md:L104-L104",
+    "short_quote": "EvidenceStack 不做多數決或神秘總分。每個 facet 分別保存 `SUPPORTED / PARTIAL / UNKNOWN / CONFLICTED / STALE / RIGHTS_BLOCKED / WITHDRAWN`，並讓下游 consumer 自己依 owner contract 決定是否接納。公司產品關係已確認但營收占比未知，可以是 `PRODUCT",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C37",
+    "claim": "TW-ICT DOC-05 先建立完整市場分母與候選池，再編譯多週期 Context、BiasHypothesis 與五分支 ScenarioTree；最終輸出是 TradeHypothesis 或合法負向決策，不是下單指令。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-05_2026-07-29_r2.md:L55-L55",
+    "short_quote": "DOC-05 位於制度與市場證據的上游真實，和 DOC-06 setup qualification 之間。它不從熱門榜開始，也不以多週期投票猜方向。它先建立完整市場分母，逐標的消費 RuleSnapshot、DataSnapshot、EligibilityDecision 與 CapabilityProfile；只有 hard gates 通過後，才計算流動性、all-in ",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C38",
+    "claim": "TW-ICT DOC-06 以 BarSeries、SwingCandidate、PivotRecord、SwingMap、StructureEvent 等形式化結構；BOS 是既有結構方向下的延續性破壞，MSS 需先前狀態與確認鏈，CHoCH 不與 MSS 無條件同義。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-06_2026-07-29_r2.md:L352-L352",
+    "short_quote": "`BarSeries` 是 instrument、timeframe、timezone、session map、adjustment policy 與 data-as-of 的集合；bar 必須區分 OPEN、CLOSED、REVISED、INVALID。`SwingCandidate` 是需要右側觀察窗才能確認的候選；`PivotRecord` 固定 tie rule 與 c",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C39",
+    "claim": "TW-ICT DOC-07 是 Execution/Risk Control Plane：接收上游 SetupDecisionRef，經獨立 RiskAuthorization 與 capability gate 後形成 send_enabled=false 的 OrderIntent，後續以 append-only ExecutionEvent 維護成交與部位真相。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-07_2026-07-29_r2.md:L69-L69",
+    "short_quote": "本冊是 TW-ICT v3.0 的 **Execution／Risk Control Plane**。r2 以 r1 的 CH-16／CH-17 實質正文為可重用核心，依全量審查報告完成替代式重建：恢復 30 個 canonical objects 與 `WF-D07-001～015`；將 r1 新名稱降為 alias／derived view；把 4 個 SPEC 與 4 個",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C40",
+    "claim": "TW-ICT DOC-08 明確規定結果不可改寫事前理由，盈利不赦免違規，虧損不自動證明規則錯誤；submit、ACK、partial fill、fill、cancel confirm、position、exit 是不同事件。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-08_2026-07-29_r2.md:L102-L102",
+    "short_quote": "1. 結果不可改寫事前理由；盈利不赦免違規，虧損不自動證明規則錯誤。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C41",
+    "claim": "TW-ICT DOC-09 的 Evidence Flywheel 執行 ResearchQuestion→ExperimentSpec→DatasetSnapshot→Costed Backtest→OOS/WF→Robustness/Capacity→Forward/Replication→EvidenceTier→LifecycleDecision，並回寫上游形成學習閉環。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-09_r2_2026-07-29.md:L54-L54",
+    "short_quote": "> **雙飛輪位置。** Decision Flywheel 由 DOC-02～08 提供 rule/data/context/setup/execution/replay objects；DOC-09 的 Evidence Flywheel 執行 `ResearchQuestion → ExperimentSpec → DatasetSnapshot → Costed Bac",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C42",
+    "claim": "TW-ICT DOC-10 的 capability control plane 規定：輸出若缺 owner、version、clock、rights/security、negative fixture、consumer ACK 或 rollback，最高只能為 CONDITIONAL；hard gate 為 UNKNOWN/STALE/CONFLICT/VETO 時只能降級或拒收。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-10_2026-07-29_r2.md:L70-L70",
+    "short_quote": "任何輸出若缺 owner、version、clock、rights/security、negative fixture、consumer ACK 或 rollback，最高只能是 `CONDITIONAL`；若 hard gate 為 `UNKNOWN / STALE / CONFLICT / VETO`，合法結果只有 `REFERENCE_ONLY / QUARANTINE ",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C43",
+    "claim": "TW-ICT DOC-11 將知識工件分為發布編譯閉環與運維漂移閉環：body→closure→evidence→NRTV→replacement→release，及 released artifact→probe→drift→降低宣稱/退役/回滾。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-11_r2_2026-07-29.md:L70-L70",
+    "short_quote": "DOC-11 的 owner truth 是「把已完成的 domain knowledge 轉為可發布、可驗證、可維運的知識工件」，不是再做一次市場分析。其**編譯閉環**為：`body → body closure → evidence → NRTV → replacement decision → release`；其**維運閉環**為：`released artifact",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C44",
+    "claim": "ICT&SMC 的主權政策是 ICT canonical 主幹、SMC/二創為受控 auxiliary；auxiliary 不得因數量、日期、易讀、搜尋排名或 embedding 相似而覆寫 ICT canonical。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【3】ICT&SMC_專業技術文檔/ICT&SMC_專業技術文檔_DOC-00_2026-07-26_r1.md:L34-L34",
+    "short_quote": "本冊的主權政策是 **ICT canonical 主幹；SMC／二創為受控 auxiliary**。auxiliary 可以成為別名、補充、延伸、工程觀察、案例、反例、爭議或 quarantine，但不能因數量多、日期新、容易理解、搜尋排名高或 embedding 相似，就覆寫 ICT canonical。任何「institutional、smart money、order m",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C45",
+    "claim": "ICT&SMC DOC-06 以有效上游物件→凍結 Model Portfolio→綁定模型專屬 execution contract→觀察 sequence→SetupCandidate→binary qualification→qualified-only ranking→veto→trace 為施工鏈；No-Trade 與 BLOCKED 是合法終局。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【3】ICT&SMC_專業技術文檔/ICT&SMC_專業技術文檔_DOC-06_r2.md:L41-L41",
+    "short_quote": "唯一施工鏈為：`有效上游物件 → 凍結 Model Portfolio → 綁定模型專屬 execution contract → 觀察專屬 sequence → 建立 SetupCandidate → binary qualification → qualified-only ranking → veto reducer → DecisionTrace → validatio",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C46",
+    "claim": "ICT v6.0 DOC-06 的 owner truth 不是 named setup 百科，而是把來源命名轉成可拒絕、可到期、可 route-back、可版本化的 SetupContract、QualificationDecision 與 EntryPlan。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【4】ICT_專業技術文檔_v6.0/ICT_專業技術文檔_v6.0_DOC-06_2026-07-25_r1.md:L36-L36",
+    "short_quote": "DOC-06 的 owner truth 不是 named setup 百科，而是把來源命名轉成可拒絕、可到期、可 route-back、可版本化的 `SetupContract、QualificationDecision、EntryPlan`。Canonical chain 為：可信來源與術語→Market/Data/Context/Time→Structure/Liquid",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C47",
+    "claim": "ICT v6.0 DOC-11 將 legacy 視為 donor 而非主權來源；舊內容只有完成原子化、衝突裁決、唯一 action、target locator、相容性、正文落地、回歸、狀態重置與 rollback 後，才可進入 v6。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【4】ICT_專業技術文檔_v6.0/ICT_專業技術文檔_v6.0_DOC-11_2026-07-25_r1.md:L42-L42",
+    "short_quote": "DOC-11 的 owner truth 不是「舊版檔案列表」，而是把 donor 的可保留價值轉成**可拒絕、可定位、可相容、可驗證、可撤回**的版本演進決策。舊內容只有在完成原子化、衝突裁決、唯一 action、target locator、compatibility、prose landing、regression、status reset 與 rollback 後，才可",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C48",
+    "claim": "台股當沖 DOC-07 是證據縮減器與假說編譯器；22 個具名策略均拆成可觀測機制、前置條件、否決、反證、失效、Regime、反例與成熟度，最高維持 CASE_DERIVED/RESEARCH_ONLY。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【5】台股當沖_專業技術文檔_v3.0/台股當沖_專業技術文檔_v3.0_DOC-07_2026-07-27_r1.md:L42-L42",
+    "short_quote": "本冊完成 `DOC-07／PD-09／CH-09` 的 S5 單冊正文：它不是訊號大全，也不是以總分挑出「最強股票」的排名器，而是一個**證據縮減器與假說編譯器**。上游制度、資料、成本、Regime、Catalyst、候選股、技術與籌碼物件先通過不可補償 Gate，再被正規化為帶來源、時間、獨立性、角色、失效與權利狀態的 `EvidenceCard`。DOC-07 只在必要證",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C49",
+    "claim": "台股當沖 DOC-13 因工作區查無可讀 DOC-13 藍圖，採 P0 授權延伸與補償控制；其 portfolio 身分只在本輪有效，需後續 ADR 明確 ratify，當下狀態為 TEMP_CLOSED_WITH_TT。",
+    "kind": "GAP",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【5】台股當沖_專業技術文檔_v3.0/台股當沖_專業技術文檔_v3.0_DOC-13_2026-07-27_r1.md:L68-L68",
+    "short_quote": "工作區經實體列檔未找到任何可讀的 `台股當沖_專業技術文檔_v3.0_DOC-13_藍圖*.md`。P0 明確要求產出 DOC-13，因此本冊採 `P0_AUTHORIZED_EXTENSION_WITH_COMPENSATING_S3_S4_CONTROL`。其 portfolio 身分只在本輪有效，必須由後續 ADR 明確 ratify 才能成為 canonical por",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "other",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C50",
+    "claim": "市場資訊 v2.0 DOC-14 區分三個不可互換週期：記憶體是產品別價格—庫存—有效供給週期，被動元件是規格—交期—實際成交—組合—毛利傳導，光通訊是技術路線—客戶階段—認證—量產—營收週期。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-14_2026-07-25_r1.md:L48-L48",
+    "short_quote": "本冊把 40 卷、1,653 個 Source Rows 與 1,498 條 canonical paths 編譯為三個不可互換的週期模型。記憶體是**產品別價格—庫存—有效供給週期**；被動元件是**規格—交期—實際成交—產品組合—毛利傳導週期**；光通訊是**技術路線—客戶階段—認證—量產—營收週期**。三者可能同受 AI／資料中心資本支出驅動，但觀察單位、時鐘、硬閘門與失",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C51",
+    "claim": "市場資訊 DOC-15 指出本輪未用外部 current SUPPORT 讀回精確 rack power、heat flux、CDU capacity、bus voltage、BBU kWh、UPS runtime、certificate 或 deployment actual，因此這些欄位在所有範例物件中維持 null。",
+    "kind": "GAP",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【6】市場資訊&台股趨勢_專業技術文檔_v2.0/台股市場&趨勢_專業技術文檔_v2.0_DOC-15_2026-07-25_r1.md:L68-L68",
+    "short_quote": "來源語料的時間範圍跨 2022～2026，但本冊只把它們用作**歷史機制、反例與驗證義務**。截至本輪執行日，未使用外部 current SUPPORT 讀回精確 rack power、heat flux、CDU capacity、bus voltage、BBU kWh、UPS runtime、certificate 或 deployment actual；因此這些欄位在所有範",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C52",
+    "claim": "XQ&XS DOC-00 將 AI 固定在候選產物貢獻者而非資金所有人、法遵、風險承擔或券商授權者；NO_TRADE、HOLD、SUSPENDED、REJECTED、ROLLED_BACK、RETIRED 都是合法終態。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-00_2026-07-27_r1.md:L79-L79",
+    "short_quote": "DOC-00 的使命是把整套 XQ／XScript 工程固定在「教育與可重現研究優先，模擬與人工決策支援次之，半自動與限額自動交易僅在獨立授權後啟用」的 DecisionConstitution 下。AI 是候選產物貢獻者，不是資金所有人、法遵人員、風險承擔者、券商授權者或 Human Publication Owner。合法終態不只有「成功」：`NO_TRADE`、`HOLD",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "risk",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C53",
+    "claim": "XQ&XS DOC-01 的工程閉環是 EnvironmentBaseline→WorkspaceSpec→ScriptAsset→AssetManifest→BuildRecord→RollbackPlan→Typed Handoff；GUI 是操作入口，compile 是語法/型別訊號，不是策略有效性。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-01_2026-07-27_r1.md:L89-L89",
+    "short_quote": "本章的工程閉環是 `EnvironmentBaseline → WorkspaceSpec → ScriptAsset → AssetManifest → BuildRecord → RollbackPlan → Typed Handoff`。任何一步的 schema、state、evidence 或 rollback 缺失，都使下游 promotion 無效。GUI 是操作入",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C54",
+    "claim": "XQ&XS DOC-02 擁有 ProductSpec、SessionCalendar、TimeframeContract、FieldContract、SeriesContract、UniverseSnapshot 與 SymbolRelation 等資料契約；其他領域只保留 typed interface。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-02_2026-07-27_r1.md:L117-L117",
+    "short_quote": "**模組與責任。** 本冊擁有 ProductSpec、SessionCalendar、TimeframeContract、FieldContract、SeriesContract、UniverseSnapshot、SymbolRelation；其他領域只保留 typed interface。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C55",
+    "claim": "XQ&XS DOC-03 將 XScript 分為 Indicator、Scanner/Selection、Alert/Radar、Trade、Function 等腳本類型；共享 pure core 但須各自重寫輸出、狀態、執行時機與副作用 adapter。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-03_2026-07-27_r1.md:L80-L88",
+    "short_quote": "來源將 XScript 用於指標、選股、警示／策略雷達、交易與函數；它們可能共享相同的純計算核心，例如移動平均、交叉判斷或狀態分類，但執行時機與輸出契約不同。指標以繪圖序列為主；選股／警示以條件成立與輸出欄位為主；交易腳本可能產生部位／委託 side effect；函數則須明確回傳與參數型態。將 `Plot` 改成 `Ret` 或 `SetPosition` 不是完整轉換，因為",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C56",
+    "claim": "XQ&XS DOC-03 明示來源中未提及完整 SDT 定義；精確語法、生命週期、跨腳本可見性與交易執行邊界不足，因此只保留 interface placeholder、TEMP_CLOSED_WITH_TT。",
+    "kind": "GAP",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-03_2026-07-27_r1.md:L414-L414",
+    "short_quote": "**來源中未提及完整 SDT 定義。** 角色總表把 SDT 列為跨商品／全域表格狀態的漂移項，但目前 corpus 與本次未做的官方 probe 不足以定義精確語法、生命週期、跨腳本可見性與交易執行邊界。因此只保留 interface placeholder：`TEMP_CLOSED_WITH_TT / TT-D03-SDT-001`。不得用模型記憶提供 normative ",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C57",
+    "claim": "XQ&XS DOC-04 的 OutputContract 區分 Plot、PlotK、PlotLine、OutputField、ret、retmsg、function return 與 trading boundary；本報告整理為七個對外效果槽並另列函數回傳邊界，此「七槽」計法是跨文件歸納而非原文自稱。",
+    "kind": "INFERENCE",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-04_2026-07-27_r1.md:L319-L360",
+    "short_quote": "**概念：** OutputContract 把輸出視為對 consumer 的正式 API。Plot/PlotK/PlotLine 是視覺序列；OutputField 是欄位化結果；ret 是布林/數值觸發；retmsg 是說明文字；function return/ref outputs 是函數邊界；typed trading boundary 是執行意圖而非訂單。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "MEDIUM"
+  },
+  {
+    "id": "U1-C58",
+    "claim": "XQ&XS DOC-05 以 formula_family、expression_hash、parameter_schema、initialization、warmup 與 data_definition_version 共同構成指標身份，同名 MACD、KD、SuperTrend 必須保留版本變體。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-05_2026-07-27_r1.md:L202-L202",
+    "short_quote": "**專屬機制。** 公式身份由 `formula_family + expression_hash + parameter_schema + initialization + warmup + data_definition_version` 構成。MACD、KD、SuperTrend 等同名資產必須保留版本變體，不得合併成通用公式。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C59",
+    "claim": "XQ&XS DOC-06 將籌碼資料分為 FINAL_OFFICIAL、FINAL_PROVIDER_DERIVED、INTRADAY_PROXY；proxy 只能產生研究標籤，不能覆寫正式值。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-06_2026-07-27_r1.md:L69-L69",
+    "short_quote": "先由 FieldContract 固定 provider、unit、frequency、available_at 與 revision，再由 ChipDataSpec 將 FINAL_OFFICIAL、FINAL_PROVIDER_DERIVED、INTRADAY_PROXY 分開。任何 proxy 只能產生研究標籤，不能覆寫正式值。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C60",
+    "claim": "XQ&XS DOC-07 的大單/特大單分類須綁定 product band、lot unit、auction policy、method、effective_from/to 與 owner；同一事件只能依一個明示 active ThresholdVersion 分類。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-07_2026-07-27_r1.md:L468-L468",
+    "short_quote": "LargeOrderClassifier 支援 quantity、value、price-band、percentile 等 method，但同一事件只能依一個明示 active version 分類；effective_from/effective_to、product band、lot unit、auction policy 與 owner 都是必要欄位。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "data",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C61",
+    "claim": "XQ&XS DOC-08 嚴格分層 Observation、Feature、Indicator/Pattern、Signal、TradePlan；ScannerResult 只能排候選不能預留資本，Alert 不能修改 PositionLedger，StrategySignal 缺 RiskPolicy/ResearchDecision 不得進 DOC-10。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-08_2026-07-27_r1.md:L189-L189",
+    "short_quote": "每一層都必須有 producer、schema、TTL、allowed use 與 prohibited use。指標可以畫圖，不能自動宣稱買賣；ScannerResult 可以排候選，不能預留資本；Alert 可以通知，不能修改 PositionLedger；StrategySignal 可以提出方向與理由，但沒有 RiskPolicy 與 ResearchDecision ",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C62",
+    "claim": "XQ&XS DOC-09 要求 DataSnapshot 與 UniverseSnapshot 保存發布時點、修訂、公司行動、缺失與歷史成分；切分須按時間並以 purge/embargo 降低重疊標籤與持有期跨越分割邊界的洩漏。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-09_2026-07-27_r1.md:L127-L129",
+    "short_quote": "benchmark 也必須版本化。不能在看完策略後才挑選最容易被超越的基準；也不能將價格指數、報酬指數與未處理配息的策略報酬混在一起。split plan 應依時間而非隨機切分：train 用於估計，validation 用於選擇，locked OOS 用於最終檢查；訊號標籤或持有期跨越分割邊界時，使用 purge 與 embargo 降低資訊滲漏。rolling window",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C63",
+    "claim": "XQ&XS DOC-10 以 alert_id、dedup_key、correlation_id、trigger_time、effective_time、expiry、cooldown 與 throttle 管理警示生命週期；重試只描述派送，不創造新警示。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-10_2026-07-27_r1.md:L180-L180",
+    "short_quote": "`alert_id` 每次觸發唯一；`dedup_key` 表示業務等價事件；`correlation_id` 串起同一策略生命週期。`trigger_time` 是命中時間，`effective_time` 是可採取行動的起點，`expiry` 是最遲有效時間。`cooldown` 防止短期重複，`throttle` 限制通道速率，`retry_count` 只描述派送重試，",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C64",
+    "claim": "XQ&XS DOC-11 規定連續期貨序列不可直接送單，研究序列須映射到當時實際契約；若使用事後才知的主力合約切換點，觸發 ERR_ROLL_LOOKAHEAD。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-11_2026-07-27_r1.md:L162-L162",
+    "short_quote": "連續序列不可直接送單。若 `symbol` 表示研究序列，adapter 必須輸出 `tradable_mapping_status=NACK`，直到具體合約、數量單位與有效時段被解析。這個約束同時保護回測：績效必須記錄換月價差、roll",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "function",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C65",
+    "claim": "XQ&XS DOC-12 以五層 Review Stack 審查 AI 產出的 CandidateCode：Compile、Semantic、Data/Time、Performance、Security；編譯成功只覆蓋第一層，不代表策略有效。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-12_2026-07-27_r2.md:L393-L399",
+    "short_quote": "- Compile：語法、型別、識別字與平台接受度。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "tech",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C66",
+    "claim": "XQ&XS DOC-13 明確將編譯、golden、回測、package readback 與人類發布、獨立 NRTV 分層；每一箭頭都是 promotion gate，上層不能替代下層證據。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-13_2026-07-27_r1.md:L99-L99",
+    "short_quote": "每一個箭頭都不是「流程美化」，而是 promotion gate。上一層只提供下一層的前置證據，不能替代下一層。例如 compile 只能證明語法／型別被工具接受；golden 只能證明固定 fixture 下的輸出一致；backtest 只能在其資料、成本、偏誤與實驗範圍內支持研究主張；package readback 只能證明檔案完整；Human Release Owner",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "method",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C67",
+    "claim": "AQT DOC-00 的具名技術選型把 JSON Schema 列 CORE_RECOMMENDED，將 Open Policy Agent 列 ADOPT_WITH_LIMITATION、ADR 列 CORE_RECOMMENDED、OpenAPI 列 DOMAIN_RECOMMENDED；工具仍須版本、權利、安全與 rollback 條件。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-00_2026-07-24_r1.md:L3079-L3124",
+    "short_quote": "裁決：CORE_RECOMMENDED。Intended use：Canonical Object 與 EvidenceEnvelope schema 驗證。Not-for：不用作跨服務 API",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "external_tool",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C68",
+    "claim": "AQT DOC-14 將 LEAN、vn.py 等列 CONDITIONAL_FIRST_CLASS 交易平台/回測引擎參考；版本、license、broker/account permission、API 行為與法域均屬 driftable，不取得 Authority。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-14_2026-07-24_r1.md:L565-L579",
+    "short_quote": "選型原則是「canonical architecture 先於工具」。具名項目只能被指定為 reference、paper adapter、test harness、route-out 或 quarantine；其版本、license、broker/account permission、API 行為與法域均是 driftable。以下 28 項是 `DERIVED_THIS_R",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "external_tool",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C69",
+    "claim": "AQT DOC-15 以官方文件校準 JupyterLab、Airflow、Dagster、Qlib、OpenLineage、OpenTelemetry、DVC、lakeFS 等工具角色；工具可透過 adapter 使用，但不改寫 canonical schema owner。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-15_2026-07-24_r1.md:L1950-L1952",
+    "short_quote": "2026-07-24 的官方文件校準確認：JupyterLab 是 notebook/code/data 的互動環境；Airflow 3.x 強調公共 API／Task SDK 與避免直接依賴 metadata DB；Dagster 提供 asset-oriented orchestration、lineage、observability 與 testability；Qlib ",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "external_tool",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C70",
+    "claim": "TW-ICT DOC-00 將工具版本標為 DRIFTABLE_SUPPORT_ONLY 參考快照，實作前須以官方 release/package metadata 重確認並鎖定 lockfile/binary hash；工具不取得 TW-ICT normative authority。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-00_r2_2026-07-29.md:L5870-L5870",
+    "short_quote": "> 工具版本是 `DRIFTABLE_SUPPORT_ONLY` 的參考快照；實作前必須以官方release／package metadata重新確認並寫入lockfile/binary hash。工具只支援藍圖實作與驗證，不取得TW-ICT normative authority。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "external_tool",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C71",
+    "claim": "TW-ICT DOC-02 以 effective-dated snapshot 採納 TWSE Operating Rules、Trading Mechanism、認可交易制度、Settlement Operations、TPEx、MOPS 等官方台股來源，並要求 locator、hash、published/effective clocks 與 conflict fixture。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-02_2026-07-29_r2.md:L4200-L4208",
+    "short_quote": "| `TOOL-D02-001` | TWSE Operating Rules／Rules & Regulations | Official Taiwan source | RuleSnapshot authority, articles 58/58-3/62/63等 | N/A | public rule text; redistribution terms separate",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "external_tool",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C72",
+    "claim": "TW-ICT DOC-02 的資料工程工具光譜列 Python、NumPy、Apache Arrow、PyArrow、Parquet 等為 ADOPT，pandas、Polars、DuckDB 為 CONDITIONAL；各自須通過時區、schema、golden parity 與 leakage 測試。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-02_2026-07-29_r2.md:L4221-L4233",
+    "short_quote": "| `TOOL-D02-030` | DuckDB | Query engine | read-only PIT/as-of analytical queries | N/A | MIT | lockfile pin | `CONDITIONAL` | as-of SQL golden/leakage tests | SQLite/Python | query semantic",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "external_tool",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "U1-C73",
+    "claim": "XQ&XS DOC-01 明確盤點的平台與工具包含 XQ、XS 編輯器、選股中心、量化積木與 EnvironmentBaseline；這些是需受版本、權利、fixture 與人工核准治理的外部平台能力。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC/XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-01_2026-07-27_r1.md:L112-L112",
+    "short_quote": "本節 accountable／domain owner 為 **A01**。模組邊界為：包含學習、平台、資產與交接；策略有效性與交易執行排除。直接使用的具名平台、工具或資產包括 XQ、XS 編輯器、選股中心、量化積木、EnvironmentBaseline；核心物件與規格為 EnvironmentBaseline／WorkspaceSpec／ScriptAsset／BuildR",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "external_tool",
+    "confidence": "HIGH"
+  }
+]
