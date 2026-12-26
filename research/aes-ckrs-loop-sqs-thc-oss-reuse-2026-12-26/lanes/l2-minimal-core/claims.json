@@ -1,0 +1,502 @@
+[
+  {
+    "id": "U2-C01",
+    "claim": "SQS-THC 的非目標明列不得建立第二金融 Kernel、不得把 Hermes memory 當 control truth、不得把 XQ UI/log 當 BoR、不得以 checksum 代替 semantic/runtime evidence、也不得以 human approval 覆寫 survival/security/rights veto。",
+    "kind": "FACT",
+    "locator": "R1_SQS_THC:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-00_2026-08-04_r2.md:L140",
+    "short_quote": "非目標包括：建立第二個 Financial Kernel；把 Hermes memory 當 control truth；把 XQ UI／log 當 Execution Book of Record；把工具人氣當 admission；以 checksum 取代 semantic/runtime evidence；以 human approval 覆寫 survival/security/rights veto；把 source ledger 或 manifest 當作正文。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-01/產品權威",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C02",
+    "claim": "SQS-THC 的正式產品公式把 SQS conformance、FSDT kernel、RBWI、AgentOS、Hermes、Codex、AQT、XQ/XS 與 Talebian guard 分列為不同組件。",
+    "kind": "FACT",
+    "locator": "R1_SQS_THC:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L61-L70",
+    "short_quote": "SQS-THC\n= SQS Conformance Envelope\n+ TW-ICT FSDT Financial Contract Kernel\n+ TW-ICT RBWI Operational Contract\n+ Spartoi AgentOS Control Truth\n+ Hermes Manager／Host\n+ Codex Bounded Worker\n+ AQT Assurance Interface\n+ XQ／XS Read-Radar-Watch-Manual Adapter\n+ Talebian Survival Guard Policy Pack",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-02/產品公式",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C03",
+    "claim": "首發安全起點是 RADAR_ONLY、broker write 關閉、外部動作關閉、HITL 強制、live BLOCKED。",
+    "kind": "FACT",
+    "locator": "R1_SQS_THC:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L75-L81",
+    "short_quote": "operating_mode: RADAR_ONLY\nbroker_write_enabled: false\nautonomous_order_submission: false\nhuman_in_the_loop: MANDATORY\nexternal_actions: OFF\nlive_status: BLOCKED",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-01/安全起點",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C04",
+    "claim": "FSDT 是唯一 Financial Contract Kernel；SFKC 是其 portable kernel contract，擁有金融物件、Five Clocks、資料、方法、風險、訂單與執行語義。",
+    "kind": "FACT",
+    "locator": "R1_SQS_THC:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L185",
+    "short_quote": "FSDT 是唯一 Financial Contract Kernel；SFKC 是其對 SQS 的 portable kernel contract。FSDT擁有金融物件、Five Clocks、資料／方法／風險／訂單／執行語義。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-02/FSDT",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C05",
+    "claim": "FSDT 要求所有數值具 currency/tick/lot/unit/rounding，canonical price/fee 禁止未約束 float，errors 需明確 algebra，kernel swap 需 loss/parity/rollback。",
+    "kind": "FACT",
+    "locator": "R1_SQS_THC:【1】SQS-THC_工程開發文檔/SQS-THC_工程開發文檔_DOC-01_2026-08-04_r2.md:L187",
+    "short_quote": "所有數值有 currency/tick/lot/unit/rounding；canonical price/fee 禁止未約束 float；errors 使用明確 algebra；kernel swap 需 loss/parity/rollback。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-02/FSDT",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C06",
+    "claim": "P0-CIP 工程規則 R-01 要求重用外部能力但不移轉 authority，外部工具不得取得 owner truth。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L600",
+    "short_quote": "| R-01 | Reuse capability, not authority | 外部工具提供能力，不取得 owner truth |",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-11/外部採用",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C07",
+    "claim": "輕治理原則要求保留必要治理但刪除治理副本、保留能力但刪除重複控制面，只自建不可外包的權威邊界。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L75",
+    "short_quote": "**保留必要治理，刪除治理副本；保留能力，刪除重複控制面；直接使用成熟工具，只自行建造不可外包的權威邊界。**",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "minimal-self-build",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C08",
+    "claim": "R2 將最小自建口訣寫成只建 authority boundary，商品化能力一律重用。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L335",
+    "short_quote": "**Build only the authority boundary; reuse the commodity capability.**",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "minimal-self-build",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C09",
+    "claim": "R2 主張全系統只保留五個唯一治理工件：Owner/Authority Map、Canonical Object/State Registry、Gate/Status Registry、Named Tool Decision Registry、Receipt/Evidence Ledger，其餘為 derived views。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SQS-THC設計開發/【2】SQS-THC整合收斂/最終整合/SQS-THC 三組整合方案輕治理與低磨合收斂工程鑑定報告.md:L286-L290",
+    "short_quote": "1. **Owner／Authority Map**\n2. **Canonical Object／State Registry**\n3. **Gate／Status Registry**\n4. **Named Tool Decision Registry**\n5. **Receipt／Evidence Ledger**",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-13/治理工件",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C10",
+    "claim": "P0-CIP Owner Truth Matrix 為金融語義、RBWI、AgentOS、研究、驗證、風險、生存否決、XQ、外部 BoR、對帳、Release 與 Live 各指定唯一 accountable owner。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L653-L664",
+    "short_quote": "| 金融語義／contracts/clocks/errors | FSDT Owner |\n| 人工程序／JobCards/incident/recovery | RBWI Owner |\n| 控制 state/gate/permission/receipt | AgentOS Owner |\n| 研究方法與模型工件 | Method/Model Owner |\n| 驗證裁決 | Independent Validation Owner |\n| Portfolio limits/authorization | Independent Risk Owner |\n| Ruin/unknown/irreversibility veto | Survival Owner |\n| XQ projection | XQ Adapter Owner |\n| 外部成交/position facts | Authorized External BoR |\n| Reconciliation | FSDT Reconciliation Owner |\n| Release status | Release Gatekeeper |\n| Production/Live Authority | Independent Human Release Authority |",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-13/Owner Truth",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C11",
+    "claim": "HITL token schema 必須含 subject/hash、operation、target、scope、data_class、approver、issued_at、expiry、nonce、rollback，且 token 不可跨 action row 繼承。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/harness/HITL_ACTION_TIER_MATRIX.md:L33",
+    "short_quote": "Token schema is mandatory: `subject/hash, operation, target, scope, data_class, approver, issued_at, expiry, nonce, rollback`. A token never inherits across action rows.",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-05/HITL",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C12",
+    "claim": "RBWI Final PACK 把 Maker≠Independent Checker≠Human Financial Authority≠Security/Risk Authority≠Release Authority 列為核心不可變量。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SSOT/實作RBWI/SQS-THC_TW-ICT_FSDT-Stack_RBWI_WP_CONTROL_PACK_FINAL_r2_2026-08-09/README.md:L37",
+    "short_quote": "- `Maker ≠ Independent Checker ≠ Human Financial Authority ≠ Security/Risk Authority ≠ Release Authority`",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-13/SoD",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C13",
+    "claim": "P0-CIP 最高主軸是 SQS-THC-first/SQS-constrained 下結合權威守恆、typed contract、受限智能體、獨立驗證/survival veto、execution reconciliation 與 evidence 回流之可逆閉環。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_本次設計原意的主軸_主要整合出發角度_v2026.08.06-r1.md:L42",
+    "short_quote": "SQS-THC-first／SQS-constrained 的「權威守恆 × Typed Contract × 受限智能體執行 × 獨立驗證／Survival Veto × Execution Reconciliation × Evidence 回流」可逆閉環",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "設計原意/主軸",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C14",
+    "claim": "P0-CIP 明列缺少任一層就可能發生 Spec Flattening、工具中心化、AgentOS 奪權、研究自證、風險補分、UI 當 execution truth 或文件存在即 PASS。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_必須涵蓋的設計規劃_設計原意_用戶需求_預期解決痛點_預期目標_功能表現_目的_定位_v2026.08.06-r1.md:L45",
+    "short_quote": "若上述任一層缺失，其他 AI 即使讀完整包，仍可能發生 Spec Flattening、工具中心化、AgentOS 奪權、研究自證、風險補分、UI 當 execution truth 或文件存在即 PASS。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-13/反例",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C15",
+    "claim": "最終收斂藍圖的核心結論是外部成熟能力最大化復用，只自建不可外包的權威、權限、HumanGate、Receipt/Reconciliation、風險否決與薄 Binding。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SQS-THC設計開發/【2】SQS-THC整合收斂/SQS-THC_最終整合收斂藍圖_2026-08-02_r2.md:L44",
+    "short_quote": "FSDT 是唯一金融 Kernel；Spartoi AgentOS 是唯一控制真相；Hermes 是預設 Manager；Codex 是受限主 Worker；外部成熟能力最大化復用，只自建不可外包的權威、權限、HumanGate、Receipt／Reconciliation、風險否決與薄 Binding。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "minimal-self-build",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C16",
+    "claim": "2026-06-02 legacy 討論中使用者曾要求初版禁止真實下單但 Paper/dry-run 與真實下單可一鍵切換；此為 legacy 抱負，不是後期 G0 安全授權。",
+    "kind": "FACT",
+    "locator": "R2_DESIGN_INTENT:SQS-THC設計開發/【4】(舊版)Spartoi-AgentOS/【1】Spartoi-AgentOS_藍圖/開發討論/【2】TISAQ_Spartoi_升級/TISAQ_Spartoi重構升級_討論/TISAQ_Spartoi重構升級_討論-2.md:L9",
+    "short_quote": "Q3：初版完全禁止真實下單，只允許 paper/dry-run，但是paper/dry-run和真實下單的轉換必須可以一鍵完成，方便日後切換。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "legacy/抱負",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C17",
+    "claim": "R3 能力鑑定明定 R00 真人金融交易授權不可委託、R09 獨立風控有 hard veto、R16 Checker、R18 Publisher、原金融 Writer、Broker 世界事實與 Fabric/HGK 執行主權互不替代，單人運營不等於可兼任所有保護角色。",
+    "kind": "FACT",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L383",
+    "short_quote": "**角色**：R00 真人金融交易授權不可委託；R09 獨立風控保有 hard veto；R16 Checker、R18 Publisher、原金融 Writer、Broker 世界事實、Fabric/HGK 執行主權互不替代。單人運營不等於一個 principal 可以兼任所有保護角色。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-06/角色",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C18",
+    "claim": "R3 明列五個金融語義窄腰為 Intent、Method/Analysis、Risk/NoTrade、External Execution Facts、Evidence/Reconciliation，並強調是契約責任而非五 Kernel 的 1:1 enum 或五個微服務。",
+    "kind": "FACT",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L440",
+    "short_quote": "**五金融 Narrow-waist：** `Intent`、`Method/Analysis`、`Risk/NoTrade`、`External Execution Facts`、`Evidence/Reconciliation`。這是五組契約／責任，不是上述五 Kernel 的 1:1 enum，也不是五個新的微服務。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-02/五窄腰",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C19",
+    "claim": "安全因果鏈是 Rights/PIT→MethodVariant→Candidate→R09 Veto→R00 Human→OrderIntent→ProviderAttempt→Broker ACK/Fill→Position/Cash/BookOfRecord→Reconciliation；GUI、XScript 或 Paper fill 不得變 Broker Fact。",
+    "kind": "FACT",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L442",
+    "short_quote": "**安全因果：** Rights/PIT → MethodVariant → Candidate → R09 Veto → R00 Human (if applicable) → OrderIntent → ProviderAttempt → Broker ACK/Fill → Position/Cash/BookOfRecord → Reconciliation。GUI screenshot、XScript 訊號、Paper fill 均不得變成 Broker Fact。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-03/D-07/因果鏈",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C20",
+    "claim": "R3 最小充分架構要求一套金融主權、Broker facts/R09/R00 型別隔離、供應商不取得 canonical writer，採 Modular Monolith/Typed ACL/Strangler，沒有 SLO 或效能反證不新增 Kubernetes、多個資料庫或第二執行主權。",
+    "kind": "FACT",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1280-L1281",
+    "short_quote": "- 一套金融主權：金融語義 SSOT、Broker facts、R09 RiskVeto、R00 HumanGate 互相型別隔離，供應商只提供能力，不取得金融 Canonical Writer。\n- 使用 Modular Monolith／Typed ACL／Strangler，先重用 18 BASE 和原 SQS Kernel；沒有 SLO/效能反證，不新增 Kubernetes/多個資料庫/第二執行主權。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-01/最小充分架構",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C21",
+    "claim": "R3 能力鑑定把 SQS Financial Writer、R09 Veto、R00 Human、Broker 事件與 BookOfRecord 列為不可由 SWOF、FDA、XQ UI 或 Agent 替代的金融/世界效果。",
+    "kind": "FACT",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【2】設計原意_討論/SWOF_SQS-THC_全域產品技術能力域_鑑定報告.md:L1252",
+    "short_quote": "- **金融／世界效果：** SQS Financial Writer、R09 Veto、R00 Human、Broker 事件、BookOfRecord 不可給 SWOF、FDA、XQ UI 或 Agent 替代。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-07/不可外包",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C22",
+    "claim": "R3 技術取捨優先序為既有 Original/BASE→合格 Native→已准入 OSS→薄 adapter→有 Need/FitGap 的新套件→有證據才新增服務。",
+    "kind": "FACT",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L52",
+    "short_quote": "**技術取捨優先序**：`ORIGINAL EXISTING → v0.22.5 BUILTIN → PREVIOUSLY ADMITTED OSS → THIN ADAPTER → ONE NEW PACKAGE with Need/FitGap → NEW SERVICE only after evidence",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-11/外部優先",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C23",
+    "claim": "R3 對 HARD 與 DEFER_WITH_TRIGGER 衝突不自動改成 EVAL，而保留 HARD_SOURCE_FITGAP_HOLD 交由原 ECP Writer/Owner 核查。",
+    "kind": "FACT",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L1107",
+    "short_quote": "兩來源若 `HARD` 對 `DEFER_WITH_TRIGGER` 衝突，**不自動變成 EVAL**，列 `HARD_SOURCE_FITGAP_HOLD` 等原 ECP Writer/Owner 核查。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-11/HARD衝突",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C24",
+    "claim": "R3 對前輪刪除自製工作的處置限定為 REPLACE_GENERIC_IMPLEMENTATION、WRAP_EXISTING_WITH_DOMAIN_ADAPTER、DEFER_INFRASTRUCTURE_ONLY 三種。",
+    "kind": "FACT",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_技術選型／外部輪子_升級藍圖.md:L2573",
+    "short_quote": "明確處置僅三種：`REPLACE_GENERIC_IMPLEMENTATION`、`WRAP_EXISTING_WITH_DOMAIN_ADAPTER`、`DEFER_INFRASTRUCTURE_ONLY`。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-11/不重造輪子",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C25",
+    "claim": "R3 r4 自標 AUTHOR_DESIGN_ONLY、original_reader_ack NOT_OBSERVED、original_t4_t5 HOLD、native_host NOT_PROBED，無 Owner 核准或 Host 實測證據。",
+    "kind": "GAP",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L11-L14",
+    "short_quote": "claim_ceiling: AUTHOR_DESIGN_ONLY\noriginal_reader_ack: NOT_OBSERVED\noriginal_t4_t5: HOLD\nnative_host: NOT_PROBED",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-13/claim ceiling",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C26",
+    "claim": "R3 r4 使用 event_at/observed_at/available_at/known_at/decision_as_of 一組 FiveClocks 欄位，與原 FSDT DOC-06 canonical 欄位存在 alias 漂移，需顯式 mapping。",
+    "kind": "GAP",
+    "locator": "R3_UPGRADE_PLAN:【2】PLP_微重構升級/【1】藍圖/SWOF_SQS-THC_PLP_微重構升級_藍圖_r4.md:L5739",
+    "short_quote": "3. 用 FiveClocks `event_at/observed_at/available_at/known_at/decision_as_of` 比對；未 closed bar、known_at 晚於決策或撤權→拒收，只允合法歷史 Replay。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-03/FiveClocks alias",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C27",
+    "claim": "FSDT DOC-06 明定 event_time、period_end、published_at、檔案 mtime、API response 或 job completion 等都不能直接 alias authorized_available_at。",
+    "kind": "FACT",
+    "locator": "R1_SQS_THC:【2】TW-ICT_FSDT-Stack_專業技術文檔/TW-ICT_FSDT-Stack_專業技術文檔_DOC-06_2026-07-31_r2.md:L422",
+    "short_quote": "`event_time` 可早於 observed；`period_end`、`announcement_time`、`published_at`、檔案 mtime、API response、job completion 都只是 evidence candidates，不得直接 alias `authorized_available_at`。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-03/FiveClocks canonical",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C28",
+    "claim": "R5 SST 11-21 自標 AUTHOR_DESIGN_ONLY、original_reader UNBOUND、original_pipd_writer NOT_INVOKED、host_target Hermes v0.23.2、host_state HOST_PENDING、repo_binding REPO_UNBOUND。",
+    "kind": "GAP",
+    "locator": "R5_LEGACY_ARCHIVE:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L20-L25",
+    "short_quote": "claim_ceiling: AUTHOR_DESIGN_ONLY\noriginal_reader: UNBOUND\noriginal_pipd_writer: NOT_INVOKED\nhost_target: Hermes v0.23.2\nhost_state: HOST_PENDING\nrepo_binding: REPO_UNBOUND",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-13/claim ceiling",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C29",
+    "claim": "R5 SST 將逐步拆除 FHS 通用工程硬依賴，讓 SQS MVP/Full 在 GENIE_OFF+FHS_GENERAL_OFF+SWOF_OFF 仍可用寫成唯一設計命題，且金融決策責任不轉移。",
+    "kind": "FACT",
+    "locator": "R5_LEGACY_ARCHIVE:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L68",
+    "short_quote": "**唯一設計命題：** 用盡可能薄的單機 Windows／Hermes 原生能力，整合原 SQS-THC 的既有五 Kernel 金融產品、台股 ICT／SMC 研究、合法資料／市場規則、風控與證據回讀，逐步拆除 FHS 通用工程硬依賴；讓 SQS MVP／Full 在 `GENIE_OFF + FHS_GENERAL_OFF + SWOF_OFF` 仍可用，再用八個版本化 Shared Ports 讓 SWOF_SQS-THC MVP／Full 可選接 GENIE，且金融決策責任不轉移。",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-14/三OFF",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C30",
+    "claim": "R5 SST 明定一個 Human Owner 不等於原 R09 金融風控、R13 Broker 世界事實、R16 Independent Checker、R18 Publisher 的合併權限。",
+    "kind": "FACT",
+    "locator": "R5_LEGACY_ARCHIVE:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L72",
+    "short_quote": "**安全邊界：** 一個 Human Owner ≠ 原 R09 金融風控、R13 Broker 世界事實、R16 Independent Checker、R18 Publisher 合併權限；",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-13/角色邊界",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C31",
+    "claim": "R5 SST 對 SQS src/kernel/fsdt 首批不改、只加唯讀回歸，只有原需求差額才 scope patch，並以 second Writer 為 NEG。",
+    "kind": "FACT",
+    "locator": "R5_LEGACY_ARCHIVE:SWOF_SQS-THC_PIPD-LS-PKG/藍圖/SST_PLP_藍圖_2026-11-21_r2_HIGH_RETENTION_AUDIT_PATCHED.md:L611",
+    "short_quote": "| SQS `src/kernel/fsdt` | 原 Finance Contract 主寫，不動 schema 主權 | **首批不改**，只加唯讀回歸，只有原需求差額才 scope patch | source HEAD SHA + regression; NEG second Writer |",
+    "generation": "G2_CURRENT_LATEST",
+    "domain": "D-02/FSDT保留",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C32",
+    "claim": "Taleb DOC-01 明定六 Gate 為非補償順序，G1/G4/G5 硬否決、G2 受理順序、G3 上下行分離、G6 跨期驗證，任何綜合分數只能在硬否決全通過後使用。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC:塔勒布思想_專業技術文檔/塔勒布思想_專業技術文檔_DOC-01_2026-07-28_r2.md:L94",
+    "short_quote": "六Gate形成非補償順序：`G1/G4/G5硬否決 → G2受理順序 → G3上下行分離 → G6跨期驗證`。任何綜合分數只能在硬否決全部通過後使用。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-06/生存風控",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C33",
+    "claim": "AQT DOC-13 明定投資組合建構與獨立風險分離不是形式 RACI；提出配置者不能自行批准風險，獨立風險也不能把自身偏好偽裝成 Alpha。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC:AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-13_2026-07-24_r1.md:L38",
+    "short_quote": "這種分離不是形式上的 RACI。CH-20 可以提出最佳化與配置方案，卻不能自行批准其風險；CH-21 可以拒絕、要求減碼或暫停，卻不能把自己的風險偏好偽裝成 Alpha 研究。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-06/獨立風控",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C34",
+    "claim": "AQT DOC-12 要求實驗追蹤保留 trial count、search space、metric switching、discarded runs，並以 bootstrap/interval、FDR、PBO 與 deflated Sharpe 評估選擇偏誤，effect size 與 uncertainty 必須並列。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC:AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-12_2026-07-24_r1.md:L549",
+    "short_quote": "**機制。** Challenge Lab 記錄 trial count、search space、metric switching 與 discarded runs；以 bootstrap/interval、false-discovery control、PBO 與 deflated Sharpe（來源不足部分標 MODEL_KNOWLEDGE_EXTENSION）評估選擇偏誤，effect size 與 uncertainty 必須與 p 值並列。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-08/研究實驗",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C35",
+    "claim": "AQT DOC-04 把 SMC/ICT 視為高衝突術語集，必須採 definition-profile 而非唯一真理，BOS、CHOCH/MSS、Order Block、FVG、liquidity sweep、mitigation 各自需要可觀測條件。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC:AQT_v3.0_專業技術文檔/AQT_v3.0_專業技術文檔_DOC-04_2026-07-24_r1.md:L144",
+    "short_quote": "SMC／ICT 是高衝突術語集，必須採 definition-profile 而非唯一真理。BOS、CHOCH/MSS、Order Block、FVG、liquidity sweep、mitigation 各自需要可觀測條件。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-04/ICT-SMC",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C36",
+    "claim": "TW-ICT DOC-05 要求先由制度與市場證據建立 upstream truth，不從熱門榜開始，也不以多週期投票猜方向。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC:TW-ICT專業技術文檔/【2】TW-ICT_v3.0_專業技術文檔/TW-ICT_專業技術文檔_v3.0_DOC-05_2026-07-29_r2.md:L55",
+    "short_quote": "DOC-05 位於制度與市場證據的上游真實，和 DOC-06 setup qualification 之間。它不從熱門榜開始，也不以多週期投票猜方向。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-04/研究前置",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C37",
+    "claim": "XQ&XS DOC-04 要求用 schema parity 而非肉眼判斷視覺輸出，訊號需 event-id/de-dup，交易 boundary 只輸出 SignalIntent，不包含 broker action。",
+    "kind": "FACT",
+    "locator": "R4_PRO_TECH_DOC:XQ&XS_專業技術文檔/XQ&XS_專業技術文檔_DOC-04_2026-07-27_r1.md:L333",
+    "short_quote": "**技術與選型：** 用 schema parity 而非畫面肉眼判斷；訊號類輸出需 event-id/de-dup；交易 boundary 僅輸出 `SignalIntent`，不包含 broker action。",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-07/XQ邊界",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C38",
+    "claim": "Phase 3 將產品核心、金融、時間、方法、執行、風控、研究、知識、工程、治理與外部整合正規化為 D-01..D-14 共 14 個能力域。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L27",
+    "short_quote": "## 2. 能力域總表 (D-01..D-14): 產品核心、金融、時間、方法、執行、風控、研究、知識、工程、治理與外部整合",
+    "generation": "PHASE3_BASELINE",
+    "domain": "D-01..D-14/總表",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C39",
+    "claim": "Phase 3 正規化結果為 14 個 core domain、8 個產品域、17 技術域、22 外部整合類、12 世代軸與 17 組正交分母。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L54-L56",
+    "short_quote": "6. **全域域的正規化結果：14 個 core domain（D-01..D-14）＋8 個產品域（P-01..P-08）＋**\n   **17 技術域（T-01..T-17）＋22 外部整合類（X-01..X-22）＋12 世代軸（E-01..E-12）＋**\n   **17 組正交分母（N-01..N-17）。**",
+    "generation": "PHASE3_BASELINE",
+    "domain": "Phase3/分母",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C40",
+    "claim": "來源 corpus 無 AES/CKRS/PA-ASES 字面，R3 65 檔與 R5 82 檔均為 0；AES/CKRS 角色是 Phase 2/3 的研究推論。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L66",
+    "short_quote": "來源 corpus 無 AES/CKRS/PA-ASES 字面（R3 65、R5 82 均 0）",
+    "generation": "PHASE3_BASELINE",
+    "domain": "D-14/AES缺席",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C41",
+    "claim": "R5 保留 34 Upstream + 1 Owner Pending，SST 11-21 保留 101 分母、34/35 CR 與方法 oracle；第 35 個 object 未被虛構或核定。",
+    "kind": "GAP",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L58",
+    "short_quote": "34 Upstream + 1 Owner Pending；SST 11-21 保留 101 分母、34/35 CR 與方法 oracle",
+    "generation": "PHASE3_BASELINE",
+    "domain": "D-04/ICT 34-35",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C42",
+    "claim": "R5 L2 自記 24 W 表內有 83 B 種子而前文另有 80 B 字面，CR-B-80-VS-83_OPEN 保留；B 是動態 bounded 包，不應硬鎖成固定數。",
+    "kind": "GAP",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L436-L437",
+    "short_quote": "R5 L2 自記 24 W 表內 83 B 種子 vs 先前 80 B 字面，\n   `CR-B-80-VS-83_OPEN`；B 是動態 bounded 包，不可硬鎖數。",
+    "generation": "PHASE3_BASELINE",
+    "domain": "D-05/WnM-B",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C43",
+    "claim": "FHS 五 Seam 與七根是不同抽象（介面流程 vs 影響域），沒有同 Scope 映射，不能互相證明或合併。",
+    "kind": "GAP",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L440",
+    "short_quote": "不同抽象（介面流程 vs 影響域），無同 Scope 映射",
+    "generation": "PHASE3_BASELINE",
+    "domain": "D-14/FHS Seam-七根",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C44",
+    "claim": "inventory 自動 effective_date 曾把 14 檔 R3/R5 內文引用日誤判為 G0，Phase 3 已保留人工校正。",
+    "kind": "FACT",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L11",
+    "short_quote": "校正：inventory 自動 `effective_date` 將 14 檔 R3/R5 內文引用日誤判為 G0",
+    "generation": "PHASE3_BASELINE",
+    "domain": "世代校正",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C45",
+    "claim": "worktree 的 src/kernel/fsdt/__init__.py 自稱 PRE-SEEDED skeleton for the Codex bounded worker；這是參考骨架，不是金融 runtime 完成證明。",
+    "kind": "GAP",
+    "locator": "REPO:src/kernel/fsdt/__init__.py:L3",
+    "short_quote": "This file is a PRE-SEEDED skeleton for the Codex bounded worker.",
+    "generation": "WORKTREE_8c8c448",
+    "domain": "D-02/implementation gap",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C46",
+    "claim": "worktree 的 FSDT reference skeleton 以 Python float 表示 price、quantity 與 contract_multiplier，與原 FSDT 禁止未約束 float 的 canonical 要求存在 implementation gap。",
+    "kind": "GAP",
+    "locator": "REPO:src/kernel/fsdt/__init__.py:L83-L85",
+    "short_quote": "price: float\n    quantity: float\n    contract_multiplier: float = 1.0",
+    "generation": "WORKTREE_8c8c448",
+    "domain": "D-02/implementation gap",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C47",
+    "claim": "MLflow/Qlib 的 ECP HARD 與 DOC17 RESEARCH_ONLY 衝突被保留為 HARD_SOURCE_FITGAP_HOLD，不得由作者私降 OPTIONAL。",
+    "kind": "GAP",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L80",
+    "short_quote": "MLflow/Qlib HARD vs DOC17 RESEARCH_ONLY=HARD_SOURCE_FITGAP_HOLD",
+    "generation": "PHASE3_BASELINE",
+    "domain": "D-08/Requiredness",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C48",
+    "claim": "R1 SQS DOC-08 與 ECP DOC-00 對 R09/R13/R16/R18 有兩套角色語義；同名不可混讀，本文 protected core 採 Phase 3 所指 ECP 風險鏈語義並明示 namespace。",
+    "kind": "GAP",
+    "locator": "R0_PHASE3:deliverables/GLOBAL_MASTER_TABLE.md:L54",
+    "short_quote": "R1 SQS DOC-08 與 ECP DOC-00 命名曾不同（R09/R13/R16/R18 兩套語義",
+    "generation": "PHASE3_BASELINE",
+    "domain": "D-05/角色 namespace",
+    "confidence": "high"
+  },
+  {
+    "id": "U2-C49",
+    "claim": "本 lane 將 R2 的九個候選 port 壓成 Kernel/Control/DataKnowledge/Research/ExecutionFact/ProviderAdmission 六個 logical ports，並以共同 envelope、effect class、rights_epoch、provider_off 與 rollback 保留邊界；此壓縮是本研究推論，不是來源明文 port 清單。",
+    "kind": "INFERENCE",
+    "locator": "R2_DESIGN_INTENT:SSOT/P0-CIP/P0/SQS-THC_P0-CIP-PACK_本次設計原意的主軸_主要整合出發角度_v2026.08.06-r1.md:L439",
+    "short_quote": "任何掛載件必須具 `identity, version, owner, capability, input/output schema, permission, rights, clocks, state impact, evidence, fallback, export, expiry, revocation, rollback",
+    "generation": "G0_INITIAL_ORIGIN",
+    "domain": "D-11/最小 ports",
+    "confidence": "medium"
+  },
+  {
+    "id": "U2-C50",
+    "claim": "本 lane 將 Phase 2/3 U0-U7 重排為 M0-M6：先外部商品能力與最小 authority/causal/validation 核心，再條件試點工具、late binding 與獨立 release；此重排是推論，不變更原 U0-U7 權責。",
+    "kind": "INFERENCE",
+    "locator": "R0_PHASE3:ckrs/research-report.md:L519-L521",
+    "short_quote": "| U0 | Owner/Reader 邊界凍結：單一產品主根、五 Kernel、R09/R00/R13/R16/R18、AES/CKRS 角色 | Owner CR＋HGK 正式 scoped WorkOrder；Q/H 列表",
+    "generation": "PHASE3_BASELINE",
+    "domain": "Sizing/MVP",
+    "confidence": "medium"
+  }
+]
