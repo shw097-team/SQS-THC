@@ -1,0 +1,162 @@
+[
+  {
+    "id": "V4-01",
+    "claim": "Main 61 列外部候選的決策計數為 ADOPT_THIN_ADAPTER 12、CONDITIONAL_PILOT 16、DIRECT_ADOPT_NATIVE 14、DO_NOT_BUILD 5、REFERENCE_ONLY 12、REUSE_EXISTING_NATIVE 2，合計 61；TSV、master JSON 與 summary 相符。",
+    "kind": "FACT",
+    "locator": "MAIN:ckrs/research-report.md:L26",
+    "short_quote": "`ADOPT_THIN_ADAPTER` 12、`CONDITIONAL_PILOT` 16、`DIRECT_ADOPT_NATIVE` 14、`DO_NOT_BUILD` 5、`REFERENCE_ONLY` 12、`REUSE_EXISTING_NATIVE` 2",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-02",
+    "claim": "Main master table 與 adoption_summary 均載明 14 個 domain 裁決、17 個 technical zone、10 個 blueprint、8 個 minimal self-build invariant，且 JSON 與 TSV 逐列相同。",
+    "kind": "FACT",
+    "locator": "MAIN:deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.md:L18",
+    "short_quote": "**14** 個 domain 裁決、**17** 技術區、**10** 實際整合藍圖、**8** 個最小自建 invariant",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-03",
+    "claim": "l1 survey 63 個 U1 觀測列與 Main 61 個 A 導入裁決列均有完整不重複 ID；對帳欄位存在並明示 63 與 61 是不同分析單位、不可相加、不是安裝數。",
+    "kind": "FACT",
+    "locator": "MAIN:deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.md:L20",
+    "short_quote": "63 ≠ 61 是**不同分析單位**，不是漏列或安裝數",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-04",
+    "claim": "CKRS report-audit 的 13 requested dimensions 與 13 covered dimensions 完全對應，missing_dimensions 為空，且重算的研究報告 SHA-256、bytes、lines 與 audit 相符。",
+    "kind": "FACT",
+    "locator": "MAIN:ckrs/report-audit.json",
+    "short_quote": "\"missing_dimensions\": []",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-05",
+    "claim": "Phase 4 external-tool evidence 只稱本輪 5 條查詢中的 3 組摘要實際回傳，未把其餘查詢寫成已回傳。",
+    "kind": "FACT",
+    "locator": "MAIN:tools/external-tool-evidence-phase4.md:L17",
+    "short_quote": "平台實際回傳 **3 組摘要**（5 條查詢中第 4/5 組因額度未回傳）",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-06",
+    "claim": "MLflow 與 Hermes v0.23.2 在本輪未回傳，只能沿用 Phase2／Phase3 baseline，文件明示其不是本輪 fresh。",
+    "kind": "FACT",
+    "locator": "MAIN:tools/external-tool-evidence-phase4.md:L33",
+    "short_quote": "**未回傳本輪**：MLflow、Hermes v0.23.2（平台達額度）",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-07",
+    "claim": "Main master table 將全部外部方案界定為研究候選／導入裁決，否認已安裝、已 license-cleared 或已 Windows/probe 合格；未見肯定式 installed／qualified 誇大。",
+    "kind": "FACT",
+    "locator": "MAIN:deliverables/EXTERNAL_ADOPTION_MASTER_TABLE.md:L4",
+    "short_quote": "所有外部方案皆為**研究候選/導入裁決**，不是已安裝、已 license-cleared、已 Windows/probe 合格",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-08",
+    "claim": "報告保留 SWOF／FHS 未證、未實作與缺少 lineage／binding 的邊界，並將三 OFF baseline 說成設計命題而非已安裝基座。",
+    "kind": "FACT",
+    "locator": "MAIN:ckrs/research-report.md:L301",
+    "short_quote": "`SWOF_ABI_UNBOUND`、FHS 五 Seam 與七根正交互不映射；無 SWOF/FHS 已實作證據。",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-09",
+    "claim": "R3 與 R5 原始 corpus 對 AES、CKRS、PA-ASES 的 literal 計數皆為 0；直接掃描 R3 65 檔與 R5 82 檔得到相同結果。",
+    "kind": "FACT",
+    "locator": "MAIN:ckrs/research-report.md:L165",
+    "short_quote": "R3/R5 AES/CKRS/PA-ASES literal=0",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-10",
+    "claim": "報告保留 src/kernel/fsdt 為 protected core，並誠實記錄其目前是 PRE-SEEDED skeleton 且以 Python float 表示 price／quantity／contract_multiplier 的 implementation gap。",
+    "kind": "FACT",
+    "locator": "MAIN:ckrs/research-report.md:L307",
+    "short_quote": "`src/kernel/fsdt/__init__.py` 自標 `PRE-SEEDED skeleton`，且以 Python `float` 表示 price/quantity/contract_multiplier",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-11",
+    "claim": "MLflow／Qlib 的 ECP HARD 與 DOC17 RESEARCH_ONLY／EVAL 衝突維持 HARD_SOURCE_FITGAP_HOLD，沒有被作者或 Main 私自降級或安裝。",
+    "kind": "FACT",
+    "locator": "MAIN:ckrs/research-report.md:L36",
+    "short_quote": "MLflow/Qlib 的 ECP `HARD` 與 DOC17 `RESEARCH_ONLY/EVAL` 衝突維持 `HARD_SOURCE_FITGAP_HOLD`",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-12",
+    "claim": "世代校正記載 14 檔日期污染為 R3 6 檔加 R5 8 檔；inventory raw bucket 547／110／23 與 corrected 533／124／23 的 14 檔位移相符。",
+    "kind": "FACT",
+    "locator": "MAIN:evidence/generation-corrections.md:L11",
+    "short_quote": "The correction affects **R3 6 files + R5 8 files**.",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-13",
+    "claim": "CKRS verification-summary 僅有 2 個 claim-level VERIFIED 案例，且每個案例的 overall research_status 仍為 BLOCKED，未被寫成整份研究已驗證。",
+    "kind": "FACT",
+    "locator": "MAIN:ckrs/verification/verification-summary.json",
+    "short_quote": "\"research_status\": \"BLOCKED\"",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-14",
+    "claim": "報告稱 AES plan binding／activation／grant／verify、aes-loop-audit 與 GitHub readback 等收據均已保留，但 Main control/receipts 目前只有四個版本／doctor／plan-import 收據，所指其餘收據與 delivery／readback 檔不存在，故無法由本輪 Main 實件重驗 AES loop audit 的 FAIL_CLOSED。",
+    "kind": "GAP",
+    "locator": "MAIN:ckrs/research-report.md:L357",
+    "short_quote": "`ckrs-v050-binding.json`、`dispatch-ticket-T01.json`、`execution-grant-T01.json`、`grant-verify-T01.json`、`aes-loop-audit.json`",
+    "severity": "P1"
+  },
+  {
+    "id": "V4-15",
+    "claim": "replacement/sw-of-fhs-to-aes-phase4-matrix.md 目前只有 Phase 4 addendum 的 4 條 bullets，沒有報告 §13 所稱的逐項 SWOF／FHS 需求到 AES 全棧／外部工具替代矩陣列。",
+    "kind": "GAP",
+    "locator": "MAIN:replacement/sw-of-fhs-to-aes-phase4-matrix.md:L8",
+    "short_quote": "Phase4 將本矩陣的 FHS 五 Seam、七根、SWOF 八 Ports",
+    "severity": "P1"
+  },
+  {
+    "id": "V4-16",
+    "claim": "external_candidates.tsv 與 master JSON 的 61 列沒有逐列 installation／qualification／status 欄位；HOLD_NOT_INSTALLED 只存在於 summary 與報表的整體敘述，屬機器可讀追蹤缺口而非肯定式 installed 誇大。",
+    "kind": "GAP",
+    "locator": "MAIN:deliverables/external_candidates.tsv",
+    "short_quote": "id\tdomain_ids\tcandidate\tcandidate_type\tevidence_kind\tdecision",
+    "severity": "P2"
+  },
+  {
+    "id": "V4-17",
+    "claim": "acceptance-cases.tsv 的 AC-11 與 AC-12 仍標為 PLANNED，與報告已宣稱 AES／GitHub readback receipts 均保留的完成式文字不一致，支持 P1-01 的控制證據缺口。",
+    "kind": "GAP",
+    "locator": "MAIN:analysis/acceptance-cases.tsv:L12",
+    "short_quote": "loop audit FAIL_CLOSED preserved",
+    "severity": "P1"
+  },
+  {
+    "id": "V4-18",
+    "claim": "web-evidence-phase4.json 只保留摘要與 policy，無每次 web_search 的原始查核回執可重放；惟其僅使用 PUBLIC_WEB_SEARCH_SUPPORT_ONLY_NOT_ADMISSION 並未把 web hit 寫成安裝或合格。",
+    "kind": "GAP",
+    "locator": "MAIN:tools/web-evidence-phase4.json",
+    "short_quote": "PUBLIC_WEB_SEARCH_SUPPORT_ONLY_NOT_ADMISSION",
+    "severity": "P2"
+  },
+  {
+    "id": "V4-19",
+    "claim": "研究報告的 claim_ceiling 明示只到來源設計分析與本地結構 receipts，不把研究結果或本地收據升格為 Owner 核准、Host 實測、production 或 live 授權。",
+    "kind": "FACT",
+    "locator": "MAIN:ckrs/research-report.md:L9",
+    "short_quote": "`SOURCE_BASED_DESIGN_ANALYSIS_AND_LOCAL_STRUCTURAL_RECEIPTS_ONLY`",
+    "severity": "INFO"
+  },
+  {
+    "id": "V4-20",
+    "claim": "既有 locator-validation receipt 為 PHASE4_LOCATOR_VALIDATION，記錄 49 個 locator occurrences、49 個 valid、0 invalid；本輪另以 27 條明細抽查與 146 條 lane archive claims 自動核對支持檔案／行界／短引完整性。",
+    "kind": "FACT",
+    "locator": "MAIN:evidence/locator-validation.json",
+    "short_quote": "PHASE4_LOCATOR_VALIDATION",
+    "severity": "INFO"
+  }
+]
