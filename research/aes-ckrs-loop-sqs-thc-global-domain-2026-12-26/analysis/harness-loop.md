@@ -79,8 +79,9 @@ Main 唯一 canonical writer；3 lane 只寫各自 `lanes/<lane>/`；Main cherry
   `control/receipts/aes-loop-audit.json`，不造假。
 - CKRS delivery manifest：`ckrs/delivery-manifest.json`（file_count 54、manifest verify 0 issues）。
 - AES root manifest：`AES-DELIVERY-MANIFEST.json`（finalization 生成並 verify）。
-- GitHub：push + readback（`control/receipts/github-readback.json`、外部
-  `FINAL_REMOTE_READBACK_PHASE3.json`）在 finalization 完成。
+- GitHub：commit `e952b43` 已 push 並讀回 39/39 關鍵檔 SHA-256 全匹配
+  （`control/receipts/github-readback.json`）；最終 delivery commit 的讀回見外部
+  `FINAL_REMOTE_READBACK_PHASE3.json`。
 
 ## 6. 不可宣稱
 

@@ -3,12 +3,12 @@
   "kind": "GITHUB_PUSH_READBACK",
   "repo": "shw097-team/SQS-THC",
   "branch": "published-20261015",
-  "remote_commit": "895b175e49aed1716a4bc849b9d8737036940842",
-  "local_head_at_readback": "895b175e49aed1716a4bc849b9d8737036940842",
+  "remote_commit": "e952b4321ceaaf6c347b3808645443eb66fe3c27",
+  "local_head_at_readback": "e952b4321ceaaf6c347b3808645443eb66fe3c27",
   "head_matches": true,
-  "commit_message": "research(phase3): integrate verifier rereview, final receipts, acceptance summary, AES manifest and delivery docs",
-  "commit_date": "2026-12-26T02:19:34Z",
-  "read_at": "2026-12-26T02:21:15.116473+00:00",
+  "commit_message": "research(phase3): finalize LF-normalized receipts, fresh AES activation/grant and delivery manifest",
+  "commit_date": "2026-12-26T02:25:14Z",
+  "read_at": "2026-12-26T02:27:47.090125+00:00",
   "checked_paths": [
     {
       "id": "report",
@@ -31,108 +31,108 @@
     {
       "id": "master_table",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/GLOBAL_MASTER_TABLE.md",
-      "local_sha256": "5f1563876727822fbcbed54db752840ada81492ba24c953e1a0eb4bc664b715a",
+      "local_sha256": "bd3d0c00d0ee8ff64a026dd2a8ffe150bccb7308bc862024595f7c032004ae26",
       "remote_sha256": "bd3d0c00d0ee8ff64a026dd2a8ffe150bccb7308bc862024595f7c032004ae26",
-      "match": false,
+      "match": true,
       "bytes": 74462,
       "local_status": "PRESENT"
     },
     {
       "id": "master_table_json",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/GLOBAL_MASTER_TABLE.json",
-      "local_sha256": "24b74fd9e266b859938db7b58b89e4cf1d8fe10153399d5b4ac66d1be311b467",
+      "local_sha256": "80a25dd764709f9c059f0392456a3881bb5aa45bb9dc6e7fa788d6f09f35a17a",
       "remote_sha256": "80a25dd764709f9c059f0392456a3881bb5aa45bb9dc6e7fa788d6f09f35a17a",
-      "match": false,
+      "match": true,
       "bytes": 88551,
       "local_status": "PRESENT"
     },
     {
       "id": "master_table_zh",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/全域產品、技術、功能、能力域及外部技術整合_總表.md",
-      "local_sha256": "5f1563876727822fbcbed54db752840ada81492ba24c953e1a0eb4bc664b715a",
+      "local_sha256": "bd3d0c00d0ee8ff64a026dd2a8ffe150bccb7308bc862024595f7c032004ae26",
       "remote_sha256": "bd3d0c00d0ee8ff64a026dd2a8ffe150bccb7308bc862024595f7c032004ae26",
-      "match": false,
+      "match": true,
       "bytes": 74462,
       "local_status": "PRESENT"
     },
     {
       "id": "master_table_csv",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/GLOBAL_MASTER_TABLE.csv",
-      "local_sha256": "3efe6767b6ca3177a8d389ca163a5bc07c8e34be89e43872cd72a451910f3837",
+      "local_sha256": "16b7156f8e35576c2e126aacf62684bc9462556edcdc19296aaaf4c5958fa885",
       "remote_sha256": "16b7156f8e35576c2e126aacf62684bc9462556edcdc19296aaaf4c5958fa885",
-      "match": false,
+      "match": true,
       "bytes": 81498,
       "local_status": "PRESENT"
     },
     {
       "id": "external_registry_440",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/external_technology_registry_440.tsv",
-      "local_sha256": "de4468fa580c17db5fed133913a64560a3cb02cd9300087de87494df366e89a6",
+      "local_sha256": "bfaea7347b428e4782e6741e94b8f40507b8a156bc662821b84544e08ea5ecc9",
       "remote_sha256": "bfaea7347b428e4782e6741e94b8f40507b8a156bc662821b84544e08ea5ecc9",
-      "match": false,
+      "match": true,
       "bytes": 157497,
       "local_status": "PRESENT"
     },
     {
       "id": "external_integration",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/external_technology_integration.tsv",
-      "local_sha256": "74a69e82bc3e2b67e0d5c46b40a8ff3b17bd188ac88a7a56db9ddc40d9554f32",
+      "local_sha256": "66dbdb647cc30f9ab1025e38fb99409e8fa5c3ac62b44e2d24fe7d10ef9a3c96",
       "remote_sha256": "66dbdb647cc30f9ab1025e38fb99409e8fa5c3ac62b44e2d24fe7d10ef9a3c96",
-      "match": false,
+      "match": true,
       "bytes": 15928,
       "local_status": "PRESENT"
     },
     {
       "id": "generation_evolution",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/generation_evolution.tsv",
-      "local_sha256": "20c339788d81b127fbbeb224628461432199e6bc1eb763a9b75e64245797ea00",
+      "local_sha256": "250084739478825e9f0abe951c6b1ce3947fed87f696c64a5de51992773afeb2",
       "remote_sha256": "250084739478825e9f0abe951c6b1ce3947fed87f696c64a5de51992773afeb2",
-      "match": false,
+      "match": true,
       "bytes": 8355,
       "local_status": "PRESENT"
     },
     {
       "id": "denominator_registry",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/denominator_registry.tsv",
-      "local_sha256": "088b070f1c699eaef0da310b5e969a9cf8562e958b32feb90c6e538ce1634037",
+      "local_sha256": "abf870c7830e0eab448ffb1b973853fb84f43632fa09c8928d610c75a5da1e79",
       "remote_sha256": "abf870c7830e0eab448ffb1b973853fb84f43632fa09c8928d610c75a5da1e79",
-      "match": false,
+      "match": true,
       "bytes": 7656,
       "local_status": "PRESENT"
     },
     {
       "id": "capability_registry_39",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/capability_registry_39.tsv",
-      "local_sha256": "83cae1f078935f10c19570942d3573b41ee00d3da63183ed98989e32dd3472d7",
+      "local_sha256": "281bb6f715a5b7e4a25813274979388e69bbc64bc0fa4d766686acedcbae7ad4",
       "remote_sha256": "281bb6f715a5b7e4a25813274979388e69bbc64bc0fa4d766686acedcbae7ad4",
-      "match": false,
+      "match": true,
       "bytes": 9430,
       "local_status": "PRESENT"
     },
     {
       "id": "product_feature_registry_16",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/product_feature_registry_16.tsv",
-      "local_sha256": "c4f6d01b0e55697e5bdd73b37e0bdaebb60f7f6a09d7c25b84361f71bf635924",
+      "local_sha256": "1f6e7d983ecc8281b54b8d57f2726e4df17f795869748c660043a0373767a6c3",
       "remote_sha256": "1f6e7d983ecc8281b54b8d57f2726e4df17f795869748c660043a0373767a6c3",
-      "match": false,
+      "match": true,
       "bytes": 4944,
       "local_status": "PRESENT"
     },
     {
       "id": "role_registry_20",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/role_registry_20.tsv",
-      "local_sha256": "ab973c70abb7b00ba68865761d2a5b24ba82bc06e341c719fe1a4ed6fcb8d5ed",
+      "local_sha256": "9e2872b3984b587725381a32f04c69dc22820dcc7d51ca3510335fc89b22a7c9",
       "remote_sha256": "9e2872b3984b587725381a32f04c69dc22820dcc7d51ca3510335fc89b22a7c9",
-      "match": false,
+      "match": true,
       "bytes": 4935,
       "local_status": "PRESENT"
     },
     {
       "id": "base_asset_registry_18",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/deliverables/base_asset_registry_18.tsv",
-      "local_sha256": "0d29b949a8236615a9dce2ff0b9b88803d5331ea34f3f0dbfb27500af1cea745",
+      "local_sha256": "1e464c31e905dd05f4aae6a4393077a9be2db5cad98b5c495d8ad5d39486da8d",
       "remote_sha256": "1e464c31e905dd05f4aae6a4393077a9be2db5cad98b5c495d8ad5d39486da8d",
-      "match": false,
+      "match": true,
       "bytes": 5783,
       "local_status": "PRESENT"
     },
@@ -158,9 +158,9 @@
       "id": "inventory",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence/corpus-inventory.json",
       "local_sha256": "4c2ae12c45fd1dbfad1ff356e6af7d91e3cc9f23fdeef8aeed3ed730350aa06e",
-      "remote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "match": false,
-      "bytes": 0,
+      "remote_sha256": "4c2ae12c45fd1dbfad1ff356e6af7d91e3cc9f23fdeef8aeed3ed730350aa06e",
+      "match": true,
+      "bytes": 3868020,
       "local_status": "PRESENT"
     },
     {
@@ -175,17 +175,17 @@
     {
       "id": "locator_validation",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/evidence/locator-validation.json",
-      "local_sha256": "04e97241ea6d89e7fc5331d82aa0b62c8f850572ee39e2e246c9c1f223dcc833",
+      "local_sha256": "01079300d64e1a64f51bfe725cd3f167960eae994aaa98142df1ae8ad4eeb08b",
       "remote_sha256": "01079300d64e1a64f51bfe725cd3f167960eae994aaa98142df1ae8ad4eeb08b",
-      "match": false,
+      "match": true,
       "bytes": 1409,
       "local_status": "PRESENT"
     },
     {
       "id": "report_audit",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/report-audit.json",
-      "local_sha256": "0a7cd4655aacfee752327ae6fdd4496e928b34ed72f176df836714d22b67095d",
-      "remote_sha256": "0a7cd4655aacfee752327ae6fdd4496e928b34ed72f176df836714d22b67095d",
+      "local_sha256": "dd9065c8846260c528a6b61eb55570163c2918f0f83d9c41fa779922eeb76036",
+      "remote_sha256": "dd9065c8846260c528a6b61eb55570163c2918f0f83d9c41fa779922eeb76036",
       "match": true,
       "bytes": 5972,
       "local_status": "PRESENT"
@@ -193,8 +193,8 @@
     {
       "id": "ckrs_delivery_manifest",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/delivery-manifest.json",
-      "local_sha256": "939eb3f679a5f1ff1bbf3e06871b7e9484ac924f9c47f8062b29433ea0043176",
-      "remote_sha256": "939eb3f679a5f1ff1bbf3e06871b7e9484ac924f9c47f8062b29433ea0043176",
+      "local_sha256": "8da55bf16a646570d3c516b13b26574ea3d6b35f53737d2372cf95de617963cb",
+      "remote_sha256": "8da55bf16a646570d3c516b13b26574ea3d6b35f53737d2372cf95de617963cb",
       "match": true,
       "bytes": 10984,
       "local_status": "PRESENT"
@@ -202,18 +202,18 @@
     {
       "id": "ckrs_source_manifest",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/source-manifest.json",
-      "local_sha256": "6a1f969545be4d986fab8a9bf7fe62f4549ece22ed0894eb714286908c2457a0",
+      "local_sha256": "0c37cc9d30d6b0c08bc0ac27a232557035c2bcb9bdb72625fdaa6a5ba0e5adce",
       "remote_sha256": "0c37cc9d30d6b0c08bc0ac27a232557035c2bcb9bdb72625fdaa6a5ba0e5adce",
-      "match": false,
+      "match": true,
       "bytes": 527952,
       "local_status": "PRESENT"
     },
     {
       "id": "ckrs_verification_summary",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/ckrs/verification/verification-summary.json",
-      "local_sha256": "6f26da9c8feec03c3a137c59d37c24b7bbf5724919cc4d4bde61ae65c1137c87",
+      "local_sha256": "b885319f3bdcd69926a2dc947fd2184f287660c880fc3c368946a12bb3713756",
       "remote_sha256": "b885319f3bdcd69926a2dc947fd2184f287660c880fc3c368946a12bb3713756",
-      "match": false,
+      "match": true,
       "bytes": 1638,
       "local_status": "PRESENT"
     },
@@ -256,45 +256,45 @@
     {
       "id": "lane_l1_report",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l1-professional-domain/lane-report.md",
-      "local_sha256": "85a0a043d12e0d4e823c5e052858938318d7571311efc95e007af95212e26d2e",
+      "local_sha256": "d0b94f9eec8d4318367bf6885f9a267bdd58ad8f382e268d6176cdf2b4ac129c",
       "remote_sha256": "d0b94f9eec8d4318367bf6885f9a267bdd58ad8f382e268d6176cdf2b4ac129c",
-      "match": false,
+      "match": true,
       "bytes": 112442,
       "local_status": "PRESENT"
     },
     {
       "id": "lane_l2_report",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l2-original-design/lane-report.md",
-      "local_sha256": "12b1cf374fdfcdb828d646b8a857408107a1e1c53de553e344cc38c369c40d57",
+      "local_sha256": "b9552ff505d69697527f7abc625bfbb413c035365998afbe704b4e4cb241ba5d",
       "remote_sha256": "b9552ff505d69697527f7abc625bfbb413c035365998afbe704b4e4cb241ba5d",
-      "match": false,
+      "match": true,
       "bytes": 113617,
       "local_status": "PRESENT"
     },
     {
       "id": "lane_l3_report",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l3-upgrade-evolution/lane-report.md",
-      "local_sha256": "8ba7a2826fce7c863e71ab599786b9856b87f8ca72b8aeb672da0728d505e689",
+      "local_sha256": "ffd8edcd65bd2e52c110432b55ef180d6da099898f25b32f677d77987540c465",
       "remote_sha256": "ffd8edcd65bd2e52c110432b55ef180d6da099898f25b32f677d77987540c465",
-      "match": false,
+      "match": true,
       "bytes": 121989,
       "local_status": "PRESENT"
     },
     {
       "id": "verifier_report",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l4-verifier/verifier-report.md",
-      "local_sha256": "fbcc0ca8148f50a8dc46f9538cec5eae28fa5d873362264a9c3352113bcf005f",
+      "local_sha256": "8685da8262cbc2fd3c395831fa47155aa8b48b19f732202cd26937214f321087",
       "remote_sha256": "8685da8262cbc2fd3c395831fa47155aa8b48b19f732202cd26937214f321087",
-      "match": false,
+      "match": true,
       "bytes": 32008,
       "local_status": "PRESENT"
     },
     {
       "id": "verifier_rereview",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/lanes/l4-verifier/rereview.md",
-      "local_sha256": "1f5c3ef91b257da96e3b324249ef966e2105455d6296a08acc0dd31248849f81",
+      "local_sha256": "aab31de0a94a1ed2d165e1500fbf512938a532d310fd23c0cecd0a3ac9d7703b",
       "remote_sha256": "aab31de0a94a1ed2d165e1500fbf512938a532d310fd23c0cecd0a3ac9d7703b",
-      "match": false,
+      "match": true,
       "bytes": 8557,
       "local_status": "PRESENT"
     },
@@ -319,50 +319,50 @@
     {
       "id": "acceptance_summary",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/control/acceptance-summary.json",
-      "local_sha256": "2e1a277c205cfcc835dfaa4df8924afda0d29e5847ccdce3eaeb32f5e692d05e",
-      "remote_sha256": "1163757cb93807218cafd164065f193b6367a169f42ece7e0ef646f00a404ea3",
-      "match": false,
-      "bytes": 2197,
+      "local_sha256": "76725948f76e6e022fd30dca9daee39a262edecd0960a3f0c957c3d3b725adae",
+      "remote_sha256": "76725948f76e6e022fd30dca9daee39a262edecd0960a3f0c957c3d3b725adae",
+      "match": true,
+      "bytes": 2288,
       "local_status": "PRESENT"
     },
     {
       "id": "aes_loop_audit",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/control/receipts/aes-loop-audit.json",
-      "local_sha256": "0e634e37fcf90383606173030793accaba42e2d5014ebdb1261dcefc8eab7fe5",
+      "local_sha256": "f2b2db7f2795c25d07b8ad860ad0d525578f2b7adaab4d0705b75161d552a62a",
       "remote_sha256": "f2b2db7f2795c25d07b8ad860ad0d525578f2b7adaab4d0705b75161d552a62a",
-      "match": false,
+      "match": true,
       "bytes": 1100,
       "local_status": "PRESENT"
     },
     {
       "id": "ckrs_v050_binding",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/control/receipts/ckrs-v050-binding.json",
-      "local_sha256": "d42091cf2459e883210b46c8f22ccb0fa14e910144fc1f3e2ce21334a14be883",
-      "remote_sha256": "b99dd7ac4ddbe05c73ffdc094c9c1bc5d05e31b86e5280e15c52dae9a1096294",
-      "match": false,
+      "local_sha256": "393cc1f8e6014f05f07bbc85cd3f61b0ce5d896f47cd6cddaaaad22dcecde441",
+      "remote_sha256": "393cc1f8e6014f05f07bbc85cd3f61b0ce5d896f47cd6cddaaaad22dcecde441",
+      "match": true,
       "bytes": 2085,
       "local_status": "PRESENT"
     },
     {
       "id": "activation",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/control/activation.json",
-      "local_sha256": "534bf638c22ea6cb059f62e718a4494bdf1d59c0b705312baf46d854dffbc1be",
-      "remote_sha256": "767cc40b3a6a0f0e2cbc4a38500c6b4d78b9dfbf288a06516205ce126819ef6c",
-      "match": false,
+      "local_sha256": "899e6417ba826b3a83a683c5bf655942bd811af73137635e1ee77d30c4f31e07",
+      "remote_sha256": "899e6417ba826b3a83a683c5bf655942bd811af73137635e1ee77d30c4f31e07",
+      "match": true,
       "bytes": 3782,
       "local_status": "PRESENT"
     },
     {
       "id": "aes_delivery_manifest",
       "path": "research/aes-ckrs-loop-sqs-thc-global-domain-2026-12-26/AES-DELIVERY-MANIFEST.json",
-      "local_sha256": "31b02be2be54b5533ac652c1ff8f013a6ef03d927743db51e29a3fe4ed5ba695",
-      "remote_sha256": "4482a33994d1f38ed98fb87f5bcaf35a9f448e9abd5d69c29cee04f9a205d51e",
-      "match": false,
-      "bytes": 22852,
+      "local_sha256": "b5d60a5eba76c1989dcc74e8acfef41f0d61fb14a8f605f00f5502136f057665",
+      "remote_sha256": "b5d60a5eba76c1989dcc74e8acfef41f0d61fb14a8f605f00f5502136f057665",
+      "match": true,
+      "bytes": 23192,
       "local_status": "PRESENT"
     }
   ],
-  "all_listed_files_match": false,
+  "all_listed_files_match": true,
   "claim_ceiling": "REMOTE_READBACK_ONLY_NOT_RELEASE_OR_HOST_ATTESTATION",
   "limitation": "Remote readback proves GitHub branch/content presence and SHA-256 equality for listed paths at the read commit; not production/host/R16/R18 attestation."
 }

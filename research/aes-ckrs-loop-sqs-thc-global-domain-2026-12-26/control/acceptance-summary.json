@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "RESEARCH_ACCEPTANCE_SUMMARY",
-  "created_at": "2026-12-26T02:24:47.490120+00:00",
+  "created_at": "2026-12-26T02:28:13.690805+00:00",
   "mission_id": "SQS-THC-AES-GLOBALDOMAIN-20261226",
   "claim_ceiling": "SOURCE_BASED_DESIGN_ANALYSIS_ONLY_AND_LOCAL_STRUCTURAL_RECEIPTS",
   "host_authenticity_verified": false,
@@ -18,11 +18,11 @@
     "T10": true,
     "T11": true,
     "T12": true,
-    "T13": false
+    "T13": true
   },
-  "passed": 12,
+  "passed": 13,
   "total": 13,
-  "ok": false,
+  "ok": true,
   "receipt_hashes": {
     "aes_doctor": "3c3db9cc5bcc364f65b63e3a9b9e39582fbb72b0fcc0aef394815c5ac4e4f6df",
     "ckrs_report_audit": "dd9065c8846260c528a6b61eb55570163c2918f0f83d9c41fa779922eeb76036",
@@ -32,7 +32,7 @@
     "aes_activation": "899e6417ba826b3a83a683c5bf655942bd811af73137635e1ee77d30c4f31e07",
     "aes_grant_verify": "e8a200bc36bc14e230430ff2da0a4b53b38682d47dab15c9cd642e0398117067",
     "aes_loop_audit": "f2b2db7f2795c25d07b8ad860ad0d525578f2b7adaab4d0705b75161d552a62a",
-    "github_readback": "d877526d5c281f02d7b95db298eb7493eb504712b04cf599f6e5496d706731d7",
+    "github_readback": "c76dd27fbde9083dc2e99c2a0a86e5ba3037b95502aca894b323cfca6382aa30",
     "locator_validation": "01079300d64e1a64f51bfe725cd3f167960eae994aaa98142df1ae8ad4eeb08b",
     "verifier_rereview": "aab31de0a94a1ed2d165e1500fbf512938a532d310fd23c0cecd0a3ac9d7703b"
   },
